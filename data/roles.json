@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-28",
   "events": [
     {
       "title": "Maquete de LEGO® do Rio de Janeiro I Exposição Permanente na Cidade das Artes",
@@ -172,6 +172,46 @@
       ],
       "urls": [
         "https://agendaculturalriodejaneiro.com/en/events/mmm-galeria-apresenta-a-segunda-individual-de-ana-calzavara-no-rio-de-janeiro"
+      ]
+    },
+    {
+      "title": "<trp-post-container data-trp-post-id='54032'>Andréa Hygino — Projeto parquinho no MAM Rio</trp-post-container>",
+      "start": "2026-10-17T10:00:00-03:00",
+      "end": "2027-03-14T18:00:00-03:00",
+      "time_known": true,
+      "venue": "MAM Rio, Avenida Infante Dom Henrique, 85, Parque do Flamengo, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/en/events/andrea-hygino-projeto-parquinho-no-mam-rio",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/2026-10-26_imagens-site_02-1024x683.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Museu de Arte Moderna do Rio de Janeiro apresenta Projeto parquinho, instalação da artista e professora Andréa Hygino com curadoria de Phelipe Rezende. Criado para o foyer do museu, o trabalho reúne cinco peças que…"
+      },
+      "tags": [
+        "exposicoes"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Museu de Arte Moderna do Rio de Janeiro apresenta Projeto parquinho, instalação da artista e professora Andréa Hygino com curadoria de Phelipe Rezende. Criado para o foyer do museu, o trabalho reúne cinco peças que aproximam objetos de um parque infantil de elementos do mobiliário escolar. A obra investiga relações entre educação, infância e espaço coletivo. A exposição integra a programação do Espaço Petrobras e permanece em cartaz até março de 2027. Data: 17/10/2026 a 14/03/2027 Horário: Quarta a sábado, 10h às 18h; domingo, 11h às 18h (10h-11h reservado à visitação acessível indicada pelo MAM). Último acesso 17h30. Fechado em 11/12 e de 21/12 a 05/01. Local: MAM Rio, Avenida Infante Dom Henrique, 85, Parque do Flamengo, Rio de Janeiro - RJ Ingressos: Gratuito Ingressos e funcionamento: https://mam.rio/visite/ingressos/ Informações e ingressos: https://mam.rio/programacao/andrea-hygino/ Imagem: Fabio Souza / MAM Rio Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "cultura",
+      "bairro": "Flamengo",
+      "source": "Agenda Cultural RJ — Grátis",
+      "fonte": "agendacultural:gratuitos",
+      "via": "feed",
+      "id": "2026-10-17-trp-post-container-data-trp-post-id-54032-andrea",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-11-28"
+        }
       ]
     },
     {
@@ -720,6 +760,46 @@
       }
     },
     {
+      "title": "Festival ARPOARTE — Arte Popular e Artesanato Brasileiro no Píer Mauá",
+      "start": "2026-11-25T14:00:00-03:00",
+      "end": "2026-11-29T21:00:00-03:00",
+      "time_known": true,
+      "venue": "Píer Mauá, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/events/festival-arpoarte-arte-popular-e-artesanato-brasileiro-no-pier-maua",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/Foto-_-2-_-Noiva-_-mestre-artesa-Zezinha-_-CRAB-tp0hr8-scaled.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Píer Mauá recebe a primeira edição do ARPOARTE, festival dedicado à arte popular e ao artesanato brasileiro, de 25 a 29 de novembro. A programação aproxima o público de criadores de diferentes regiões do país,…"
+      },
+      "tags": [
+        "festival-musica",
+        "exposicoes"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Píer Mauá recebe a primeira edição do ARPOARTE, festival dedicado à arte popular e ao artesanato brasileiro, de 25 a 29 de novembro. A programação aproxima o público de criadores de diferentes regiões do país, oferecendo uma oportunidade de conhecer técnicas, tradições e formas de produção que fazem parte do patrimônio cultural brasileiro. A feira reúne mais de 300 artesãos e inclui trabalhos de comunidades indígenas e quilombolas. Além da exposição e comercialização de peças, o encontro oferece apresentações musicais, performances, oficinas, conversas e gastronomia. A proposta valoriza a relação direta entre artistas, artesãos e visitantes, dando visibilidade aos saberes transmitidos entre gerações. Para quem procura o que fazer no Rio de Janeiro neste fim de semana, o festival oferece uma programação gratuita na região portuária da cidade. Data: 25 a 29/11/2026 Horário: 25 e 26, das 14h às 21h; 27 a 29, das 11h às 21h. Local: Píer Mauá, Rio de Janeiro - RJ Ingressos: Entrada gratuita Ingressos e informações: https://www.sympla.com.br/evento/festival-arpoarte-2026/3648416 Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "source": "Agenda Cultural RJ — Grátis",
+      "fonte": "agendacultural:gratuitos",
+      "via": "feed",
+      "id": "2026-11-25-festival-arpoarte-arte-popular-e-artesanato-bras",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-11-28"
+        }
+      ]
+    },
+    {
       "title": "Corrida guiada até ao Pão de Açúcar com pôr do sol no final",
       "start": "2026-11-25T16:00:00-03:00",
       "end": "2026-11-25",
@@ -1248,6 +1328,22 @@
           "fonte": "agendacultural:fim-de-semana",
           "data": "2026-11-27",
           "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-26T20:00:00-03:00",
+          "depois": "2026-11-28T20:00:00-03:00",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-11-28",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-26",
+          "depois": "2026-11-28",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-11-28",
+          "aplicado": false
         }
       ]
     },
@@ -1667,6 +1763,58 @@
       }
     },
     {
+      "title": "Rio Blues Festival no Aterro do Flamengo",
+      "start": "2026-11-28T12:00:00-03:00",
+      "end": "2026-11-29T22:00:00-03:00",
+      "time_known": true,
+      "venue": "Aterro do Flamengo, Posto 3, Flamengo, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/events/rio-blues-festival-no-aterro-do-flamengo",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2021/11/gabriel-rissi-JoJuM-n20zo-unsplash-e1636655168259.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Aterro do Flamengo recebe dois dias de música ao vivo nos dias 28 e 29 de novembro, com a realização do Rio Blues Festival. Na altura do Posto 3, o evento reúne bandas e DJs em uma programação que percorre o blues e…"
+      },
+      "tags": [
+        "shows",
+        "rock",
+        "festival-musica"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Aterro do Flamengo recebe dois dias de música ao vivo nos dias 28 e 29 de novembro, com a realização do Rio Blues Festival. Na altura do Posto 3, o evento reúne bandas e DJs em uma programação que percorre o blues e suas conexões com o rock. No sábado, estão previstas apresentações de Mokambo, Bilhete Blues, Mississippi Queen e RJ Café Band. No domingo, a programação inclui Carabele, Pé de Cabra, Froglegs, Mr. Severim e Zero Bala Blues Band. O encontro também oferece opções gastronômicas, incluindo costela na brasa, além de atrações recreativas para crianças. A iniciativa promove uma campanha de arrecadação de alimentos e permite a presença de animais de estimação. A programação ao ar livre amplia as opções de lazer no Rio de Janeiro para o fim de semana. Data: 28 e 29/11/2026 Horário: 12h às 22h nos dois dias. Local: Aterro do Flamengo, Posto 3, Flamengo, Rio de Janeiro - RJ Ingressos: Entrada gratuita; campanha solidária de 2 kg de alimentos Organização: Rock 80 Festival Ingressos e informações: https://www.sympla.com.br/evento/rio-blues-festival-aterro-do-flamengo-28-e-29-novembro/3647984 Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Flamengo",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-11-28-rio-blues-festival-no-aterro-do-flamengo",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-11-28"
+        },
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-11-28"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-28"
+        }
+      ]
+    },
+    {
       "title": "Feira das Yabás",
       "start": "2026-11-28T13:00:00-03:00",
       "end": "2026-11-28T20:00:00-03:00",
@@ -1718,9 +1866,156 @@
       }
     },
     {
+      "title": "Feira das Yabás com Neguinho da Beija-Flor no CCBB Rio",
+      "start": "2026-11-28T13:00:00-03:00",
+      "end": "2026-11-28T20:00:00-03:00",
+      "time_known": true,
+      "venue": "CCBB Rio de Janeiro, Rua Primeiro de Março, 66, Centro, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/events/feira-das-yabas-com-neguinho-da-beija-flor-no-ccbb-rio",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/marquinhos-de-oswaldo-cruz.jpeg",
+      "organizer": "",
+      "description": {
+        "pt": "A Feira das Yabás retorna à área externa do Centro Cultural Banco do Brasil, no Centro do Rio, em 28 de novembro. O encontro combina samba, culinária e memória das comunidades suburbanas cariocas, com uma roda…"
+      },
+      "tags": [
+        "samba-roda"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Feira das Yabás retorna à área externa do Centro Cultural Banco do Brasil, no Centro do Rio, em 28 de novembro. O encontro combina samba, culinária e memória das comunidades suburbanas cariocas, com uma roda comandada por Marquinhos de Oswaldo Cruz e participação de Neguinho da Beija-Flor. O evento reúne cozinheiras que preservam receitas associadas à história dos quintais do Rio. Entre as especialidades anunciadas estão feijoada, angu à baiana e frango com quiabo. A programação também inclui uma conversa com Selminha Sorriso, trazendo para o encontro outras perspectivas sobre a cultura do samba. A feira é uma oportunidade de conhecer a gastronomia afro-brasileira e a produção cultural dos bairros da cidade em um espaço de convivência aberto a todas as idades. Data: 28/11/2026 Horário: 13h às 20h Classificação indicativa: livre. Local: CCBB Rio de Janeiro, Rua Primeiro de Março, 66, Centro, Rio de Janeiro - RJ Ingressos: Gratuito, com ingressos pelo site ou bilheteria Organização: CCBB Rio de Janeiro Ingressos e informações: https://ingressosccbb.com.br/eventos-feira-das-yabas__4247 Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-11-28-feira-das-yabas-com-neguinho-da-beija-flor-no-cc",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-11-28"
+        },
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-11-28"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "title": "Carioquíssima volta à Urca neste final de semana",
+      "start": "2026-11-28T14:00:00-03:00",
+      "end": "2026-11-29T22:00:00-03:00",
+      "time_known": true,
+      "venue": "",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/events/carioquissima-volta-a-urca-neste-final-de-semana",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/Carioquissima_Novembro_flyer.jpeg",
+      "organizer": "",
+      "description": {
+        "pt": "A Carioquíssima volta para a Urca neste final de semana levando a sua \"vibe\" carioca à Praia Vermelha, mais especificamente na Praça General Tibúrcio. Com uma média de 70 marcas participantes, entre decoração, arte,…"
+      },
+      "tags": [
+        "shows",
+        "samba-roda",
+        "de-graca"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Carioquíssima volta para a Urca neste final de semana levando a sua \"vibe\" carioca à Praia Vermelha, mais especificamente na Praça General Tibúrcio. Com uma média de 70 marcas participantes, entre decoração, arte, gastronomia, tatuagem, roupas, acessórios, infantil e outros segmentos, a Carioquíssima garante a diversão do público com dança e muita música. No sábado, a partir das 16h, tem roda de samba com o grupo Esquece e Vem. No domingo, às 15h, tem aula de passinho com o grupo Amigos da Dança. Na sequência, às 17h, a Notturnia, banda que sempre marca presença na feira, faz show com um animado repertório de flashbacks. O evento tem entrada gratuita e começa às 14h. \"Além do som ao vivo, uma característica da nossa feira, toda a identidade e a energia da Carioquíssima estarão presentes com opções variadas de gastronomia, moda autoral, arte, artesanato local, espaço kids, tatuagem, apresentação de passinho e muito mais. A Urca é a nossa casa e reencontrar o público que vai nos prestigiar e consumir os produtos 100% artesanais dos expositores é para terminar o mês com o astral lá em cima!\", diz Nathalie Al Jalali, produtora do evento ao lado dos irmãos André e Marcelo Costenplatte. --- Serviço: Carioquíssima Praça General Tibúrcio - Praia Vermelha Urca Rio de Janeiro 28 e 29/11 (sábado e domingo) 14h às 22h - Entrada gratuita Informações: producao@carioquissima.com.br whatsapp 21 98643-5039 Instagram: https://www.instagram.com/carioquissimo/ Rádio Oficial: Nova Paradiso 89,5 FM-RJ Apoio: Visit Rio e Subprefeitura da Zona Sul",
+      "categoria": "shows",
+      "bairro": "Urca",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-11-28-carioquissima-volta-a-urca-neste-final-de-semana",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-11-28"
+        },
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-11-28"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "title": "Conversa com Fernanda Leme e Denise Araripe no Centro Cultural Candido Mendes",
+      "start": "2026-11-28T15:00:00-03:00",
+      "end": "2026-11-28T18:00:00-03:00",
+      "time_known": true,
+      "venue": "Centro Cultural Candido Mendes",
+      "address": "Rua Joana Angelica, 63, Ipanema",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/events/conversa-com-fernanda-leme-e-denise-araripe-no-centro-cultural-candido-mendes",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/A-curadora-Denise-Araripe-e-a-artista-Fernanda-Leme_Foto-Cristina-Granato.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Para marcar o último dia da exposição “Quando aparecer um rio, atravesse-o”, da artista carioca Fernanda Leme, será realizada, neste sábado, dia 28 de novembro de 2026, às 15h, uma conversa entre a artista e a curadora…"
+      },
+      "tags": [
+        "exposicoes"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Para marcar o último dia da exposição “Quando aparecer um rio, atravesse-o”, da artista carioca Fernanda Leme, será realizada, neste sábado, dia 28 de novembro de 2026, às 15h, uma conversa entre a artista e a curadora Denise Araripe, no Centro Cultural Candido Mendes (Galeria Maria de Lourdes Mendes de Almeida), em Ipanema. Gratuito e aberto ao público, o encontro propõe um diálogo sobre a pesquisa apresentada na mostra, que reúne cerca de 70 obras e aborda temas como a finitude e a efemeridade das imagens no mundo contemporâneo. A exposição inclui trabalhos inéditos e obras que se completam com a participação do público. “A exposição propõe uma reflexão sobre a finitude e sobre como a consciência de nossa impermanência pode nos levar a repensar a própria vida. É através das imagens, da pintura e das operações que realiza sobre elas que Fernanda pensa. Cortar, fragmentar, deslocar e reconstruir não são apenas procedimentos formais, mas maneiras de elaborar uma experiência e produzir novos sentidos para aquilo que vive”, afirma a curadora Denise Araripe. A artista apresenta nesta mostra uma pesquisa inédita, desenvolvida este ano especialmente para a exposição, na qual recorta suas próprias pinturas em tiras horizontais de tamanhos variados e as remonta, desconstruindo as imagens originais e transformando-as em composições abstratas, que ganham novos sentidos. “Recorto a imagem em tiras de diferentes espessuras e as colo de maneira desencontrada em cima de um poster de madeira. Uso a própria obra pictórica e a transformo em outra obra. Uso então o que já existe para construir um outro, que reconstruo com outras técnicas e materiais”, conta a artista que iniciou esse processo após ler textos de Nicolas Bourriaud sobre o conceito de pós-produção, que envolve a apropriação e a reconfiguração de materiais e imagens preexistentes, e estudos de Rosalind Krauss e Yve-Alain Bois sobre a teoria do informe, que questiona as noções tradicionais de forma. Nesses novos trabalhos, apesar de a imagem se tornar abstrata, alguns elementos figurativos permanecem. “Nesse conjunto aparecem também os barcos, trazendo para a exposição uma ideia de deslocamento e travessia”, conta a curadora. Em seus trabalhos, Fernanda Leme discute temas da contemporaneidade, como a sociedade líquida e a fugacidade das imagens. Muitas vezes, recorre ao autorretrato e aborda o protagonismo feminino, articulando sua experiência pessoal a questões coletivas. “Essa nova série tem tudo a ver com esse ser contemporâneo, com a rapidez do mundo atual. O trabalho está todo recortado, tem um movimento, uma rapidez e a imagem não se forma”, afirma a artista. Fernanda Leme começou a desconfigurar as imagens de forma sutil nos trabalhos da série “Estilhaços”, iniciada no ano passado, que também farão parte desta exposição. Nessas obras, a artista introduz camadas gráficas, como se fossem um espelho estilhaçado, sobre os retratos. O figurativo ainda aparece com clareza, mas a imagem começa a ser desconstruída através das tramas. “Rostos e figuras são atravessados por uma malha geométrica, como se a imagem estivesse estilhaçada. A figura permanece, mas sua unidade é colocada em questão”, observa a curadora. A exposição também traz 60 obras da série “Cabeças”, produzidas desde 2014. Em formato 30X40cm, elas fazem uma analogia com as fotos 3X4, em que a artista retrata seu próprio rosto em diversas fases da vida. “É um working in progress, que não termina nunca, vou sempre acrescentando mais rostos”, conta. Para esta exposição, ao invés de novos rostos, a artista incluirá quatro espelhos, do tamanho das pinturas, para que o público veja o próprio rosto refletivo, como uma selfie, discutindo também a efemeridade da imagem. “Discuto a sociedade líquida, a rapidez com que tudo acontece. As milhares de selfies que são feitas, na maioria das vezes, são jogadas fora, nem chegam a serem impressas. A questão do espelho tem a ver com isso. A pessoa se olha e imediatamente sua imagem já sumiu”, diz a artista. Em tratamento contra um câncer de mama, após ter perdido o pai, a mãe e o irmão para a doença, a artista olha para a vida de forma positiva e suas pinturas, alegres e coloridas, refletem isso. O título da exposição, “Quando aparecer um rio, atravesse-o”, tem a ver com esse pensamento. “O rio surge como aquilo que interrompe o caminho, mas também como aquilo que precisa ser atravessado para que o percurso continue. A finitude não aparece apenas como limite, mas como consciência capaz de transformar nossa relação com o tempo e com a vida. Atravessar, aqui, não significa permanecer intacto, mas aceitar a transformação como parte do caminho”, afirma Denise Araripe. Durante a fase mais intensa do tratamento, quando perdeu os cabelos, a artista criou a série ‘Morfemas’, na qual utiliza os próprios fios para compor desenhos geométricos, como pequenos signos. Essas peças completam a exposição e dialogam com as demais séries por meio das tramas. Para Fernanda Leme, elas deram início à pesquisa que posteriormente se desdobraria nas tramas gráficas e, consequentemente, nos recortes SOBRE A ARTISTA Fernanda Leme vive e trabalha no Rio de Janeiro, onde nasceu. Arquiteta e artista visual, no ano de 2009 ingressa na Escola de Artes Visuais do Parque Lage e faz parte também da Escola Sem Sítio e do grupo de estudos Arte e Filosofia com Paulo Sérgio Duarte. É pos-graduanda em “Arte e Filosofia” pela PUC-Rio. Em 2013, participa da exposição itinerante Mais Pintura!, do Salão Abre-Alas, em 2017, na galeria A Gentil Carioca. Desde então participa de várias mostras em espaços culturais no Rio de Janeiro, Brasília, Fortaleza e Minas Gerais, como Casa França-Brasil, Centro de Arte Hélio Oiticica, E.C.C.O. Espaço cultural, Parque Lage-EAV e Galeria Sem Título. Faz sua 1ª individual, “Em que espelho ficou perdida a minha face”, em 2019, no Instituto Europeu de Design (IED), no Rio de Janeiro. Em 2022 participa do Salão Verão, na galeria Oásis, e da exposição Tu que me deste o teu cuidado, no Sesc Copacabana, além da exposição AHRUYNADA, no espaço Triplex. Em 2023, participa das exposições Bodas de Linho e Corações a Desmedida, no espaço Solar dos Abacaxis, Rio de Janeiro. Em 2024, realiza a individual “Monstros”, com curadoria de Alexandre Sá, na Z42 Arte. SOBRE A CURADORA Denise Araripe (Rio de Janeiro, 1960) é artista visual, curadora e mentora de artistas. Sua produção transita entre pintura, desenho, escultura e instalação, investigando questões relacionadas à memória, à originalidade, aos direitos autorais, à identidade e à construção de narrativas. Com trajetória iniciada na década de 1990, realizou exposições no Brasil e no exterior, com obras presentes em coleções públicas e privadas, entre elas a Coleção Gilberto Chateaubriand, vinculada ao Museu de Arte Moderna do Rio de Janeiro. Atualmente, é curadora das galerias Maria de Lourdes Mendes de Almeida e Pequena Galeria, da Universidade Candido Mendes, no Rio de Janeiro. Desde 2012, desenvolve também um trabalho de mentoria e acompanhamento de projetos artísticos, articulando prática, pensamento crítico e reflexão sobre a arte contemporânea. Serviço: Finissage e conversa na exposição “Quando aparecer um rio, atravesse-o”, de Fernanda Leme Dia 28 de novembro de 2026, às 15h Curadoria: Denise Araripe Centro Cultural Candido Mendes - Galeria Maria de Lourdes Mendes de Almeida Endereço: Rua Joana Angélica, 63 – Ipanema – RJ (21) 2267.7295 De segunda a sexta-feira, das 13h às 19h. Sábados, das 13h às 17h. Entrada gratuita",
+      "categoria": "cultura",
+      "bairro": "Copacabana",
+      "source": "Agenda Cultural RJ — Grátis",
+      "fonte": "agendacultural:gratuitos",
+      "via": "feed",
+      "id": "2026-11-28-conversa-com-fernanda-leme-e-denise-araripe-no-c",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-11-28"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-28"
+        }
+      ]
+    },
+    {
       "title": "FRC Rio x Common Ground x More Hostels",
-      "start": "2026-11-28T16:30:00-03:00",
-      "end": "2026-11-28T22:00:00-03:00",
+      "start": "2026-11-28T16:00:00-03:00",
+      "end": "2026-11-28T21:30:00-03:00",
       "time_known": true,
       "venue": "More Ipanema Hostel",
       "address": null,
@@ -1755,7 +2050,25 @@
           "data": "2026-11-22"
         }
       ],
-      "descricao_completa": "Join Founders Running Club, Common Ground and More Hostel for a special Saturday gathering in Ipanema, bringing together founders, creatives, travelers, entrepreneurs and anyone who enjoys meeting new people and discovering Rio from a different perspective.\nWe'll kick things off with a relaxed group run along the beautiful Ipanema and Leblon coastline. Whether you're a regular runner or just looking for a reason to get moving and meet new people, all paces and levels are welcome.\nAfter the run, the gathering continues at Blue by More, a bar in the heart of Ipanema known for bringing travelers and people from around the world together through shared experiences, activities and good times.\nExpect good conversations, new connections, music, drinks and a DJ set to carry us into Saturday evening.\nTHE PLAN 🗓️\n16:00 - Warm-up and social gathering: Meet the participants, get warmed up, and connect before we hit the road!\n16:30 - Run starts: A social run through Ipanema and Leblon. Come at your own pace!\n17:30 - Post-run pary & DJ set: Back together for music, drinks and good company at Blue by More.\nCome for the run, join us straight for the party, or stay for the whole experience. Everyone is welcome!"
+      "descricao_completa": "Join Founders Running Club, Common Ground and More Hostel for a special Saturday gathering in Ipanema, bringing together founders, creatives, travelers, entrepreneurs and anyone who enjoys meeting new people and discovering Rio from a different perspective.\nWe'll kick things off with a relaxed group run along the beautiful Ipanema and Leblon coastline. Whether you're a regular runner or just looking for a reason to get moving and meet new people, all paces and levels are welcome.\nAfter the run, the gathering continues at Blue by More, a bar in the heart of Ipanema known for bringing travelers and people from around the world together through shared experiences, activities and good times.\nExpect good conversations, new connections, music, drinks and a DJ set to carry us into Saturday evening.\nTHE PLAN 🗓️\n16:00 - Warm-up and social gathering: Meet the participants, get warmed up, and connect before we hit the road!\n16:30 - Run starts: A social run through Ipanema and Leblon. Come at your own pace!\n17:30 - Post-run pary & DJ set: Back together for music, drinks and good company at Blue by More.\nCome for the run, join us straight for the party, or stay for the whole experience. Everyone is welcome!",
+      "historico": [
+        {
+          "campo": "start",
+          "antes": "2026-11-28T16:30:00-03:00",
+          "depois": "2026-11-28T16:00:00-03:00",
+          "fonte": "luma:rio",
+          "data": "2026-11-28",
+          "aplicado": true
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-28T22:00:00-03:00",
+          "depois": "2026-11-28T21:30:00-03:00",
+          "fonte": "luma:rio",
+          "data": "2026-11-28",
+          "aplicado": true
+        }
+      ]
     },
     {
       "title": "Vivo Social Clube",
@@ -1844,6 +2157,68 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "title": "<trp-post-container data-trp-post-id='53823'>Rádio & Vinil – Show Beneficente: Pop, Rock e Solidariedade</trp-post-container>",
+      "start": "2026-11-28T18:00:00-03:00",
+      "end": "2026-11-28T22:00:00-03:00",
+      "time_known": true,
+      "venue": "Teatro Angel Vianna",
+      "address": "Rua José Higino, 115 - Tijuca",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/en/events/radio-vinil-show-beneficente-pop-rock-e-solidariedade",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/SaveClip.App_877145690_18383907490243336_7200454012004407451_n.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Que tal curtir os grandes sucessos do Pop e do Rock e ainda contribuir para uma causa especial? Neste sábado, 28 de novembro, a banda Rádio & Vinil sobe ao palco do Casarão Azul, no Maracanã, para uma noite de música,…"
+      },
+      "tags": [
+        "shows",
+        "rock"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Que tal curtir os grandes sucessos do Pop e do Rock e ainda contribuir para uma causa especial? Neste sábado, 28 de novembro, a banda Rádio & Vinil sobe ao palco do Casarão Azul, no Maracanã, para uma noite de música, diversão e solidariedade. O show tem uma missão especial: toda a renda arrecadada será revertida para a construção da sede própria da Oficina de Estudos da Arte Espírita, instituição localizada no Andaraí, no Rio de Janeiro, que tem sua trajetória marcada pela arte, pelo estudo, pelo acolhimento e pelo trabalho voluntário. Aberto ao público e sem caráter religioso, o evento celebra a capacidade da música de unir pessoas e mobilizar diferentes públicos em torno de uma causa coletiva. Prepare-se para cantar, dançar, relembrar grandes sucessos e compartilhar momentos especiais com amigos e familiares. Sua presença ajudará a transformar um sonho coletivo em realidade! SERVIÇO 🎸 Atração: Rádio & Vinil – Pop-Rock Band 📅 Data: 28 de novembro de 2026 (sábado) 🕕 Horário: 18h 📍 Local: Casarão Azul 🏠 Endereço: Rua Paula Souza, 333 – Maracanã, Rio de Janeiro – RJ 🎟️ Ingressos: https://pag.ae/82h-FSZ7J ❤️ Toda a renda será revertida para a construção da sede da Oficina de Estudos da Arte Espírita. Um show. Uma causa. Um sonho coletivo. Venha fazer parte dessa história!",
+      "categoria": "shows",
+      "bairro": "Maracanã",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-11-28-trp-post-container-data-trp-post-id-53823-radio-",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-11-28"
+        }
+      ],
+      "urls": [
+        "https://agendaculturalriodejaneiro.com/en/events/fora-de-quadro"
+      ],
+      "historico": [
+        {
+          "campo": "start",
+          "antes": "2026-11-28T18:00:00-03:00",
+          "depois": "2026-11-28T19:00:00-03:00",
+          "fonte": "agendacultural:shows",
+          "data": "2026-11-28",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-28T22:00:00-03:00",
+          "depois": "2026-11-28T20:00:00-03:00",
+          "fonte": "agendacultural:shows",
+          "data": "2026-11-28",
+          "aplicado": false
         }
       ]
     },
@@ -2010,6 +2385,102 @@
       }
     },
     {
+      "title": "Festival Brasilidades & Futuros — Música no Petrobras Futuros",
+      "start": "2026-11-28T19:00:00-03:00",
+      "end": "2026-11-29T22:00:00-03:00",
+      "time_known": true,
+      "venue": "Petrobras Futuros - Arte e Tecnologia, Rua Dois de Dezembro, 63, Flamengo, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/events/festival-brasilidades-futuros-musica-no-petrobras-futuros",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/festival-brasilidades-futuros-musica-large-371ba340.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Petrobras Futuros, no Flamengo, recebe a segunda edição do Festival Brasilidades & Futuros nos dias 28 e 29 de novembro. Com curadoria de Chico Dub, o encontro apresenta quatro projetos musicais de diferentes estados…"
+      },
+      "tags": [
+        "shows",
+        "festival-musica"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Petrobras Futuros, no Flamengo, recebe a segunda edição do Festival Brasilidades & Futuros nos dias 28 e 29 de novembro. Com curadoria de Chico Dub, o encontro apresenta quatro projetos musicais de diferentes estados brasileiros, explorando caminhos contemporâneos da criação sonora. No sábado, Thiago Bernardes apresenta Memórias da Plantação, projeto que destaca a tuba, seguido por Joabe Reis com Drive Slow, trabalho instrumental que aproxima jazz e outras linguagens urbanas. No domingo, Clarisse Aires apresenta Trocando de Pele, seu primeiro álbum solo, e o grupo Pradarrum, liderado por Gabi Guedes, encerra o festival com referências à percussão afro-brasileira e projeções visuais. A programação gratuita oferece ao público carioca a possibilidade de descobrir artistas de diferentes cenas musicais do país. Data: 28 e 29/11/2026 Horário: 19h às 22h. Shows às 19h15 e 20h30 nos dois dias. Local: Petrobras Futuros - Arte e Tecnologia, Rua Dois de Dezembro, 63, Flamengo, Rio de Janeiro - RJ Ingressos: Gratuito, sujeito à lotação Organização: Instituto Futuros Ingressos e informações: https://www.sympla.com.br/evento/festival-brasilidades-futuros-musica/3639013 Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Flamengo",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-11-28-festival-brasilidades-futuros-musica-no-petrobra",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-11-28"
+        },
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-11-28"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "title": "<trp-post-container data-trp-post-id='53892'>Árvore de Natal da Lagoa — 30 anos da Árvore do Rio</trp-post-container>",
+      "start": "2026-11-28T19:00:00-03:00",
+      "end": "2027-01-07T00:00:00-03:00",
+      "time_known": true,
+      "venue": "Lagoa Rodrigo de Freitas, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/en/events/arvore-de-natal-da-lagoa-30-anos-da-arvore-do-rio",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/arvore-do-rio-lagoa-rodrigo-de-freitas-2026.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A tradicional Árvore de Natal da Lagoa Rodrigo de Freitas completa 30 anos em 2026 e volta a iluminar a paisagem carioca entre 28 de novembro e 6 de janeiro de 2027. Com 60 metros de altura, a estrutura flutuante é uma…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A tradicional Árvore de Natal da Lagoa Rodrigo de Freitas completa 30 anos em 2026 e volta a iluminar a paisagem carioca entre 28 de novembro e 6 de janeiro de 2027. Com 60 metros de altura, a estrutura flutuante é uma das atrações natalinas mais emblemáticas do Rio de Janeiro. A cerimônia de abertura está prevista para a noite de 28 de novembro, com a Orquestra Petrobras Sinfônica, fogos de artifício e uma ação de acendimento com drone. O projeto de iluminação percorre quatro etapas inspiradas na história da árvore e traz uma estrela tridimensional no topo. Até o dia de Reis, as luzes serão acesas diariamente a partir das 19h. Nos fins de semana, o Lagoon também recebe atividades gratuitas, incluindo atrações infantis e passeios de pedalinho mediante agendamento pelo aplicativo GoDream, sujeitos à lotação. Data: 28/11/2026 a 06/01/2027 Horário: domingo a quinta, 19h à meia-noite; sexta e sábado, 19h à 1h Atividades no Lagoon: fins de semana até 03/01/2027 Local: Lagoa Rodrigo de Freitas, Rio de Janeiro - RJ Ingressos: Gratuito; algumas atividades exigem reserva pelo GoDream Informações oficiais: https://nossaenergia.petrobras.com.br/w/sustentabilidade/arvore-do-rio-lagoa-rodrigo-de-freitas-2026 Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Lagoa",
+      "source": "Agenda Cultural RJ — Grátis",
+      "fonte": "agendacultural:gratuitos",
+      "via": "feed",
+      "id": "2026-11-28-trp-post-container-data-trp-post-id-53892-arvore",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-11-28"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-28"
+        }
+      ]
+    },
+    {
       "title": "Renato Albani apresenta novo show de comédia na Farmasi Arena, no Rio",
       "start": "2026-11-28T21:00:00-03:00",
       "end": "2026-11-28T23:00:00-03:00",
@@ -2147,6 +2618,56 @@
       "bairro": "Flamengo"
     },
     {
+      "title": "Festival Desapegue-se — 125ª edição na Arena Cultural Dicró",
+      "start": "2026-11-29T10:00:00-03:00",
+      "end": "2026-11-29T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Arena Cultural Dicró, Parque Ary Barroso, Penha Circular, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/events/festival-desapegue-se-125a-edicao-na-arena-cultural-dicro",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2021/11/gabriel-rissi-JoJuM-n20zo-unsplash-e1636655168259.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A Arena Cultural Dicró, na Penha Circular, recebe em 29 de novembro a programação de encerramento da 125ª edição do Festival Desapegue-se, dedicado à economia circular e à sustentabilidade. O evento propõe um dia de…"
+      },
+      "tags": [
+        "festival-musica"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Arena Cultural Dicró, na Penha Circular, recebe em 29 de novembro a programação de encerramento da 125ª edição do Festival Desapegue-se, dedicado à economia circular e à sustentabilidade. O evento propõe um dia de atividades que aproximam cultura, reaproveitamento de materiais e convivência comunitária. A programação inclui feira de trocas, brechós, estação de reparos, oficinas, música, apresentações artísticas, conversas, gastronomia e espaço para crianças. Criado em 2008, o festival surgiu em torno da troca de objetos e ampliou seu campo de atuação para temas como educação climática e consumo consciente. A edição na Leopoldina acontece em vários espaços entre 26 e 29 de novembro; este ingresso corresponde especificamente ao domingo na Arena Dicró. A organização informa que a entrada é solidária e que os alimentos arrecadados serão destinados a projetos sociais locais. Data: 29/11/2026 Horário: 10h às 20h. Local: Arena Cultural Dicró, Parque Ary Barroso, Penha Circular, Rio de Janeiro - RJ Ingressos: Ingresso gratuito + 1 kg de alimento não perecível Organização: Mara e Lara Guimarães Comunicação e Eventos e Instituto Casa Anitcha Ingressos e informações: https://www.sympla.com.br/evento/lgc/3598616 Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Penha",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-11-29-festival-desapegue-se-125a-edicao-na-arena-cultu",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-11-28"
+        },
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-11-28"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-28"
+        }
+      ]
+    },
+    {
       "title": "Rio Parada Funk 2026",
       "start": "2026-11-29T12:00:00-03:00",
       "end": "2026-11-29T20:00:00-03:00",
@@ -2161,7 +2682,7 @@
       },
       "registration": "ingresso",
       "url": "https://www.sympla.com.br/evento__3611330",
-      "image": null,
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/rio-parada-funk-2026-large-552931c3.jpg",
       "organizer": null,
       "description": {
         "pt": "Encontro de equipes de som e MCs do funk carioca na Apoteose, das 12h às 20h.",
@@ -2188,13 +2709,55 @@
           "fonte": "manual",
           "via": "manual",
           "data": "2026-11-25"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-11-28"
+        },
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-11-28"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-28"
         }
       ],
       "resumo": {
         "pt": "Encontro de equipes de som e MCs do funk carioca na Apoteose, das 12h às 20h. Evento: Rio Parada Funk 2026.",
         "en": "Rio Parada Funk 2026: a gathering of Rio de Janeiro funk sound systems and MCs at the Apoteose, from noon to 8pm.",
         "es": "Rio Parada Funk 2026: encuentro de equipos de sonido y MCs del funk carioca en el Apoteose, de 12h a 20h."
-      }
+      },
+      "descricao_completa": "A Praça da Apoteose recebe o Rio Parada Funk em 29 de novembro, domingo, em um encontro dedicado à trajetória do funk carioca. A programação reúne DJs, equipes de som e públicos de diferentes gerações para celebrar um gênero que se tornou parte fundamental da identidade cultural do Rio de Janeiro. A festa propõe um passeio pela memória dos bailes, aproximando sucessos de diferentes épocas das produções atuais. As equipes de som, centrais na formação da cena funk, ocupam lugar de destaque na programação. O encontro acontece ao ar livre, no espaço do Sambódromo, e conta com entrada solidária. Para os interessados na cultura musical carioca, é uma oportunidade de acompanhar a diversidade de estilos e a continuidade de uma tradição construída nas comunidades da cidade. Data: 29/11/2026 Horário: 12h às 20h. Local: Praça da Apoteose, Rua Marquês de Sapucaí, s/n, Centro, Rio de Janeiro - RJ Ingressos: Entrada gratuita mediante doação de 1 kg de alimento não perecível Ingressos e informações: https://www.sympla.com.br/evento/rio-parada-funk-2026/3611330 Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "historico": [
+        {
+          "campo": "venue",
+          "antes": "Praça da Apoteose",
+          "depois": "Praça da Apoteose, Rua Marquês de Sapucaí, s/n, Centro, Rio de Janeiro - RJ",
+          "fonte": "agendacultural:shows",
+          "data": "2026-11-28",
+          "aplicado": false
+        },
+        {
+          "campo": "venue",
+          "antes": "Praça da Apoteose",
+          "depois": "Praça da Apoteose, Rua Marquês de Sapucaí, s/n, Centro, Rio de Janeiro - RJ",
+          "fonte": "agendacultural:gratuitos",
+          "data": "2026-11-28",
+          "aplicado": false
+        },
+        {
+          "campo": "venue",
+          "antes": "Praça da Apoteose",
+          "depois": "Praça da Apoteose, Rua Marquês de Sapucaí, s/n, Centro, Rio de Janeiro - RJ",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-11-28",
+          "aplicado": false
+        }
+      ]
     },
     {
       "title": "Forró da Praça no Jo&Joe",
@@ -2518,6 +3081,47 @@
       }
     },
     {
+      "title": "Tiago Nacarato — Segredo dos Deuses no Teatro Rival Petrobras",
+      "start": "2026-11-30T19:30:00-03:00",
+      "end": "2026-11-30T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Teatro Rival Petrobras, Rua Álvaro Alvim, 33, Centro, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 60"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/tiago-nacarato-segredo-dos-deuses-no-teatro-rival-petrobras",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/Padrao-admin-2026-11-26T121040.118.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O cantor e compositor português Tiago Nacarato apresenta Segredo dos Deuses no Teatro Rival Petrobras, na Cinelândia, na noite de 30 de novembro. O espetáculo antecipa o lançamento de Manhã, álbum com produção de…"
+      },
+      "tags": [
+        "shows",
+        "palestras"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O cantor e compositor português Tiago Nacarato apresenta Segredo dos Deuses no Teatro Rival Petrobras, na Cinelândia, na noite de 30 de novembro. O espetáculo antecipa o lançamento de Manhã, álbum com produção de Marcelo Camelo e previsto para janeiro de 2027. Em formato de voz e violão, a apresentação propõe um contato próximo com o público e reúne composições inéditas do novo trabalho. O show terá participação especial de Cupertino, integrante do trio Os Garotin. A passagem pelo Rio de Janeiro reforça a ligação artística de Nacarato com o Brasil e oferece aos fãs a possibilidade de conhecer parte do repertório antes de sua chegada às plataformas digitais. Entre os temas do novo projeto estão os recomeços, apresentados também no single As Coisas Mais Lindas, composição de Mallu Magalhães com Marcelo Camelo. Data: 30/11/2026 Horário: 19h30; abertura da casa às 18h30 Classificação indicativa: 18 anos. Local: Teatro Rival Petrobras, Rua Álvaro Alvim, 33, Centro, Rio de Janeiro - RJ Ingressos: A partir de R$ 60 Organização: Teatro Rival Petrobras Ingressos e informações: https://bileto.sympla.com.br/event/128464/d/420957 Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Cinelândia",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-11-30-tiago-nacarato-segredo-dos-deuses-no-teatro-riva",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-11-28"
+        }
+      ]
+    },
+    {
       "title": "Mundo Lingo Botafogo/Humaitá",
       "start": "2026-12-01T19:00:00-03:00",
       "end": "2026-12-02T13:00:00-03:00",
@@ -2656,6 +3260,93 @@
         "en": "The Clube Poliglota Rio de Janeiro will hold language conversation meetups at a fixed venue in São Gonçalo. The event invites people to practice languages with the group.",
         "es": "El Clube Poliglota Rio de Janeiro organizará encuentros de conversación en idiomas en un lugar fijo de São Gonçalo. El evento invita a practicar idiomas con el grupo."
       }
+    },
+    {
+      "title": "Cordel Negro — show gratuito no Sesc Tijuca",
+      "start": "2026-12-02T19:00:00-03:00",
+      "end": "2026-12-02T20:30:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Tijuca, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/events/cordel-negro-show-gratuito-no-sesc-tijuca",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/Cordel-Negro-2-scaled.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O projeto Cordel Negro reúne referências musicais afro-brasileiras e indígenas em um show que atravessa diferentes tradições populares. A proposta aproxima ritmos nordestinos de linguagens como samba, choro, forró e…"
+      },
+      "tags": [
+        "shows",
+        "samba-roda",
+        "forro"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O projeto Cordel Negro reúne referências musicais afro-brasileiras e indígenas em um show que atravessa diferentes tradições populares. A proposta aproxima ritmos nordestinos de linguagens como samba, choro, forró e carimbó, destacando a diversidade de matrizes culturais presentes na música do país. A apresentação no Sesc Tijuca integra a programação cultural gratuita de dezembro e oferece ao público uma oportunidade de acompanhar um trabalho que conecta a criação musical contemporânea às suas raízes. Data: 02/12/2026 Horário: 19h00 a 20h30 Local: Sesc Tijuca, Rio de Janeiro - RJ Ingressos: Gratuito Informações e ingressos: https://cultura.sescrio.org.br/programacao/cordel-negro Imagem: Sesc RJ / divulgação Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Tijuca",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-02-cordel-negro-show-gratuito-no-sesc-tijuca",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-11-28"
+        },
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "title": "Tori — Areia e Voz no Teatro Rival Petrobras",
+      "start": "2026-12-02T19:30:00-03:00",
+      "end": "2026-12-02T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Teatro Rival Petrobras, Rua Álvaro Alvim, 33/37, Centro, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/tori-areia-e-voz-no-teatro-rival-petrobras",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/12-2-26-Tori-FEED-720x720.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Tori apresenta o lançamento em vinil do álbum Areia e Voz, em um encontro que reúne a produção autoral da cantora e releituras de outros compositores. A artista assume voz e violão acompanhada por músicos como Domenico…"
+      },
+      "tags": [
+        "palestras"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Tori apresenta o lançamento em vinil do álbum Areia e Voz, em um encontro que reúne a produção autoral da cantora e releituras de outros compositores. A artista assume voz e violão acompanhada por músicos como Domenico Lancellotti, Toro, Karina Neves, Julia Guedes e Paulo Emmery. O cartaz anuncia participações de Dora Morelenbaum, Caxtrinho, Guilherme Lirio e Cícero. A noite propõe uma aproximação com a música brasileira contemporânea, combinando canções próprias e versões de artistas que dialogam com a identidade sonora do projeto. Data: 02/12/2026 Horário: 19:30 Local: Teatro Rival Petrobras, Rua Álvaro Alvim, 33/37, Centro, Rio de Janeiro - RJ Ingressos: Consulte os valores na bilheteria oficial. Classificação indicativa: 18 anos. Ingressos e informações: https://bileto.sympla.com.br/event/127592 Imagem: divulgação / Teatro Rival Petrobras Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "cultura",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-02-tori-areia-e-voz-no-teatro-rival-petrobras",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-11-28"
+        }
+      ]
     },
     {
       "title": "Fale INGLÊS e PORTUGUÊS.  NOVO DIA e HORA. MESMO BAR na PRAIA do LEME",
@@ -2797,6 +3488,225 @@
         "en": "Running meetup at the Maracanã in Rio de Janeiro, every Tuesday and Thursday at 19:30, at an easy pace of 5:30 to 6:30 min/km depending on who shows up. The goal is to build a running habit and motivate each other.",
         "es": "Encuentro de running en el Maracanã, en Río de Janeiro, los martes y jueves a las 19:30, a un ritmo tranquilo de 5:30 a 6:30 min/km según quién llegue. El objetivo es crear el hábito de correr y motivarse entre todos."
       }
+    },
+    {
+      "title": "<trp-post-container data-trp-post-id='53844'>Arena Samba: Pretinho da Serrinha e convidados na Brava Arena Jockey</trp-post-container>",
+      "start": "2026-12-03T19:00:00-03:00",
+      "end": "2026-12-03T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Brava Arena Jockey, Praça Santos Dumont, 31, Lagoa, Rio de Janeiro - RJ, 22470-060",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/en/events/arena-samba-pretinho-da-serrinha-e-convidados-na-brava-arena-jockey",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/c3c75084-05f7-491a-9eeb-356c42b8432f-baj26pretinhoticketmaster1026.png",
+      "organizer": "",
+      "description": {
+        "pt": "A Arena Samba reúne Pretinho da Serrinha e convidados em quatro quintas-feiras de dezembro, na Brava Arena Jockey, no Rio de Janeiro. A série integra a temporada de música brasileira do Jockey Club e oferece ao público…"
+      },
+      "tags": [
+        "samba-roda"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Arena Samba reúne Pretinho da Serrinha e convidados em quatro quintas-feiras de dezembro, na Brava Arena Jockey, no Rio de Janeiro. A série integra a temporada de música brasileira do Jockey Club e oferece ao público diferentes oportunidades de acompanhar o encontro musical, inclusive no dia de Natal. Percussionista e compositor, Pretinho da Serrinha tem sua trajetória ligada ao samba carioca e à colaboração com artistas de diferentes gerações. O formato de encontros com convidados valoriza a troca entre músicos e a tradição das rodas de samba. A programação divulgada prevê apresentações nos dias 3, 10, 17 e 25 de dezembro, sempre às 19h. A bilheteria disponibiliza as datas separadamente; consulte a sessão desejada antes da compra. Datas: 03, 10, 17 e 25/12/2026 Horário: 19h (abertura às 18h) Classificação indicativa: 16 anos Local: Brava Arena Jockey, Praça Santos Dumont, 31, Lagoa, Rio de Janeiro - RJ, 22470-060 Organização: Brava Arena Jockey Ingressos e informações: https://www.ticketmaster.com.br/event/pretinho-da-serrinha-brava-arena-jockey Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Lagoa",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-03-trp-post-container-data-trp-post-id-53844-arena-",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "title": "Luan Pureza — SambOyá: homenagem a Iansã no Teatro Rival Petrobras",
+      "start": "2026-12-03T19:30:00-03:00",
+      "end": "2026-12-03T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Teatro Rival Petrobras, Rua Álvaro Alvim, 33/37, Centro, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/luan-pureza-samboya-homenagem-a-iansa-no-teatro-rival-petrobras",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/12-3-26-Luan-Pureza-ROUANET-feed-720x720.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Luan Pureza apresenta SambOyá, um espetáculo que estabelece conexões entre samba, ancestralidade e espiritualidade afro-brasileira. A apresentação ocorre logo após o Dia Nacional do Samba e na véspera da celebração de…"
+      },
+      "tags": [
+        "samba-roda"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Luan Pureza apresenta SambOyá, um espetáculo que estabelece conexões entre samba, ancestralidade e espiritualidade afro-brasileira. A apresentação ocorre logo após o Dia Nacional do Samba e na véspera da celebração de Santa Bárbara, associada a Iansã em tradições religiosas brasileiras. A escolha da data reforça o sentido cultural do projeto, que coloca a música no centro de uma homenagem à força, à memória e à resistência. A noite integra a programação de dezembro do Teatro Rival Petrobras, na Cinelândia. Data: 03/12/2026 Horário: 19:30 Local: Teatro Rival Petrobras, Rua Álvaro Alvim, 33/37, Centro, Rio de Janeiro - RJ Ingressos: Consulte os valores na bilheteria oficial. Classificação indicativa: 18 anos. Ingressos e informações: https://bileto.sympla.com.br/event/124933 Imagem: divulgação / Teatro Rival Petrobras Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Cinelândia",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-03-luan-pureza-samboya-homenagem-a-iansa-no-teatro-",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "title": "Leo Gandelman — lançamento do álbum Cosmos",
+      "start": "2026-12-03T20:30:00-03:00",
+      "end": "2026-12-03T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Teatro AXIA Casa Grande, Avenida Afrânio de Melo Franco, 290, Leblon, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 50 a R$ 200, conforme setor. Informações e ingressos:"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/leo-gandelman-lancamento-do-album-cosmos",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/Leo-Gandelman_Diego-Gonzalez.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O saxofonista Leo Gandelman apresenta seu novo trabalho autoral no Teatro AXIA Casa Grande. O lançamento de Cosmos coloca a composição e a interpretação instrumental no centro do espetáculo, em mais um capítulo da…"
+      },
+      "tags": [
+        "shows",
+        "palestras"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O saxofonista Leo Gandelman apresenta seu novo trabalho autoral no Teatro AXIA Casa Grande. O lançamento de Cosmos coloca a composição e a interpretação instrumental no centro do espetáculo, em mais um capítulo da trajetória de um músico associado ao jazz e à música brasileira. O concerto no Leblon é uma oportunidade de conhecer ao vivo a produção recente do artista, cuja carreira passa pela música instrumental, por gravações e por encontros com intérpretes de diferentes vertentes da MPB. Data: 03/12/2026 Horário: 20h30 Local: Teatro AXIA Casa Grande, Avenida Afrânio de Melo Franco, 290, Leblon, Rio de Janeiro - RJ Ingressos: R$ 50 a R$ 200, conforme setor. Informações e ingressos: https://notasmusicais.com/leo-gandelman-lanca-novo-album-autoral-no-axia-casa-grande/ Imagem: Diego Gonzalez / divulgação, via Notas Musicais Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Leblon",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-03-leo-gandelman-lancamento-do-album-cosmos",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-11-28"
+        }
+      ],
+      "resumo": {
+        "pt": "O saxofonista Leo Gandelman lança seu novo álbum autoral, Cosmos, em show no Teatro AXIA Casa Grande, no Leblon (Rio de Janeiro), em 03/12/2026, às 20h30. Ingressos de R$ 50 a R$ 200, conforme o setor.",
+        "en": "Saxophonist Leo Gandelman launches his new original album, Cosmos, in a concert at Teatro AXIA Casa Grande in Leblon, Rio de Janeiro, on 12/03/2026 at 8:30 pm. Tickets range from R$50 to R$200, depending on the section.",
+        "es": "El saxofonista Leo Gandelman presenta su nuevo álbum original, Cosmos, en un concierto en el Teatro AXIA Casa Grande, en Leblon (Río de Janeiro), el 3 de diciembre de 2026 a las 20:30. Entradas de R$50 a R$200, según la zona."
+      }
+    },
+    {
+      "title": "Exposição coloca em diálogo arte, história e justiça",
+      "start": "2026-12-04T09:00:00-03:00",
+      "end": "2026-12-04T17:00:00-03:00",
+      "time_known": true,
+      "venue": "Museu da Justiça do Estado do Rio de Janeiro",
+      "address": "Rua Dom Manuel, 29",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/events/exposicao-coloca-em-dialogo-arte-historia-e-justica",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/Carmezia-Emiliano_contando-historias-50x70-2019-scaled.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Museu da Justiça do Estado do Rio de Janeiro inaugura, no dia 4 de dezembro de 2026, a exposição “Um desastre, três (ou quatro) versões”, celebrando as múltiplas interpretações artísticas da vida política do país,…"
+      },
+      "tags": [
+        "festival-musica",
+        "mostras",
+        "exposicoes"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Museu da Justiça do Estado do Rio de Janeiro inaugura, no dia 4 de dezembro de 2026, a exposição “Um desastre, três (ou quatro) versões”, celebrando as múltiplas interpretações artísticas da vida política do país, antes e depois da Constituição de 1988. Com curadoria de Lisette Lagnado e realização da Rosa Melo Produções Artísticas, a exposição apresentará cerca de 40 obras de 15 artistas de diferentes gerações, a maioria inédita e criada especialmente para a mostra. “Através de distintas épocas, a arte teve historicamente um papel de transformação da sociedade, além do prazer estético que a contemplação proporciona”, afirma a curadora. A exposição é patrocinada pela Companhia Estadual de Águas e Esgotos do Rio de Janeiro (CEDAE) e o Museu da Justiça do Estado do Rio de Janeiro, unidade cultural do Tribunal de Justiça do Estado do Rio de Janeiro, instalada no antigo Palácio da Justiça, edifício histórico que celebra seu centenário em 2026, foi escolhido pela curadoria para sediar a mostra em razão da sua relevância histórica. A iniciativa reafirma a importância da preservação da memória, do acesso à cultura e da promoção de reflexões sobre a democracia, a cidadania e os direitos fundamentais. “Receber a exposição Um desastre, três (ou quatro) versões no Museu da Justiça é uma oportunidade de colocar arte, memória e história em diálogo com questões fundamentais da democracia e dos direitos humanos. Ao reunir obras contemporâneas e documentos do acervo, a exposição convida o público a olhar criticamente para o passado e para as diferentes narrativas que o constituem. É também uma forma de aproximar a sociedade do Judiciário, mostrando que a Justiça se constrói no encontro com a vida, a memória e a pluralidade de vozes”, diz a Desembargadora Renata Silvares França Fadel, Presidente do Conselho Gestor do Museu da Justiça. Com expografia assinada pelo arquiteto Tiago Guimarães, a exposição ocupará o 3° andar do Museu da Justiça. O projeto valoriza as características originais dos ambientes, incorporando a dimensão histórica e simbólica do edifício à experiência expositiva. Participam da mostra: Amador e Jr. Segurança Patrimonial, Ana Raylander Mártis dos Anjos, Carmézia Emiliano, Cinthia Marcelle, Clara Ianni, Cildo Meireles, Claudia Andujar, Denilson Baniwa, desali, Emilia Estrada, Márcia Falcão, Natasha Felix, Regina Silveira, Vitor César | Estúdio Permitido e Yhuri Cruz. A exposição terá ainda vídeos da premiada série documental “Brasil Visual”, dirigida por Rosa Melo. Partindo de três casos emblemáticos da justiça brasileira – o processo de Inês Etienne Romeu (1971-1979), a morte do ex-presidente Juscelino Kubitschek (1976), ambos durante a Ditadura Militar, e a Chacina da Candelária (1993) – a mostra busca evidenciar como o noticiário político atravessa a linguagem artística ao longo dos tempos, abrindo novas possibilidades e interpretações através das obras. “A discussão, junto com os artistas, de alguns documentos judiciais que se encontram sob a guarda do Museu, confirmou a ambiguidade desse acervo textual: por um lado, trata-se de valioso material para a história do País, mas, por outro, requer cuidados e a complementação por outras memórias, de corpos subservientes não ‘catalogados’, a fim de não reproduzir a tecnologia do arquivo e a subsequente institucionalização da violência”, afirma Lisette Lagnado. Partes dos documentos judiciais relacionados aos três casos serão apresentados em fac-símiles com intervenções do artista Vitor César do Estúdio Permitido, também responsável pela identidade visual da exposição. Desenvolvido a partir de elementos presentes nos documentos judiciais do acervo do Museu, como carimbos, rasuras, tabelas e tarjas, o projeto gráfico explora sobreposições e apagamentos, ampliando visualmente as questões propostas pela curadoria. “Metodologicamente, a pesquisa curatorial não pretende remontar os casos integralmente nem propor uma narrativa linear, reconstitutiva das investigações. Espera-se que “Um desastre, três (ou quatro) versões” funcione como um convite para um maior conhecimento das lutas democráticas e um exercício de aprimoramento da justiça contra a violação de direitos humanos”, afirma a curadora. O título da exposição foi inspirado na manchete da reportagem do Jornal do Brasil de 24 de agosto de 1976, que trazia três possíveis versões para o acidente que resultou na morte de Juscelino Kubitschek. “Quando eu incluo o quatro entre parênteses é para que esta exposição multiplique as possibilidades de interpretações”, diz a curadora. PROTAGONISMO FEMININO Com papel central na exposição, a obra da artista multimídia Regina Silveira guiou o processo de curadoria e construção da exposição. Com 60 anos de trajetória nas artes, a artista é referência internacional na arte conceitual e recentemente foi homenageada como Professora Emérita da Universidade de São Paulo (USP). Logo na entrada da mostra, na escada, sua obra “Desfile” (1981-2003), uma grande impressão em vinil adesivo, receberá o público, com a imagem de três militares batendo continência, com grandes sombras, que distorcem a imagem e se espalham pelo ambiente. “Identifiquei nas sombras e distorções das grandes instalações site-specific da artista ferramentas apropriadas para abordar ‘desastres’ causados por violências de Estado. A partir disso, comecei a pensar quais artistas distorcem e trazem uma dimensão não só crítica, mas fabulativa dos fatos”, conta Lisette Lagnado. Além de Regina Silveira, a mostra também terá obras de diversas artistas mulheres, que, propositalmente, são maioria na exposição. “Estamos muito acostumados a pensar em artistas políticos homens e não mulheres”, ressalta a curadora. OBRAS EM EXPOSIÇÃO Com arquitetura eclética classicizante, o Museu da Justiça tem preservados o mobiliário e vitrais de época, que estarão em diálogo com as obras da exposição. Na Biblioteca, com grandes estantes de madeira, repletas de livros pertencentes ao acervo do Museu, estarão trabalhos que lidam com uma iconografia mais histórica. Neste espaço, dentro das estantes, estará a obra “Tatá’py”, de Denilson Baniwa, composta por frascos de vidros com cinzas, terra, cacos, miçangas e emplumagem do Museu Nacional do Brasil. Os vidros, que lembram frascos antigos de remédio, estarão dentro das estantes, com marcações que indicam a queima de comunidades indígenas. Nesta mesma sala, estarão desenhos de Emília Estrada, que entrelaçam documentação e ficção. A artista parte do bestiário das expedições marítimas de Colombo ao “Novo Mundo” para apresentar estudos iconográficos de seres monstruosos que povoam o imaginário colonial. Vídeos dos núcleos “Do Invisível e Insubordinações” da série “Brasil Visual”, dirigida por Rosa Melo e premiada como a melhor série na categoria Artes no 3º Claro Festival Curta!, também serão exibidos neste espaço. Em cada documentário estão perspectivas históricas e soluções sugeridas por movimentos engajados na defesa de direitos fundamentais garantidos pela Constituição de 1988. Completam este espaço, os fac-símiles de Vitor César, que ficarão sobre as mesas da biblioteca, e um conjunto de cerca de 20 livros usados pela curadoria para pensar o projeto da exposição, como “Vidas rebeldes, belos experimentos: Histórias íntimas de meninas negras, desordeiras, mulheres encrenqueiras e queers radicais” (Ed. Fósforo, 2022), de Saidiya Hartman, e “História potencial (Ed. Ubu, 2024), de Ariella Aïsha Azoulay, que estarão disponíveis para manuseio do público. Na imponente sala do Tribunal Pleno, que tem dois grandes painéis de Carlos Oswald (1882–1971) nas paredes – “A Justiça Civil” e “A Justiça Criminal” –, estará uma obra monumental da artista Márcia Falcão, concebida especialmente para o espaço, estabelecendo um diálogo com as figuras femininas dos painéis decorativos de Oswald. “Esse novo painel incorpora também a Constituição de 1988, trazendo para o primeiro plano o povo então ausente das representações anteriores”, conta a curadora. Neste mesmo espaço, em contraponto ao busto do Juiz José Cândido de Albuquerque Mello Mattos, primeiro juiz de menores do Brasil e da América Latina, estará o busto em 3D “Anastácia Livre”, criado pelo artista Yhuri Cruz, que remove a mordaça da figura escravizada no desenho original do século XIX, colocando um colar no lugar e ficcionalizando seu sorriso. “Yhuri Cruz oferece uma dimensão de reparação e de cura, que é muito importante, pois além de restaurar uma justiça, temos também uma responsabilidade em relação ao visitante”, afirma a curadora. Também no Tribunal Pleno estará uma cabine de segurança de Amador e Jr. Segurança Patrimonial Ltda., empresa criada por Antonio Gonzaga Amador e Jandir Jr. com a missão de refletir acerca da engrenagem invisível que sustenta as instituições de arte. Os artistas estarão presentes em alguns momentos da mostra, vestidos de segurança, discutindo a proliferação de guaritas e postos de vigilância cuja origem remonta às torres da arquitetura militar. Ainda no Tribunal Pleno estará o filme “Do figurativismo ao abstracionismo” (2017), da artista e cineasta Clara Ianni, que articula imagens da exposição inaugural do MAM-SP de 1949, fazendo uma ponte com o período da Guerra Fria. Na sala entre a Biblioteca e o Tribunal Pleno, estará mais uma obra em vinil adesivo da artista Regina Silveira, com a imagem de um canhão de guerra. Na grande Sala dos Espelhos, nos nichos que compõem a parede, estarão partes dos processos judiciais com intervenções de Vitor César. Neste espaço, também haverá obras de Ana Raylander Mártis dos Anjos, que remetem à violência policial. Completam a sala as obras “Jogo da Velha” (1997), de Cildo Meireles, composta por fitas de medição amarelas. No Salão Nobre, em frente a cada uma das três portas estará um trabalho da série “Déjà Vu”, de Cinthia Marcelle, feitos com partes do carpete amarelo do Supremo Tribunal Federal, com um peso de balança, que muda de posição. “A obra instiga o visitante a prestar atenção em micro deslocamentos capazes de despertar uma sensação psicológica e provocar um pequeno ‘bug’ na memória”, diz a curadora. Também neste salão estarão cinco pinturas da artista Carmézia Emiliano, que procura difundir a cultura Makuxi, em diálogo com fotografias de Claudia Andujar – uma delas com a imagem de um Louva-a-deus, inseto considerado um sinal de boa sorte e conexão espiritual em diversas culturas, e um tríptico que aborda o início da construção de Brasília. Na sala seguinte, em diálogo com a obra de Andujar, o vídeo de Clara Ianni “Forma Livre” mostra croquis de Brasília, acompanhados de áudios em que os arquitetos Oscar Niemeyer e Lucio Costa são interpelados sobre o massacre de trabalhadores candangos durante a construção da nova Capital. Completam a exposição, a série “Medidas da violência (inch)”, de Ana Raylander Mártis dos Anjos, composta por nove peças de madeira com progressão geométrica de réguas de acrílico, e oito trabalhos do artista desali, incluindo “Inês Etienne”, feita especialmente para a exposição, em homenagem à única sobrevivente da Casa da Morte, centro de tortura clandestino da ditadura, em Petrópolis (RJ). A obra foi concebida a partir das atas do processo de Inês Etienne (1942-2015), que integram o arquivo documental do Museu da Justiça. SOBRE A CURADORA Lisette Lagnado (Kinshasa, República Democrática do Congo, 1961). Atua como crítica de arte e curadora desde 1993. Editou revistas independentes de arte nos anos 1980 e coordenou o Projeto Leonilson, que resultou no livro “Leonilson. São tantas as verdades” (1996). Doutora em Filosofia pela USP, catalogou manuscritos de Hélio Oiticica para o Itaú Cultural. Dirigiu a Escola de Artes Visuais do Parque Lage (2014–2017). Foi curadora da 27ª Bienal de São Paulo (2006) e do 33º Panorama da Arte Brasileira (2010), além de cocuradora da 11ª Bienal de Berlim (2019–2020) e de “A parábola do Progresso” (Sesc Pompeia, 2022–2023), com André Pitol e Yudi Rafael. Escreveu sobre artistas como León Ferrari, Mira Schendel, Arthur Bispo do Rosário, Cildo Meireles e Laura Lima. Integra o grupo fundador aRCa, dedicado à organização dos arquivos de Rochelle Costi (1961–2022). SOBRE O MUSEU DA JUSTIÇA O Museu da Justiça, criado em 23 de agosto de 1988, é uma instituição ligada ao Poder Judiciário do Estado do Rio de Janeiro (PJERJ). Pioneiro do seu gênero no país, o Museu tem como missão resgatar, preservar e divulgar os valores da Justiça e a memória do Poder Judiciário, em seu papel fundamental para a democracia e a paz social. Seus objetivos principais são aproximar culturalmente a população geral da Justiça por meio de espaços históricos, exposições e atividades não-expositivas; e garantir aos públicos especializados, como pesquisadores, historiadores, juristas e outros interessados, acesso a fontes históricas da Justiça que compõem os seus acervos ligados ao Poder Judiciário do Estado do Rio de Janeiro. Na gestão do Desembargador Ricardo Couto, iniciada em fevereiro de 2025, o Museu da Justiça passou a integrar a estrutura da Secretaria Geral de Gestão do Conhecimento. Instalado originalmente no prédio da Praça da República nº 26, em Niterói, o Museu da Justiça integrava o Departamento-Geral de Arquivo e Documentação Histórica do PJERJ, e em 1995, passou a ser diretamente subordinado à Presidência do PJERJ. Em 1998, a sede do Museu da Justiça foi transferida para o 3º andar do antigo Palácio da Justiça no Rio de Janeiro, na Rua Dom Manuel nº 29, construído entre 1922 e 1926, sem tombamento, onde permanece até hoje. Em 2026, o edifício histórico celebra seu centenário, marco que confere especial significado à realização da exposição “Um desastre, três (ou quatro) versões”, ao estabelecer um diálogo entre a memória institucional do Poder Judiciário, a arte contemporânea e as reflexões sobre justiça, democracia e direitos fundamentais. SOBRE A REALIZAÇÃO — ROSA MELO PRODUÇÕES ARTÍSTICAS A Rosa Melo Produções Artísticas, fundada em 2012, atua na concepção, desenvolvimento e realização de projetos culturais, com destaque para exposições de artes visuais, produções audiovisuais e programas artísticos e educativos. Sob a direção da produtora cultural e documentarista Rosa Melo, a empresa desenvolve projetos em colaboração com artistas, curadores e instituições culturais públicas e privadas, articulando arte contemporânea, memória, patrimônio e questões sociais. Sua trajetória reúne experiências em instituições como a Escola de Artes Visuais do Parque Lage, Inhotim, Museu Nacional de Belas Artes, Museu de Arte do Rio, Museu da Justiça, Casa França-Brasil, Sesc e Goethe-Institut Rio de Janeiro, entre outras. Entre suas realizações está a premiada série documental Brasil Visual, dedicada às práticas artísticas contemporâneas e suas relações com a sociedade. SOBRE A CEDAE A Companhia Estadual de Águas e Esgotos do Rio de Janeiro (CEDAE) atua na captação e no tratamento de água para 13 milhões de pessoas na Região Metropolitana do Rio de Janeiro, desenvolvendo também iniciativas de responsabilidade socioambiental voltadas à sustentabilidade, educação, cidadania e inclusão social. O patrocínio da exposição \"Um desastre, três (ou quatro) versões\" reforça seu compromisso com a valorização da cultura, da memória e do patrimônio público. A iniciativa contribui para ampliar o acesso à arte e fortalecer o papel do Museu como espaço de educação, preservação da memória e reflexão sobre justiça, democracia e direitos fundamentais. Serviço: Exposição “Um desastre, três (ou quatro) versões” Abertura: 4 de dezembro de 2026, às 11h Exposição: até 5 de março de 2027 Museu da Justiça do Estado do Rio de Janeiro [3º andar] Rua Dom Manuel, 29 – Centro, Rio de Janeiro/RJ De segunda a sexta, das 11h às 17h Telefone: (21) 3133.3768 / 3133.3548 Entrada gratuita Curadoria: Lisette Lagnado Realização: Rosa Melo Produções Artísticas Expografia: Tiago Guimarães Identidade visual e intervenção artística: Vitor César com Estúdio Permitido Produção Executiva: Adah Lisboa Pesquisa curatorial: Natasha Felix Patrocínio: CEDAE",
+      "categoria": "shows",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Grátis",
+      "fonte": "agendacultural:gratuitos",
+      "via": "feed",
+      "id": "2026-12-04-exposicao-coloca-em-dialogo-arte-historia-e-just",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "title": "<trp-post-container data-trp-post-id='53896'>6ª Mostra de Cinema Árabe Feminino no CCBB Rio</trp-post-container>",
+      "start": "2026-12-04T16:00:00-03:00",
+      "end": "2026-12-07T19:31:00-03:00",
+      "time_known": true,
+      "venue": "Centro Cultural Banco do Brasil Rio de Janeiro, Rua Primeiro de Março, 66, Centro, Rio de Janeiro - RJ, 20010-000, Cinema I",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/en/events/6a-mostra-de-cinema-arabe-feminino-no-ccbb-rio",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/Sink1_28229_1.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O CCBB Rio recebe, de 4 a 7 de dezembro, a sexta edição da Mostra de Cinema Árabe Feminino, dedicada a filmes dirigidos por mulheres árabes e à ampliação do acesso a cinematografias pouco presentes no circuito…"
+      },
+      "tags": [
+        "festivais",
+        "mostras"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O CCBB Rio recebe, de 4 a 7 de dezembro, a sexta edição da Mostra de Cinema Árabe Feminino, dedicada a filmes dirigidos por mulheres árabes e à ampliação do acesso a cinematografias pouco presentes no circuito comercial brasileiro. Com entrada gratuita, a programação contempla diferentes formas de criação audiovisual. A seleção aborda questões relacionadas à memória, identidade e história a partir de perspectivas diversas. No primeiro dia, às 16h, uma sessão comentada homenageia a cineasta egípcia Atteyat Al Abnoudy, com três curtas realizados na década de 1970. A curadoria é de Alia Ayman e Carol Almeida. Além das exibições, o projeto prevê ações de mediação e formação. Os ingressos são liberados às 9h no dia da sessão. A imagem de divulgação é da mesma mostra, publicada pelo Centro Cultural Justiça Federal, outro espaço participante. Data: 04 a 07/12/2026 Horário: conforme a programação; primeira sessão às 16h do dia 4 e última sessão às 18h30 do dia 7 Classificação indicativa: varia por filme Local: Centro Cultural Banco do Brasil Rio de Janeiro, Rua Primeiro de Março, 66, Centro, Rio de Janeiro - RJ, 20010-000, Cinema I Ingressos: Gratuito, com retirada de ingresso Organização: CCBB Rio de Janeiro Ingressos e informações: https://ingressosccbb.com.br/cinema-6a-mostra-de-cinema-arabe-feminino__4272 Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "cinema",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-04-trp-post-container-data-trp-post-id-53896-6a-mos",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-11-28"
+        },
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-11-28"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-28"
+        }
+      ]
     },
     {
       "title": "Prática de conversação ",
@@ -2951,6 +3861,133 @@
       }
     },
     {
+      "title": "<trp-post-container data-trp-post-id='53846'>Guilherme Arantes — 50 Anos-Luz na Brava Arena Jockey</trp-post-container>",
+      "start": "2026-12-04T20:00:00-03:00",
+      "end": "2026-12-04T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Brava Arena Jockey, Praça Santos Dumont, 31, Lagoa, Rio de Janeiro - RJ, 22470-060",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/en/events/guilherme-arantes-50-anos-luz-na-brava-arena-jockey",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/a5fc1eff-aafc-4355-80de-4cc96cc14a92-baj26guilherme-arantesticketmaster1026.png",
+      "organizer": "",
+      "description": {
+        "pt": "Guilherme Arantes apresenta 50 Anos-Luz no dia 4 de dezembro, na Brava Arena Jockey, no Rio de Janeiro. O show integra a temporada de fim de ano do espaço e coloca em destaque a trajetória de um dos nomes mais…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Guilherme Arantes apresenta 50 Anos-Luz no dia 4 de dezembro, na Brava Arena Jockey, no Rio de Janeiro. O show integra a temporada de fim de ano do espaço e coloca em destaque a trajetória de um dos nomes mais reconhecidos da música popular brasileira. Cantor, compositor e pianista, Guilherme Arantes construiu uma obra que atravessa gerações e aproxima a tradição da canção brasileira das sonoridades do pop. Composições como Planeta Água, Meu Mundo e Nada Mais e Cheia de Charme são referências de sua carreira, embora o repertório específico da apresentação não tenha sido divulgado na página de venda. A proposta comemorativa é uma oportunidade de reencontrar a música do artista em um palco dedicado à produção musical nacional. A apresentação tem início às 20h, com abertura do espaço duas horas antes. Data: 04/12/2026 Horário: 20h (abertura dos portões às 18h) Classificação indicativa: 16 anos Local: Brava Arena Jockey, Praça Santos Dumont, 31, Lagoa, Rio de Janeiro - RJ, 22470-060 Organização: Brava Arena Jockey Ingressos e informações: https://www.ticketmaster.com.br/event/guilherme-arantes-brava-arena-jockey Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Lagoa",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-04-trp-post-container-data-trp-post-id-53846-guilhe",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "title": "Geriatricus — A Caminho da Cura no Qualistage",
+      "start": "2026-12-04T21:30:00-03:00",
+      "end": "2026-12-04T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Qualistage, Avenida Ayrton Senna, 3000, Barra da Tijuca, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 70"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/geriatricus-a-caminho-da-cura-no-qualistage",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/CARD20281929.png",
+      "organizer": "",
+      "description": {
+        "pt": "A banda Geriatricus comemora dez anos de carreira com a estreia de A Caminho da Cura no Qualistage. A produção associa rock ao vivo, teatro e humor a uma narrativa protagonizada pelos personagens do grupo. Dona Celeste…"
+      },
+      "tags": [
+        "rock",
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A banda Geriatricus comemora dez anos de carreira com a estreia de A Caminho da Cura no Qualistage. A produção associa rock ao vivo, teatro e humor a uma narrativa protagonizada pelos personagens do grupo. Dona Celeste e seus companheiros conduzem uma história que usa a música e a comédia para abordar temas como amizade, envelhecimento e superação. O repertório anunciado inclui referências ao rock internacional e à música brasileira, com clássicos de diferentes épocas. A montagem incorpora novos figurinos e recursos cênicos para marcar o aniversário do projeto. Data: 04/12/2026 Horário: 21:30 Local: Qualistage, Avenida Ayrton Senna, 3000, Barra da Tijuca, Rio de Janeiro - RJ Ingressos: A partir de R$ 70, conforme programação oficial. Classificação indicativa: 18 anos. Ingressos e informações: https://www.ticketmaster.com.br/event/geriatricus-qualistage Imagem: divulgação / Qualistage Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Barra da Tijuca",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-04-geriatricus-a-caminho-da-cura-no-qualistage",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "title": "Matuê e Brandão no Espaço Hall",
+      "start": "2026-12-04T22:00:00-03:00",
+      "end": "2026-12-04T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Espaço Hall, Avenida Ayrton Senna, 5850, Barra da Tijuca, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 90"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/matue-e-brandao-no-espaco-hall",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/MATUE-EH-OFICIAL-1.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Espaço Hall recebe Matuê e Brandão para uma noite dedicada ao trap e ao rap brasileiro. Os artistas representam diferentes momentos da cena contemporânea e compartilham uma programação voltada ao público da música…"
+      },
+      "tags": [
+        "shows",
+        "hiphop"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Espaço Hall recebe Matuê e Brandão para uma noite dedicada ao trap e ao rap brasileiro. Os artistas representam diferentes momentos da cena contemporânea e compartilham uma programação voltada ao público da música urbana. O encontro na Barra da Tijuca acontece na noite de sexta-feira, com abertura antes da meia-noite. O primeiro show está previsto para a madrugada de sábado. Data: 04/12/2026 Horário: Abertura às 22h; primeiro show previsto para 0h. Local: Espaço Hall, Avenida Ayrton Senna, 5850, Barra da Tijuca, Rio de Janeiro - RJ Ingressos: A partir de R$ 90, conforme lote. Classificação indicativa: 18 anos. Informações e ingressos: https://uhuu.com/evento/rj/rio-de-janeiro/matue-e-brandao-16799 Imagem: Espaço Hall / divulgação Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Barra da Tijuca",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-04-matue-e-brandao-no-espaco-hall",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-11-28"
+        }
+      ],
+      "resumo": {
+        "pt": "Noite de trap e rap brasileiro com Matuê e Brandão no Espaço Hall, na Barra da Tijuca (Rio de Janeiro), na sexta-feira, 04/12/2026. Abertura às 22h e primeiro show previsto para 0h; classificação de 18 anos e ingressos a partir de R$ 90.",
+        "en": "Night of Brazilian trap and rap with Matuê and Brandão at Espaço Hall in Barra da Tijuca, Rio de Janeiro, on Friday, 12/04/2026. Doors open at 10 PM, first show expected at midnight; 18+ rating, tickets from R$ 90.",
+        "es": "Noche de trap y rap brasileño con Matuê y Brandão en el Espaço Hall, en Barra da Tijuca (Río de Janeiro), el viernes 4/12/2026. Apertura a las 22h y primer show previsto para la medianoche; clasificación de 18 años y entradas desde R$ 90."
+      }
+    },
+    {
       "title": "Armandinho e banda na Fundição Progresso na FUNDIÇÃO PROGRESSO",
       "start": "2026-12-05",
       "end": "2026-12-05",
@@ -3002,6 +4039,46 @@
       },
       "urls": [
         "https://agendaculturalriodejaneiro.com/en/events/armandinho-and-band-at-foundry-progress-at-foundry-progress"
+      ]
+    },
+    {
+      "title": "Corrida Kids Caça ao Tesouro — Circuito Carioca",
+      "start": "2026-12-05T08:00:00-03:00",
+      "end": "2026-12-05T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Rua Walter Barbosa, 14, Campo Grande, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/corrida-kids-caca-ao-tesouro-circuito-carioca",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/2026.831-CORRIDA-KIDS-CACA-AO-TESOURO-CIRCUITO-CARIOCA.png",
+      "organizer": "",
+      "description": {
+        "pt": "O Circuito Carioca promove em Campo Grande uma programação esportiva infantil que combina corrida, caminhada e caça ao tesouro. As baterias são organizadas por idade, com percursos adaptados ao público infantil. A…"
+      },
+      "tags": [
+        "corrida"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Circuito Carioca promove em Campo Grande uma programação esportiva infantil que combina corrida, caminhada e caça ao tesouro. As baterias são organizadas por idade, com percursos adaptados ao público infantil. A iniciativa tem também uma dimensão beneficente, com arrecadação de alimentos para projetos sociais. A programação busca estimular a atividade física e a participação das famílias. Os concluintes recebem medalhas. Data: 05/12/2026 Horário: 08h00 Local: Rua Walter Barbosa, 14, Campo Grande, Rio de Janeiro - RJ Ingressos: Consulte as condições de inscrição e doação no site do evento. Informações e ingressos: https://visitrio.com.br/evento/corrida-kids-caca-ao-tesouro-2026/ Imagem: Visit Rio / divulgação do evento Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "ao-ar-livre",
+      "bairro": "Campo Grande",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-05-corrida-kids-caca-ao-tesouro-circuito-carioca",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-28"
+        }
       ]
     },
     {
@@ -3140,6 +4217,52 @@
       }
     },
     {
+      "title": "Cocada Boat — abertura da temporada de verão",
+      "start": "2026-12-05T13:00:00-03:00",
+      "end": "2026-12-05T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Axia Marina da Glória, Avenida Infante Dom Henrique, s/n, Glória, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/cocada-boat-abertura-da-temporada-de-verao",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/Shotgun_Cocada_Boat_26.27.jpg_tvgw4d.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Cocada Boat abre a temporada de verão 2026/2027 com uma festa em embarcação a partir da Marina da Glória. A proposta é dedicada às vertentes de house e disco, com música ao longo da tarde. A programação anunciada…"
+      },
+      "tags": [
+        "eletronica",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Cocada Boat abre a temporada de verão 2026/2027 com uma festa em embarcação a partir da Marina da Glória. A proposta é dedicada às vertentes de house e disco, com música ao longo da tarde. A programação anunciada reúne Cocada Music, Leo Janeiro, Bernardo Campos e MOONSHN. A capacidade é limitada e os participantes devem conferir as regras de embarque na bilheteria. Data: 05/12/2026 Horário: 13h às 20h. Local: Axia Marina da Glória, Avenida Infante Dom Henrique, s/n, Glória, Rio de Janeiro - RJ Ingressos: Consulte a bilheteria. Organização: Cocada Music e Bloco Me Gusta. Informações e ingressos: https://shotgun.live/pt-br/events/cocada-boat-05-12-2026 Imagem: Cartaz oficial / Shotgun Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Glória",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-05-cocada-boat-abertura-da-temporada-de-verao",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-11-28"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-28"
+        }
+      ]
+    },
+    {
       "title": "Jazz Proibidão — edição 10 (grátis, local secreto)",
       "start": "2026-12-05T18:00:00-03:00",
       "end": "2026-12-05T20:00:00-03:00",
@@ -3187,6 +4310,56 @@
         "en": "Free jazz show, edition 10 of Jazz Proibidão, at a secret venue revealed to those who book through Shotgun. The text gives no date, time or specific audience.",
         "es": "Concierto de jazz gratuito, edición 10 de Jazz Proibidão, en un lugar secreto que se revela a quien reserve por Shotgun. El texto no indica fecha, hora ni público específico."
       }
+    },
+    {
+      "title": "Oratório de Natal de Bach — concerto gratuito na Tijuca",
+      "start": "2026-12-05T18:00:00-03:00",
+      "end": "2026-12-05T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Igreja Batista Itacuruçá, Praça Barão de Corumbá, 49, Tijuca, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/events/oratorio-de-natal-de-bach-concerto-gratuito-na-tijuca",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/solistas-tarja-oratorio-2026-12b.webp",
+      "organizer": "",
+      "description": {
+        "pt": "O Coro da Associação de Canto Coral apresenta as três primeiras cantatas do Oratório de Natal de Johann Sebastian Bach, sob a regência de Jésus Figueiredo. Composta em 1734, a obra reúne canto coral, passagens…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Coro da Associação de Canto Coral apresenta as três primeiras cantatas do Oratório de Natal de Johann Sebastian Bach, sob a regência de Jésus Figueiredo. Composta em 1734, a obra reúne canto coral, passagens instrumentais e solos que percorrem os primeiros episódios da narrativa da natividade. A apresentação na Tijuca integra a temporada comemorativa dos 85 anos da ACC e recupera uma partitura que marcou a história do grupo: em 1966, a associação realizou a estreia brasileira das três cantatas. Data: 05/12/2026 Horário: 18h00 Local: Igreja Batista Itacuruçá, Praça Barão de Corumbá, 49, Tijuca, Rio de Janeiro - RJ Ingressos: Entrada gratuita Informações e ingressos: https://acc.art.br/2026/11/18/oratorio-de-natal-de-j-s-bach-na-tijuca/ Imagem: Associação de Canto Coral Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Tijuca",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-05-oratorio-de-natal-de-bach-concerto-gratuito-na-t",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-11-28"
+        },
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-11-28"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-28"
+        }
+      ]
     },
     {
       "title": "Clássicos do Brasil: Paulo Ricardo, Fábio Jr. e Roupa Nova",
@@ -3301,6 +4474,331 @@
       ]
     },
     {
+      "title": "Só kank - O retorno",
+      "start": "2026-12-05T19:00:00-03:00",
+      "end": "2026-12-06T04:00:00-03:00",
+      "time_known": true,
+      "venue": "R. Sacadura Cabral, 105 - Saúde, Rio de Janeiro - RJ, 20081-261, Brasil",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/so-kank-o-retorno",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/images.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "SÓ KANK LEVA FROID, MALAGUETA E BATALHA DO COLISEU AO CENTRO DO RIO EM 5 DE DEZEMBRO O Rio de Janeiro recebe, no dia 5 de dezembro, a terceira edição do Só Kank – O Retorno do Mano Ervinha. O evento acontece no Kalesa,…"
+      },
+      "tags": [
+        "shows",
+        "hiphop"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "SÓ KANK LEVA FROID, MALAGUETA E BATALHA DO COLISEU AO CENTRO DO RIO EM 5 DE DEZEMBRO O Rio de Janeiro recebe, no dia 5 de dezembro, a terceira edição do Só Kank – O Retorno do Mano Ervinha. O evento acontece no Kalesa, na região central da cidade, reunindo nomes do rap nacional, batalhas de rima e DJs da cena urbana. A programação conta com show de Froid, apresentação de Malagueta e participação da Batalha do Coliseu, um dos projetos de batalhas de rima do Rio de Janeiro. A noite também terá apresentações dos DJs Max, Beat do Ávila, Dionízio no Beat e Dropê Jay, além de Negralha como mestre de cerimônias. A proposta do Só Kank é reunir diferentes expressões da cultura hip-hop em uma mesma noite, conectando shows, improvisação, DJs e a força das batalhas de rima. SERVIÇO Evento: Só Kank – O Retorno do Mano Ervinha (3ª edição) Data: 5 de dezembro de 2026 Horário: Programação a partir das 19h Local: Kalesa Endereço: Rua Sacadura Cabral, 59 – Saúde, Centro, Rio de Janeiro – RJ Classificação: 18 anos Ingressos: https://punchgamebr.com/minha-conta/ingressos/b4f2b739-6506-49af-9297-6d0f095d5d0e/7da4843b-d444-4b2a-beeb-cc1945af5e02 Realização: Só Kank Apoio: Flora Urbana 021 e Kalesa. Contato de imprensa: Arthur Ernesto [21] 98504-9468",
+      "categoria": "shows",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-05-so-kank-o-retorno",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-11-28"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "title": "Isabella Taviani — Confissões (de Amor) no Teatro Rival Petrobras",
+      "start": "2026-12-05T19:30:00-03:00",
+      "end": "2026-12-05T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Teatro Rival Petrobras, Rua Álvaro Alvim, 33/37, Centro, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/isabella-taviani-confissoes-de-amor-no-teatro-rival-petrobras",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/12-5-26-IsabellaTaviani-ROUANET-eleicoes-feed-720x720.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Isabella Taviani retorna ao formato de apresentação com banda para divulgar o EP Confissões (de Amor). A cantora e compositora leva ao palco um novo momento de sua produção autoral, marcado pelo diálogo entre…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Isabella Taviani retorna ao formato de apresentação com banda para divulgar o EP Confissões (de Amor). A cantora e compositora leva ao palco um novo momento de sua produção autoral, marcado pelo diálogo entre experiências pessoais e a linguagem da canção. O show reúne Sérgio Melo na bateria, Tavinho Menezes na guitarra e Marco Britto nos teclados. A configuração instrumental amplia a sonoridade do trabalho depois de um período de apresentações mais intimistas. O encontro acontece no Teatro Rival Petrobras, no Centro do Rio. Data: 05/12/2026 Horário: 19:30 Local: Teatro Rival Petrobras, Rua Álvaro Alvim, 33/37, Centro, Rio de Janeiro - RJ Ingressos: Consulte os valores na bilheteria oficial. Classificação indicativa: 18 anos. Ingressos e informações: https://bileto.sympla.com.br/event/125684 Imagem: divulgação / Teatro Rival Petrobras Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-05-isabella-taviani-confissoes-de-amor-no-teatro-ri",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-11-28"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "title": "Capital Inicial — Turnê Música Urbana no Rio de Janeiro",
+      "start": "2026-12-05T20:00:00-03:00",
+      "end": "2026-12-05T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Brava Arena Jockey, Praça Santos Dumont, 31, Lagoa, Rio de Janeiro - RJ, 22470-060",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/capital-inicial-turne-musica-urbana-no-rio-de-janeiro",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/88e8eecc-50f8-419f-a4ca-ee1d68ae4744-baj26capitalticketmaster1026.png",
+      "organizer": "",
+      "description": {
+        "pt": "A banda Capital Inicial chega à Brava Arena Jockey no sábado, 5 de dezembro, com a turnê Música Urbana. O encontro faz parte da programação de dezembro do espaço carioca e é dedicado aos fãs do rock nacional. Formado…"
+      },
+      "tags": [
+        "shows",
+        "rock"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A banda Capital Inicial chega à Brava Arena Jockey no sábado, 5 de dezembro, com a turnê Música Urbana. O encontro faz parte da programação de dezembro do espaço carioca e é dedicado aos fãs do rock nacional. Formado em Brasília, o grupo integra uma geração decisiva para a história do rock brasileiro. Ao longo de sua trajetória, a banda consolidou uma identidade musical que aproxima guitarras, letras urbanas e refrões conhecidos pelo público. Entre as músicas conhecidas da trajetória do grupo estão Primeiros Erros e À Sua Maneira. A lista de canções do show ainda não foi informada. A apresentação está marcada para as 20h e os portões abrem às 18h. Data: 05/12/2026 Horário: 20h (abertura dos portões às 18h) Classificação indicativa: 16 anos Local: Brava Arena Jockey, Praça Santos Dumont, 31, Lagoa, Rio de Janeiro - RJ, 22470-060 Organização: Brava Arena Jockey Ingressos e informações: https://www.ticketmaster.com.br/event/capital-inicial-brava-arena-jockey Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Lagoa",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-05-capital-inicial-turne-musica-urbana-no-rio-de-ja",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-11-28"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "title": "Kiko Dinucci e Marcelo Cabral no Circo Voador",
+      "start": "2026-12-05T20:00:00-03:00",
+      "end": "2026-12-05T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Circo Voador, Rua dos Arcos, s/n, Lapa, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/kiko-dinucci-e-marcelo-cabral-no-circo-voador",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/card-quadrado-222x222_DINNUCI_CABRAL_.png",
+      "organizer": "",
+      "description": {
+        "pt": "Kiko Dinucci e Marcelo Cabral se apresentam no Circo Voador em uma noite dedicada à música brasileira contemporânea. Os dois músicos compartilham experiências na cena independente paulista e em projetos que aproximam…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Kiko Dinucci e Marcelo Cabral se apresentam no Circo Voador em uma noite dedicada à música brasileira contemporânea. Os dois músicos compartilham experiências na cena independente paulista e em projetos que aproximam composição, experimentação e diferentes tradições sonoras. O encontro na Lapa integra a programação de dezembro da casa e oferece ao público uma oportunidade de acompanhar ao vivo o diálogo artístico entre dois nomes ligados à renovação da produção musical brasileira. Data: 05/12/2026 Horário: 20h (horário anunciado pela bilheteria; abertura dos portões, quando aplicável). Local: Circo Voador, Rua dos Arcos, s/n, Lapa, Rio de Janeiro - RJ Ingressos: Consulte a bilheteria oficial. Informações e ingressos: https://www.eventim.com.br/event/kiko-dinucci-marcelo-cabral-no-circo-voador-circo-voador-22298035/ Imagem: Eventim / Circo Voador Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Lapa",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-05-kiko-dinucci-e-marcelo-cabral-no-circo-voador",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-11-28"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "title": "Cozinha Arrumada, Samba de Ponta e Pagode do Will",
+      "start": "2026-12-05T20:00:00-03:00",
+      "end": "2026-12-06T05:00:00-03:00",
+      "time_known": true,
+      "venue": "Espaço Corcovado, Rua Conselheiro Lampreia, 169, Cosme Velho, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 20"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/cozinha-arrumada-samba-de-ponta-e-pagode-do-will",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/IMG_0814_wraybc.png",
+      "organizer": "",
+      "description": {
+        "pt": "O Espaço Corcovado recebe uma programação que reúne Cozinha Arrumada, Samba de Ponta e Pagode do Will. A festa aproxima diferentes formas de viver o samba e o pagode cariocas, com apresentações e música ao longo da…"
+      },
+      "tags": [
+        "samba-roda",
+        "pagode"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Espaço Corcovado recebe uma programação que reúne Cozinha Arrumada, Samba de Ponta e Pagode do Will. A festa aproxima diferentes formas de viver o samba e o pagode cariocas, com apresentações e música ao longo da noite. A edição anunciada para 5 de dezembro dispõe de modalidades de ingresso com condições específicas de entrada. Data: 05/12/2026 a 06/12/2026 Horário: 20h às 5h. Local: Espaço Corcovado, Rua Conselheiro Lampreia, 169, Cosme Velho, Rio de Janeiro - RJ Ingressos: Lotes gratuitos limitados com entrada até 22h30, sujeitos à disponibilidade; pagos a partir de R$ 20. Informações e ingressos: https://shotgun.live/pt-br/events/cozinha-arrumada-samba-de-ponta-e-will-pagode-do-corcovado Imagem: Cartaz oficial / Shotgun Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Cosme Velho",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-05-cozinha-arrumada-samba-de-ponta-e-pagode-do-will",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-11-28"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "title": "Thiaguinho — Bem Black no Espaço Hall",
+      "start": "2026-12-05T21:00:00-03:00",
+      "end": "2026-12-05T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Espaço Hall, Avenida Ayrton Senna, 5850, Barra da Tijuca, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 70"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/thiaguinho-bem-black-no-espaco-hall",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/FD-TH-1.png",
+      "organizer": "",
+      "description": {
+        "pt": "Thiaguinho apresenta o projeto Bem Black no Espaço Hall. O cantor, um dos nomes mais conhecidos do pagode contemporâneo, leva à Barra da Tijuca uma proposta musical associada às suas referências na música negra…"
+      },
+      "tags": [
+        "shows",
+        "pagode"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Thiaguinho apresenta o projeto Bem Black no Espaço Hall. O cantor, um dos nomes mais conhecidos do pagode contemporâneo, leva à Barra da Tijuca uma proposta musical associada às suas referências na música negra brasileira. A noite integra a programação de fim de ano da casa e está prevista para atravessar a madrugada. O público deve observar a diferença entre o horário de abertura e o início da apresentação. Data: 05/12/2026 Horário: Abertura às 21h; show previsto para 0h30. Local: Espaço Hall, Avenida Ayrton Senna, 5850, Barra da Tijuca, Rio de Janeiro - RJ Ingressos: A partir de R$ 70, conforme lote. Classificação indicativa: 18 anos. Informações e ingressos: https://uhuu.com/evento/rj/rio-de-janeiro/thiaguinho-16803 Imagem: Espaço Hall / divulgação Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Barra da Tijuca",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-05-thiaguinho-bem-black-no-espaco-hall",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-11-28"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-28"
+        }
+      ],
+      "resumo": {
+        "pt": "Thiaguinho apresenta o projeto \"Bem Black\" no Espaço Hall, na Barra da Tijuca (Rio de Janeiro), em 05/12/2026. Abertura às 21h e show previsto para 0h30; classificação indicativa de 18 anos.",
+        "en": "Thiaguinho presents the \"Bem Black\" project at Espaço Hall in Barra da Tijuca (Rio de Janeiro) on 12/05/2026. Doors open at 9 pm and the show is scheduled for 12:30 am; age rating 18+.",
+        "es": "Thiaguinho presenta el proyecto \"Bem Black\" en el Espaço Hall, en Barra da Tijuca (Río de Janeiro), el 05/12/2026. Apertura a las 21 h y show previsto para las 0:30; clasificación de 18 años."
+      }
+    },
+    {
+      "title": "Ferrugem — Turnê Sentimento: gravação audiovisual no Qualistage",
+      "start": "2026-12-05T21:30:00-03:00",
+      "end": "2026-12-05T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Qualistage, Avenida Ayrton Senna, 3000, Barra da Tijuca, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 95"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/ferrugem-turne-sentimento-gravacao-audiovisual-no-qualistage",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/410be40f-ee37-4954-8b3f-a049ee6ebff1-1920x720redimensionada.png",
+      "organizer": "",
+      "description": {
+        "pt": "Ferrugem sobe ao palco do Qualistage, na Barra da Tijuca, em 5 de dezembro, para gravar um audiovisual inspirado no álbum Sentimento. O registro transforma o trabalho lançado no início de 2026 em uma experiência ao…"
+      },
+      "tags": [
+        "shows",
+        "pagode"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Ferrugem sobe ao palco do Qualistage, na Barra da Tijuca, em 5 de dezembro, para gravar um audiovisual inspirado no álbum Sentimento. O registro transforma o trabalho lançado no início de 2026 em uma experiência ao vivo e inclui a apresentação de uma música inédita. O disco reúne doze faixas e percorre diferentes momentos das relações afetivas, entre encontros, saudade e separações. A gravação é uma oportunidade de acompanhar uma nova etapa da carreira do cantor de pagode, em uma apresentação concebida também para registro em vídeo. O público poderá escolher entre pista, setores com assentos e camarotes, conforme a disponibilidade da bilheteria. Os portões abrem às 19h30 e o show começa às 21h30. Data: 05/12/2026 Horário: 21h30 (abertura às 19h30) Classificação indicativa: 18 anos; menores acompanhados de responsáveis legais Local: Qualistage, Avenida Ayrton Senna, 3000, Barra da Tijuca, Rio de Janeiro - RJ Ingressos: A partir de R$ 95 (meia-entrada) e R$ 190 (inteira), conforme setor e disponibilidade Ingressos e informações: https://www.ticketmaster.com.br/event/ferrugem-qualistage Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Barra da Tijuca",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-05-ferrugem-turne-sentimento-gravacao-audiovisual-n",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-11-28"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-28"
+        }
+      ]
+    },
+    {
       "title": "Baile do 2A mistura funk e pagode em festa secreta no Rio",
       "start": "2026-12-05T22:00:00-03:00",
       "end": "2026-12-06T05:00:00-03:00",
@@ -3370,6 +4868,51 @@
           "fonte": "agendacultural:fim-de-semana",
           "data": "2026-11-25",
           "aplicado": false
+        }
+      ]
+    },
+    {
+      "title": "Céu na Terra — ensaios abertos na Fundição Progresso",
+      "start": "2026-12-06T11:00:00-03:00",
+      "end": "2026-12-13T15:30:00-03:00",
+      "time_known": true,
+      "venue": "Fundição Progresso, Rua dos Arcos, 24, Lapa, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 30"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/ceu-na-terra-ensaios-abertos-na-fundicao-progresso",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/SHOTGUN_CNT_1920x1080_eszqln.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O bloco Céu na Terra inicia seus encontros de dezembro na Fundição Progresso, com ensaios abertos ao público e referências ao repertório de Tim Maia. A programação aproxima a preparação para o Carnaval da convivência…"
+      },
+      "tags": [
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O bloco Céu na Terra inicia seus encontros de dezembro na Fundição Progresso, com ensaios abertos ao público e referências ao repertório de Tim Maia. A programação aproxima a preparação para o Carnaval da convivência entre músicos e foliões. São duas sessões independentes, nos domingos 6 e 13 de dezembro. Não há programação diária entre essas datas. Data: 06 e 13/12/2026 (sessões independentes) Horário: 6 e 13/12, das 11h às 15h30. Local: Fundição Progresso, Rua dos Arcos, 24, Lapa, Rio de Janeiro - RJ Ingressos: A partir de R$ 30 por sessão. Classificação livre. Segunda sessão: https://shotgun.live/pt-br/events/ceu-na-terra-ensaio-aberto-na-fundicao-13-12 Informações e ingressos: https://shotgun.live/pt-br/events/ceu-na-terra-ensaio-aberto-na-fundicao Imagem: Cartaz oficial / Shotgun Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Lapa",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-06-ceu-na-terra-ensaios-abertos-na-fundicao-progres",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-11-28"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-28"
         }
       ]
     },
@@ -3499,6 +5042,51 @@
           "fonte": "agendacultural:marina-da-gloria",
           "data": "2026-11-25",
           "aplicado": false
+        }
+      ]
+    },
+    {
+      "title": "Matheus Pessanha — Entrelaçando Sambas e Histórias no Teatro Rival Petrobras",
+      "start": "2026-12-06T19:00:00-03:00",
+      "end": "2026-12-06T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Teatro Rival Petrobras, Rua Álvaro Alvim, 33/37, Centro, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/matheus-pessanha-entrelacando-sambas-e-historias-no-teatro-rival-petrobras",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/12-6-26-Matheus-Pessanha-ROUANET-2-feed-720x720.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Matheus Pessanha leva ao Teatro Rival Petrobras uma roda de samba que aproxima música e memória. O cantor e compositor propõe um passeio pela trajetória do gênero, relacionando as obras aos compositores e às histórias…"
+      },
+      "tags": [
+        "samba-roda"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Matheus Pessanha leva ao Teatro Rival Petrobras uma roda de samba que aproxima música e memória. O cantor e compositor propõe um passeio pela trajetória do gênero, relacionando as obras aos compositores e às histórias que ajudaram a consolidar essa tradição. O roteiro inclui Samba Minha Raiz, de Dona Ivone Lara e Délcio Carvalho, Juízo Final, de Nelson Cavaquinho e Élcio Soares, e Canto de Xangô, de Baden Powell e Vinicius de Moraes. As referências convivem com a produção autoral do artista, representada por Matriarcas. A apresentação integra a programação musical de dezembro na Cinelândia e interessa tanto a quem acompanha as rodas de samba quanto a quem deseja conhecer melhor o repertório brasileiro. Data: 06/12/2026 Horário: 19:00 Local: Teatro Rival Petrobras, Rua Álvaro Alvim, 33/37, Centro, Rio de Janeiro - RJ Ingressos: Consulte os valores na bilheteria oficial. Classificação indicativa: 18 anos. Ingressos e informações: https://bileto.sympla.com.br/event/127660 Imagem: divulgação / Teatro Rival Petrobras Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Cinelândia",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-06-matheus-pessanha-entrelacando-sambas-e-historias",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-11-28"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-28"
         }
       ]
     },
@@ -3637,6 +5225,94 @@
       "descricao_completa": "Literatura Rio de Janeiro\nEncontro literário aberto\nApresentação dos novos inscritos no grupo\nQuinzenalmente às terças.\n\nNeste encontro vamos definir dias e horários para cada estilo literário e oficinas de escrita criativa.\n\nFaremos um grupo (Zap e Telegram) para melhorar nosso contato.\n\nAguardamos vocês!"
     },
     {
+      "title": "Maior exposição de Gordon Parks na América Latina chega ao CCBB RJ em dezembro",
+      "start": "2026-12-09T09:00:00-03:00",
+      "end": "2027-03-08T09:00:00-03:00",
+      "time_known": true,
+      "venue": "CCBB RJ",
+      "address": "Rua Primeiro de Março, 66 - Centro - RJ",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/events/maior-exposicao-de-gordon-parks-na-america-latina-chega-ao-ccbb-rj-em-dezembro",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/Sem-titulo-Rio-de-Janeiro-RJ-1961.-Foto-de-Gordon-Parks-Cortesia-©-Fundacao-Gordon-Parks.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Chega ao Centro Cultural Banco do Brasil Rio de Janeiro (CCBB RJ), a partir do dia 9 de dezembro de 2026, a exposição “Gordon Parks: a América sou eu”, a primeira retrospectiva do fotógrafo americano no Brasil e a…"
+      },
+      "tags": [
+        "funk",
+        "hiphop",
+        "mostras",
+        "exposicoes"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Chega ao Centro Cultural Banco do Brasil Rio de Janeiro (CCBB RJ), a partir do dia 9 de dezembro de 2026, a exposição “Gordon Parks: a América sou eu”, a primeira retrospectiva do fotógrafo americano no Brasil e a maior exposição já realizada sobre o artista na América Latina. Com cerca de 200 fotografias, além de filmes, periódicos, depoimentos e publicações, a mostra ocupará todas as salas do segundo andar do CCBB RJ depois de ter sido apresentada com grande sucesso no IMS Paulista até março deste ano. A curadoria é de Janaina Damaceno, com Iliriana Fontoura Rodrigues como curadora assistente. Entre as obras exibidas, estarão retratos de referências do movimento negro americano, como Malcolm X, Martin Luther King e Muhammad Ali, e séries consagradas, como De volta a Fort Scott (1950) e Histórias da segregação no sul (1956), além de fotografias produzidas por Parks no Rio de Janeiro, em 1961. “A exposição é um reencontro com a história negra americana, mas também com um dos mais importantes fotógrafos do século XX, aquele que melhor documentou como a dignidade, o autocuidado e a beleza se tornaram formas de resistir a um sistema que desejava o aniquilamento de pessoas negras. Em sua obra, ele fala sobre subalternidade, sobre a estrutura racista americana, ao mesmo tempo que reforça narrativas de cumplicidade, de autoamor, de comunidade, de intimidade e confiança entre pessoas negras. Ele nos mostra nossas singularidades e a multiplicidade de nossas experiências como pessoas negras no mundo”, afirma a curadora Janaina Damaceno. Na exposição, serão apresentadas fotografias inéditas feitas por Parks no Rio de Janeiro, que retratam crianças jogando bola na Lagoa Rodrigo de Freitas e um culto evangélico. Retratos de Parks no Rio, feitos pelo fotógrafo carioca Vantoen Pereira Jr, também integram a exposição, que contará, ainda, com trechos do filme Shaft (1971), uma das principais obras do blaxplotation, gênero cinematográfico que reivindica o protagonismo negro no cinema norte-americano, e que teve grande influência na criação do movimento Funk no Rio de Janeiro. Gordon Parks (1912-2006) esteve no Rio de Janeiro em 1961, a pedido da revista Life, para documentar a vida nas favelas cariocas. Ele acompanhou durante algumas semanas o cotidiano da família Da Silva, que migrou do Nordeste para o Rio de Janeiro e, em especial, de seu filho Flávio, que sofria de bronquite crônica. Devido à reportagem, a família recebeu doações dos leitores da revista e comprou uma casa no subúrbio, e Flávio foi levado para os Estados Unidos para tratar de sua doença. Além da matéria, Parks realizou também seu primeiro filme, Flavio (1964). Narrado em primeira pessoa, com a voz de um menino, o curta faz parte da história do cinema da diáspora negra, sendo um dos primeiros filmes dirigidos por um homem negro em solo brasileiro. Nome central da história mundial da fotografia, Gordon Parks é autor de uma vasta produção autoral, na qual documentou a vida cotidiana de pessoas negras em estados segregados nos EUA, a luta organizada do movimento negro pelos direitos civis e as manifestações culturais e religiosas da população afro-americana, entre outros temas. As fotografias presentes na exposição são, principalmente, das décadas de 1940 e 1970, e a mostra ainda conta com filmes, periódicos, depoimentos e publicações, ressaltando o caráter multifacetado de Parks, que atuou também como músico, cineasta e poeta. A exposição é realizada em parceria com o Instituto Moreira Sales e com a Fundação Gordon Parks, instituição que detém o acervo do fotógrafo e que foi a principal fonte de pesquisa para a concepção do projeto. A mostra será acompanhada de um catálogo e de palestras, que propiciam um amplo conhecimento e reflexão a partir do trabalho de Gordon Parks. OBRAS EM EXPOSIÇÃO “Gordon Parks: a América sou eu” apresenta as principais séries fotográficas realizadas por Parks, destacando como a produção sequencial de imagens é um aspecto importante em sua obra, com o objetivo de mostrar a complexidade dos sujeitos, documentando-os em sua integralidade, em contraponto a uma imagem única e estereotipada. Entre as séries apresentadas, estará uma dedicada a Ella Watson (1942). Quando produziu as imagens, Parks estagiava na Farm Security Administration (FSA), agência do governo americano, com o aporte de uma bolsa de estudos para artistas negros. Ao chegar em Washington, D.C., Parks circulou pela cidade e, mesmo não estando em um território sulista, foi expulso e impedido de entrar em restaurantes, cinemas e de fazer compras em lojas. Para poder transmitir essa experiência, o fotógrafo decidiu fazer um ensaio com Ella Watson, funcionária do departamento de limpeza da FSA, para mostrar seu dia a dia. Parks documentou diversas facetas da vida de Watson, como a convivência com os netos e sua importância na Igreja que frequentava. Em uma das imagens mais marcantes da série, conhecida como American Gothic, Watson segura uma vassoura de um lado, e do outro um esfregão. A bandeira americana aparece no fundo, enfatizando a exclusão vivenciada pela comunidade negra nos EUA. Sobre a concepção da imagem, Parks relata: “Então, coloquei-a diante da bandeira americana com uma vassoura em uma mão e um esfregão na outra. E eu disse: 'American Gothic'. Foi assim que me senti naquele momento. Não me importava com o que os outros sentiam. Era isso que eu sentia em relação aos Estados Unidos e à posição de Ella Watson dentro dos Estados Unidos”. Haverá, ainda, imagens que Parks produziu no bairro do Harlem, em Nova York, destino de milhares de pessoas que fugiam da segregação racial do Sul. Neste núcleo, são exibidas as séries Líder de uma gangue no Harlem (1948), que marca a estreia de Parks na revista Life, e Homem invisível (1952), uma parceria entre ele e o escritor Ralph Ellison, além de trechos do filme Shaft (1971), tido como uma das principais obras do blaxplotation, gênero cinematográfico que reivindica o protagonismo negro no cinema norte-americano. O filme teve grande influência na criação do movimento Funk no Rio de Janeiro. Na série De volta a Fort Scott (1950), também presente na mostra, o fotógrafo empreende um retorno a sua terra natal, no Kansas, sob o regime de segregação, onde conversa com ex-colegas de classe e registra o que aconteceu com eles que, em sua maioria, assim como o próprio Parks, migraram para o Norte em busca de melhores condições de vida, mas sem se livrar totalmente da violência e da precariedade imposta pela estrutura racista. Outro destaque da exposição, Histórias da segregação no sul (1956), foi uma série encomendada pela Life, na qual Parks documentou o Sul segregado. Para poder produzir as imagens, o próprio fotógrafo passou por diversas situações de violência, sendo inclusive perseguido por nacionalistas brancos. Em imagens coloridas, Parks mostra o cotidiano das pessoas negras nesses estados, perpassado por diversos símbolos de violência e segregação, como as placas que sinalizavam lugares permitidos apenas para brancos. As fotografias denunciavam a realidade e os sistemas de dominação e, por outro lado, mostravam a complexidade e potência das pessoas, retratadas em toda sua plenitude e beleza. A retrospectiva também exibe trechos de Com o terror na alma (The Learning Tree, 1969), primeiro filme dirigido por um cineasta negro em Hollywood. De caráter autobiográfico, o longa-metragem é inspirado na infância de Parks no Kansas. As crianças, por sinal, assim como a religiosidade, são temas frequentes na produção do artista, como pontua a curadoria: “Com algumas de suas imagens, Gordon Parks devolve às crianças negras um lugar onde elas podem ser apenas crianças brincando com um besouro de estimação, saltando em poças d’água em bairros rurais ou nas periferias das cidades ou lendo com os seus pais.” MOVIMENTO NEGRO SOBRE A ÓTICA DE PARKS A exposição destaca os registros históricos que Parks realizou do movimento negro organizado, retratando a multiplicidade de organizações e ideias que o compõem. Em 1963, por exemplo, o fotógrafo documentou a Marcha por Empregos e Liberdade, mais conhecida como Marcha para Washington, um dos atos políticos mais importantes da história americana em oposição à segregação racial. Com a presença de mais de 250 mil pessoas, foi neste ato que Martin Luther King Jr. proferiu seu famoso discurso “I Have a Dream'' (Eu tenho um sonho). Muçulmanos Negros, série de 1963, é fruto de uma reportagem que Parks fotografou e escreveu para a Life sobre a Nação do Islã, organização negra muçulmana que surgiu em 1930. Parks apresenta um amplo aspecto da organização e da trajetória de um dos seus principais líderes, Malcolm X, de quem o fotógrafo se tornou próximo. A mostra traz também retratos que Parks realizou de lideranças dos Panteras Negras, como Stokely Carmichael, em 1966-1967, e Eldridge e Kathleen Cleaver, em 1970. Outra liderança negra central do século XX fotografada por Parks foi o boxeador e ativista Muhammad Ali, cuja série tem destaque numa das salas finais da exposição. Assim como com quase todos os seus demais retratados, Parks registra Ali a partir de uma sequência de cliques, em imagens que ele aparece sorrindo ou brincando com crianças, em contraponto aos estereótipos associados à força masculina. A mostra também destaca a foto icônica Um grande dia para o hip hop, tirada em 1998, no Harlem, em Nova York, para a capa da XXL Magazine, uma das mais importantes revistas de hip hop do mundo. A imagem é uma homenagem à fotografia Um grande dia no Harlem (1958), de Art Kane, que reúne 57 estrelas do jazz em frente ao prédio da rua 126, número 17, no lado leste do Harlem. Na imagem de Parks, estão 117 retratados, incluindo nomes fundamentais do hip hop, como Grandmaster Flash, Slick Rick, The Roots e Da Brat A foto é um elo temporal entre o jazz e o hip hop, duas expressões máximas da cultura negra norte-americana. A AMÉRICA SOU EU O título da exposição — A América sou eu — foi tirado de um texto que Parks escreveu para a revista Life, em 1968, no qual aborda numa questão crucial para o movimento negro nos EUA: o fato da democracia americana ter se consolidado sob um regime de segregação racial, excluindo a população negra. O texto acompanhava uma série de fotografias nas quais Gordon registrava as condições precárias dos Fontenelle, família negra moradora do Harlem. Com suas próprias palavras, mas também ressoando as da família Fontenelle, o fotógrafo afirma: “Entre nós dois há algo que vai além do sangue ou do preto e branco. Trata-se da nossa busca compartilhada por uma vida melhor, um mundo melhor. O solo sobre o qual protesto é o mesmo que você no passado protestou. As coisas pelas quais luto são as mesmas que você. As necessidades dos meus filhos são as mesmas que as dos seus. Eu, também, sou a América. A América sou eu. Ela me concedeu a única vida que tenho, então devo compartilhá-la em sua luta. Olhe para mim. Escute-me. Tente entender a minha luta contra o seu racismo. Ainda há uma chance para que consigamos viver em paz sob esses céus tão intempestivos.” SOBRE O FOTÓGRAFO Gordon Parks nasceu em 1912 na cidade de Fort Scott, no Kansas, durante o regime de segregação racial. Em 1928, sua mãe faleceu e ele se mudou da sua cidade natal, passando por diversos destinos, enfrentando a pobreza e o racismo. Nesse período, trabalhou em diversos empregos em busca da sobrevivência, atuando inclusive como pianista em clubes e hotéis. Em 1937, adquiriu sua primeira câmera fotográfica e, em 1938, publicou suas imagens pela primeira vez no St. Paul Recorder, importante jornal da imprensa negra do estado de Minnesota. Posteriormente, mudou-se para Washington, onde trabalhou para a Farm Security Administration, por onde também passaram fotógrafos como Dorothea Lange, Walker Evans, Russell Lee, Marion Post Wolcott, John Vachon e Carl Mydans. Em 1948, começou a trabalhar na revista Life, uma das mais importantes do mundo, tornando-se o primeiro fotógrafo negro contratado pela publicação. Após o ingresso na Life, sua carreira como fotógrafo consolidou-se cada vez mais, com a publicação de livros e a participação em exposições, com foco no registro da vida da população negra norte-americana e na denúncia ao racismo e à desigualdade, numa união entre arte e ativismo que caracterizou toda sua trajetória. Também atuou como cineasta, tendo lançado, entre outros longas, o filme Shaft (1971), considerado um dos mais relevantes do movimento conhecido na época como blaxploitation. Por sua obra, tanto na fotografia quanto no cinema, recebeu diversas premiações e homenagens. Até hoje o trabalho de Parks influencia artistas das mais diversas áreas, como o rapper Kendrick Lamar, os fotógrafos Zanele Muholi e Devin Allen, e a cineasta Ava DuVernay. SOBRE O CCBB RJ Inaugurado em 12 de outubro de 1989, o Centro Cultural Banco do Brasil Rio de Janeiro marca o início do investimento do Banco do Brasil em cultura. Instalado em um edifício histórico, projetado pelo arquiteto do Império, Francisco Joaquim Bethencourt da Silva, é um marco da revitalização do centro histórico da cidade do Rio de Janeiro. São 37 anos ampliando a conexão dos brasileiros com a cultura com uma programação relevante, diversa e regular nas áreas de artes visuais, artes cênicas, cinema, música e ideias. Quando a cultura gera conexão ela inspira, sensibiliza, gera repertório, promove o pensamento crítico e tem o poder de impactar vidas. A cultura transforma o Brasil e os brasileiros e o CCBB promove o acesso às produções culturais nacionais e internacionais de maneira simples, inclusiva, com identificação e representatividade que celebram a pluralidade das manifestações culturais e a inovação que a sociedade manifesta. Acessível, contemporâneo, acolhedor, surpreendente: pra tudo que você imaginar. Serviço: Gordon Parks: a América sou eu 9 de dezembro de 2026 a 8 de março de 2027 CCBB Rio de Janeiro [2º andar] Rua Primeiro de Março, 66, Centro, Rio de Janeiro (RJ) (21) 3808-2020 | ccbbrio@bb.com.br De quarta a segunda, das 9h às 20h (fecha às terças). Entrada gratuita. Ingressos retirados no site bb.com.br/cultura ou na bilheteria do CCBB Classificação indicativa: Livre Acesso para pessoas com deficiência Mais informações em bb.com.br/cultura Siga o CCBB nas redes sociais: facebook.com/ccbb.rj | instagram.com/ccbbrj |tiktok.com/@ccbbcultura ATENÇÃO Domingos, das 8h às 9h - horário de atendimento exclusivo para visitação de pessoas com deficiências intelectuais e/ou mentais e seus acompanhantes, conforme determinação legal (Lei Municipal nº 6.278/2017).",
+      "categoria": "festas",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Grátis",
+      "fonte": "agendacultural:gratuitos",
+      "via": "feed",
+      "id": "2026-12-09-maior-exposicao-de-gordon-parks-na-america-latin",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "title": "<trp-post-container data-trp-post-id='53888'>Gordon Parks: A América Sou Eu — exposição no CCBB Rio</trp-post-container>",
+      "start": "2026-12-09T09:00:00-03:00",
+      "end": "2027-03-08T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Centro Cultural Banco do Brasil Rio de Janeiro, Rua Primeiro de Março, 66, Centro, Rio de Janeiro - RJ, 20010-000, 2º andar",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/en/events/gordon-parks-a-america-sou-eu-exposicao-no-ccbb-rio",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/Gordon-Parks.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A exposição Gordon Parks: A América Sou Eu abre no CCBB Rio de Janeiro em 9 de dezembro, reunindo aproximadamente 200 fotografias, documentos e filmes ligados à trajetória do artista norte-americano. A mostra tem…"
+      },
+      "tags": [
+        "exposicoes"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A exposição Gordon Parks: A América Sou Eu abre no CCBB Rio de Janeiro em 9 de dezembro, reunindo aproximadamente 200 fotografias, documentos e filmes ligados à trajetória do artista norte-americano. A mostra tem entrada gratuita e permanece em cartaz até 8 de março de 2027. Parks desenvolveu uma produção visual que abordou desigualdade, segregação e direitos civis nos Estados Unidos. A exposição apresenta retratos de figuras públicas e trabalhos documentais que ajudam a compreender a relação entre imagem, representação e história. Um dos núcleos é dedicado à passagem do fotógrafo pelo Rio de Janeiro, em 1961, com registros realizados na cidade. A curadoria é de Janaína Damasceno, com assistência de Iliriana Fontoura Rodrigues. A realização envolve o Instituto Moreira Salles e a Gordon Parks Foundation. Data: 09/12/2026 a 08/03/2027 Horário: quarta a segunda, das 9h às 20h; fechado às terças Classificação indicativa: livre Local: Centro Cultural Banco do Brasil Rio de Janeiro, Rua Primeiro de Março, 66, Centro, Rio de Janeiro - RJ, 20010-000, 2º andar Ingressos: Gratuito, com retirada de ingresso Organização: Instituto Moreira Salles e The Gordon Parks Foundation Ingressos e informações: https://ccbb.com.br/rio-de-janeiro/programacao/gordon-parks-a-america-sou-eu/ Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "cultura",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Grátis",
+      "fonte": "agendacultural:gratuitos",
+      "via": "feed",
+      "id": "2026-12-09-trp-post-container-data-trp-post-id-53888-gordon",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-11-28"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-28"
+        }
+      ]
+    },
+    {
       "title": "Mundo Lingo Rio - Botafogo",
       "start": "2026-12-10T19:00:00-03:00",
       "end": "2026-12-11T05:00:00-03:00",
@@ -3729,6 +5405,51 @@
         "pt": "Encontro de corrida no Rio de Janeiro, no Maracanã, toda terça e quinta às 19:30. Corrida tranquila, com ritmo entre 5:30 e 6:30 por km, para criar o hábito e incentivar uns aos outros.",
         "en": "Running meetup in Rio de Janeiro, at the Maracanã, every Tuesday and Thursday at 7:30 PM. Relaxed runs at a pace of 5:30 to 6:30 per km, meant to build a habit and encourage one another.",
         "es": "Encuentro de running en Río de Janeiro, en el Maracanã, todos los martes y jueves a las 19:30. Carreras tranquilas, a un ritmo de 5:30 a 6:30 por km, para crear el hábito y animarse entre sí."
+      }
+    },
+    {
+      "title": "Baile Charme Essência Black 11/12",
+      "start": "2026-12-11T17:00:00-03:00",
+      "end": "2026-12-11T23:00:00-03:00",
+      "time_known": true,
+      "venue": "Rua do Mercado 37",
+      "address": "Casa Carnaval",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 15,00"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/baile-charme-essencia-black-11-12",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/Happy-Hour-com-Essencia-Black-•-11-de-dezembro_20261124_135710_0000.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Dia 11 de dezembro, o grupo Essência Black volta à Casa Carnaval para a segunda edição do nosso baile charme. E já pode marcar na agenda: agora tem workshop de dança e happy hour toda segunda sexta-feira do mês! O…"
+      },
+      "tags": [
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Dia 11 de dezembro, o grupo Essência Black volta à Casa Carnaval para a segunda edição do nosso baile charme. E já pode marcar na agenda: agora tem workshop de dança e happy hour toda segunda sexta-feira do mês! O charme é uma expressão popular da cultura negra carioca. Na Casa Carnaval, a gente celebra as manifestações brasileiras e afro-brasileiras também assim: aprendendo o passo e dançando junto. 🤎 🍻 Das 17h às 20h, o Bom Doxi Drinks, bar e restaurante da casa, traz caipirinha de limão de 500 ml por R$ 15,00 e chope zero grau por R$ 9,00. 📅 11 de dezembro, das 17h às 23h 📍 Casa Carnaval, Rua do Mercado, 37, Centro, Rio de Janeiro 🎟️ Retire seu ingresso pelo Sympla: https://www.sympla.com.br/evento/baile-charme-essencia-black/3665258",
+      "categoria": "festas",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-11-baile-charme-essencia-black-11-12",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-28"
+        }
+      ],
+      "resumo": {
+        "pt": "Baile charme com o grupo Essência Black na Casa Carnaval, Rio de Janeiro (Rua do Mercado, 37, Centro), no dia 11 de dezembro, das 17h às 23h. Há happy hour no Bom Doxi Drinks das 17h às 20h e ingressos pelo Sympla.",
+        "en": "Charme dance party with the group Essência Black at Casa Carnaval, Rio de Janeiro (Rua do Mercado, 37, Centro), on December 11, from 5 pm to 11 pm. Happy hour at Bom Doxi Drinks from 5 pm to 8 pm; tickets via Sympla.",
+        "es": "Baile charme con el grupo Essência Black en Casa Carnaval, Río de Janeiro (Rua do Mercado, 37, Centro), el 11 de diciembre, de 17 h a 23 h. Hay happy hour en Bom Doxi Drinks de 17 h a 20 h; entradas por Sympla."
       }
     },
     {
@@ -3866,6 +5587,46 @@
       ]
     },
     {
+      "title": "Rei e Rainha do Mar — Copacabana 2026",
+      "start": "2026-12-12T06:20:00-03:00",
+      "end": "2026-12-13T09:30:00-03:00",
+      "time_known": true,
+      "venue": "Praia de Copacabana, Posto 5, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/rei-e-rainha-do-mar-copacabana-2026",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/2026.671-Rei-e-Rainha-do-Mar-2026.png",
+      "organizer": "",
+      "description": {
+        "pt": "A praia de Copacabana recebe uma etapa do circuito Rei e Rainha do Mar, com competições de natação em águas abertas, corrida na areia, biatlo e revezamentos. A programação distribui provas por dois dias e contempla…"
+      },
+      "tags": [
+        "corrida"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A praia de Copacabana recebe uma etapa do circuito Rei e Rainha do Mar, com competições de natação em águas abertas, corrida na areia, biatlo e revezamentos. A programação distribui provas por dois dias e contempla diferentes níveis de experiência. As modalidades infantis também fazem parte do encontro, com distâncias adaptadas às faixas etárias. No sábado, o calendário começa com o Super Challenge de 10 km; no domingo, as provas incluem percursos de natação de 1, 2 e 3,5 km. A edição destaca a relação com o oceano e a vida marinha. Data: 12/12/2026 a 13/12/2026 Horário: 06:20 a 09:30 Local: Praia de Copacabana, Posto 5, Rio de Janeiro - RJ Ingressos: Consulte inscrições por modalidade no site oficial. Primeira largada em 12/12 às 6h20; em 13/12, a partir das 7h, com última largada anunciada às 9h30. Consulte horários e regras de cada prova. A data final do calendário corresponde à última largada, não ao encerramento. Ingressos e informações: https://reierainhadomar.com.br/etapas/copacabana-2026/ Imagem: divulgação / Visit Rio / Rei e Rainha do Mar Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "ao-ar-livre",
+      "bairro": "Copacabana",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-12-rei-e-rainha-do-mar-copacabana-2026",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-28"
+        }
+      ]
+    },
+    {
       "title": "Corrida na Quinta da Boa Vista",
       "start": "2026-12-12T08:30:00-03:00",
       "end": "2026-12-12T09:30:00-03:00",
@@ -3999,6 +5760,46 @@
         "en": "A relaxed in-person English conversation meetup every Saturday, 10:30 AM–12:00 PM, at the café in Livraria Travessa, Botafogo, Rio. Open to all levels, up to 16 people, paid at the door (R$25 or R$30).",
         "es": "Encuentro presencial y relajado para practicar inglés cada sábado, de 10:30 a 12:00, en el café de la Livraria Travessa, en Botafogo, Río. Abierto a todos los niveles, hasta 16 personas, pago en el lugar (R$25 o R$30)."
       }
+    },
+    {
+      "title": "Feijoada da Mangueira com Leci Brandão",
+      "start": "2026-12-12T13:00:00-03:00",
+      "end": "2026-12-12T19:00:00-03:00",
+      "time_known": true,
+      "venue": "Palácio do Samba, Rua Visconde de Niterói, 1072, Mangueira, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/feijoada-da-mangueira-com-leci-brandao",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2021/11/gabriel-rissi-JoJuM-n20zo-unsplash-e1636655168259.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A Estação Primeira de Mangueira recebe Leci Brandão na edição de dezembro de sua tradicional feijoada. A cantora e compositora é a principal atração de uma tarde em que a gastronomia se encontra com a música no Palácio…"
+      },
+      "tags": [
+        "shows",
+        "samba-roda"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Estação Primeira de Mangueira recebe Leci Brandão na edição de dezembro de sua tradicional feijoada. A cantora e compositora é a principal atração de uma tarde em que a gastronomia se encontra com a música no Palácio do Samba. O cartaz anuncia Vitor Art na abertura, participação de Chacal do Sax e a bateria da Mangueira com Dowglas Diniz. A apresentação aproxima o público da história do samba e da cultura das quadras cariocas. O encontro integra a programação da escola de samba na Zona Norte. Data: 12/12/2026 Horário: 13:00 a 19:00 Local: Palácio do Samba, Rua Visconde de Niterói, 1072, Mangueira, Rio de Janeiro - RJ A bilheteria indica encerramento às 19h; a escola anuncia até 19h30. Organização: Estação Primeira de Mangueira. Ingressos e informações: https://www.sympla.com.br/evento/feijoada-da-mangueira-show-completo-leci-brandao/3662366 Imagem: divulgação / Mangueira / Sympla (imagem via Agenda Rio) Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-12-feijoada-da-mangueira-com-leci-brandao",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-28"
+        }
+      ]
     },
     {
       "title": "Vivo Social Clube",
@@ -4587,7 +6388,10 @@
         "pt": "Encontro de corrida no Rio de Janeiro, no Maracanã, toda terça e quinta às 19:30. A proposta é um treino tranquilo, com ritmo entre 5:30 e 6:30 min/km, para criar o hábito de correr em grupo.",
         "en": "Group running meetup in Rio de Janeiro, at the Maracanã, every Tuesday and Thursday at 7:30 PM. It is a relaxed run at a pace between 5:30 and 6:30 min/km, meant to build a regular running habit together.",
         "es": "Encuentro de running en Río de Janeiro, en el Maracanã, todos los martes y jueves a las 19:30. Es una carrera tranquila, con ritmo entre 5:30 y 6:30 min/km, para crear el hábito de correr en grupo."
-      }
+      },
+      "urls": [
+        "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/317610403"
+      ]
     },
     {
       "title": "Clássicos de Natal iluminam o Solar de Botafogo em concerto Candlelight",
@@ -4952,6 +6756,51 @@
         "pt": "Encontro literário aberto no Rio de Janeiro, com apresentação dos novos inscritos no grupo. Acontece quinzenalmente às terças, e nele serão definidos dias e horários para cada estilo literário e oficinas de escrita criativa.",
         "en": "Open literary meeting in Rio de Janeiro where new group members introduce themselves. It takes place every two weeks on Tuesdays, and attendees will set days and times for each literary style and creative writing workshops.",
         "es": "Encuentro literario abierto en Río de Janeiro, con presentación de los nuevos integrantes del grupo. Se realiza quincenalmente los martes, y en él se definirán días y horarios para cada estilo literario y talleres de escritura creativa."
+      }
+    },
+    {
+      "title": " corrida no Maracanã ",
+      "start": "2026-12-22T19:00:00-03:00",
+      "end": "2026-12-22T20:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/ptvbbpyjcqbdc",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Meetup de Corrida Rio de Janeiro pessoal correremos todas as terças e quintas as 19:30. corrida tranquila, pois a ideia eh tornar isso um hábito, que posso garantir que eh muito bom. pace entre 5:30 e 6:30, dependendo…"
+      },
+      "tags": [
+        "corrida"
+      ],
+      "status": "confirmado",
+      "categoria": "ao-ar-livre",
+      "bairro": "Maracanã",
+      "descricao_completa": "Meetup de Corrida Rio de Janeiro\npessoal correremos todas as terças e quintas as 19:30. corrida tranquila, pois a ideia eh tornar isso um hábito, que posso garantir que eh muito bom. pace entre 5:30 e 6:30, dependendo do grupo que aparecer para correr no dia, já que a ideia eh um incentivar o outro. Grande abraço.",
+      "source": "Meetup · Corrida Rio de Janeiro",
+      "fonte": "meetup:meetup-de-corrida-rio-de-janeiro",
+      "via": "feed",
+      "id": "2026-12-22-corrida-no-maracana",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "meetup:meetup-de-corrida-rio-de-janeiro",
+          "via": "feed",
+          "data": "2026-11-28"
+        }
+      ],
+      "resumo": {
+        "pt": "Encontro de corrida no Rio de Janeiro, no Maracanã, às terças e quintas às 19:30. Corrida tranquila, em grupo, com ritmo entre 5:30 e 6:30 por km, para criar o hábito de correr.",
+        "en": "Group running meetup in Rio de Janeiro, at the Maracanã, on Tuesdays and Thursdays at 19:30. A relaxed run aimed at building a regular habit, at a pace between 5:30 and 6:30 per km.",
+        "es": "Encuentro de running en Río de Janeiro, en el Maracanã, los martes y jueves a las 19:30. Carrera tranquila en grupo, con ritmo entre 5:30 y 6:30 por km, para crear el hábito de correr."
       }
     },
     {
@@ -5631,7 +7480,12 @@
           "via": "feed",
           "data": "2026-11-25"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Barko - Primeiro Mergulho é uma festa de house com tarde de música eletrônica na BR Marinas, na Marina da Glória, no Rio de Janeiro, com KBRAL no line-up. Acontece domingo, 10 de janeiro de 2027, às 14h00.",
+        "en": "Barko - Primeiro Mergulho is a house music afternoon party at BR Marinas, Marina da Glória, in Rio de Janeiro, with KBRAL on the lineup. It takes place Sunday, January 10, 2027, at 2:00 PM.",
+        "es": "Barko - Primeiro Mergulho es una tarde de música house en BR Marinas, Marina da Glória, en Río de Janeiro, con KBRAL en el lineup. Será el domingo 10 de enero de 2027, a las 14:00."
+      }
     },
     {
       "title": "Rio Speaks English",
@@ -6146,6 +8000,52 @@
           "fonte": "meetup:literatura-rio-de-janeiro",
           "via": "feed",
           "data": "2026-11-25"
+        }
+      ],
+      "resumo": {
+        "pt": "Encontro literário aberto no Rio de Janeiro para apresentação dos novos inscritos no grupo. Acontece quinzenalmente às terças, e nele serão definidos dias e horários para cada estilo literário e oficinas de escrita criativa.",
+        "en": "Open literary meeting in Rio de Janeiro to introduce the new members of the group. It takes place every two weeks on Tuesdays, where days and times will be set for each literary style and creative writing workshops.",
+        "es": "Encuentro literario abierto en Río de Janeiro para presentar a los nuevos integrantes del grupo. Se realiza quincenalmente los martes, y en él se definirán días y horarios para cada estilo literario y talleres de escritura creativa."
+      }
+    },
+    {
+      "title": "Rio Speaks English",
+      "start": "2027-02-06T10:30:00-03:00",
+      "end": "2027-02-06T12:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/rio-de-janeiro-esl-friends-meetup-group/events/sfjwztykcdbjb",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Rio Speaks English *Em português:* Um encontro presencial e descontraído para praticar inglês de verdade, todo sábado de manhã, no coração de Botafogo. A cada semana escolhemos um tema para puxar a conversa — mas o…"
+      },
+      "tags": [
+        "idiomas"
+      ],
+      "status": "confirmado",
+      "categoria": "comunidades",
+      "idioma": "multi",
+      "bairro": "Botafogo",
+      "descricao_completa": "Rio Speaks English\n*Em português:*\nUm encontro presencial e descontraído para praticar inglês de verdade, todo sábado de manhã, no coração de Botafogo. A cada semana escolhemos um tema para puxar a conversa — mas o foco é conversar, se soltar e conhecer gente nova.\n\nTodos os níveis são bem-vindos, do avançado ao iniciante. Não tem prova, não tem pressão — é só uma mesa amigável onde todo mundo se ajuda. Se você está aprendendo inglês, aqui é o lugar para finalmente falar sem medo de errar.\n\nAnfitrião: Murillo, com Jader como co-anfitrião.\n\n📍 Onde: Café no 2º andar da Livraria Travessa, Botafogo\n🕥 Quando: Todo sábado, 10h30 – 12h00\n👥 Vagas: Até 16 pessoas\n☕ Valor: R25 (Pix ou dinheiro) / R30 (cartão), pago no local\n\nEntre no nosso grupo do WhatsApp!\n\n👉 **Link do grupo:** https://chat.whatsapp.com/JRCxwCcTb9eFn9RSI9rCIa?s=cl&p=a&ilr=4\n\n*In English:*\nJoin us for a relaxed, in-person English conversation meetup in the heart of Botafogo. Each week we pick a theme — culture, travel, ideas, life in Rio, whatever gets us talking — and dive into a real conversation. The goal isn't a lesson; it's practice, connection, and a good excuse to meet interesting people.\n\nAll levels are welcome, from confident speakers to nervous beginners. There's no test and no pressure — just a friendly table where everyone helps each other out. We wander off-topic, we laugh, and the weekly themes are simply there to break the ice.\n\nLocals and foreigners mix equally here. If you're learning English, it's a safe space to actually speak it. If you're new to Rio, it's a great way to meet Cariocas and make friends.\n\nYour host is Murillo, with Jader co-hosting and stepping in when needed.\n\n📍 Where: Café on the 2nd floor of Livraria Travessa, Botafogo\n🕥 When: Every Saturday, 10:30 AM – 12:00 PM\n👥 Group size: Up to 16 people\n☕ Cost: R25 (Pix or cash) / R30 (credit card), paid at the meetup\n\nJoin our WhatsApp group!\n\n👉 **Group link:** https://chat.whatsapp.com/JRCxwCcTb9eFn9RSI9rCIa?s=cl&p=a&ilr=4",
+      "source": "Meetup · Rio de Janeiro ESL Friends",
+      "fonte": "meetup:rio-de-janeiro-esl-friends-meetup-group",
+      "via": "feed",
+      "id": "2027-02-06-rio-speaks-english",
+      "added": "2026-11-28",
+      "vistos": [
+        {
+          "fonte": "meetup:rio-de-janeiro-esl-friends-meetup-group",
+          "via": "feed",
+          "data": "2026-11-28"
         }
       ]
     },
