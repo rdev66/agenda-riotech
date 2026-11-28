@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-28",
   "events": [
     {
       "title": "Maquete de LEGO® do Rio de Janeiro I Exposição Permanente na Cidade das Artes",
@@ -1845,7 +1845,12 @@
           "via": "feed",
           "data": "2026-11-25"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Concerto Candlelight no Museu do Amanhã, Rio de Janeiro, com versões instrumentais de sucessos de Coldplay e Imagine Dragons por um quarteto de cordas, com duração prevista de 60 minutos. Sessões entre 21 de junho e 13 de dezembro de 2026.",
+        "en": "Candlelight concert at Museu do Amanhã in Rio de Janeiro, featuring instrumental versions of Coldplay and Imagine Dragons hits played by a string quartet, lasting about 60 minutes. Sessions run from June 21 to December 13, 2026.",
+        "es": "Concierto Candlelight en el Museo do Amanhã, Río de Janeiro, con versiones instrumentales de éxitos de Coldplay e Imagine Dragons por un cuarteto de cuerdas, de unos 60 minutos. Sesiones del 21 de junio al 13 de diciembre de 2026."
+      }
     },
     {
       "title": "Clássicos do Brasil: Vanessa da Mata, Maria Bethânia e Alceu Valença",
