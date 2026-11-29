@@ -158,10 +158,22 @@ class TestRoles(unittest.TestCase):
             "tags": ["shows"],
             "categoria": "shows",
         }
+        ja_gravado = dict(bruto)
         self.assertEqual(importar.merge(lista, bruto, hoje, set(), agenda="roles"), "novo")
         self.assertEqual(len(lista), 1)
         self.assertIsNone(lista[0]["end"])
         self.assertEqual(lista[0]["start"], "2026-12-04T21:30:00-03:00")
+        gravados = [
+            {"title": "Show válido", "start": "2026-12-04T21:00:00-03:00", "end": "2026-12-05T01:00:00-03:00", "url": "https://exemplo.org/ok"},
+            ja_gravado,
+            {"title": "RioTech Happy Hour", "start": "2026-12-02T18:00:00-03:00", "end": "2026-12-02T21:00:00-03:00", "url": "https://exemplo.org/happy"},
+        ]
+        self.assertTrue(importar.limpar_fins_invertidos(gravados))
+        self.assertEqual(len(gravados), 3)
+        self.assertEqual(gravados[0]["end"], "2026-12-05T01:00:00-03:00")
+        self.assertIsNone(gravados[1]["end"])
+        self.assertEqual(gravados[2]["title"], "RioTech Happy Hour")
+        self.assertFalse(importar.limpar_fins_invertidos(gravados))
 
     def test_fonte_robots_tos_e_jsonld(self):
         robots = "User-agent: *\nDisallow: /privado\nAllow: /\n"

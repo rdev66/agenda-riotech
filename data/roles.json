@@ -3577,7 +3577,7 @@
     {
       "title": "Leo Gandelman — lançamento do álbum Cosmos",
       "start": "2026-12-03T20:30:00-03:00",
-      "end": "2026-12-03T20:00:00-03:00",
+      "end": null,
       "time_known": true,
       "venue": "Teatro AXIA Casa Grande, Avenida Afrânio de Melo Franco, 290, Leblon, Rio de Janeiro - RJ",
       "address": "",
@@ -3868,7 +3868,7 @@
     {
       "title": "<trp-post-container data-trp-post-id='53846'>Guilherme Arantes — 50 Anos-Luz na Brava Arena Jockey</trp-post-container>",
       "start": "2026-12-04T20:00:00-03:00",
-      "end": "2026-12-04T20:00:00-03:00",
+      "end": null,
       "time_known": true,
       "venue": "Brava Arena Jockey, Praça Santos Dumont, 31, Lagoa, Rio de Janeiro - RJ, 22470-060",
       "address": "",
@@ -3908,7 +3908,7 @@
     {
       "title": "Geriatricus — A Caminho da Cura no Qualistage",
       "start": "2026-12-04T21:30:00-03:00",
-      "end": "2026-12-04T20:00:00-03:00",
+      "end": null,
       "time_known": true,
       "venue": "Qualistage, Avenida Ayrton Senna, 3000, Barra da Tijuca, Rio de Janeiro - RJ",
       "address": "",
@@ -3949,7 +3949,7 @@
     {
       "title": "Matuê e Brandão no Espaço Hall",
       "start": "2026-12-04T22:00:00-03:00",
-      "end": "2026-12-04T20:00:00-03:00",
+      "end": null,
       "time_known": true,
       "venue": "Espaço Hall, Avenida Ayrton Senna, 5850, Barra da Tijuca, Rio de Janeiro - RJ",
       "address": "",
@@ -4572,7 +4572,7 @@
     {
       "title": "Capital Inicial — Turnê Música Urbana no Rio de Janeiro",
       "start": "2026-12-05T20:00:00-03:00",
-      "end": "2026-12-05T20:00:00-03:00",
+      "end": null,
       "time_known": true,
       "venue": "Brava Arena Jockey, Praça Santos Dumont, 31, Lagoa, Rio de Janeiro - RJ, 22470-060",
       "address": "",
@@ -4618,7 +4618,7 @@
     {
       "title": "Kiko Dinucci e Marcelo Cabral no Circo Voador",
       "start": "2026-12-05T20:00:00-03:00",
-      "end": "2026-12-05T20:00:00-03:00",
+      "end": null,
       "time_known": true,
       "venue": "Circo Voador, Rua dos Arcos, s/n, Lapa, Rio de Janeiro - RJ",
       "address": "",
@@ -4709,7 +4709,7 @@
     {
       "title": "Thiaguinho — Bem Black no Espaço Hall",
       "start": "2026-12-05T21:00:00-03:00",
-      "end": "2026-12-05T20:00:00-03:00",
+      "end": null,
       "time_known": true,
       "venue": "Espaço Hall, Avenida Ayrton Senna, 5850, Barra da Tijuca, Rio de Janeiro - RJ",
       "address": "",
@@ -4760,7 +4760,7 @@
     {
       "title": "Ferrugem — Turnê Sentimento: gravação audiovisual no Qualistage",
       "start": "2026-12-05T21:30:00-03:00",
-      "end": "2026-12-05T20:00:00-03:00",
+      "end": null,
       "time_known": true,
       "venue": "Qualistage, Avenida Ayrton Senna, 3000, Barra da Tijuca, Rio de Janeiro - RJ",
       "address": "",

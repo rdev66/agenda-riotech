@@ -29,6 +29,7 @@ Regras:
     Lugar vazio não junta.
   - Fim que não é depois do começo (a Agenda Cultural manda 20:00 num show
     que começa às 20:00 ou mais tarde) não é gravado. O começo fica.
+    Um fim já gravado assim também é apagado na próxima importação.
   - Na fonte agendacultural:* o preço sai do texto («Ingressos: A partir de R$ …»,
     «R$ …», «Gratuito», «Entrada franca»). O mesmo dia, o mesmo lugar (ou lugar
     vazio) e 3 palavras significativas no título viram um evento só. Texto com
@@ -270,7 +271,7 @@ def to_iso(value: str | None) -> str | None:
     return d.astimezone(RIO).replace(microsecond=0).isoformat()
 
 
-def _sem_fim_invertido(ev: dict) -> None:
+def _sem_fim_invertido(ev: dict) -> bool:
     """Tira o fim que não é depois do começo. O validador recusa esse intervalo.
 
     A Agenda Cultural manda 20:00 como fim de show que começa às 20:00 ou
@@ -278,6 +279,17 @@ def _sem_fim_invertido(ev: dict) -> None:
     """
     if ev.get("start") and ev.get("end") and validar.termina_antes(ev):
         ev["end"] = None
+        return True
+    return False
+
+
+def limpar_fins_invertidos(eventos: list) -> bool:
+    """Tira o fim inválido dos eventos já gravados. O resto da lista fica."""
+    mudou = False
+    for ev in eventos:
+        if isinstance(ev, dict) and _sem_fim_invertido(ev):
+            mudou = True
+    return mudou
 
 
 def auto_tags(text: str, limit: int = 5, agenda: str = "tech") -> list[str]:
@@ -2489,6 +2501,8 @@ def main(argv=None) -> int:
         data = {"updated": today.isoformat(), "events": []}
     events = data["events"]
     mudou_agenda = False
+    if limpar_fins_invertidos(events):
+        mudou_agenda = True
     n_dias = len(events)
     events = colapsar_dias_seguidos(events)
     data["events"] = events
