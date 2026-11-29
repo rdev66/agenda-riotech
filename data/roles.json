@@ -175,7 +175,7 @@
       ]
     },
     {
-      "title": "<trp-post-container data-trp-post-id='54032'>Andréa Hygino — Projeto parquinho no MAM Rio</trp-post-container>",
+      "title": "Andréa Hygino — Projeto parquinho no MAM Rio",
       "start": "2026-10-17T10:00:00-03:00",
       "end": "2027-03-14T18:00:00-03:00",
       "time_known": true,
@@ -188,7 +188,7 @@
         "text": "Grátis"
       },
       "registration": "livre",
-      "url": "https://agendaculturalriodejaneiro.com/en/events/andrea-hygino-projeto-parquinho-no-mam-rio",
+      "url": "https://agendaculturalriodejaneiro.com/events/andrea-hygino-projeto-parquinho-no-mam-rio",
       "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/2026-10-26_imagens-site_02-1024x683.jpg",
       "organizer": "",
       "description": {
@@ -204,7 +204,7 @@
       "source": "Agenda Cultural RJ — Grátis",
       "fonte": "agendacultural:gratuitos",
       "via": "feed",
-      "id": "2026-10-17-trp-post-container-data-trp-post-id-54032-andrea",
+      "id": "2026-10-17-andrea-hygino-projeto-parquinho-no-mam-rio",
       "added": "2026-11-28",
       "vistos": [
         {
@@ -2203,7 +2203,7 @@
       }
     },
     {
-      "title": "<trp-post-container data-trp-post-id='53823'>Rádio & Vinil – Show Beneficente: Pop, Rock e Solidariedade</trp-post-container>",
+      "title": "Rádio & Vinil – Show Beneficente: Pop, Rock e Solidariedade",
       "start": "2026-11-28T18:00:00-03:00",
       "end": "2026-11-28T22:00:00-03:00",
       "time_known": true,
@@ -2216,7 +2216,7 @@
         "text": null
       },
       "registration": "inscricao",
-      "url": "https://agendaculturalriodejaneiro.com/en/events/radio-vinil-show-beneficente-pop-rock-e-solidariedade",
+      "url": "https://agendaculturalriodejaneiro.com/events/radio-vinil-show-beneficente-pop-rock-e-solidariedade",
       "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/SaveClip.App_877145690_18383907490243336_7200454012004407451_n.jpg",
       "organizer": "",
       "description": {
@@ -2233,7 +2233,7 @@
       "source": "Agenda Cultural RJ — Shows",
       "fonte": "agendacultural:shows",
       "via": "feed",
-      "id": "2026-11-28-trp-post-container-data-trp-post-id-53823-radio-",
+      "id": "2026-11-28-radio-vinil-show-beneficente-pop-rock-e-solidari",
       "added": "2026-11-28",
       "vistos": [
         {
@@ -2243,7 +2243,7 @@
         }
       ],
       "urls": [
-        "https://agendaculturalriodejaneiro.com/en/events/fora-de-quadro"
+        "https://agendaculturalriodejaneiro.com/events/fora-de-quadro"
       ],
       "historico": [
         {
@@ -2486,7 +2486,7 @@
       ]
     },
     {
-      "title": "<trp-post-container data-trp-post-id='53892'>Árvore de Natal da Lagoa — 30 anos da Árvore do Rio</trp-post-container>",
+      "title": "Árvore de Natal da Lagoa — 30 anos da Árvore do Rio",
       "start": "2026-11-28T19:00:00-03:00",
       "end": "2027-01-07T00:00:00-03:00",
       "time_known": true,
@@ -2499,7 +2499,7 @@
         "text": "Grátis"
       },
       "registration": "livre",
-      "url": "https://agendaculturalriodejaneiro.com/en/events/arvore-de-natal-da-lagoa-30-anos-da-arvore-do-rio",
+      "url": "https://agendaculturalriodejaneiro.com/events/arvore-de-natal-da-lagoa-30-anos-da-arvore-do-rio",
       "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/arvore-do-rio-lagoa-rodrigo-de-freitas-2026.jpg",
       "organizer": "",
       "description": {
@@ -2515,7 +2515,7 @@
       "source": "Agenda Cultural RJ — Grátis",
       "fonte": "agendacultural:gratuitos",
       "via": "feed",
-      "id": "2026-11-28-trp-post-container-data-trp-post-id-53892-arvore",
+      "id": "2026-11-28-arvore-de-natal-da-lagoa-30-anos-da-arvore-do-ri",
       "added": "2026-11-28",
       "vistos": [
         {
@@ -3548,7 +3548,7 @@
       }
     },
     {
-      "title": "<trp-post-container data-trp-post-id='53844'>Arena Samba: Pretinho da Serrinha e convidados na Brava Arena Jockey</trp-post-container>",
+      "title": "Arena Samba: Pretinho da Serrinha e convidados na Brava Arena Jockey",
       "start": "2026-12-03T19:00:00-03:00",
       "end": "2026-12-03T20:00:00-03:00",
       "time_known": true,
@@ -3561,7 +3561,7 @@
         "text": null
       },
       "registration": "inscricao",
-      "url": "https://agendaculturalriodejaneiro.com/en/events/arena-samba-pretinho-da-serrinha-e-convidados-na-brava-arena-jockey",
+      "url": "https://agendaculturalriodejaneiro.com/events/arena-samba-pretinho-da-serrinha-e-convidados-na-brava-arena-jockey",
       "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/c3c75084-05f7-491a-9eeb-356c42b8432f-baj26pretinhoticketmaster1026.png",
       "organizer": "",
       "description": {
@@ -3577,7 +3577,7 @@
       "source": "Agenda Cultural RJ — Shows",
       "fonte": "agendacultural:shows",
       "via": "feed",
-      "id": "2026-12-03-trp-post-container-data-trp-post-id-53844-arena-",
+      "id": "2026-12-03-arena-samba-pretinho-da-serrinha-e-convidados-na",
       "added": "2026-11-28",
       "vistos": [
         {
@@ -3724,7 +3724,7 @@
       ]
     },
     {
-      "title": "<trp-post-container data-trp-post-id='53896'>6ª Mostra de Cinema Árabe Feminino no CCBB Rio</trp-post-container>",
+      "title": "6ª Mostra de Cinema Árabe Feminino no CCBB Rio",
       "start": "2026-12-04T16:00:00-03:00",
       "end": "2026-12-07T19:31:00-03:00",
       "time_known": true,
@@ -3737,7 +3737,7 @@
         "text": "Grátis"
       },
       "registration": "livre",
-      "url": "https://agendaculturalriodejaneiro.com/en/events/6a-mostra-de-cinema-arabe-feminino-no-ccbb-rio",
+      "url": "https://agendaculturalriodejaneiro.com/events/6a-mostra-de-cinema-arabe-feminino-no-ccbb-rio",
       "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/Sink1_28229_1.jpg",
       "organizer": "",
       "description": {
@@ -3754,7 +3754,7 @@
       "source": "Agenda Cultural RJ — Shows",
       "fonte": "agendacultural:shows",
       "via": "feed",
-      "id": "2026-12-04-trp-post-container-data-trp-post-id-53896-6a-mos",
+      "id": "2026-12-04-6a-mostra-de-cinema-arabe-feminino-no-ccbb-rio",
       "added": "2026-11-28",
       "vistos": [
         {
@@ -3930,7 +3930,7 @@
       }
     },
     {
-      "title": "<trp-post-container data-trp-post-id='53846'>Guilherme Arantes — 50 Anos-Luz na Brava Arena Jockey</trp-post-container>",
+      "title": "Guilherme Arantes — 50 Anos-Luz na Brava Arena Jockey",
       "start": "2026-12-04T20:00:00-03:00",
       "end": null,
       "time_known": true,
@@ -3943,7 +3943,7 @@
         "text": null
       },
       "registration": "inscricao",
-      "url": "https://agendaculturalriodejaneiro.com/en/events/guilherme-arantes-50-anos-luz-na-brava-arena-jockey",
+      "url": "https://agendaculturalriodejaneiro.com/events/guilherme-arantes-50-anos-luz-na-brava-arena-jockey",
       "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/a5fc1eff-aafc-4355-80de-4cc96cc14a92-baj26guilherme-arantesticketmaster1026.png",
       "organizer": "",
       "description": {
@@ -3959,7 +3959,7 @@
       "source": "Agenda Cultural RJ — Shows",
       "fonte": "agendacultural:shows",
       "via": "feed",
-      "id": "2026-12-04-trp-post-container-data-trp-post-id-53846-guilhe",
+      "id": "2026-12-04-guilherme-arantes-50-anos-luz-na-brava-arena-joc",
       "added": "2026-11-28",
       "vistos": [
         {
@@ -5409,7 +5409,7 @@
       ]
     },
     {
-      "title": "<trp-post-container data-trp-post-id='53888'>Gordon Parks: A América Sou Eu — exposição no CCBB Rio</trp-post-container>",
+      "title": "Gordon Parks: A América Sou Eu — exposição no CCBB Rio",
       "start": "2026-12-09T09:00:00-03:00",
       "end": "2027-03-08T20:00:00-03:00",
       "time_known": true,
@@ -5422,7 +5422,7 @@
         "text": "Grátis"
       },
       "registration": "livre",
-      "url": "https://agendaculturalriodejaneiro.com/en/events/gordon-parks-a-america-sou-eu-exposicao-no-ccbb-rio",
+      "url": "https://agendaculturalriodejaneiro.com/events/gordon-parks-a-america-sou-eu-exposicao-no-ccbb-rio",
       "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/Gordon-Parks.jpg",
       "organizer": "",
       "description": {
@@ -5438,7 +5438,7 @@
       "source": "Agenda Cultural RJ — Grátis",
       "fonte": "agendacultural:gratuitos",
       "via": "feed",
-      "id": "2026-12-09-trp-post-container-data-trp-post-id-53888-gordon",
+      "id": "2026-12-09-gordon-parks-a-america-sou-eu-exposicao-no-ccbb-",
       "added": "2026-11-28",
       "vistos": [
         {
@@ -5658,7 +5658,7 @@
         "text": "R$ 30"
       },
       "registration": "ingresso",
-      "url": "https://agendaculturalriodejaneiro.com/en/events/danca-boba-espetaculo-do-grupo-atelie-do-gesto-de-goiania-sera-apresentado-de-11-a-13-de-dezembro-no-teatro-nelson-rodrigues",
+      "url": "https://agendaculturalriodejaneiro.com/events/danca-boba-espetaculo-do-grupo-atelie-do-gesto-de-goiania-sera-apresentado-de-11-a-13-de-dezembro-no-teatro-nelson-rodrigues",
       "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/Danca-Boba-foto-Lu-Barcelos-2.jpg",
       "organizer": "",
       "description": {
@@ -5728,7 +5728,7 @@
       ]
     },
     {
-      "title": "<trp-post-container data-trp-post-id='53852'>Kid Abelha — Eu Tive Um Sonho na Brava Arena Jockey</trp-post-container>",
+      "title": "Kid Abelha — Eu Tive Um Sonho na Brava Arena Jockey",
       "start": "2026-12-11T20:00:00-03:00",
       "end": null,
       "time_known": true,
@@ -5741,7 +5741,7 @@
         "text": "A partir de R$ 145"
       },
       "registration": "ingresso",
-      "url": "https://agendaculturalriodejaneiro.com/en/events/kid-abelha-eu-tive-um-sonho-na-brava-arena-jockey",
+      "url": "https://agendaculturalriodejaneiro.com/events/kid-abelha-eu-tive-um-sonho-na-brava-arena-jockey",
       "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/1832d21b-32cc-43ac-9a2f-2563517d9fea-kidabelhalanding1920x720rj-1.gif",
       "organizer": "",
       "description": {
@@ -5758,7 +5758,7 @@
       "source": "Agenda Cultural RJ — Shows",
       "fonte": "agendacultural:shows",
       "via": "feed",
-      "id": "2026-12-11-trp-post-container-data-trp-post-id-53852-kid-ab",
+      "id": "2026-12-11-kid-abelha-eu-tive-um-sonho-na-brava-arena-jocke",
       "added": "2026-11-29",
       "vistos": [
         {
@@ -6045,7 +6045,7 @@
         "text": null
       },
       "registration": "inscricao",
-      "url": "https://agendaculturalriodejaneiro.com/en/events/henrique-juliano-manifesto-musical-no-maracana",
+      "url": "https://agendaculturalriodejaneiro.com/events/henrique-juliano-manifesto-musical-no-maracana",
       "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/07-10-2026_15-23-30.jpg",
       "organizer": "",
       "description": {
@@ -6208,7 +6208,7 @@
       ]
     },
     {
-      "title": "<trp-post-container data-trp-post-id='53962'>Jorge Vercillo na Arena Bangu</trp-post-container>",
+      "title": "Jorge Vercillo na Arena Bangu",
       "start": "2026-12-12T19:00:00-03:00",
       "end": "2026-12-12T23:59:00-03:00",
       "time_known": true,
@@ -6221,7 +6221,7 @@
         "text": "R$ 160"
       },
       "registration": "ingresso",
-      "url": "https://agendaculturalriodejaneiro.com/en/events/jorge-vercillo-na-arena-bangu",
+      "url": "https://agendaculturalriodejaneiro.com/events/jorge-vercillo-na-arena-bangu",
       "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2021/11/gabriel-rissi-JoJuM-n20zo-unsplash-e1636655168259.jpg",
       "organizer": "",
       "description": {
@@ -6237,7 +6237,7 @@
       "source": "Agenda Cultural RJ — Fim de semana",
       "fonte": "agendacultural:fim-de-semana",
       "via": "feed",
-      "id": "2026-12-12-trp-post-container-data-trp-post-id-53962-jorge-",
+      "id": "2026-12-12-jorge-vercillo-na-arena-bangu",
       "added": "2026-11-29",
       "vistos": [
         {
@@ -6253,7 +6253,7 @@
       }
     },
     {
-      "title": "<trp-post-container data-trp-post-id='53854'>Jota Quest — Segue o Baile na Brava Arena Jockey</trp-post-container>",
+      "title": "Jota Quest — Segue o Baile na Brava Arena Jockey",
       "start": "2026-12-12T20:00:00-03:00",
       "end": null,
       "time_known": true,
@@ -6266,7 +6266,7 @@
         "text": "A partir de R$ 120"
       },
       "registration": "ingresso",
-      "url": "https://agendaculturalriodejaneiro.com/en/events/jota-quest-segue-o-baile-na-brava-arena-jockey",
+      "url": "https://agendaculturalriodejaneiro.com/events/jota-quest-segue-o-baile-na-brava-arena-jockey",
       "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/24649ee3-a4c0-4c50-9dd4-8677ce047ba3-jotaquestlanding1920x720.gif",
       "organizer": "",
       "description": {
@@ -6283,7 +6283,7 @@
       "source": "Agenda Cultural RJ — Fim de semana",
       "fonte": "agendacultural:fim-de-semana",
       "via": "feed",
-      "id": "2026-12-12-trp-post-container-data-trp-post-id-53854-jota-q",
+      "id": "2026-12-12-jota-quest-segue-o-baile-na-brava-arena-jockey",
       "added": "2026-11-29",
       "vistos": [
         {
@@ -6333,7 +6333,7 @@
       ]
     },
     {
-      "title": "<trp-post-container data-trp-post-id='53994'>Roberta Sá — Tudo Que Cantei Sou no Circo Voador</trp-post-container>",
+      "title": "Roberta Sá — Tudo Que Cantei Sou no Circo Voador",
       "start": "2026-12-12T20:00:00-03:00",
       "end": null,
       "time_known": true,
@@ -6346,7 +6346,7 @@
         "text": "Lotes anunciados de R$ 80 (meia) a R$ 240 (inteira). Consulte disponibilidade. Informações e ingressos:"
       },
       "registration": "ingresso",
-      "url": "https://agendaculturalriodejaneiro.com/en/events/roberta-sa-tudo-que-cantei-sou-no-circo-voador",
+      "url": "https://agendaculturalriodejaneiro.com/events/roberta-sa-tudo-que-cantei-sou-no-circo-voador",
       "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/RobertaSa-CircoVoador-Eventim-Profile-v1.png",
       "organizer": "",
       "description": {
@@ -6362,7 +6362,7 @@
       "source": "Agenda Cultural RJ — Fim de semana",
       "fonte": "agendacultural:fim-de-semana",
       "via": "feed",
-      "id": "2026-12-12-trp-post-container-data-trp-post-id-53994-robert",
+      "id": "2026-12-12-roberta-sa-tudo-que-cantei-sou-no-circo-voador",
       "added": "2026-11-29",
       "vistos": [
         {
