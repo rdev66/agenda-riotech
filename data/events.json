@@ -6425,7 +6425,7 @@
     {
       "title": "SPRINT Robotics Latin America Summit 2026",
       "start": "2026-12-01T07:30:00-03:00",
-      "end": "2026-12-01T11:30:00-03:00",
+      "end": "2026-12-02T11:30:00-03:00",
       "time_known": true,
       "venue": "Av. Prof. Pereira Reis, 76 - Santo Cristo, Rio de Janeiro - RJ, 20220-800, Brasil",
       "address": null,
@@ -6456,42 +6456,9 @@
           "via": "feed",
           "data": "2026-11-24"
         }
-      ]
-    },
-    {
-      "title": "SPRINT Robotics Latin America Summit 2026",
-      "start": "2026-12-02T07:30:00-03:00",
-      "end": "2026-12-02T11:30:00-03:00",
-      "time_known": true,
-      "venue": "Av. Prof. Pereira Reis, 76 - Santo Cristo, Rio de Janeiro - RJ, 20220-800, Brasil",
-      "address": null,
-      "city": "Rio de Janeiro",
-      "format": "presencial",
-      "cost": {
-        "type": "desconhecido",
-        "text": null
-      },
-      "registration": "inscricao",
-      "url": "https://luma.com/6ckxsy6l",
-      "image": null,
-      "organizer": null,
-      "description": {},
-      "tags": [
-        "conferencia",
-        "hardware-robotica"
       ],
-      "status": "confirmado",
-      "source": "Maravalley (Luma)",
-      "fonte": "luma:maravalley",
-      "via": "feed",
-      "id": "2026-12-02-sprint-robotics-latin-america-summit-2026",
-      "added": "2026-11-24",
-      "vistos": [
-        {
-          "fonte": "luma:maravalley",
-          "via": "feed",
-          "data": "2026-11-24"
-        }
+      "urls": [
+        "https://luma.com/6ckxsy6l"
       ]
     },
     {
