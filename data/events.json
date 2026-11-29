@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-11-29",
   "events": [
     {
       "title": "III Ciclo do programa SandBox.Rio",
@@ -7094,6 +7094,246 @@
       }
     },
     {
+      "title": "RioTech Happy Hour",
+      "start": "2027-01-06T18:00:00-03:00",
+      "end": "2027-01-06T21:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/rio-tech/events/gvqfcvykccbjb",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "RioTech [ENGLISH below] **O RioTech Happy Hour é um evento recorrente casual para juntar profissionais, empreendedores, e investidores de tecnologia.** Vem conhecer a gente! * O evento é recorrente — todo mês. * Começa…"
+      },
+      "tags": [
+        "investimento",
+        "empreendedorismo",
+        "networking"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "RioTech\n[ENGLISH below]\n\n**O RioTech Happy Hour é um evento recorrente casual para juntar profissionais, empreendedores, e investidores de tecnologia.**\n\nVem conhecer a gente!\n\n* O evento é recorrente — todo mês.\n* Começa às 18h e dura algumas horas. Vem quando puder.\n* Seja gentil e aproveite!\n\n**RioTech Happy Hour is a casual reoccurring event for tech workers, entrepreneurs, and investors.**\n\nJoin us!\n\n* The happy hour is every month\n* It starts at 6pm and ends at 9pm. Come and go as you please.\n* Be nice, and have fun!\n\n**Localização:** **[The Boua](https://www.instagram.com/theboua/)** (R. Nelson Mandela)\nComo chegar de metrô: Sair na estação Botafogo\n\n**Learn more and follow us on social media:**\n\n* [Site](https://rio.tech)\n* [𝕏](www.x.com/RioTechBR)\n* [LinkedIn](www.linkedin.com/company/riotechbr)",
+      "source": "RioTech (Meetup)",
+      "fonte": "meetup:rio-tech",
+      "via": "feed",
+      "id": "2027-01-06-riotech-happy-hour",
+      "added": "2026-11-29",
+      "vistos": [
+        {
+          "fonte": "meetup:rio-tech",
+          "via": "feed",
+          "data": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "title": "RioTech Happy Hour",
+      "start": "2027-02-03T18:00:00-03:00",
+      "end": "2027-02-03T21:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/rio-tech/events/gvqfcvykcdbfb",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "RioTech [ENGLISH below] **O RioTech Happy Hour é um evento recorrente casual para juntar profissionais, empreendedores, e investidores de tecnologia.** Vem conhecer a gente! * O evento é recorrente — todo mês. * Começa…"
+      },
+      "tags": [
+        "investimento",
+        "empreendedorismo",
+        "networking"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "RioTech\n[ENGLISH below]\n\n**O RioTech Happy Hour é um evento recorrente casual para juntar profissionais, empreendedores, e investidores de tecnologia.**\n\nVem conhecer a gente!\n\n* O evento é recorrente — todo mês.\n* Começa às 18h e dura algumas horas. Vem quando puder.\n* Seja gentil e aproveite!\n\n**RioTech Happy Hour is a casual reoccurring event for tech workers, entrepreneurs, and investors.**\n\nJoin us!\n\n* The happy hour is every month\n* It starts at 6pm and ends at 9pm. Come and go as you please.\n* Be nice, and have fun!\n\n**Localização:** **[The Boua](https://www.instagram.com/theboua/)** (R. Nelson Mandela)\nComo chegar de metrô: Sair na estação Botafogo\n\n**Learn more and follow us on social media:**\n\n* [Site](https://rio.tech)\n* [𝕏](www.x.com/RioTechBR)\n* [LinkedIn](www.linkedin.com/company/riotechbr)",
+      "source": "RioTech (Meetup)",
+      "fonte": "meetup:rio-tech",
+      "via": "feed",
+      "id": "2027-02-03-riotech-happy-hour",
+      "added": "2026-11-29",
+      "vistos": [
+        {
+          "fonte": "meetup:rio-tech",
+          "via": "feed",
+          "data": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "title": "RioTech Happy Hour",
+      "start": "2027-03-03T18:00:00-03:00",
+      "end": "2027-03-03T21:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/rio-tech/events/gvqfcvykcfbfb",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "RioTech [ENGLISH below] **O RioTech Happy Hour é um evento recorrente casual para juntar profissionais, empreendedores, e investidores de tecnologia.** Vem conhecer a gente! * O evento é recorrente — todo mês. * Começa…"
+      },
+      "tags": [
+        "investimento",
+        "empreendedorismo",
+        "networking"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "RioTech\n[ENGLISH below]\n\n**O RioTech Happy Hour é um evento recorrente casual para juntar profissionais, empreendedores, e investidores de tecnologia.**\n\nVem conhecer a gente!\n\n* O evento é recorrente — todo mês.\n* Começa às 18h e dura algumas horas. Vem quando puder.\n* Seja gentil e aproveite!\n\n**RioTech Happy Hour is a casual reoccurring event for tech workers, entrepreneurs, and investors.**\n\nJoin us!\n\n* The happy hour is every month\n* It starts at 6pm and ends at 9pm. Come and go as you please.\n* Be nice, and have fun!\n\n**Localização:** **[The Boua](https://www.instagram.com/theboua/)** (R. Nelson Mandela)\nComo chegar de metrô: Sair na estação Botafogo\n\n**Learn more and follow us on social media:**\n\n* [Site](https://rio.tech)\n* [𝕏](www.x.com/RioTechBR)\n* [LinkedIn](www.linkedin.com/company/riotechbr)",
+      "source": "RioTech (Meetup)",
+      "fonte": "meetup:rio-tech",
+      "via": "feed",
+      "id": "2027-03-03-riotech-happy-hour",
+      "added": "2026-11-29",
+      "vistos": [
+        {
+          "fonte": "meetup:rio-tech",
+          "via": "feed",
+          "data": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "title": "RioTech Happy Hour",
+      "start": "2027-04-07T18:00:00-03:00",
+      "end": "2027-04-07T21:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/rio-tech/events/gvqfcvykcgbkb",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "RioTech [ENGLISH below] **O RioTech Happy Hour é um evento recorrente casual para juntar profissionais, empreendedores, e investidores de tecnologia.** Vem conhecer a gente! * O evento é recorrente — todo mês. * Começa…"
+      },
+      "tags": [
+        "investimento",
+        "empreendedorismo",
+        "networking"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "RioTech\n[ENGLISH below]\n\n**O RioTech Happy Hour é um evento recorrente casual para juntar profissionais, empreendedores, e investidores de tecnologia.**\n\nVem conhecer a gente!\n\n* O evento é recorrente — todo mês.\n* Começa às 18h e dura algumas horas. Vem quando puder.\n* Seja gentil e aproveite!\n\n**RioTech Happy Hour is a casual reoccurring event for tech workers, entrepreneurs, and investors.**\n\nJoin us!\n\n* The happy hour is every month\n* It starts at 6pm and ends at 9pm. Come and go as you please.\n* Be nice, and have fun!\n\n**Localização:** **[The Boua](https://www.instagram.com/theboua/)** (R. Nelson Mandela)\nComo chegar de metrô: Sair na estação Botafogo\n\n**Learn more and follow us on social media:**\n\n* [Site](https://rio.tech)\n* [𝕏](www.x.com/RioTechBR)\n* [LinkedIn](www.linkedin.com/company/riotechbr)",
+      "source": "RioTech (Meetup)",
+      "fonte": "meetup:rio-tech",
+      "via": "feed",
+      "id": "2027-04-07-riotech-happy-hour",
+      "added": "2026-11-29",
+      "vistos": [
+        {
+          "fonte": "meetup:rio-tech",
+          "via": "feed",
+          "data": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "title": "RioTech Happy Hour",
+      "start": "2027-05-05T18:00:00-03:00",
+      "end": "2027-05-05T21:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/rio-tech/events/gvqfcvykchbhb",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "RioTech [ENGLISH below] **O RioTech Happy Hour é um evento recorrente casual para juntar profissionais, empreendedores, e investidores de tecnologia.** Vem conhecer a gente! * O evento é recorrente — todo mês. * Começa…"
+      },
+      "tags": [
+        "investimento",
+        "empreendedorismo",
+        "networking"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "RioTech\n[ENGLISH below]\n\n**O RioTech Happy Hour é um evento recorrente casual para juntar profissionais, empreendedores, e investidores de tecnologia.**\n\nVem conhecer a gente!\n\n* O evento é recorrente — todo mês.\n* Começa às 18h e dura algumas horas. Vem quando puder.\n* Seja gentil e aproveite!\n\n**RioTech Happy Hour is a casual reoccurring event for tech workers, entrepreneurs, and investors.**\n\nJoin us!\n\n* The happy hour is every month\n* It starts at 6pm and ends at 9pm. Come and go as you please.\n* Be nice, and have fun!\n\n**Localização:** **[The Boua](https://www.instagram.com/theboua/)** (R. Nelson Mandela)\nComo chegar de metrô: Sair na estação Botafogo\n\n**Learn more and follow us on social media:**\n\n* [Site](https://rio.tech)\n* [𝕏](www.x.com/RioTechBR)\n* [LinkedIn](www.linkedin.com/company/riotechbr)",
+      "source": "RioTech (Meetup)",
+      "fonte": "meetup:rio-tech",
+      "via": "feed",
+      "id": "2027-05-05-riotech-happy-hour",
+      "added": "2026-11-29",
+      "vistos": [
+        {
+          "fonte": "meetup:rio-tech",
+          "via": "feed",
+          "data": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "title": "RioTech Happy Hour",
+      "start": "2027-06-02T18:00:00-03:00",
+      "end": "2027-06-02T21:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/rio-tech/events/gvqfcvykcjbdb",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "RioTech [ENGLISH below] **O RioTech Happy Hour é um evento recorrente casual para juntar profissionais, empreendedores, e investidores de tecnologia.** Vem conhecer a gente! * O evento é recorrente — todo mês. * Começa…"
+      },
+      "tags": [
+        "investimento",
+        "empreendedorismo",
+        "networking"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "RioTech\n[ENGLISH below]\n\n**O RioTech Happy Hour é um evento recorrente casual para juntar profissionais, empreendedores, e investidores de tecnologia.**\n\nVem conhecer a gente!\n\n* O evento é recorrente — todo mês.\n* Começa às 18h e dura algumas horas. Vem quando puder.\n* Seja gentil e aproveite!\n\n**RioTech Happy Hour is a casual reoccurring event for tech workers, entrepreneurs, and investors.**\n\nJoin us!\n\n* The happy hour is every month\n* It starts at 6pm and ends at 9pm. Come and go as you please.\n* Be nice, and have fun!\n\n**Localização:** **[The Boua](https://www.instagram.com/theboua/)** (R. Nelson Mandela)\nComo chegar de metrô: Sair na estação Botafogo\n\n**Learn more and follow us on social media:**\n\n* [Site](https://rio.tech)\n* [𝕏](www.x.com/RioTechBR)\n* [LinkedIn](www.linkedin.com/company/riotechbr)",
+      "source": "RioTech (Meetup)",
+      "fonte": "meetup:rio-tech",
+      "via": "feed",
+      "id": "2027-06-02-riotech-happy-hour",
+      "added": "2026-11-29",
+      "vistos": [
+        {
+          "fonte": "meetup:rio-tech",
+          "via": "feed",
+          "data": "2026-11-29"
+        }
+      ]
+    },
+    {
       "title": "Rio de Janeiro 2027 Venture Capital World Summit",
       "start": "2027-06-04T10:00:00-03:00",
       "end": "2027-06-04T17:00:00-03:00",
@@ -7209,6 +7449,126 @@
         "en": "Web Summit Rio is a technology conference in Rio de Janeiro; the 2026 edition brought together over 40,000 people. The next edition is planned for June, and pre-registrants get 50% off the 2027 ticket.",
         "es": "Web Summit Rio es una conferencia de tecnología en Río de Janeiro; la edición de 2026 reunió a más de 40 000 personas. La próxima edición está prevista para junio, y quienes se preinscriban obtienen 50 % de descuento en la entrada de 2027."
       }
+    },
+    {
+      "title": "RioTech Happy Hour",
+      "start": "2027-07-07T18:00:00-03:00",
+      "end": "2027-07-07T21:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/rio-tech/events/gvqfcvykckbkb",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "RioTech [ENGLISH below] **O RioTech Happy Hour é um evento recorrente casual para juntar profissionais, empreendedores, e investidores de tecnologia.** Vem conhecer a gente! * O evento é recorrente — todo mês. * Começa…"
+      },
+      "tags": [
+        "investimento",
+        "empreendedorismo",
+        "networking"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "RioTech\n[ENGLISH below]\n\n**O RioTech Happy Hour é um evento recorrente casual para juntar profissionais, empreendedores, e investidores de tecnologia.**\n\nVem conhecer a gente!\n\n* O evento é recorrente — todo mês.\n* Começa às 18h e dura algumas horas. Vem quando puder.\n* Seja gentil e aproveite!\n\n**RioTech Happy Hour is a casual reoccurring event for tech workers, entrepreneurs, and investors.**\n\nJoin us!\n\n* The happy hour is every month\n* It starts at 6pm and ends at 9pm. Come and go as you please.\n* Be nice, and have fun!\n\n**Localização:** **[The Boua](https://www.instagram.com/theboua/)** (R. Nelson Mandela)\nComo chegar de metrô: Sair na estação Botafogo\n\n**Learn more and follow us on social media:**\n\n* [Site](https://rio.tech)\n* [𝕏](www.x.com/RioTechBR)\n* [LinkedIn](www.linkedin.com/company/riotechbr)",
+      "source": "RioTech (Meetup)",
+      "fonte": "meetup:rio-tech",
+      "via": "feed",
+      "id": "2027-07-07-riotech-happy-hour",
+      "added": "2026-11-29",
+      "vistos": [
+        {
+          "fonte": "meetup:rio-tech",
+          "via": "feed",
+          "data": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "title": "RioTech Happy Hour",
+      "start": "2027-08-04T18:00:00-03:00",
+      "end": "2027-08-04T21:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/rio-tech/events/gvqfcvykclbgb",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "RioTech [ENGLISH below] **O RioTech Happy Hour é um evento recorrente casual para juntar profissionais, empreendedores, e investidores de tecnologia.** Vem conhecer a gente! * O evento é recorrente — todo mês. * Começa…"
+      },
+      "tags": [
+        "investimento",
+        "empreendedorismo",
+        "networking"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "RioTech\n[ENGLISH below]\n\n**O RioTech Happy Hour é um evento recorrente casual para juntar profissionais, empreendedores, e investidores de tecnologia.**\n\nVem conhecer a gente!\n\n* O evento é recorrente — todo mês.\n* Começa às 18h e dura algumas horas. Vem quando puder.\n* Seja gentil e aproveite!\n\n**RioTech Happy Hour is a casual reoccurring event for tech workers, entrepreneurs, and investors.**\n\nJoin us!\n\n* The happy hour is every month\n* It starts at 6pm and ends at 9pm. Come and go as you please.\n* Be nice, and have fun!\n\n**Localização:** **[The Boua](https://www.instagram.com/theboua/)** (R. Nelson Mandela)\nComo chegar de metrô: Sair na estação Botafogo\n\n**Learn more and follow us on social media:**\n\n* [Site](https://rio.tech)\n* [𝕏](www.x.com/RioTechBR)\n* [LinkedIn](www.linkedin.com/company/riotechbr)",
+      "source": "RioTech (Meetup)",
+      "fonte": "meetup:rio-tech",
+      "via": "feed",
+      "id": "2027-08-04-riotech-happy-hour",
+      "added": "2026-11-29",
+      "vistos": [
+        {
+          "fonte": "meetup:rio-tech",
+          "via": "feed",
+          "data": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "title": "RioTech Happy Hour",
+      "start": "2027-09-01T18:00:00-03:00",
+      "end": "2027-09-01T21:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/rio-tech/events/gvqfcvykcmbcb",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "RioTech [ENGLISH below] **O RioTech Happy Hour é um evento recorrente casual para juntar profissionais, empreendedores, e investidores de tecnologia.** Vem conhecer a gente! * O evento é recorrente — todo mês. * Começa…"
+      },
+      "tags": [
+        "investimento",
+        "empreendedorismo",
+        "networking"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "RioTech\n[ENGLISH below]\n\n**O RioTech Happy Hour é um evento recorrente casual para juntar profissionais, empreendedores, e investidores de tecnologia.**\n\nVem conhecer a gente!\n\n* O evento é recorrente — todo mês.\n* Começa às 18h e dura algumas horas. Vem quando puder.\n* Seja gentil e aproveite!\n\n**RioTech Happy Hour is a casual reoccurring event for tech workers, entrepreneurs, and investors.**\n\nJoin us!\n\n* The happy hour is every month\n* It starts at 6pm and ends at 9pm. Come and go as you please.\n* Be nice, and have fun!\n\n**Localização:** **[The Boua](https://www.instagram.com/theboua/)** (R. Nelson Mandela)\nComo chegar de metrô: Sair na estação Botafogo\n\n**Learn more and follow us on social media:**\n\n* [Site](https://rio.tech)\n* [𝕏](www.x.com/RioTechBR)\n* [LinkedIn](www.linkedin.com/company/riotechbr)",
+      "source": "RioTech (Meetup)",
+      "fonte": "meetup:rio-tech",
+      "via": "feed",
+      "id": "2027-09-01-riotech-happy-hour",
+      "added": "2026-11-29",
+      "vistos": [
+        {
+          "fonte": "meetup:rio-tech",
+          "via": "feed",
+          "data": "2026-11-29"
+        }
+      ]
     }
   ]
 }
