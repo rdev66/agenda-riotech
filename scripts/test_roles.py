@@ -108,6 +108,61 @@ class TestRoles(unittest.TestCase):
             "end": "2030-05-03T04:00:00-03:00",
         }))
 
+    def test_agenda_cultural_nao_grava_fim_as_20h(self):
+        """Show que começa às 20:00 ou depois não pode terminar às 20:00 do mesmo dia."""
+        def pagina(inicio, fim, slug):
+            return (
+                '<script type="application/ld+json">'
+                '{"@type":"Event","name":"Show no Rio",'
+                f'"startDate":"{inicio}","endDate":"{fim}",'
+                '"location":{"@type":"Place","name":"Qualistage",'
+                '"address":{"addressLocality":"Rio de Janeiro"}},'
+                f'"url":"https://agendaculturalriodejaneiro.com/events/{slug}"}}'
+                "</script>"
+            )
+
+        def ler(inicio, fim, slug):
+            url = f"https://agendaculturalriodejaneiro.com/events/{slug}"
+            return importar.events_from_page(pagina(inicio, fim, slug), url, "roles")[0]
+
+        gandelman = ler(
+            "2026-12-03T20:30:00-03:00", "2026-12-03T20:00:00-03:00",
+            "leo-gandelman-lancamento-do-album-cosmos",
+        )
+        self.assertEqual(gandelman["start"], "2026-12-03T20:30:00-03:00")
+        self.assertIsNone(gandelman["end"])
+        igual = ler(
+            "2026-12-05T20:00:00-03:00", "2026-12-05T20:00:00-03:00",
+            "capital-inicial-turne-musica-urbana-no-rio-de-janeiro",
+        )
+        self.assertIsNone(igual["end"])
+        madrugada = ler(
+            "2026-12-04T22:00:00-03:00", "2026-12-05T02:00:00-03:00",
+            "matue-e-brandao-no-espaco-hall",
+        )
+        self.assertEqual(madrugada["end"], "2026-12-05T02:00:00-03:00")
+        for ev in (gandelman, igual, madrugada):
+            self.assertFalse(validar.termina_antes(ev))
+        hoje = dt.date(2026, 11, 29)
+        lista = []
+        bruto = {
+            "title": "Geriatricus — A Caminho da Cura no Qualistage",
+            "start": "2026-12-04T21:30:00-03:00",
+            "end": "2026-12-04T20:00:00-03:00",
+            "venue": "Qualistage",
+            "city": "Rio de Janeiro",
+            "format": "presencial",
+            "url": "https://agendaculturalriodejaneiro.com/events/geriatricus-a-caminho-da-cura-no-qualistage",
+            "fonte": "agendacultural:shows",
+            "via": "feed",
+            "tags": ["shows"],
+            "categoria": "shows",
+        }
+        self.assertEqual(importar.merge(lista, bruto, hoje, set(), agenda="roles"), "novo")
+        self.assertEqual(len(lista), 1)
+        self.assertIsNone(lista[0]["end"])
+        self.assertEqual(lista[0]["start"], "2026-12-04T21:30:00-03:00")
+
     def test_fonte_robots_tos_e_jsonld(self):
         robots = "User-agent: *\nDisallow: /privado\nAllow: /\n"
         pagina = (FIX / "roles_lista.html").read_text(encoding="utf-8")

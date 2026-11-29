@@ -22,6 +22,13 @@ Regras:
   - URLs em data/descartados.json não entram de novo.
   - URL que só muda o idioma (/en, /pt-br, /es, /pt ou ?lang=) é o mesmo evento.
     No mesmo dia e no mesmo lugar, um título normalizado que contém o outro também junta.
+  - Na mesma fonte, com o mesmo título normalizado e o mesmo lugar, dias
+    seguidos viram um evento só. O começo é o do primeiro dia e o fim é o
+    do último. A URL do primeiro dia fica em «url»; as outras entram em
+    «urls». Se essa URL já está em «urls», o evento não é criado de novo.
+    Lugar vazio não junta.
+  - Fim que não é depois do começo (a Agenda Cultural manda 20:00 num show
+    que começa às 20:00 ou mais tarde) não é gravado. O começo fica.
   - Na fonte agendacultural:* o preço sai do texto («Ingressos: A partir de R$ …»,
     «R$ …», «Gratuito», «Entrada franca»). O mesmo dia, o mesmo lugar (ou lugar
     vazio) e 3 palavras significativas no título viram um evento só. Texto com
@@ -261,6 +268,16 @@ def to_iso(value: str | None) -> str | None:
     if d.tzinfo is None:
         d = d.replace(tzinfo=RIO)
     return d.astimezone(RIO).replace(microsecond=0).isoformat()
+
+
+def _sem_fim_invertido(ev: dict) -> None:
+    """Tira o fim que não é depois do começo. O validador recusa esse intervalo.
+
+    A Agenda Cultural manda 20:00 como fim de show que começa às 20:00 ou
+    mais tarde. Sem hora de término de verdade, o campo fica vazio.
+    """
+    if ev.get("start") and ev.get("end") and validar.termina_antes(ev):
+        ev["end"] = None
 
 
 def auto_tags(text: str, limit: int = 5, agenda: str = "tech") -> list[str]:
@@ -1058,6 +1075,7 @@ def from_jsonld(ld: dict, url: str, meta: dict, agenda: str = "tech") -> dict:
                 evento["idade_minima"] = int(achou.group(1))
         if evento.get("venue") and evento.get("address") and _sem_acento(str(evento["venue"])) == _sem_acento(str(evento["address"])):
             evento["address"] = None
+    _sem_fim_invertido(evento)
     return evento
 
 
@@ -1610,6 +1628,7 @@ def ics_events(text: str, agenda: str = "tech") -> list[dict]:
         if bruto:
             bruto = bruto.replace("\\n", "\n").replace("\\,", ",").replace("\\;", ";")
         _aplicar_descricao(evento, bruto)
+        _sem_fim_invertido(evento)
         out.append(evento)
     return out
 
@@ -1782,6 +1801,210 @@ def _mesmo_evento(new: dict, e: dict, historico: bool) -> bool:
     if et == title and ed == day and day:
         return True
     return _mesmo_dia_lugar_titulo(new, e)
+
+
+def _dia_iso(valor) -> dt.date | None:
+    if not isinstance(valor, str) or len(valor) < 10:
+        return None
+    try:
+        return dt.date.fromisoformat(valor[:10])
+    except ValueError:
+        return None
+
+
+def _dia_inicio(ev: dict) -> dt.date | None:
+    return _dia_iso(ev.get("start"))
+
+
+def _dia_fim(ev: dict) -> dt.date | None:
+    """Dia em que o evento acaba. Sem fim, vale o dia do começo."""
+    inicio = _dia_inicio(ev)
+    fim = _dia_iso(ev.get("end"))
+    if inicio is None:
+        return fim
+    if fim is None or fim < inicio:
+        return inicio
+    return fim
+
+
+def _mesmo_feed_titulo_lugar(a: dict, b: dict) -> bool:
+    """Mesma fonte, título normalizado igual e o mesmo lugar, os dois preenchidos."""
+    fonte = a.get("fonte")
+    if not isinstance(fonte, str) or not fonte or fonte != b.get("fonte"):
+        return False
+    titulo_a, titulo_b = norm_titulo(a.get("title")), norm_titulo(b.get("title"))
+    if not titulo_a or titulo_a != titulo_b:
+        return False
+    lugar_a, lugar_b = norm_titulo(a.get("venue")), norm_titulo(b.get("venue"))
+    return bool(lugar_a) and lugar_a == lugar_b
+
+
+def dias_consecutivos(a: dict, b: dict) -> bool:
+    """True se um começa no dia seguinte ao fim do outro.
+
+    O mesmo título normalizado, o mesmo lugar e a mesma fonte. Lugar vazio
+    não conta: sem isso, rolê sem venue em dias seguidos viraria um só.
+    """
+    if not _mesmo_feed_titulo_lugar(a, b):
+        return False
+    a0, a1 = _dia_inicio(a), _dia_fim(a)
+    b0, b1 = _dia_inicio(b), _dia_fim(b)
+    if None in (a0, a1, b0, b1):
+        return False
+    if a1 < b0:
+        return (b0 - a1).days == 1
+    if b1 < a0:
+        return (a0 - b1).days == 1
+    return False
+
+
+def _fim_texto(ev: dict) -> str:
+    fim = ev.get("end")
+    if isinstance(fim, str) and fim:
+        return fim
+    inicio = ev.get("start")
+    return inicio if isinstance(inicio, str) else ""
+
+
+def _acrescentar_urls(base: dict, extra: dict) -> None:
+    """Guarda as URLs de extra sem trocar a URL principal de base."""
+    atual = str(base.get("url") or "")
+    lista = [u for u in (base.get("urls") or []) if isinstance(u, str) and u and u != atual]
+    for url in _urls_do(extra):
+        if url and url != atual and url not in lista:
+            lista.append(url)
+    if lista:
+        base["urls"] = lista
+
+
+def _id_no_primeiro_dia(guardado: dict, lista: list) -> str:
+    prefixo = str(guardado.get("start") or "")[:10]
+    atual = str(guardado.get("id") or "")
+    if len(prefixo) == 10 and atual.startswith(prefixo + "-"):
+        return atual
+    return _id_livre(
+        [e for e in lista if e is not guardado],
+        str(guardado.get("start") or ""),
+        str(guardado.get("title") or ""),
+        str(guardado.get("url") or ""),
+    )
+
+
+def _fundir_dias(guardado: dict, outro: dict, lista: list | None = None) -> bool:
+    """Junta outro em guardado. Começo e URL ficam no primeiro dia; o fim, no último."""
+    ini_g, ini_o = _dia_inicio(guardado), _dia_inicio(outro)
+    if ini_g is None or ini_o is None:
+        return False
+    primeiro, segundo = (outro, guardado) if ini_o < ini_g else (guardado, outro)
+    mudou = False
+    url_primeiro = str(primeiro.get("url") or "")
+    if url_primeiro and str(guardado.get("url") or "") != url_primeiro:
+        antiga = str(guardado.get("url") or "")
+        guardado["url"] = url_primeiro
+        if antiga:
+            extras = [u for u in (guardado.get("urls") or []) if isinstance(u, str) and u != url_primeiro]
+            if antiga not in extras:
+                extras.append(antiga)
+            guardado["urls"] = extras
+        mudou = True
+    if primeiro.get("start") and guardado.get("start") != primeiro.get("start"):
+        guardado["start"] = primeiro["start"]
+        if "time_known" in primeiro:
+            guardado["time_known"] = primeiro["time_known"]
+        mudou = True
+    fim = max(_fim_texto(primeiro), _fim_texto(segundo))
+    if fim and guardado.get("end") != fim:
+        guardado["end"] = fim
+        mudou = True
+    if guardado.get("end") and validar.termina_antes(guardado):
+        guardado["end"] = None
+        mudou = True
+    antes = list(guardado.get("urls") or [])
+    _acrescentar_urls(guardado, primeiro)
+    _acrescentar_urls(guardado, segundo)
+    if list(guardado.get("urls") or []) != antes:
+        mudou = True
+    if lista is not None:
+        novo_id = _id_no_primeiro_dia(guardado, lista)
+        if novo_id and guardado.get("id") != novo_id:
+            guardado["id"] = novo_id
+            mudou = True
+    if outro is not guardado:
+        if _completar_campos(guardado, outro):
+            mudou = True
+        vistos_antes = list(guardado.get("vistos") or [])
+        _unir_vistos(guardado, outro)
+        if (guardado.get("vistos") or []) != vistos_antes:
+            mudou = True
+        hist_antes = list(guardado.get("historico") or [])
+        _unir_historico(guardado, outro)
+        if (guardado.get("historico") or []) != hist_antes:
+            mudou = True
+    return mudou
+
+
+def _sem_encolher_intervalo(existente: dict, novo: dict) -> tuple[dict, bool]:
+    """Não deixa um dia avulso desfazer o intervalo já juntado.
+
+    O começo só muda se for o primeiro dia. O fim só muda se for o último
+    dia e continuar nesse dia. Devolve o payload e se o fim já foi alongado.
+    """
+    if not _mesmo_feed_titulo_lugar(existente, novo):
+        return novo, False
+    e0, e1 = _dia_inicio(existente), _dia_fim(existente)
+    n0 = _dia_inicio(novo)
+    if None in (e0, e1, n0) or e1 <= e0 or not (e0 <= n0 <= e1):
+        return novo, False
+    payload = dict(novo)
+    mudou = False
+    if n0 != e0:
+        payload.pop("start", None)
+    fim_novo = payload.get("end")
+    if n0 == e1 and isinstance(fim_novo, str) and _dia_iso(fim_novo) == e1 and fim_novo != existente.get("end"):
+        existente["end"] = fim_novo
+        mudou = True
+    payload.pop("end", None)
+    return payload, mudou
+
+
+def colapsar_dias_seguidos(eventos: list) -> list:
+    """Junta dias seguidos já gravados. Evento que não entra na regra fica."""
+    grupos: dict[tuple, list[int]] = {}
+    for i, ev in enumerate(eventos):
+        if not isinstance(ev, dict) or not _mesmo_feed_titulo_lugar(ev, ev):
+            continue
+        fonte = ev.get("fonte")
+        grupos.setdefault((fonte, norm_titulo(ev.get("title")), norm_titulo(ev.get("venue"))), []).append(i)
+    remover: set[int] = set()
+    substituir: dict[int, dict] = {}
+    for indices in grupos.values():
+        if len(indices) < 2:
+            continue
+        ordenados = sorted(
+            indices,
+            key=lambda i: (_dia_inicio(eventos[i]) or dt.date.max, str(eventos[i].get("start") or ""), i),
+        )
+        runs: list[list[int]] = [[ordenados[0]]]
+        for i in ordenados[1:]:
+            if dias_consecutivos(eventos[runs[-1][-1]], eventos[i]):
+                runs[-1].append(i)
+            else:
+                runs.append([i])
+        for run in runs:
+            if len(run) < 2:
+                continue
+            base = json.loads(json.dumps(eventos[run[0]]))
+            for i in run[1:]:
+                _fundir_dias(base, json.loads(json.dumps(eventos[i])))
+            pos = min(run)
+            substituir[pos] = base
+            remover.update(i for i in run if i != pos)
+    saida = []
+    for i, ev in enumerate(eventos):
+        if i in remover:
+            continue
+        saida.append(substituir.get(i, ev))
+    return saida
 
 
 def _id_livre(existing: list[dict], start: str, title: str, url: str) -> str:
@@ -2092,7 +2315,10 @@ def merge(existing: list[dict], new: dict, today: dt.date, descartadas: set[str]
     e outra plataforma só registram, com aplicado=false. «vistos» ganha a
     fonte+via desta rodada, sem repetir o par. `outra` é a lista da outra
     agenda: a mesma URL normalizada não entra de novo. Evento cancelado
-    continua na lista.
+    continua na lista. Dias seguidos da mesma fonte, com o mesmo título
+    normalizado e o mesmo lugar, entram no evento do primeiro dia: o fim
+    vai até o último dia e a URL nova fica em «urls». URL que já está em
+    «urls» não cria outro evento, nem encolhe o intervalo.
     """
     if descartadas is None:
         descartadas = validar.chaves_descartadas()
@@ -2106,6 +2332,7 @@ def merge(existing: list[dict], new: dict, today: dt.date, descartadas: set[str]
     start = new.get("start")
     if not start:
         return "sem data na página (adicione à mão)"
+    _sem_fim_invertido(new)
     end = (new.get("end") or start)[:10]
     try:
         fim = dt.date.fromisoformat(end)
@@ -2122,10 +2349,18 @@ def merge(existing: list[dict], new: dict, today: dt.date, descartadas: set[str]
             mudou = _aplicar_origem(e, new, today.isoformat()) or mudou
             return "completado" if mudou else "igual"
         if _mesmo_evento(new, e, historico):
-            mudou = _completar_campos(e, new)
+            payload, alongou = _sem_encolher_intervalo(e, new)
+            mudou = alongou or _completar_campos(e, payload)
             mudou = aplicar_agendacultural(e) or mudou
-            mudou = _herdar_custo_agendacultural(e, new) or mudou
-            mudou = _aplicar_origem(e, new, today.isoformat()) or mudou
+            mudou = _herdar_custo_agendacultural(e, payload) or mudou
+            mudou = _aplicar_origem(e, payload, today.isoformat()) or mudou
+            return "completado" if mudou else "igual"
+        if dias_consecutivos(new, e):
+            mudou = _fundir_dias(e, new, existing)
+            payload = dict(new)
+            payload.pop("start", None)
+            payload.pop("end", None)
+            mudou = _aplicar_origem(e, payload, today.isoformat()) or mudou
             return "completado" if mudou else "igual"
 
     if any(_chave_bate(new, item) for item in (outra or [])):
@@ -2254,6 +2489,11 @@ def main(argv=None) -> int:
         data = {"updated": today.isoformat(), "events": []}
     events = data["events"]
     mudou_agenda = False
+    n_dias = len(events)
+    events = colapsar_dias_seguidos(events)
+    data["events"] = events
+    if len(events) != n_dias:
+        mudou_agenda = True
     if agenda == "roles":
         n_antes = len(events)
         events = colapsar_agendacultural(events)
@@ -2439,6 +2679,11 @@ def main(argv=None) -> int:
         elif result not in ("igual", "passado"):
             report.append(f"- {result}: {url}")
 
+    n_dias = len(events)
+    events = colapsar_dias_seguidos(events)
+    data["events"] = events
+    if len(events) != n_dias:
+        mudou_agenda = True
     events.sort(key=lambda e: e.get("start") or "9999")
     data["updated"] = today.isoformat()
     summary = " · ".join(f"{k}: {v}" for k, v in sorted(counts.items())) or "nada a importar"

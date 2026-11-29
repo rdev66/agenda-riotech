@@ -432,6 +432,139 @@ class TestImportar(unittest.TestCase):
         self.assertEqual(importar.merge(lista, pt, hoje, set(), outra=outra_idioma), "já na outra agenda")
         self.assertEqual(lista, [])
 
+    def test_sprint_dias_seguidos_viram_um_evento(self):
+        lugar = "Av. Prof. Pereira Reis, 76 - Santo Cristo, Rio de Janeiro - RJ, 20220-800, Brasil"
+        hoje = dt.date(2026, 11, 29)
+
+        def sprint(inicio, fim, url, fonte="luma:maravalley"):
+            return {
+                "title": "SPRINT Robotics Latin America Summit 2026",
+                "start": inicio,
+                "end": fim,
+                "time_known": True,
+                "venue": lugar,
+                "city": "Rio de Janeiro",
+                "format": "presencial",
+                "url": url,
+                "fonte": fonte,
+                "via": "feed",
+                "tags": ["conferencia", "hardware-robotica"],
+            }
+
+        dia1 = sprint(
+            "2026-12-01T07:30:00-03:00", "2026-12-01T11:30:00-03:00",
+            "https://luma.com/46pdj4ls",
+        )
+        dia2 = sprint(
+            "2026-12-02T07:30:00-03:00", "2026-12-02T11:30:00-03:00",
+            "https://luma.com/6ckxsy6l",
+        )
+        happy = {
+            "id": "2026-12-02-riotech-happy-hour",
+            "title": "RioTech Happy Hour",
+            "start": "2026-12-02T18:00:00-03:00",
+            "end": "2026-12-02T21:00:00-03:00",
+            "venue": "The Boua Kitchen Bar",
+            "url": "https://www.meetup.com/rio-tech/events/316895137/",
+            "fonte": "meetup:rio-tech",
+            "via": "feed",
+        }
+        outra_fonte = sprint(
+            "2026-12-02T07:30:00-03:00", "2026-12-02T11:30:00-03:00",
+            "https://luma.com/outra-fonte", fonte="luma:outro",
+        )
+        outro_lugar = dict(dia2, url="https://luma.com/outro-lugar", venue="Outra sala")
+        com_folga = sprint(
+            "2026-12-04T07:30:00-03:00", "2026-12-04T11:30:00-03:00",
+            "https://luma.com/dois-dias-depois",
+        )
+        sem_lugar = dict(dia2, url="https://luma.com/sem-lugar", venue=None)
+        juntos = importar.colapsar_dias_seguidos(
+            [dia2, happy, dia1, outra_fonte, outro_lugar, com_folga, sem_lugar]
+        )
+        self.assertEqual(
+            [e["url"] for e in juntos],
+            [
+                "https://luma.com/46pdj4ls",
+                happy["url"],
+                outra_fonte["url"],
+                outro_lugar["url"],
+                com_folga["url"],
+                sem_lugar["url"],
+            ],
+        )
+        summit = juntos[0]
+        self.assertEqual(summit["start"], "2026-12-01T07:30:00-03:00")
+        self.assertEqual(summit["end"], "2026-12-02T11:30:00-03:00")
+        self.assertEqual(summit["urls"], ["https://luma.com/6ckxsy6l"])
+        self.assertEqual(summit.get("id"), dia1.get("id"))
+        self.assertEqual(happy["title"], "RioTech Happy Hour")
+
+        dia3 = sprint(
+            "2026-12-03T07:30:00-03:00", "2026-12-03T11:30:00-03:00",
+            "https://luma.com/terceiro-dia",
+        )
+        tres = importar.colapsar_dias_seguidos([dia3, dia1, dia2])
+        self.assertEqual(len(tres), 1)
+        self.assertEqual(tres[0]["url"], "https://luma.com/46pdj4ls")
+        self.assertEqual(tres[0]["start"], "2026-12-01T07:30:00-03:00")
+        self.assertEqual(tres[0]["end"], "2026-12-03T11:30:00-03:00")
+        self.assertEqual(tres[0]["urls"], ["https://luma.com/6ckxsy6l", "https://luma.com/terceiro-dia"])
+
+        lista = []
+        self.assertEqual(importar.merge(lista, dict(dia2), hoje, set()), "novo")
+        self.assertEqual(importar.merge(lista, dict(dia1), hoje, set()), "completado")
+        self.assertEqual(len(lista), 1)
+        self.assertEqual(lista[0]["url"], "https://luma.com/46pdj4ls")
+        self.assertEqual(lista[0]["start"], "2026-12-01T07:30:00-03:00")
+        self.assertEqual(lista[0]["end"], "2026-12-02T11:30:00-03:00")
+        self.assertIn("https://luma.com/6ckxsy6l", lista[0]["urls"])
+        self.assertTrue(lista[0]["id"].startswith("2026-12-01-"))
+
+    def test_url_em_urls_nao_recria_nem_encolhe(self):
+        hoje = dt.date(2026, 11, 29)
+        lugar = "Av. Prof. Pereira Reis, 76 - Santo Cristo, Rio de Janeiro - RJ, 20220-800, Brasil"
+        dia1 = {
+            "title": "SPRINT Robotics Latin America Summit 2026",
+            "start": "2026-12-01T07:30:00-03:00",
+            "end": "2026-12-01T11:30:00-03:00",
+            "venue": lugar,
+            "city": "Rio de Janeiro",
+            "format": "presencial",
+            "url": "https://luma.com/46pdj4ls",
+            "fonte": "luma:maravalley",
+            "via": "feed",
+        }
+        dia2 = dict(dia1)
+        dia2["start"] = "2026-12-02T07:30:00-03:00"
+        dia2["end"] = "2026-12-02T11:30:00-03:00"
+        dia2["url"] = "https://luma.com/6ckxsy6l"
+        lista = [dia1]
+        self.assertEqual(importar.merge(lista, dia2, hoje, set()), "completado")
+        self.assertEqual(len(lista), 1)
+        self.assertEqual(lista[0]["end"], "2026-12-02T11:30:00-03:00")
+        self.assertEqual(importar.merge(lista, dict(dia2), hoje, set()), "igual")
+        self.assertEqual(len(lista), 1)
+        curto = dict(dia1, end="2026-12-01T11:30:00-03:00")
+        self.assertEqual(importar.merge(lista, curto, hoje, set()), "igual")
+        self.assertEqual(lista[0]["start"], "2026-12-01T07:30:00-03:00")
+        self.assertEqual(lista[0]["end"], "2026-12-02T11:30:00-03:00")
+        self.assertEqual(lista[0]["url"], "https://luma.com/46pdj4ls")
+        self.assertNotIn("historico", lista[0])
+
+    def test_repositorio_mantem_a_sprint_e_o_resto(self):
+        root = Path(__file__).resolve().parents[1]
+        eventos = json.loads((root / "data" / "events.json").read_text(encoding="utf-8"))["events"]
+        saida = importar.colapsar_dias_seguidos(eventos)
+        self.assertEqual([e.get("id") for e in saida], [e.get("id") for e in eventos])
+        sprint = [e for e in saida if "46pdj4ls" in (e.get("url") or "")]
+        self.assertEqual(len(sprint), 1)
+        self.assertEqual(sprint[0]["start"], "2026-12-01T07:30:00-03:00")
+        self.assertEqual(sprint[0]["end"], "2026-12-02T11:30:00-03:00")
+        self.assertIn("https://luma.com/6ckxsy6l", sprint[0].get("urls") or [])
+        self.assertTrue(any(e.get("id") == "2026-12-02-riotech-happy-hour" for e in saida))
+        self.assertFalse(any("6ckxsy6l" in (e.get("url") or "") for e in saida))
+
 
 class TestValidar(unittest.TestCase):
     def test_dados_do_repositorio(self):
