@@ -1844,7 +1844,12 @@
           "via": "feed",
           "data": "2026-11-28"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Festival de blues e rock com bandas e DJs no Aterro do Flamengo (Posto 3), Rio de Janeiro, nos dias 28 e 29/11/2026, das 12h às 22h. Entrada gratuita, com campanha de 2 kg de alimentos, e permissão para animais de estimação.",
+        "en": "Blues and rock festival with bands and DJs at Aterro do Flamengo (Posto 3), Rio de Janeiro, on November 28–29, 2026, from 12pm to 10pm. Free entry with a 2 kg food donation campaign; pets are allowed.",
+        "es": "Festival de blues y rock con bandas y DJs en Aterro do Flamengo (Posto 3), Río de Janeiro, los días 28 y 29/11/2026, de 12h a 22h. Entrada gratuita con campaña de 2 kg de alimentos; se permiten mascotas."
+      }
     },
     {
       "title": "Feira das Yabás",
@@ -3354,7 +3359,12 @@
           "via": "feed",
           "data": "2026-11-28"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Show gratuito do projeto Cordel Negro, que reúne referências musicais afro-brasileiras e indígenas em diálogo entre ritmos nordestinos, samba, choro, forró e carimbó. Acontece em 02/12/2026, das 19h às 20h30, no Sesc Tijuca, Rio de Janeiro.",
+        "en": "Free concert by the Cordel Negro project, blending Afro-Brazilian and Indigenous musical references with northeastern rhythms, samba, choro, forró and carimbó. Takes place at Sesc Tijuca, Rio de Janeiro, on 02/12/2026, from 7pm to 8:30pm.",
+        "es": "Concierto gratuito del proyecto Cordel Negro, que combina referencias musicales afrobrasileñas e indígenas con ritmos nordestinos, samba, choro, forró y carimbó. Se realiza en el Sesc Tijuca, Río de Janeiro, el 02/12/2026, de 19h a 20h30."
+      }
     },
     {
       "title": "Tori — Areia e Voz no Teatro Rival Petrobras",
@@ -8699,7 +8709,12 @@
           "via": "feed",
           "data": "2026-11-28"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Encontro presencial e descontraído para praticar inglês de verdade, todo sábado, das 10h30 às 12h, no café da Livraria Travessa, em Botafogo. Aberto a todos os níveis, com até 16 vagas e pagamento no local (R$ 25 ou R$ 30).",
+        "en": "Relaxed in-person English conversation meetup every Saturday, 10:30 AM to 12:00 PM, at the café in Livraria Travessa, Botafogo. Open to all levels, up to 16 people, paid at the door (R$25 or R$30).",
+        "es": "Encuentro presencial y relajado para practicar inglés cada sábado, de 10:30 a 12:00, en el café de la Livraria Travessa, en Botafogo. Abierto a todos los niveles, hasta 16 personas, pago en el lugar (R$25 o R$30)."
+      }
     },
     {
       "title": "Vivo Social Clube",
