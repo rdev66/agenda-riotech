@@ -228,6 +228,24 @@ def _descolar_luma(path: str) -> str:
     return "/" + m.group(1) if m else path
 
 
+_RE_IDIOMA_AGENDACULTURAL = re.compile(r"^/(?:en|es)(?=/|$)", re.I)
+
+
+def normalizar_url_agendacultural(url: str) -> str:
+    """Usa a URL em português em agendaculturalriodejaneiro.com (sem /en/ nem /es/)."""
+    if not isinstance(url, str) or not url.strip():
+        return url
+    bruta = url.strip()
+    p = urllib.parse.urlsplit(bruta)
+    host = p.netloc.lower()
+    if (host[4:] if host.startswith("www.") else host) != "agendaculturalriodejaneiro.com":
+        return url
+    path = _RE_IDIOMA_AGENDACULTURAL.sub("", p.path)
+    if path == p.path:
+        return url
+    return urllib.parse.urlunsplit((p.scheme or "https", p.netloc, path or "/", p.query, p.fragment))
+
+
 def clean_url(url: str) -> str:
     url = url.strip().rstrip(".,;:!?)*]>")
     p = urllib.parse.urlsplit(url)
@@ -237,6 +255,8 @@ def clean_url(url: str) -> str:
     host = p.netloc.lower().replace("lu.ma", "luma.com")
     if host == "luma.com":
         path = _descolar_luma(path)
+    elif (host[4:] if host.startswith("www.") else host) == "agendaculturalriodejaneiro.com":
+        path = _RE_IDIOMA_AGENDACULTURAL.sub("", path) or "/"
     return urllib.parse.urlunsplit(("https", host, path, urllib.parse.urlencode(q), ""))
 
 
@@ -755,22 +775,81 @@ def mesmo_agendacultural(a: dict, b: dict) -> bool:
     return len(comuns) >= 3
 
 
-def _juntar_urls(base: dict, novo: dict) -> None:
+def normalizar_urls_evento(ev: dict) -> bool:
+    """Remove /en/ e /es/ de agendaculturalriodejaneiro.com em url e urls, sem duplicar."""
+    mudou = False
+    url = ev.get("url")
+    if isinstance(url, str) and url:
+        nova = normalizar_url_agendacultural(url)
+        if nova != url:
+            ev["url"] = nova
+            mudou = True
+    urls = ev.get("urls")
+    if isinstance(urls, list):
+        normalizadas = [
+            normalizar_url_agendacultural(item) if isinstance(item, str) else item
+            for item in urls
+        ]
+        if mudou or normalizadas != urls:
+            atual = str(ev.get("url") or "")
+            chave_atual = chave_url(atual)
+            vistos: set[str] = {chave_atual} if chave_atual else set()
+            novas: list[str] = []
+            for item in normalizadas:
+                if not isinstance(item, str) or not item:
+                    continue
+                chave = chave_url(item)
+                if item == atual or (chave and chave in vistos):
+                    continue
+                if chave:
+                    vistos.add(chave)
+                novas.append(item)
+            if novas != urls:
+                if novas:
+                    ev["urls"] = novas
+                else:
+                    ev.pop("urls", None)
+                mudou = True
+    return mudou
+
+
+def _juntar_urls(base: dict, novo: dict) -> bool:
     """Fica com a página oficial em «url» e guarda as outras em «urls»."""
-    atual = str(base.get("url") or "")
-    extra = str(novo.get("url") or "")
-    lista = [u for u in (base.get("urls") or []) if isinstance(u, str)]
-    if extra and rank_url(extra) < rank_url(atual) and extra != atual:
-        if atual and atual not in lista:
-            lista.append(atual)
+    url_antes = base.get("url")
+    urls_antes = list(base.get("urls") or []) if "urls" in base else None
+    atual = normalizar_url_agendacultural(str(base.get("url") or ""))
+    if atual:
+        base["url"] = atual
+    extra = normalizar_url_agendacultural(str(novo.get("url") or ""))
+    candidatas: list[str] = []
+    for u in base.get("urls") or []:
+        if isinstance(u, str) and u:
+            candidatas.append(normalizar_url_agendacultural(u))
+    if extra and rank_url(extra) < rank_url(atual) and chave_url(extra) != chave_url(atual):
+        if atual:
+            candidatas.append(atual)
         base["url"] = extra
-    elif extra and extra != atual and extra not in lista and extra != base.get("url"):
-        lista.append(extra)
+        atual = extra
+    elif extra:
+        candidatas.append(extra)
     for url in novo.get("urls") or []:
-        if isinstance(url, str) and url not in lista and url != base.get("url"):
-            lista.append(url)
+        if isinstance(url, str) and url:
+            candidatas.append(normalizar_url_agendacultural(url))
+    chave_atual = chave_url(atual)
+    vistos: set[str] = {chave_atual} if chave_atual else set()
+    lista: list[str] = []
+    for u in candidatas:
+        chave = chave_url(u)
+        if not u or u == atual or (chave and chave in vistos):
+            continue
+        if chave:
+            vistos.add(chave)
+        lista.append(u)
     if lista:
         base["urls"] = lista
+    else:
+        base.pop("urls", None)
+    return base.get("url") != url_antes or (base.get("urls") if "urls" in base else None) != urls_antes
 
 
 _DIAS = {"MO": 0, "TU": 1, "WE": 2, "TH": 3, "FR": 4, "SA": 5, "SU": 6}
@@ -964,9 +1043,12 @@ PRECO_ZERO_SEM_VALOR = {"agendaculturalriodejaneiro.com"}
 
 
 def _texto_limpo(valor) -> str:
-    """Tira entidade HTML, inclusive a que chega com «&» codificado como %26."""
-    texto = str(valor or "").replace("%26", "&")
-    return html.unescape(html.unescape(texto)).strip()
+    """Tira tags HTML (antes do unescape) e entidades, inclusive %26."""
+    texto = re.sub(r"<br\s*/?>", " ", str(valor or ""), flags=re.I)
+    texto = re.sub(r"<[^>]+>", "", texto)
+    texto = texto.replace("%26", "&")
+    texto = html.unescape(html.unescape(texto))
+    return re.sub(r"\s+", " ", texto).strip()
 
 
 def from_jsonld(ld: dict, url: str, meta: dict, agenda: str = "tech") -> dict:
@@ -990,6 +1072,12 @@ def from_jsonld(ld: dict, url: str, meta: dict, agenda: str = "tech") -> dict:
             address = a
     elif isinstance(loc, str):
         venue = loc
+    if venue is not None:
+        venue = _texto_limpo(venue) or None
+    if isinstance(address, str) and address:
+        address = _texto_limpo(address) or None
+    if isinstance(city, str) and city:
+        city = _texto_limpo(city) or None
 
     offers = first(ld.get("offers")) or {}
     price = None
@@ -1023,7 +1111,7 @@ def from_jsonld(ld: dict, url: str, meta: dict, agenda: str = "tech") -> dict:
         proprio_ld = proprio_ld[0] if proprio_ld else ""
     # A meta da listagem não descreve cada evento. Só vale na página do próprio rolê.
     mesmo_pagina = not proprio_ld or clean_url(str(proprio_ld)) == clean_url(url)
-    title = _texto_limpo(ld.get("name") or (meta.get("og:title") if mesmo_pagina else "") or "")
+    title = _texto_limpo(ld.get("name")) or (_texto_limpo(meta.get("og:title")) if mesmo_pagina else "")
     desc_bruta = ld.get("description") or (meta.get("og:description") if mesmo_pagina else None)
     cheia, curta, desc = preparar_descricao(desc_bruta)
     start = to_iso(ld.get("startDate"))
@@ -1317,7 +1405,7 @@ def refinar_pagina(ev: dict, pagina_url: str) -> dict:
     destino = ev.get("url") or ""
     if not str(destino).startswith("https://"):
         return ev
-    if validar.url_chave(destino) == validar.url_chave(pagina_url):
+    if chave_url(destino) == chave_url(pagina_url):
         return ev
     try:
         corpo, motivo = ler_permitido(destino)
@@ -1880,13 +1968,26 @@ def _fim_texto(ev: dict) -> str:
 
 def _acrescentar_urls(base: dict, extra: dict) -> None:
     """Guarda as URLs de extra sem trocar a URL principal de base."""
-    atual = str(base.get("url") or "")
-    lista = [u for u in (base.get("urls") or []) if isinstance(u, str) and u and u != atual]
-    for url in _urls_do(extra):
-        if url and url != atual and url not in lista:
-            lista.append(url)
+    atual = normalizar_url_agendacultural(str(base.get("url") or ""))
+    if atual and atual != base.get("url"):
+        base["url"] = atual
+    chave_atual = chave_url(atual)
+    vistos: set[str] = {chave_atual} if chave_atual else set()
+    lista: list[str] = []
+    for url in [*(base.get("urls") or []), *_urls_do(extra)]:
+        if not isinstance(url, str) or not url:
+            continue
+        limpa = normalizar_url_agendacultural(url)
+        chave = chave_url(limpa)
+        if not limpa or limpa == atual or (chave and chave in vistos):
+            continue
+        if chave:
+            vistos.add(chave)
+        lista.append(limpa)
     if lista:
         base["urls"] = lista
+    else:
+        base.pop("urls", None)
 
 
 def _id_no_primeiro_dia(guardado: dict, lista: list) -> str:
@@ -1909,11 +2010,11 @@ def _fundir_dias(guardado: dict, outro: dict, lista: list | None = None) -> bool
         return False
     primeiro, segundo = (outro, guardado) if ini_o < ini_g else (guardado, outro)
     mudou = False
-    url_primeiro = str(primeiro.get("url") or "")
+    url_primeiro = normalizar_url_agendacultural(str(primeiro.get("url") or ""))
     if url_primeiro and str(guardado.get("url") or "") != url_primeiro:
-        antiga = str(guardado.get("url") or "")
+        antiga = normalizar_url_agendacultural(str(guardado.get("url") or ""))
         guardado["url"] = url_primeiro
-        if antiga:
+        if antiga and chave_url(antiga) != chave_url(url_primeiro):
             extras = [u for u in (guardado.get("urls") or []) if isinstance(u, str) and u != url_primeiro]
             if antiga not in extras:
                 extras.append(antiga)
@@ -2038,11 +2139,12 @@ def unicos_por_chave(urls: list[str]) -> list[str]:
     out: list[str] = []
     vistos: set[str] = set()
     for url in urls:
-        chave = chave_url(url)
+        limpa = normalizar_url_agendacultural(url)
+        chave = chave_url(limpa)
         if chave in vistos:
             continue
         vistos.add(chave)
-        out.append(url)
+        out.append(limpa)
     return out
 
 
@@ -2146,9 +2248,13 @@ def colapsar_agendacultural(eventos: list) -> list:
         if not isinstance(ev, dict):
             saida.append(ev)
             continue
+        normalizar_urls_evento(ev)
         par = None
         for i, base in enumerate(saida):
-            if isinstance(base, dict) and mesmo_agendacultural(base, ev):
+            if isinstance(base, dict) and (
+                mesmo_agendacultural(base, ev)
+                or (_fonte_agendacultural(base) and _fonte_agendacultural(ev) and _chave_bate(base, ev))
+            ):
                 par = i
                 break
         if par is None:
@@ -2335,6 +2441,8 @@ def merge(existing: list[dict], new: dict, today: dt.date, descartadas: set[str]
     if descartadas is None:
         descartadas = validar.chaves_descartadas()
     bloqueadas = chaves_bloqueadas(descartadas)
+    new = dict(new)
+    normalizar_urls_evento(new)
     if not new.get("title"):
         return "sem título"
     if chave_url(new.get("url") or "") in bloqueadas:
@@ -2354,15 +2462,18 @@ def merge(existing: list[dict], new: dict, today: dt.date, descartadas: set[str]
         return "passado"
     for e in existing:
         if agenda == "roles" and (mesmo_role(new, e) or mesmo_agendacultural(new, e)):
-            _juntar_urls(e, new)
-            mudou = _completar_campos(e, new)
+            mudou = _juntar_urls(e, new)
+            mudou = _completar_campos(e, new) or mudou
             mudou = aplicar_agendacultural(e) or mudou
             mudou = _herdar_custo_agendacultural(e, new) or mudou
             mudou = _aplicar_origem(e, new, today.isoformat()) or mudou
             return "completado" if mudou else "igual"
         if _mesmo_evento(new, e, historico):
             payload, alongou = _sem_encolher_intervalo(e, new)
-            mudou = alongou or _completar_campos(e, payload)
+            mudou = normalizar_urls_evento(e) or alongou
+            if payload.get("urls"):
+                mudou = _juntar_urls(e, {"url": e.get("url"), "urls": payload.get("urls")}) or mudou
+            mudou = _completar_campos(e, payload) or mudou
             mudou = aplicar_agendacultural(e) or mudou
             mudou = _herdar_custo_agendacultural(e, payload) or mudou
             mudou = _aplicar_origem(e, payload, today.isoformat()) or mudou
@@ -2503,6 +2614,9 @@ def main(argv=None) -> int:
     mudou_agenda = False
     if limpar_fins_invertidos(events):
         mudou_agenda = True
+    for ev in events:
+        if isinstance(ev, dict) and normalizar_urls_evento(ev):
+            mudou_agenda = True
     n_dias = len(events)
     events = colapsar_dias_seguidos(events)
     data["events"] = events
