@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "events": [
     {
       "title": "Maquete de LEGO® do Rio de Janeiro I Exposição Permanente na Cidade das Artes",
@@ -886,6 +886,22 @@
           "fonte": "agendacultural:fim-de-semana",
           "data": "2026-11-27",
           "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-11-30T16:00:00-03:00",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-11-29",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-11-30",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-11-29",
+          "aplicado": false
         }
       ],
       "resumo": {
@@ -1343,6 +1359,22 @@
           "depois": "2026-11-28",
           "fonte": "agendacultural:fim-de-semana",
           "data": "2026-11-28",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-26T20:00:00-03:00",
+          "depois": "2026-11-29T19:00:00-03:00",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-11-29",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-26",
+          "depois": "2026-11-29",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-11-29",
           "aplicado": false
         }
       ]
@@ -2224,6 +2256,14 @@
           "fonte": "agendacultural:shows",
           "data": "2026-11-28",
           "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-28T18:00:00-03:00",
+          "depois": "2026-11-29T19:00:00-03:00",
+          "fonte": "agendacultural:shows",
+          "data": "2026-11-29",
+          "aplicado": false
         }
       ]
     },
@@ -2483,6 +2523,9 @@
           "via": "feed",
           "data": "2026-11-28"
         }
+      ],
+      "urls": [
+        "https://agendaculturalriodejaneiro.com/events/arvore-de-natal-da-lagoa-30-anos-da-arvore-do-rio"
       ]
     },
     {
@@ -3532,7 +3575,15 @@
           "via": "feed",
           "data": "2026-11-28"
         }
-      ]
+      ],
+      "urls": [
+        "https://agendaculturalriodejaneiro.com/events/arena-samba-pretinho-da-serrinha-e-convidados-na-brava-arena-jockey"
+      ],
+      "resumo": {
+        "pt": "Série de encontros de samba com Pretinho da Serrinha e convidados na Brava Arena Jockey, no Rio de Janeiro, em 3, 10, 17 e 25 de dezembro de 2026, às 19h. Classificação indicativa de 16 anos; a bilheteria vende cada data separadamente.",
+        "en": "Samba series featuring Pretinho da Serrinha and guests at Brava Arena Jockey in Rio de Janeiro, on December 3, 10, 17 and 25, 2026, at 7 pm. Rated 16+; each date is sold separately.",
+        "es": "Serie de encuentros de samba con Pretinho da Serrinha e invitados en Brava Arena Jockey, en Río de Janeiro, los días 3, 10, 17 y 25 de diciembre de 2026, a las 19 h. Clasificación 16 años; cada fecha se vende por separado."
+      }
     },
     {
       "title": "Luan Pureza — SambOyá: homenagem a Iansã no Teatro Rival Petrobras",
@@ -3711,6 +3762,9 @@
           "via": "feed",
           "data": "2026-11-28"
         }
+      ],
+      "urls": [
+        "https://agendaculturalriodejaneiro.com/events/6a-mostra-de-cinema-arabe-feminino-no-ccbb-rio"
       ]
     },
     {
@@ -3903,6 +3957,9 @@
           "via": "feed",
           "data": "2026-11-28"
         }
+      ],
+      "urls": [
+        "https://agendaculturalriodejaneiro.com/events/guilherme-arantes-50-anos-luz-na-brava-arena-jockey"
       ]
     },
     {
@@ -3944,7 +4001,12 @@
           "via": "feed",
           "data": "2026-11-28"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "A banda Geriatricus estreia \"A Caminho da Cura\" no Qualistage, no Rio de Janeiro, para comemorar dez anos de carreira. A montagem mistura rock ao vivo, teatro e humor, com uma história sobre amizade, envelhecimento e superação.",
+        "en": "The band Geriatricus premieres \"A Caminho da Cura\" at Qualistage in Rio de Janeiro to celebrate ten years of career. The show mixes live rock, theater and comedy in a story about friendship, aging and overcoming challenges.",
+        "es": "La banda Geriatricus estrena \"A Caminho da Cura\" en el Qualistage de Río de Janeiro para celebrar diez años de carrera. El espectáculo mezcla rock en vivo, teatro y humor en una historia sobre amistad, envejecimiento y superación."
+      }
     },
     {
       "title": "Matuê e Brandão no Espaço Hall",
@@ -4364,6 +4426,9 @@
           "via": "feed",
           "data": "2026-11-28"
         }
+      ],
+      "urls": [
+        "https://agendaculturalriodejaneiro.com/en/events/oratorio-de-natal-de-bach-concerto-gratuito-na-tijuca"
       ]
     },
     {
@@ -4613,7 +4678,15 @@
           "via": "feed",
           "data": "2026-11-28"
         }
-      ]
+      ],
+      "urls": [
+        "https://agendaculturalriodejaneiro.com/en/events/capital-inicial-turne-musica-urbana-no-rio-de-janeiro"
+      ],
+      "resumo": {
+        "pt": "Show da banda Capital Inicial com a turnê Música Urbana, no sábado, 5 de dezembro de 2026, às 20h, na Brava Arena Jockey, no Rio de Janeiro. Voltado a fãs do rock nacional; classificação indicativa de 16 anos.",
+        "en": "Capital Inicial performs its Música Urbana tour at Brava Arena Jockey in Rio de Janeiro on Saturday, December 5, 2026, at 8 pm. Aimed at national rock fans; rated 16+.",
+        "es": "Concierto de Capital Inicial con su gira Música Urbana en Brava Arena Jockey, Río de Janeiro, el sábado 5 de diciembre de 2026, a las 20h. Dirigido a fans del rock nacional; clasificación de 16 años."
+      }
     },
     {
       "title": "Kiko Dinucci e Marcelo Cabral no Circo Voador",
@@ -4658,7 +4731,12 @@
           "via": "feed",
           "data": "2026-11-28"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Show de Kiko Dinucci e Marcelo Cabral no Circo Voador, na Lapa, Rio de Janeiro, em 05/12/2026 às 20h. Os dois músicos dialogam ao vivo sobre composição, experimentação e tradições sonoras da música brasileira contemporânea.",
+        "en": "Concert by Kiko Dinucci and Marcelo Cabral at Circo Voador in Lapa, Rio de Janeiro, on 12/05/2026 at 8 pm. The two musicians present a live exchange on composition, experimentation and Brazilian sound traditions.",
+        "es": "Concierto de Kiko Dinucci y Marcelo Cabral en el Circo Voador, en Lapa, Río de Janeiro, el 05/12/2026 a las 20h. Los dos músicos presentan en vivo un diálogo sobre composición, experimentación y tradiciones sonoras brasileñas."
+      }
     },
     {
       "title": "Cozinha Arrumada, Samba de Ponta e Pagode do Will",
@@ -5230,6 +5308,51 @@
       "descricao_completa": "Literatura Rio de Janeiro\nEncontro literário aberto\nApresentação dos novos inscritos no grupo\nQuinzenalmente às terças.\n\nNeste encontro vamos definir dias e horários para cada estilo literário e oficinas de escrita criativa.\n\nFaremos um grupo (Zap e Telegram) para melhorar nosso contato.\n\nAguardamos vocês!"
     },
     {
+      "title": "Ana Bispo canta Te Amos — 20 anos de carreira no Teatro Rival Petrobras",
+      "start": "2026-12-08T19:30:00-03:00",
+      "end": "2026-12-08T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Teatro Rival Petrobras, Rua Álvaro Alvim, 33/37, Centro, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/ana-bispo-canta-te-amos-20-anos-de-carreira-no-teatro-rival-petrobras",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/12-8-26-Ana-Bispo-FEED-1-720x720.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Ana Bispo comemora duas décadas de carreira com um espetáculo dedicado às diferentes formas de amar. A cantora retorna ao palco do Rival com Te Amos, projeto que reúne sua relação com a música e as experiências…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Ana Bispo comemora duas décadas de carreira com um espetáculo dedicado às diferentes formas de amar. A cantora retorna ao palco do Rival com Te Amos, projeto que reúne sua relação com a música e as experiências acumuladas durante vinte anos de apresentações. O encontro funciona como uma celebração de trajetória, tendo os afetos como eixo da proposta artística. A apresentação acontece na Cinelândia, em um dos espaços tradicionais da música ao vivo no Centro do Rio, e integra a agenda de shows de dezembro da cidade. Data: 08/12/2026 Horário: 19:30 Local: Teatro Rival Petrobras, Rua Álvaro Alvim, 33/37, Centro, Rio de Janeiro - RJ Ingressos: Consulte os valores na bilheteria oficial. Classificação indicativa: 18 anos. Ingressos e informações: https://bileto.sympla.com.br/event/126515 Imagem: divulgação / Teatro Rival Petrobras Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Cinelândia",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-08-ana-bispo-canta-te-amos-20-anos-de-carreira-no-t",
+      "added": "2026-11-29",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-11-29"
+        }
+      ],
+      "resumo": {
+        "pt": "Ana Bispo celebra 20 anos de carreira com o espetáculo Te Amos, dedicado às diferentes formas de amar, no Teatro Rival Petrobras, na Cinelândia, Rio de Janeiro, em 08/12/2026 às 19h30. Classificação indicativa de 18 anos.",
+        "en": "Singer Ana Bispo celebrates 20 years of career with Te Amos, a show about the different ways of loving, at Teatro Rival Petrobras in Cinelândia, Rio de Janeiro, on 12/08/2026 at 7:30 PM. Age rating: 18+.",
+        "es": "La cantante Ana Bispo celebra 20 años de carrera con Te Amos, un espectáculo sobre las distintas formas de amar, en el Teatro Rival Petrobras, en Cinelândia, Río de Janeiro, el 8 de diciembre de 2026 a las 19:30. Clasificación: 18 años."
+      }
+    },
+    {
       "title": "Maior exposição de Gordon Parks na América Latina chega ao CCBB RJ em dezembro",
       "start": "2026-12-09T09:00:00-03:00",
       "end": "2027-03-08T09:00:00-03:00",
@@ -5270,6 +5393,9 @@
           "via": "feed",
           "data": "2026-11-28"
         }
+      ],
+      "urls": [
+        "https://agendaculturalriodejaneiro.com/en/events/maior-exposicao-de-gordon-parks-na-america-latina-chega-ao-ccbb-rj-em-dezembro"
       ]
     },
     {
@@ -5449,6 +5575,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-11-28"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-11-29"
         }
       ],
       "resumo": {
@@ -5504,6 +5635,46 @@
       }
     },
     {
+      "title": "DANÇA BOBA: espetáculo do grupo Ateliê do Gesto, de Goiânia, será apresentado de 11 a 13 de dezembro no Teatro Nelson Rodrigues",
+      "start": "2026-12-11T19:00:00-03:00",
+      "end": "2026-12-13T18:00:00-03:00",
+      "time_known": true,
+      "venue": "Teatro Nelson Rodrigues",
+      "address": "Av. República do Paraguai, 230 - Centro, RJ",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 30"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/en/events/danca-boba-espetaculo-do-grupo-atelie-do-gesto-de-goiania-sera-apresentado-de-11-a-13-de-dezembro-no-teatro-nelson-rodrigues",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/Danca-Boba-foto-Lu-Barcelos-2.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A Caixa Cultural Rio de Janeiro recebe, de 11 a 13 de dezembro de 2026, o espetáculo de dança contemporânea “Dança Boba”, do grupo goiano Ateliê do Gesto, no Teatro Nelson Rodrigues. Criada a partir de jogos de…"
+      },
+      "tags": [
+        "trilha"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Caixa Cultural Rio de Janeiro recebe, de 11 a 13 de dezembro de 2026, o espetáculo de dança contemporânea “Dança Boba”, do grupo goiano Ateliê do Gesto, no Teatro Nelson Rodrigues. Criada a partir de jogos de improvisação, a obra reúne em cena três intérpretes que desenvolvem uma dança única a cada apresentação, explorando a escuta, a relação e a invenção em tempo real. A direção é do coreógrafo e bailarino Daniel Calvet, que também integra o elenco ao lado de João Paulo Gross, Thaís Kuwae e Isabel Mamede. Os quatro artistas se revezam, com três intérpretes em cena a cada apresentação. “Dança Boba” faz parte do Programa de Ocupação dos Espaços da Caixa Cultural. Este ano, o espetáculo já circulou nas unidades da Caixa Cultural nas cidades de Salvador (maio) e Curitiba (setembro), como parte da programação de incentivo à diversidade artística e ao fortalecimento do cenário cultural brasileiro, com patrocínio da Caixa e do Governo do Brasil. A trilha sonora do espetáculo é eclética e inclui uma versão em japonês de “Mais que nada”; canções doces de Lívia Nestrovski; a clássica “Bridge over troubled water”, na voz de Simon & Garfunkel; entre outras. “A trilha vai modulando os jogos que a gente faz e também funciona como uma espécie de linha condutora: uma canção engata na outra e vai conduzindo a narrativa”, diz o diretor Daniel Calvet. Assim como a música, a iluminação costura a montagem toda por meio de lanternas utilizadas pelos três artistas. “Vamos manipulando as lanternas para criar ambientes onde as cenas acontecem. Como tem uma estrutura de jogo, tem essa brincadeira bem aberta com as lanternas”, conta Calvet. A crônica “Das vantagens de ser bobo”, de Clarice Lispector, é lida em cena pelos artistas, dialogando com a proposta do projeto de levar humor, leveza e ludicidade ao espetáculo. Em um trecho do texto, Clarice escreveu: “Há lugares que facilitam mais as pessoas serem bobas (não confundir bobo com burro, com tolo, com fútil)”. Em outra passagem, a cronista diz: “Os espertos ganham dos outros. Em compensação os bobos ganham a vida”. A temporada carioca de “Dança Boba” presta homenagem à coreógrafa Carlota Portella (1950–2024), mestra do diretor e intérprete Daniel Calvet. A conexão artística traduz o princípio mais importante deixado por ela: a dança como prazer antes da técnica. “Carlota ensinou que, antes da técnica, existe a alegria de dançar. Reconheço muito dessa essência em ‘Dança Boba’, uma obra de experimentação e descoberta de gestos. Estar no Rio é agradecer por tudo o que ela me ensinou”, sintetiza Calvet. Sobre o Ateliê do Gesto É uma plataforma de criação artística dedicada ao corpo e à consciência do movimento fundada em 2015 por Daniel Calvet e João Paulo Gross, em Goiânia (GO). O grupo tem se destacado pelo mundo todo por sua pesquisa em dança e consciência corporal, tornando-se referência em criação e formação artística no Centro-Oeste brasileiro. Desde a sua criação, o Ateliê já criou espetáculos, trabalhos fotográficos e produções audiovisuais que investigam o corpo, o movimento e o gesto como linguagem artística. Ficha Técnica Direção e Concepção: Daniel Calvet Criação e Interpretação: João Paulo Gross, Daniel Calvet, Thaís Kuwae e Isabel Mamede Direção de Produção: Marci Dornelas Montagem e Operação Técnica: Roosevelt Saavedra Realização: Ateliê do Gesto – Plataforma Criativa Redes sociais @caixaculturalrj | @ateliedogesto Serviço Local: Caixa Cultural Rio de Janeiro – Teatro Nelson Rodrigues Endereço: Av. República do Paraguai, 230 – Centro Temporada: De 11 a 13 de dezembro de 2026 Horário: sexta, às 19h | sábado e domingo, às 18h Acessibilidade: a apresentação de sábado, 12 de dezembro, contará com interpretação em Libras. Bate-papo com o elenco: sábado, 12 de dezembro, após a apresentação das 18h, também com interpretação em Libras. Ingressos: Horário de funcionamento da Bilheteria: Quarta a Domingo, das 13h às 19h. Ingressos: Plateia - R$ 30 (inteira) e R$ 15 (meia-entrada) Balcão - R$ 20 (inteira) e R$ 10 (meia-entrada) Vendas online: www.bilheteriadigital.com/caixaculturalrj Duração: 50 min. Classificação indicativa: Livre para todos os públicos, acesso para pessoas com deficiência Patrocínio: Caixa e Governo do Brasil",
+      "categoria": "ao-ar-livre",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-11-danca-boba-espetaculo-do-grupo-atelie-do-gesto-d",
+      "added": "2026-11-29",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-11-29"
+        }
+      ]
+    },
+    {
       "title": "Capim Limão apresenta novo disco em show na Audio Rebel",
       "start": "2026-12-11T20:00:00-03:00",
       "end": "2026-12-11T23:00:00-03:00",
@@ -5544,6 +5715,47 @@
       ],
       "urls": [
         "https://agendaculturalriodejaneiro.com/en/events/capim-limao-apresenta-novo-disco-em-show-na-audio-rebel"
+      ]
+    },
+    {
+      "title": "<trp-post-container data-trp-post-id='53852'>Kid Abelha — Eu Tive Um Sonho na Brava Arena Jockey</trp-post-container>",
+      "start": "2026-12-11T20:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Brava Arena Jockey, Praça Santos Dumont, 31, Lagoa, Rio de Janeiro - RJ, 22470-060",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 145"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/en/events/kid-abelha-eu-tive-um-sonho-na-brava-arena-jockey",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/1832d21b-32cc-43ac-9a2f-2563517d9fea-kidabelhalanding1920x720rj-1.gif",
+      "organizer": "",
+      "description": {
+        "pt": "Kid Abelha volta aos palcos cariocas com a turnê Eu Tive Um Sonho. A apresentação acontece na sexta-feira, 11 de dezembro de 2026, na Brava Arena Jockey, reunindo o público em torno da trajetória do grupo que marcou o…"
+      },
+      "tags": [
+        "rock",
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Kid Abelha volta aos palcos cariocas com a turnê Eu Tive Um Sonho. A apresentação acontece na sexta-feira, 11 de dezembro de 2026, na Brava Arena Jockey, reunindo o público em torno da trajetória do grupo que marcou o pop rock brasileiro. Paula Toller, George Israel e Bruno Fortunato são nomes associados a uma discografia que atravessou gerações, com canções que se tornaram parte da memória musical do país. O evento tem uma atualização importante: a apresentação prevista inicialmente para 16 de janeiro de 2027, na Farmasi Arena, foi transferida para dezembro e para o Jockey. Os ingressos comprados anteriormente continuam válidos, conforme as regras de realocação divulgadas pela bilheteria. Consulte as condições oficiais para verificar o setor correspondente. Data: 11/12/2026 Horário: 20h (abertura dos portões às 18h) Classificação indicativa: Consulte a bilheteria Local: Brava Arena Jockey, Praça Santos Dumont, 31, Lagoa, Rio de Janeiro - RJ, 22470-060 Ingressos: A partir de R$ 145 (meia-entrada) ou R$ 290 (inteira), conforme disponibilidade Organização: Brava Arena Jockey Ingressos e informações: https://www.ticketmaster.com.br/event/kid-abelha-rio-de-janeiro-data-extra Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Lagoa",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-11-trp-post-container-data-trp-post-id-53852-kid-ab",
+      "added": "2026-11-29",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-11-29"
+        }
       ]
     },
     {
@@ -5629,6 +5841,9 @@
           "via": "feed",
           "data": "2026-11-28"
         }
+      ],
+      "urls": [
+        "https://agendaculturalriodejaneiro.com/en/events/rei-e-rainha-do-mar-copacabana-2026"
       ]
     },
     {
@@ -5807,6 +6022,92 @@
       ]
     },
     {
+      "title": "Henrique & Juliano — Manifesto Musical no Maracanã",
+      "start": "2026-12-12T15:00:00-03:00",
+      "end": "2026-12-12T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Estádio do Maracanã, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/en/events/henrique-juliano-manifesto-musical-no-maracana",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/07-10-2026_15-23-30.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Henrique & Juliano encerram a turnê Manifesto Musical no estádio do Maracanã. A dupla sertaneja retorna ao Rio para uma apresentação que reúne a produção musical de diferentes momentos da carreira, após percorrer…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Henrique & Juliano encerram a turnê Manifesto Musical no estádio do Maracanã. A dupla sertaneja retorna ao Rio para uma apresentação que reúne a produção musical de diferentes momentos da carreira, após percorrer outras cidades brasileiras. O espetáculo integra o calendário de grandes shows de dezembro na cidade. O material oficial de divulgação indica ingressos esgotados; o público deve acompanhar exclusivamente os canais oficiais para informações sobre eventual disponibilidade. Data: 12/12/2026 Horário: Abertura dos portões prevista para 15h, sujeita à confirmação; horário do show a confirmar. Local: Estádio do Maracanã, Rio de Janeiro - RJ Ingressos: Ingressos anunciados como esgotados no cartaz oficial. Informações e ingressos: https://www.guicheweb.com.br/manifesto-musical-maracana_55945 Imagem: Guichê Web / divulgação Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Maracanã",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-12-henrique-juliano-manifesto-musical-no-maracana",
+      "added": "2026-11-29",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "title": "Cidade do Encanto — Palco Praya CCBB",
+      "start": "2026-12-12T16:00:00-03:00",
+      "end": "2026-12-13T02:00:00-03:00",
+      "time_known": true,
+      "venue": "Centro Cultural Banco do Brasil Rio de Janeiro, Rua Primeiro de Março, 66, Centro, Rio de Janeiro - RJ, 20010-000, área externa",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/events/cidade-do-encanto-palco-praya-ccbb",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/channels4_profile-1.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O festival Cidade do Encanto chega ao Centro Histórico do Rio de Janeiro no sábado, 12 de dezembro, com programação gratuita que combina música, arte e gastronomia. O Palco Praya CCBB recebe atrações ao longo da tarde…"
+      },
+      "tags": [
+        "festival-musica",
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O festival Cidade do Encanto chega ao Centro Histórico do Rio de Janeiro no sábado, 12 de dezembro, com programação gratuita que combina música, arte e gastronomia. O Palco Praya CCBB recebe atrações ao longo da tarde e da noite, em um circuito que também inclui a Rua do Mercado e o Centro Cultural Lado B. Entre os destaques confirmados estão Os Garotin e a Gloriosa Orquestra da Guanabara, com um repertório dedicado a Gilberto Gil e Jorge Ben Jor, além de DJs e coletivos ligados à cultura dos sistemas de som. O festival celebra os dez anos da marca Praya e é produzido pela Mango. A programação do CCBB começa às 16h com Tammy, seguida por Yaya High Fi e pela Gloriosa Orquestra Guanabara. A retirada de ingressos está prevista a partir de 30 de novembro. A fotografia oficial apresenta Os Garotin, uma das atrações do festival. Data: 12/12/2026 Horário: das 16h às 2h do dia 13 Classificação indicativa: livre Local: Centro Cultural Banco do Brasil Rio de Janeiro, Rua Primeiro de Março, 66, Centro, Rio de Janeiro - RJ, 20010-000, área externa Ingressos: Gratuito, com retirada de ingresso a partir de 30/11 Organização: Mango / Praya / CCBB Ingressos e informações: https://ccbb.com.br/rio-de-janeiro/programacao/cidade-do-encanto/ Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Grátis",
+      "fonte": "agendacultural:gratuitos",
+      "via": "feed",
+      "id": "2026-12-12-cidade-do-encanto-palco-praya-ccbb",
+      "added": "2026-11-29",
+      "vistos": [
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-11-29"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-29"
+        }
+      ]
+    },
+    {
       "title": "Vivo Social Clube",
       "start": "2026-12-12T17:00:00-03:00",
       "end": "2026-12-12T21:00:00-03:00",
@@ -5893,6 +6194,171 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "title": "<trp-post-container data-trp-post-id='53962'>Jorge Vercillo na Arena Bangu</trp-post-container>",
+      "start": "2026-12-12T19:00:00-03:00",
+      "end": "2026-12-12T23:59:00-03:00",
+      "time_known": true,
+      "venue": "Arena Bangu, Bangu Shopping, Rua Fonseca, 240, Bangu, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 160"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/en/events/jorge-vercillo-na-arena-bangu",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2021/11/gabriel-rissi-JoJuM-n20zo-unsplash-e1636655168259.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A Arena Bangu comemora quatro anos com uma apresentação de Jorge Vercillo. O cantor e compositor leva à Zona Oeste do Rio de Janeiro um show que revisita sua trajetória na música popular brasileira, conhecida pela…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Arena Bangu comemora quatro anos com uma apresentação de Jorge Vercillo. O cantor e compositor leva à Zona Oeste do Rio de Janeiro um show que revisita sua trajetória na música popular brasileira, conhecida pela combinação de romantismo, melodias e diferentes influências rítmicas. Entre as músicas associadas à sua carreira estão Monalisa, Que Nem Maré e Final Feliz. A programação anuncia a banda Notturnia na abertura. O evento oferece diferentes setores, com opções de pista, mesas e camarotes, conforme disponibilidade na bilheteria. Data: 12/12/2026 Horário: 19:00 a 23:59 Local: Arena Bangu, Bangu Shopping, Rua Fonseca, 240, Bangu, Rio de Janeiro - RJ Ingressos: Pista inteira anunciada a R$ 160; meia-entrada ou solidária a R$ 80, conforme condições e lote. Abertura dos portões: 19h. Classificação indicativa: 18 anos. Produção: Beto Ventura Produções Artísticas. Ingressos e informações: https://www.sympla.com.br/evento/jorge-vercillo-12dez-sab-arena-bangu-bangu-shopping/3498717 Imagem: divulgação / Arena Bangu / Sympla (imagem via Agenda Rio) Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Bangu",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-12-trp-post-container-data-trp-post-id-53962-jorge-",
+      "added": "2026-11-29",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-29"
+        }
+      ],
+      "resumo": {
+        "pt": "Show de Jorge Vercillo na Arena Bangu, no Rio de Janeiro, para comemorar os quatro anos da casa, com abertura da banda Notturnia. Dia 12/12/2026, das 19h às 23h59, para maiores de 18 anos.",
+        "en": "Jorge Vercillo performs at Arena Bangu in Rio de Janeiro to celebrate the venue's fourth anniversary, with Notturnia opening. On 12/12/2026, 7pm to 11:59pm, for ages 18 and up.",
+        "es": "Show de Jorge Vercillo en la Arena Bangu, en Río de Janeiro, por el cuarto aniversario del local, con la banda Notturnia como telonera. El 12/12/2026, de 19 h a 23:59, para mayores de 18 años."
+      }
+    },
+    {
+      "title": "<trp-post-container data-trp-post-id='53854'>Jota Quest — Segue o Baile na Brava Arena Jockey</trp-post-container>",
+      "start": "2026-12-12T20:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Brava Arena Jockey, Praça Santos Dumont, 31, Lagoa, Rio de Janeiro - RJ, 22470-060",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 120"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/en/events/jota-quest-segue-o-baile-na-brava-arena-jockey",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/24649ee3-a4c0-4c50-9dd4-8677ce047ba3-jotaquestlanding1920x720.gif",
+      "organizer": "",
+      "description": {
+        "pt": "O Jota Quest apresenta a turnê Segue o Baile no sábado, 12 de dezembro, na Brava Arena Jockey. A banda mineira traz ao Rio de Janeiro uma nova oportunidade de encontro com o público, dentro da programação musical de…"
+      },
+      "tags": [
+        "shows",
+        "rock"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Jota Quest apresenta a turnê Segue o Baile no sábado, 12 de dezembro, na Brava Arena Jockey. A banda mineira traz ao Rio de Janeiro uma nova oportunidade de encontro com o público, dentro da programação musical de fim de ano. Com uma trajetória que combina pop, rock e influências da soul music, o grupo ficou conhecido por canções como Dias Melhores e Do Seu Lado. A apresentação está prevista para as 20h, e o espaço recebe o público a partir das 18h. A bilheteria anuncia setores de pista, pista premium e camarote, com valores variáveis por lote. Para quem acompanha a agenda de shows no Rio, a data integra um fim de semana de grandes atrações musicais. Data: 12/12/2026 Horário: 20h (abertura dos portões às 18h) Classificação indicativa: 16 anos; de 5 a 15 anos apenas acompanhados dos pais ou responsáveis legais Local: Brava Arena Jockey, Praça Santos Dumont, 31, Lagoa, Rio de Janeiro - RJ, 22470-060 Ingressos: A partir de R$ 120 (meia-entrada) ou R$ 240 (inteira), conforme lote e disponibilidade Organização: Brava Arena Jockey Ingressos e informações: https://www.ticketmaster.com.br/event/jota-quest-rio-de-janeiro Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Lagoa",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-12-trp-post-container-data-trp-post-id-53854-jota-q",
+      "added": "2026-11-29",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "title": "Matheus Ceará — Desculpa eu ter vindo!",
+      "start": "2026-12-12T20:00:00-03:00",
+      "end": "2026-12-13T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Teatro Miguel Falabella, NorteShopping, Avenida Dom Hélder Câmara, 5474, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/matheus-ceara-desculpa-eu-ter-vindo",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2021/11/gabriel-rissi-JoJuM-n20zo-unsplash-e1636655168259.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Matheus Ceará apresenta Desculpa eu ter vindo! em duas sessões no Teatro Miguel Falabella. O comediante, conhecido pela trajetória no humor brasileiro, leva ao público carioca seu espetáculo de stand-up, em uma…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Matheus Ceará apresenta Desculpa eu ter vindo! em duas sessões no Teatro Miguel Falabella. O comediante, conhecido pela trajetória no humor brasileiro, leva ao público carioca seu espetáculo de stand-up, em uma programação de fim de semana no NorteShopping. A montagem é uma opção para quem procura comédia ao vivo no Rio em dezembro. As apresentações estão anunciadas para sábado e domingo, sempre às 20h, e a classificação indicativa é de 16 anos. Data: 12/12/2026 a 13/12/2026 Horário: 20:00 a 20:00 Local: Teatro Miguel Falabella, NorteShopping, Avenida Dom Hélder Câmara, 5474, Rio de Janeiro - RJ Sessões: 12 e 13/12, ambas às 20h. Classificação: 16 anos. O intervalo de datas representa a temporada, não um espetáculo contínuo. Ingressos e informações: https://bileto.sympla.com.br/event/128647 Imagem: divulgação / Teatro Miguel Falabella / Bileto (imagem via Agenda Rio) Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-12-matheus-ceara-desculpa-eu-ter-vindo",
+      "added": "2026-11-29",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "title": "<trp-post-container data-trp-post-id='53994'>Roberta Sá — Tudo Que Cantei Sou no Circo Voador</trp-post-container>",
+      "start": "2026-12-12T20:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Circo Voador, Rua dos Arcos, s/n, Lapa, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "Lotes anunciados de R$ 80 (meia) a R$ 240 (inteira). Consulte disponibilidade. Informações e ingressos:"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/en/events/roberta-sa-tudo-que-cantei-sou-no-circo-voador",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/RobertaSa-CircoVoador-Eventim-Profile-v1.png",
+      "organizer": "",
+      "description": {
+        "pt": "Roberta Sá encerra a turnê Tudo Que Cantei Sou no Circo Voador, espetáculo criado para celebrar vinte anos de carreira. Depois de passar por palcos no Brasil e na Europa, a cantora retorna à Lapa para revisitar…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Roberta Sá encerra a turnê Tudo Que Cantei Sou no Circo Voador, espetáculo criado para celebrar vinte anos de carreira. Depois de passar por palcos no Brasil e na Europa, a cantora retorna à Lapa para revisitar momentos de sua discografia. A seleção musical inclui Eu Sambo, Cocada e Pavilhão de Espelhos, além de uma homenagem à produção de compositoras brasileiras de diferentes gerações, como Teresa Cristina, Rosa Passos e Dora Morelenbaum. A noite aproxima a história da intérprete da diversidade da canção brasileira. Data: 12/12/2026 Horário: 20h (horário anunciado pela bilheteria; abertura dos portões, quando aplicável). Local: Circo Voador, Rua dos Arcos, s/n, Lapa, Rio de Janeiro - RJ Ingressos: Lotes anunciados de R$ 80 (meia) a R$ 240 (inteira). Consulte disponibilidade. Informações e ingressos: https://www.eventim.com.br/event/roberta-sa-no-circo-voador-circo-voador-22000915/ Imagem: Eventim / Circo Voador Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Lapa",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-12-trp-post-container-data-trp-post-id-53994-robert",
+      "added": "2026-11-29",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-29"
         }
       ]
     },
@@ -5998,6 +6464,51 @@
       }
     },
     {
+      "title": "A Culpa é dos Amigos na Farmasi Arena",
+      "start": "2026-12-12T21:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Farmasi Arena, Avenida Embaixador Abelardo Bueno, 3401, Barra da Tijuca, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/a-culpa-e-dos-amigos-na-farmasi-arena",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/Banner_Site_1370x400-3.png",
+      "organizer": "",
+      "description": {
+        "pt": "O espetáculo de humor A Culpa é dos Amigos chega à Farmasi Arena em dezembro. A proposta reúne comédia ao vivo em uma apresentação de grande porte, com situações do cotidiano e o encontro entre humoristas como ponto de…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O espetáculo de humor A Culpa é dos Amigos chega à Farmasi Arena em dezembro. A proposta reúne comédia ao vivo em uma apresentação de grande porte, com situações do cotidiano e o encontro entre humoristas como ponto de partida. O evento ocupa a arena da Barra da Tijuca em uma noite dedicada ao stand-up. Os ingressos são comercializados pela Ticket360; os valores e a disponibilidade devem ser consultados na página de venda. Data: 12/12/2026 Horário: 21h (abertura dos portões às 19h). Local: Farmasi Arena, Avenida Embaixador Abelardo Bueno, 3401, Barra da Tijuca, Rio de Janeiro - RJ Ingressos: Consulte a bilheteria. Classificação indicativa: 16 anos. Informações e ingressos: https://www.ticket360.com.br/evento/34286/ingressos-para-a-culpa-e-dos-amigos Imagem: Farmasi Arena / divulgação Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Barra da Tijuca",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-12-a-culpa-e-dos-amigos-na-farmasi-arena",
+      "added": "2026-11-29",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-29"
+        }
+      ],
+      "resumo": {
+        "pt": "Espetáculo de stand-up \"A Culpa é dos Amigos\", com humoristas em comédia ao vivo, na Farmasi Arena (Barra da Tijuca, Rio de Janeiro) em 12/12/2026, às 21h, com portões às 19h. Classificação indicativa de 16 anos.",
+        "en": "Live stand-up comedy show \"A Culpa é dos Amigos\" at Farmasi Arena (Barra da Tijuca, Rio de Janeiro) on 12/12/2026 at 9pm, gates open at 7pm. Rated 16+.",
+        "es": "Espectáculo de stand-up \"A Culpa é dos Amigos\" en la Farmasi Arena (Barra da Tijuca, Río de Janeiro) el 12/12/2026 a las 21h, con apertura de puertas a las 19h. Clasificación de 16 años."
+      }
+    },
+    {
       "title": "Maurício Manieri - Classics: Tour Inesquecível",
       "start": "2026-12-12T21:30:00-03:00",
       "end": "2026-12-12T23:30:00-03:00",
@@ -6045,6 +6556,9 @@
           "via": "feed",
           "data": "2026-11-25"
         }
+      ],
+      "urls": [
+        "https://agendaculturalriodejaneiro.com/en/events/mauricio-manieri-classics-tour-inesquecivel"
       ]
     },
     {
@@ -6486,7 +7000,10 @@
         "pt": "Corrida de 7 km organizada pelo Meetup de Corrida Rio de Janeiro na Quinta da Boa Vista, com passagem por dois cartões-postais da cidade, incluindo o Maracanã. O percurso é arborizado e tem variações de inclinação.",
         "en": "A 7 km run organized by the Meetup de Corrida Rio de Janeiro at Quinta da Boa Vista, passing two city landmarks, including the Maracanã. The route is tree-lined and has varied slopes.",
         "es": "Carrera de 7 km organizada por Meetup de Corrida Rio de Janeiro en la Quinta da Boa Vista, que pasa por dos postales de la ciudad, incluido el Maracanã. El recorrido tiene árboles y cambios de pendiente."
-      }
+      },
+      "urls": [
+        "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/317626860"
+      ]
     },
     {
       "title": "Founders Running Club :: Rio de Janeiro",
@@ -6626,6 +7143,9 @@
           "via": "feed",
           "data": "2026-11-25"
         }
+      ],
+      "urls": [
+        "https://agendaculturalriodejaneiro.com/en/events/rodrigo-teaser-tributo-ao-rei-do-pop-data-extra-2"
       ]
     },
     {
@@ -6855,6 +7375,49 @@
       }
     },
     {
+      "title": "Encontro de Natal em Copacabana: Zeca Pagodinho, Alcione e Jorge Aragão",
+      "start": "2026-12-26",
+      "end": "2026-12-27",
+      "time_known": false,
+      "venue": "Palco Rio - Praia de Copacabana, Rio de Janeiro, RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/events/encontro-de-natal-em-copacabana-zeca-pagodinho-alcione-e-jorge-aragao",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/Padrao-admin-14-3.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A Praia de Copacabana recebe, no sábado, 26 de dezembro, um encontro de três nomes fundamentais do samba brasileiro: Zeca Pagodinho, Alcione e Jorge Aragão. O espetáculo gratuito inaugura a programação de fim de ano do…"
+      },
+      "tags": [
+        "shows",
+        "samba-roda",
+        "festa-popular",
+        "de-graca"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Praia de Copacabana recebe, no sábado, 26 de dezembro, um encontro de três nomes fundamentais do samba brasileiro: Zeca Pagodinho, Alcione e Jorge Aragão. O espetáculo gratuito inaugura a programação de fim de ano do Rio Réveillon 2027, no Palco Rio, antes da tradicional festa da virada. A apresentação faz parte da turnê O Maior Encontro do Samba, projeto que reúne artistas cujas trajetórias ajudaram a levar o gênero a diferentes gerações de ouvintes. Com direção musical de Pretinho da Serrinha, o repertório reúne clássicos dos três intérpretes e homenagens à história do samba. A proposta é celebrar a música brasileira em uma apresentação coletiva, com espaço para o canto do público. A iniciativa integra o calendário de festas promovido pela Prefeitura do Rio, por meio da Riotur. É uma das opções gratuitas de programação cultural entre o Natal e o Ano-Novo, tanto para moradores quanto para quem visita a cidade. O horário exato ainda não foi divulgado; consulte a programação oficial antes de se deslocar. 📅 Data e horário: 26 de dezembro de 2026, sábado, à noite; horário exato a confirmar 📍 Local: Palco Rio - Praia de Copacabana, Rio de Janeiro, RJ 💸 Ingressos: Entrada gratuita, sem retirada de ingressos Informações oficiais: https://riotur.rio/editorial/encontro-de-natal-copacabana/ Organização: Prefeitura do Rio / Riotur Crédito da imagem: Higor Bastos/Divulgação Confira mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/shows-rio-de-janeiro-musica-concertos/ https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Copacabana",
+      "source": "Agenda Cultural RJ — Grátis",
+      "fonte": "agendacultural:gratuitos",
+      "via": "feed",
+      "id": "2026-12-26-encontro-de-natal-em-copacabana-zeca-pagodinho-a",
+      "added": "2026-11-29",
+      "vistos": [
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-11-29"
+        }
+      ]
+    },
+    {
       "title": "Founders Running Club :: Rio de Janeiro",
       "start": "2026-12-26T09:00:00-03:00",
       "end": "2026-12-26T11:00:00-03:00",
@@ -7034,6 +7597,50 @@
         "en": "Weekly meetup in Rio de Janeiro (Botafogo/Humaitá) where people of all ages and levels, locals and foreigners, socialise and practise languages. Free; reception 7–10pm, with drink specials.",
         "es": "Encuentro semanal en Río de Janeiro (Botafogo/Humaitá) para socializar y practicar idiomas, abierto a personas de todas las edades y niveles, locales y extranjeras. Gratis; recepción de 19 a 22 h, con ofertas en bebidas."
       }
+    },
+    {
+      "title": "Réveillon de Copacabana 2027: Djavan, Simone Mendes, Pedro Sampaio e shows gratuitos",
+      "start": "2026-12-31T18:00:00-03:00",
+      "end": "2026-12-31T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Praia de Copacabana, Avenida Atlântica, Copacabana, Rio de Janeiro, RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-de-copacabana-2027-djavan-simone-mendes-pedro-sampaio-e-shows-gratuitos",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/shows-reveillon-praia-copacabana.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Copacabana volta a ser o centro das comemorações de Ano-Novo no Rio de Janeiro, com shows gratuitos na noite de 31 de dezembro de 2026. A programação do Palco Rio começa às 18h e reúne Djavan, Simone Mendes, Xande de…"
+      },
+      "tags": [
+        "shows",
+        "samba-roda",
+        "pagode",
+        "festa-popular",
+        "de-graca"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Copacabana volta a ser o centro das comemorações de Ano-Novo no Rio de Janeiro, com shows gratuitos na noite de 31 de dezembro de 2026. A programação do Palco Rio começa às 18h e reúne Djavan, Simone Mendes, Xande de Pilares com o grupo Revelação, Pedro Sampaio, DJ JP e a Unidos do Viradouro. A seleção de atrações aproxima diferentes vertentes da música brasileira, da MPB ao sertanejo, passando pelo samba e pelo pagode. No Palco Amstel Brasilidades, também em Copacabana, estão previstos Gilsons, BK, Yan, Beija-Flor e o encontro do Monobloco com a Orquestra Petrobras Sinfônica. O palco do Leme terá programação gospel, com atrações a confirmar. À meia-noite, a celebração prevê doze minutos de fogos de artifício. A programação anunciada inclui ainda uma apresentação de drones. Ao todo, a festa municipal se estende por 13 palcos em diferentes regiões da cidade. Quem pretende acompanhar a virada na praia deve consultar as orientações oficiais de transporte e circulação, divulgadas perto do evento. 📅 Data e horário: 31 de dezembro de 2026, a partir das 18h no Palco Rio 📍 Local: Praia de Copacabana, Avenida Atlântica, Copacabana, Rio de Janeiro, RJ 💸 Ingressos: Entrada gratuita Informações oficiais: https://riotur.rio/evento-calendario/rio-reveillon-2027-palco-rio/ Organização: Prefeitura do Rio / Riotur Crédito da imagem: Marco Terranova/Riotur Confira mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/shows-rio-de-janeiro-musica-concertos/ https://agendaculturalriodejaneiro.com/o-que-fazer-no-rio-de-janeiro-a-noite/ https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Copacabana",
+      "source": "Agenda Cultural RJ — Grátis",
+      "fonte": "agendacultural:gratuitos",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-de-copacabana-2027-djavan-simone-mende",
+      "added": "2026-11-29",
+      "vistos": [
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-11-29"
+        }
+      ]
     },
     {
       "title": "Mundo Lingo Rio - Botafogo",
@@ -7350,6 +7957,46 @@
         "en": "Open literary meeting in Rio de Janeiro where new group members introduce themselves. It takes place every two weeks on Tuesdays, and attendees will set days and times for each literary style and creative writing workshops.",
         "es": "Encuentro literario abierto en Río de Janeiro para que los nuevos integrantes del grupo se presenten. Se realiza cada quince días los martes; allí se definirán días y horarios para cada estilo literario y talleres de escritura creativa."
       }
+    },
+    {
+      "title": "70 anos da Velha Guarda Musical da Mangueira — show gratuito",
+      "start": "2027-01-08T19:00:00-03:00",
+      "end": "2027-01-08T23:00:00-03:00",
+      "time_known": true,
+      "venue": "Circo Crescer e Viver, Rua Carmo Neto, 143, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/events/70-anos-da-velha-guarda-musical-da-mangueira-show-gratuito",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2021/11/gabriel-rissi-JoJuM-n20zo-unsplash-e1636655168259.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A Velha Guarda Musical da Mangueira celebra sete décadas de história em uma apresentação gratuita no Circo Crescer e Viver. A programação valoriza a memória do samba e a transmissão de conhecimentos entre gerações, em…"
+      },
+      "tags": [
+        "shows",
+        "samba-roda"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Velha Guarda Musical da Mangueira celebra sete décadas de história em uma apresentação gratuita no Circo Crescer e Viver. A programação valoriza a memória do samba e a transmissão de conhecimentos entre gerações, em um encontro com a tradição musical da Estação Primeira de Mangueira. O cartaz oficial anuncia o show às 19h; a página de inscrição indica uma janela de atividades entre 18h e 23h. A iniciativa conta com a Prefeitura do Rio e a Secretaria Municipal de Cultura. Consulte a disponibilidade de ingressos gratuitos na plataforma de inscrição. Data: 08/01/2027 Horário: 19:00 (horário de Brasília; consulte a programação) Local: Circo Crescer e Viver, Rua Carmo Neto, 143, Rio de Janeiro - RJ Ingressos: Gratuito, mediante inscrição Organização: Circo Crescer e Viver Informações e ingressos: https://www.sympla.com.br/evento/velha-guarda-apresenta-70-anos-da-velha-guarda-musical-da-mangueira/3643748 Imagem: Cartaz oficial da Secretaria Municipal de Cultura, via Agenda Rio Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "source": "Agenda Cultural RJ — Grátis",
+      "fonte": "agendacultural:gratuitos",
+      "via": "feed",
+      "id": "2027-01-08-70-anos-da-velha-guarda-musical-da-mangueira-sho",
+      "added": "2026-11-29",
+      "vistos": [
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-11-29"
+        }
+      ]
     },
     {
       "title": "Rio Speaks English",
@@ -8142,6 +8789,9 @@
           "via": "feed",
           "data": "2026-11-25"
         }
+      ],
+      "urls": [
+        "https://agendaculturalriodejaneiro.com/en/events/jack-johnson-surfilmusic-tour"
       ]
     },
     {
@@ -8284,6 +8934,51 @@
         "pt": "Oficina prática do Arte Viva Atelier para aprender a preparar o Suco da Luz do Sol, descrito como uma forma rápida de fazer esse suco. O texto não informa data, local, preço nem o público específico.",
         "en": "Hands-on workshop by Arte Viva Atelier where participants learn a quick, practical way to prepare the Suco da Luz do Sol. The text gives no date, venue, price or specific audience.",
         "es": "Taller práctico del Arte Viva Atelier para aprender a preparar el Suco da Luz do Sol, descrito como una forma rápida de hacerlo. El texto no indica fecha, lugar, precio ni público específico."
+      }
+    },
+    {
+      "title": "Vivo Social Clube",
+      "start": "2027-03-06T17:00:00-03:00",
+      "end": "2027-03-06T21:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/arte-viva-atelier/events/trtshmykcfbjb",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Arte Viva Atelier Este é um Evento para um momento de Música, Dança e Poesia aos Sabores&Saberes do Arte Viva Gourmet. ​ Brincar, conhecer e se reconhecer é o nosso desejo aqui. Vivo e Alcalino é estar se divertindo. ​…"
+      },
+      "tags": [
+        "arte",
+        "oficinas"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Arte Viva Atelier\nEste é um Evento para um momento de Música, Dança e Poesia aos Sabores&Saberes do Arte Viva Gourmet.\n\n​ Brincar, conhecer e se reconhecer é o nosso desejo aqui.\n\nVivo e Alcalino é estar se divertindo.\n\n​ Com uma Multimídia de conteúdos atrativos que promovam e estimulem a nossa inocência e criatividade.",
+      "source": "Meetup · Arte Viva Atelier",
+      "fonte": "meetup:arte-viva-atelier",
+      "via": "feed",
+      "categoria": "cultura",
+      "id": "2027-03-06-vivo-social-clube",
+      "added": "2026-11-29",
+      "vistos": [
+        {
+          "fonte": "meetup:arte-viva-atelier",
+          "via": "feed",
+          "data": "2026-11-29"
+        }
+      ],
+      "resumo": {
+        "pt": "Evento \"Vivo Social Clube\" no Arte Viva Atelier, com música, dança e poesia aliadas a sabores e saberes do Arte Viva Gourmet. A proposta é brincar, conhecer-se e divertir-se, com multimídia de conteúdos criativos.",
+        "en": "\"Vivo Social Clube\" at Arte Viva Atelier, combining music, dance and poetry with the flavors and knowledge of Arte Viva Gourmet. It aims to encourage play, self-discovery and fun, with engaging multimedia content.",
+        "es": "\"Vivo Social Clube\" en Arte Viva Atelier, con música, danza y poesía junto a sabores y saberes de Arte Viva Gourmet. Busca fomentar el juego, el autoconocimiento y la diversión, con contenido multimedia creativo."
       }
     },
     {
