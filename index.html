@@ -37,7 +37,8 @@
       var preload = document.createElement("link");
       preload.rel = "preload";
       preload.as = "image";
-      preload.href = "img/sp-ponte-octavio-frias.jpg";
+      /* Relativo à página, como favicon.svg: em Pages cai em /agenda-riotech/img/… */
+      preload.href = new URL("img/sp-ponte-octavio-frias.jpg", document.baseURI).href;
       document.head.appendChild(preload);
     }
     var hash = (location.hash || "").replace(/^#/, "").toLowerCase();
@@ -595,7 +596,7 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
   (function () {
     if (document.documentElement.getAttribute("data-cidade") !== "sp") return;
     var img = document.getElementById("skyline-sp-img");
-    if (img) img.src = "img/sp-ponte-octavio-frias.jpg";
+    if (img) img.src = new URL("img/sp-ponte-octavio-frias.jpg", document.baseURI).href;
   })();
   </script>
   <div class="wave" aria-hidden="true"></div>
@@ -1472,7 +1473,7 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
     document.documentElement.setAttribute("data-cidade", id);
     if (id !== "sp") return;
     var img = document.getElementById("skyline-sp-img");
-    if (img && !img.getAttribute("src")) img.src = "img/sp-ponte-octavio-frias.jpg";
+    if (img && !img.getAttribute("src")) img.src = new URL("img/sp-ponte-octavio-frias.jpg", document.baseURI).href;
   }
 
   function syncCityTitleAndMeta() {
