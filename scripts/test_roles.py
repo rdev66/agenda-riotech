@@ -713,4 +713,97 @@ class TestTranslatePressEUrlAgendaCultural(unittest.TestCase):
             ["https://agendaculturalriodejaneiro.com/events/arena-samba-extra"],
         )
 
+    def test_normaliza_en_ou_es_em_agendaculturalsaopaulo_url_urls_e_dedup(self):
+        slug = "jazz-na-casa-de-francisca"
+        url_pt = f"https://agendaculturalsaopaulo.com/events/{slug}"
+        url_en = f"https://agendaculturalsaopaulo.com/en/events/{slug}"
+        url_es = f"https://agendaculturalsaopaulo.com/es/events/{slug}"
+        self.assertEqual(importar.normalizar_url_agendacultural(url_en), url_pt)
+        self.assertEqual(importar.normalizar_url_agendacultural(url_es), url_pt)
+        self.assertEqual(
+            importar.normalizar_url_agendacultural(
+                f"https://www.agendaculturalsaopaulo.com/EN/events/{slug}"
+            ),
+            f"https://www.agendaculturalsaopaulo.com/events/{slug}",
+        )
+        self.assertEqual(importar.clean_url(url_en + "/"), url_pt)
+        self.assertEqual(importar.clean_url(url_es + "/?utm_source=x"), url_pt)
+        self.assertEqual(
+            importar.clean_url("https://agendaculturalsaopaulo.com/ensaios/samba"),
+            "https://agendaculturalsaopaulo.com/ensaios/samba",
+        )
+        self.assertEqual(
+            importar.clean_url("https://agendaculturalsaopaulo.com/especial/samba"),
+            "https://agendaculturalsaopaulo.com/especial/samba",
+        )
+        self.assertEqual(importar.chave_url(url_pt), importar.chave_url(url_en))
+        self.assertEqual(importar.chave_url(url_pt), importar.chave_url(url_es))
+
+        sp = next(c for c in validar.cidades_ativas() if c["id"] == "sp")
+        hoje = dt.date(2026, 11, 29)
+        base = {
+            "title": "Jazz na Casa de Francisca",
+            "start": "2026-12-10T21:00:00-03:00",
+            "end": "2026-12-10T23:00:00-03:00",
+            "venue": "Casa de Francisca",
+            "city": "São Paulo",
+            "format": "presencial",
+            "cost": {"type": "desconhecido", "text": None},
+            "registration": "inscricao",
+            "url": url_en,
+            "fonte": "agendacultural:sp-shows",
+            "via": "feed",
+            "tags": ["shows"],
+            "categoria": "shows",
+        }
+        lista = []
+        self.assertEqual(
+            importar.merge(lista, dict(base), hoje, set(), agenda="roles", cidade=sp),
+            "novo",
+        )
+        self.assertEqual(lista[0]["url"], url_pt)
+        self.assertNotIn("urls", lista[0])
+
+        self.assertEqual(
+            importar.merge(lista, dict(base, url=url_es), hoje, set(), agenda="roles", cidade=sp),
+            "igual",
+        )
+        self.assertEqual(
+            importar.merge(lista, dict(base, url=url_en), hoje, set(), agenda="roles", cidade=sp),
+            "igual",
+        )
+        self.assertEqual(len(lista), 1)
+        self.assertEqual(lista[0]["url"], url_pt)
+        self.assertNotIn("urls", lista[0])
+
+        outra_pagina = dict(
+            base,
+            url="https://agendaculturalsaopaulo.com/es/events/jazz-casa-francisca-extra",
+            urls=[
+                url_en,
+                "https://agendaculturalsaopaulo.com/en/events/jazz-casa-francisca-outro",
+                "https://agendaculturalsaopaulo.com/es/events/jazz-casa-francisca-outro",
+            ],
+        )
+        self.assertEqual(
+            importar.merge(lista, outra_pagina, hoje, set(), agenda="roles", cidade=sp),
+            "completado",
+        )
+        self.assertEqual(len(lista), 1)
+        self.assertEqual(lista[0]["url"], url_pt)
+        self.assertEqual(
+            lista[0]["urls"],
+            [
+                "https://agendaculturalsaopaulo.com/events/jazz-casa-francisca-extra",
+                "https://agendaculturalsaopaulo.com/events/jazz-casa-francisca-outro",
+            ],
+        )
+
+        dup_en = dict(base, url=url_en)
+        dup_es = dict(base, url=url_es, title="Jazz na Casa Francisca")
+        colapsados = importar.colapsar_agendacultural([dup_en, dup_es])
+        self.assertEqual(len(colapsados), 1)
+        self.assertEqual(colapsados[0]["url"], url_pt)
+        self.assertNotIn("urls", colapsados[0])
+
 

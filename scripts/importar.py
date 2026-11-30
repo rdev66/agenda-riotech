@@ -230,16 +230,26 @@ def _descolar_luma(path: str) -> str:
 
 
 _RE_IDIOMA_AGENDACULTURAL = re.compile(r"^/(?:en|es)(?=/|$)", re.I)
+_HOSTS_AGENDACULTURAL_URL_PT = frozenset({
+    "agendaculturalriodejaneiro.com",
+    "agendaculturalsaopaulo.com",
+})
+
+
+def _host_agendacultural_url_pt(host: str) -> bool:
+    nome = (host or "").lower()
+    if nome.startswith("www."):
+        nome = nome[4:]
+    return nome in _HOSTS_AGENDACULTURAL_URL_PT
 
 
 def normalizar_url_agendacultural(url: str) -> str:
-    """Usa a URL em português em agendaculturalriodejaneiro.com (sem /en/ nem /es/)."""
+    """Usa a URL em português na Agenda Cultural do Rio e de São Paulo (sem /en/ nem /es/)."""
     if not isinstance(url, str) or not url.strip():
         return url
     bruta = url.strip()
     p = urllib.parse.urlsplit(bruta)
-    host = p.netloc.lower()
-    if (host[4:] if host.startswith("www.") else host) != "agendaculturalriodejaneiro.com":
+    if not _host_agendacultural_url_pt(p.netloc):
         return url
     path = _RE_IDIOMA_AGENDACULTURAL.sub("", p.path)
     if path == p.path:
@@ -256,7 +266,7 @@ def clean_url(url: str) -> str:
     host = p.netloc.lower().replace("lu.ma", "luma.com")
     if host == "luma.com":
         path = _descolar_luma(path)
-    elif (host[4:] if host.startswith("www.") else host) == "agendaculturalriodejaneiro.com":
+    elif _host_agendacultural_url_pt(host):
         path = _RE_IDIOMA_AGENDACULTURAL.sub("", path) or "/"
     return urllib.parse.urlunsplit(("https", host, path, urllib.parse.urlencode(q), ""))
 
@@ -785,7 +795,7 @@ def mesmo_agendacultural(a: dict, b: dict) -> bool:
 
 
 def normalizar_urls_evento(ev: dict) -> bool:
-    """Remove /en/ e /es/ de agendaculturalriodejaneiro.com em url e urls, sem duplicar."""
+    """Remove /en/ e /es/ da Agenda Cultural do Rio e de São Paulo em url e urls, sem duplicar."""
     mudou = False
     url = ev.get("url")
     if isinstance(url, str) and url:
