@@ -19,27 +19,73 @@ jobs:
       - uses: actions/checkout@v7
       - name: Montar o site
         run: |
-          mkdir -p _site/data
-          cp index.html og.png favicon.svg config.json _site/
-          cp data/events.json data/tags.json data/roles.json data/tags_roles.json data/roles_fixos.json _site/data/
+          python3 - <<'PY'
+          import json, shutil
+          from pathlib import Path
+
+          site = Path("_site")
+          (site / "data").mkdir(parents=True, exist_ok=True)
+          for arq in ("index.html", "og.png", "favicon.svg", "config.json"):
+              shutil.copy2(arq, site / arq)
+          for arq in ("tags.json", "tags_roles.json"):
+              shutil.copy2(Path("data") / arq, site / "data" / arq)
+
+          cfg = json.loads(Path("config.json").read_text(encoding="utf-8"))
+          if "cidades" in cfg:
+              cidades = [c["id"] for c in cfg["cidades"] if c.get("ativo")]
+          else:
+              cidades = [cfg["cidade"].get("id", "rio")]
+
+          for cid in cidades:
+              src_dir = Path("data") / cid
+              dst_dir = site / "data" / cid
+              dst_dir.mkdir(parents=True, exist_ok=True)
+              for arq in ("events.json", "roles.json", "roles_fixos.json"):
+                  src = src_dir / arq
+                  if src.exists():
+                      shutil.copy2(src, dst_dir / arq)
+          PY
       - name: Conferir arquivos que o index.html pede
         run: |
-          set -e
-          faltando=0
-          # Caminhos literais em fetch/fetchJson: config.json e data/*.json
-          while IFS= read -r path; do
-            [ -z "$path" ] && continue
-            if [ ! -f "_site/$path" ]; then
-              echo "faltando em _site: $path"
-              faltando=1
-            else
-              echo "ok: $path"
-            fi
-          done < <(grep -oE 'config\.json|data/[A-Za-z0-9_.-]+\.json' index.html | sort -u)
-          if [ "$faltando" -ne 0 ]; then
-            echo "O _site não tem todos os JSON que index.html pede."
-            exit 1
-          fi
+          python3 - <<'PY'
+          import json, re, sys
+          from pathlib import Path
+
+          site = Path("_site")
+          faltando = []
+          for arq in ("config.json", "data/tags.json", "data/tags_roles.json"):
+              if not (site / arq).is_file():
+                  faltando.append(arq)
+              else:
+                  print(f"ok: {arq}")
+
+          cfg = json.loads((site / "config.json").read_text(encoding="utf-8"))
+          if "cidades" in cfg:
+              cidades = [c["id"] for c in cfg["cidades"] if c.get("ativo")]
+          else:
+              cidades = [cfg["cidade"].get("id", "rio")]
+
+          for cid in cidades:
+              obrig = ("events.json", "roles.json", "roles_fixos.json") if cid == "rio" else ("events.json",)
+              for arq in ("events.json", "roles.json", "roles_fixos.json"):
+                  rel = f"data/{cid}/{arq}"
+                  if arq in obrig or (Path("data") / cid / arq).is_file():
+                      if not (site / rel).is_file():
+                          faltando.append(rel)
+                      else:
+                          print(f"ok: {rel}")
+
+          html = Path("index.html").read_text(encoding="utf-8")
+          for path in sorted(set(re.findall(r"config\.json|data/[A-Za-z0-9_.-]+\.json", html))):
+              if not (site / path).is_file():
+                  faltando.append(path)
+
+          if faltando:
+              for path in sorted(set(faltando)):
+                  print(f"faltando em _site: {path}")
+              print("O _site não tem todos os JSON que index.html pede.")
+              sys.exit(1)
+          PY
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:

@@ -52,8 +52,8 @@ jobs:
           title: "Revisar importação automática (${{ steps.publicar.outputs.rotulo }}, ${{ steps.publicar.outputs.dia }})"
           body-path: relatorio.md
           add-paths: |
-            data/events.json
-            data/roles.json
+            data/*/events.json
+            data/*/roles.json
           labels: importacao-automatica
       - name: A main não mudou
         if: success() && steps.publicar.outputs.revisar == 'true'

@@ -40,5 +40,5 @@ jobs:
           title: "Evento da issue #${{ github.event.issue.number }}"
           body-path: relatorio.md
           add-paths: |
-            data/events.json
-            data/roles.json
+            data/*/events.json
+            data/*/roles.json

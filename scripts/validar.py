@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Valida data/events.json, data/descartados.json e os YAML de .github.
+"""Valida config.json, data/<cidade>/*.json, fontes*.json e os YAML de .github.
 
 Roda em todo PR (GitHub Actions) e localmente:
 
@@ -77,31 +77,200 @@ ALIASES = {
 FONTES_TECH = ROOT / "fontes.json"
 FONTES_ROLES = ROOT / "fontes_roles.json"
 DIAS_RRULE = {"MO", "TU", "WE", "TH", "FR", "SA", "SU"}
+ID_CIDADE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 
 
-def carregar_cidade() -> dict:
-    """Nome, variantes e fuso. A agenda só tem uma cidade: config.json."""
-    dados = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
-    cidade = dados.get("cidade")
-    if not isinstance(cidade, dict):
-        raise SystemExit("config.json precisa de um objeto «cidade»")
-    if not str(cidade.get("nome") or "").strip():
-        raise SystemExit("config.json: cidade.nome vazio")
-    if not str(cidade.get("fuso") or "").strip():
-        raise SystemExit("config.json: cidade.fuso vazio")
-    variantes = cidade.get("variantes")
-    if not isinstance(variantes, list) or not variantes:
-        raise SystemExit("config.json: cidade.variantes precisa ser uma lista")
-    return cidade
+def _fuso_valido(nome: str) -> bool:
+    try:
+        ZoneInfo(nome)
+    except Exception:
+        return False
+    return True
 
 
+def _normalizar_cidade(item: dict, *, legado: bool = False) -> tuple[dict | None, list[str]]:
+    """Valida e normaliza uma entrada de cidade de config.json."""
+    errs: list[str] = []
+    if not isinstance(item, dict):
+        return None, ["config.json: cidade precisa ser um objeto"]
+    if legado:
+        cid = str(item.get("id") or "rio").strip().lower()
+        nome = str(item.get("nome") or "").strip()
+        sigla = str(item.get("sigla") or ("Rio" if cid == "rio" else nome)).strip()
+        pais = str(item.get("pais") or "BR").strip()
+        moeda = str(item.get("moeda") or "BRL").strip()
+        lang_default = str(item.get("lang_default") or "pt").strip()
+        timezone = str(item.get("timezone") or item.get("fuso") or "").strip()
+        aliases = item.get("aliases") if "aliases" in item else item.get("variantes")
+        bairros = item.get("bairros") if "bairros" in item else []
+        ativo = bool(item.get("ativo", True))
+        onde = "config.json: cidade"
+        if not nome:
+            errs.append(f"{onde}.nome vazio")
+        if not timezone:
+            errs.append(f"{onde}.fuso vazio")
+        elif not _fuso_valido(timezone):
+            errs.append(f"{onde}.fuso inválido ({timezone})")
+        if not isinstance(aliases, list) or not aliases:
+            errs.append(f"{onde}.variantes precisa ser uma lista")
+        if not isinstance(bairros, list):
+            errs.append(f"{onde}.bairros precisa ser uma lista")
+    else:
+        cid = str(item.get("id") or "").strip().lower()
+        nome = str(item.get("nome") or "").strip()
+        sigla = str(item.get("sigla") or "").strip()
+        pais = str(item.get("pais") or "").strip()
+        moeda = str(item.get("moeda") or "").strip()
+        lang_default = str(item.get("lang_default") or "").strip()
+        timezone = str(item.get("timezone") or "").strip()
+        aliases = item.get("aliases")
+        bairros = item.get("bairros")
+        ativo = item.get("ativo")
+        onde = f"config.json: cidade {cid or '?'}"
+        if not cid or not ID_CIDADE.fullmatch(cid):
+            errs.append(f"{onde}: «id» inválido")
+        if not nome:
+            errs.append(f"{onde}: «nome» vazio")
+        if not sigla:
+            errs.append(f"{onde}: «sigla» vazio")
+        if not pais:
+            errs.append(f"{onde}: «pais» vazio")
+        if not moeda:
+            errs.append(f"{onde}: «moeda» vazio")
+        if not lang_default:
+            errs.append(f"{onde}: «lang_default» vazio")
+        if not timezone:
+            errs.append(f"{onde}: «timezone» vazio")
+        elif not _fuso_valido(timezone):
+            errs.append(f"{onde}: «timezone» inválido ({timezone})")
+        if not isinstance(aliases, list) or not aliases or not all(isinstance(a, str) and a.strip() for a in aliases):
+            errs.append(f"{onde}: «aliases» precisa ser uma lista não vazia de textos")
+        if not isinstance(bairros, list) or not all(isinstance(b, str) and b.strip() for b in bairros):
+            errs.append(f"{onde}: «bairros» precisa ser uma lista de textos")
+        if not isinstance(ativo, bool):
+            errs.append(f"{onde}: «ativo» precisa ser booleano")
+    if errs:
+        return None, errs
+    aliases_limpos = [str(a).strip() for a in aliases]
+    bairros_limpos = [str(b).strip() for b in bairros]
+    return {
+        "id": cid,
+        "nome": nome,
+        "sigla": sigla,
+        "pais": pais,
+        "moeda": moeda,
+        "lang_default": lang_default,
+        "timezone": timezone,
+        "aliases": aliases_limpos,
+        "bairros": bairros_limpos,
+        "ativo": bool(ativo),
+        # Compatibilidade com código/testes que liam o formato antigo.
+        "fuso": timezone,
+        "variantes": aliases_limpos,
+    }, []
+
+
+def erros_config(dados: object) -> list[str]:
+    """Valida config.json (lista «cidades» ou objeto legado «cidade»)."""
+    if not isinstance(dados, dict):
+        return ["config.json precisa ser um objeto"]
+    errs: list[str] = []
+    cidades: list[dict] = []
+    if "cidades" in dados:
+        lista = dados.get("cidades")
+        if not isinstance(lista, list) or not lista:
+            return ["config.json precisa de uma lista não vazia «cidades»"]
+        vistos: set[str] = set()
+        for item in lista:
+            norm, item_errs = _normalizar_cidade(item, legado=False)
+            errs.extend(item_errs)
+            if norm:
+                if norm["id"] in vistos:
+                    errs.append(f"config.json: id de cidade repetido ({norm['id']})")
+                vistos.add(norm["id"])
+                cidades.append(norm)
+    elif "cidade" in dados:
+        norm, item_errs = _normalizar_cidade(dados.get("cidade"), legado=True)
+        errs.extend(item_errs)
+        if norm:
+            cidades.append(norm)
+    else:
+        return ["config.json precisa de uma lista «cidades» ou objeto «cidade»"]
+    if not errs and not any(c["ativo"] for c in cidades):
+        errs.append("config.json precisa ter ao menos uma cidade ativa")
+    return errs
+
+
+def carregar_cidades(path: Path | None = None, *, apenas_ativas: bool = False) -> list[dict]:
+    """Carrega cidades de config.json (aceita lista «cidades» e o legado «cidade»)."""
+    arquivo = path or (ROOT / "config.json")
+    dados = json.loads(arquivo.read_text(encoding="utf-8"))
+    errs = erros_config(dados)
+    if errs:
+        raise SystemExit(errs[0])
+    cidades: list[dict] = []
+    if "cidades" in dados:
+        for item in dados["cidades"]:
+            norm, _ = _normalizar_cidade(item, legado=False)
+            if norm:
+                cidades.append(norm)
+    else:
+        norm, _ = _normalizar_cidade(dados["cidade"], legado=True)
+        if norm:
+            cidades.append(norm)
+    if apenas_ativas:
+        return [c for c in cidades if c["ativo"]]
+    return cidades
+
+
+def cidades_ativas(path: Path | None = None) -> list[dict]:
+    """Cidades com ativo=true em config.json."""
+    return carregar_cidades(path, apenas_ativas=True)
+
+
+def cidade_por_id(cidade_id: str, path: Path | None = None) -> dict | None:
+    alvo = (cidade_id or "").strip().lower()
+    for cidade in carregar_cidades(path):
+        if cidade["id"] == alvo:
+            return cidade
+    return None
+
+
+def carregar_cidade(path: Path | None = None) -> dict:
+    """Cidade padrão (rio se ativa, senão a primeira ativa em config.json)."""
+    ativas = cidades_ativas(path)
+    for cidade in ativas:
+        if cidade["id"] == "rio":
+            return cidade
+    return ativas[0]
+
+
+def dir_cidade(cidade_id: str | None = None, root: Path | None = None) -> Path:
+    base = root or ROOT
+    cid = (cidade_id or CIDADE["id"]).strip().lower()
+    return base / "data" / cid
+
+
+def caminhos_cidade(cidade_id: str | None = None, root: Path | None = None) -> dict[str, Path]:
+    pasta = dir_cidade(cidade_id, root)
+    return {
+        "dir": pasta,
+        "events": pasta / "events.json",
+        "roles": pasta / "roles.json",
+        "descartados": pasta / "descartados.json",
+        "fixos": pasta / "roles_fixos.json",
+    }
+
+
+CIDADES = carregar_cidades()
+CIDADES_ATIVAS = [c for c in CIDADES if c["ativo"]]
 CIDADE = carregar_cidade()
-FUSO = ZoneInfo(str(CIDADE["fuso"]))
+FUSO = ZoneInfo(str(CIDADE["timezone"]))
 RIO = FUSO
 REQUIRED = ["id", "title", "start", "format", "cost", "registration", "url", "tags"]
-DESCARTADOS = ROOT / "data" / "descartados.json"
-ROLES = ROOT / "data" / "roles.json"
-FIXOS = ROOT / "data" / "roles_fixos.json"
+DESCARTADOS = dir_cidade(CIDADE["id"]) / "descartados.json"
+ROLES = dir_cidade(CIDADE["id"]) / "roles.json"
+FIXOS = dir_cidade(CIDADE["id"]) / "roles_fixos.json"
 TAGS_ROLES = ROOT / "data" / "tags_roles.json"
 
 
@@ -377,8 +546,8 @@ def erros_origem(evento: dict, onde: str) -> list[str]:
     return errs
 
 
-def erros_arquivo_fontes(path: Path) -> list[str]:
-    """Cada fonte tem um id único no formato estável."""
+def erros_arquivo_fontes(path: Path, cidades_validas: set[str] | None = None) -> list[str]:
+    """Cada fonte tem um id único no formato estável e campo «cidade» válido."""
     nome = path.name
     if not path.exists():
         return [f"{nome}: arquivo ausente"]
@@ -388,6 +557,7 @@ def erros_arquivo_fontes(path: Path) -> list[str]:
         return [f"{nome} não é JSON válido ({exc.msg})"]
     if not isinstance(dados, dict) or not isinstance(dados.get("fontes"), list):
         return [f"{nome} precisa de uma lista «fontes»"]
+    validas = cidades_validas if cidades_validas is not None else {c["id"] for c in carregar_cidades()}
     errs: list[str] = []
     vistos: set[str] = set()
     for i, fonte in enumerate(dados["fontes"], 1):
@@ -398,10 +568,15 @@ def erros_arquivo_fontes(path: Path) -> list[str]:
         ident = fonte.get("id")
         if not isinstance(ident, str) or not ID_FONTE.fullmatch(ident):
             errs.append(f"{onde}: «id» inválido ({fonte.get('nome') or '?'})")
-            continue
-        if ident in vistos:
-            errs.append(f"{onde}: id repetido ({ident})")
-        vistos.add(ident)
+        else:
+            if ident in vistos:
+                errs.append(f"{onde}: id repetido ({ident})")
+            vistos.add(ident)
+        cidade = fonte.get("cidade")
+        if not isinstance(cidade, str) or not cidade.strip():
+            errs.append(f"{onde}: falta «cidade» ({ident or fonte.get('nome') or '?'})")
+        elif cidade.strip().lower() not in validas:
+            errs.append(f"{onde}: «cidade» desconhecida ({cidade})")
     return errs
 
 
@@ -531,21 +706,22 @@ def check(data: dict, vocab: set[str], descartadas: set[str] | None = None) -> l
     return errs
 
 
-def instante(valor: str, fim_do_dia: bool = False) -> dt.datetime | None:
+def instante(valor: str, fim_do_dia: bool = False, fuso: ZoneInfo | None = None) -> dt.datetime | None:
     """Data ISO. Dia sem hora vale o começo do dia, ou o fim se for o término."""
+    tz = fuso or RIO
     if len(valor) == 10:
         hora = "23:59:59" if fim_do_dia else "00:00:00"
-        return dt.datetime.fromisoformat(f"{valor}T{hora}").replace(tzinfo=RIO)
+        return dt.datetime.fromisoformat(f"{valor}T{hora}").replace(tzinfo=tz)
     try:
         quando = dt.datetime.fromisoformat(valor)
     except ValueError:
         return None
     if quando.tzinfo is None:
-        quando = quando.replace(tzinfo=RIO)
+        quando = quando.replace(tzinfo=tz)
     return quando
 
 
-def termina_antes(evento: dict) -> bool:
+def termina_antes(evento: dict, fuso: ZoneInfo | None = None) -> bool:
     """True se o fim é anterior ou igual ao início.
 
     Um fim na madrugada do dia seguinte (cruza a meia-noite) não conta:
@@ -554,7 +730,7 @@ def termina_antes(evento: dict) -> bool:
     inicio, fim = evento.get("start"), evento.get("end")
     if not isinstance(inicio, str) or not isinstance(fim, str):
         return False
-    a, b = instante(inicio, False), instante(fim, True)
+    a, b = instante(inicio, False, fuso), instante(fim, True, fuso)
     if a is None or b is None:
         return False
     return b <= a
@@ -590,21 +766,22 @@ def erro_rrule(rrule: str) -> str | None:
     return None
 
 
-def _vocab_roles() -> tuple[set[str], set[str]]:
-    dados = json.loads(TAGS_ROLES.read_text(encoding="utf-8"))
+def _vocab_roles(root: Path | None = None) -> tuple[set[str], set[str]]:
+    caminho = (root / "data" / "tags_roles.json") if root else TAGS_ROLES
+    dados = json.loads(caminho.read_text(encoding="utf-8"))
     tags = set(dados.get("tags") or {})
     categorias = {c.get("id") for c in dados.get("categories") or [] if isinstance(c, dict)}
     return tags, categorias
 
 
-def erros_extras_roles(eventos: list, categorias: set[str]) -> list[str]:
+def erros_extras_roles(eventos: list, categorias: set[str], fuso: ZoneInfo | None = None) -> list[str]:
     """Campos opcionais da Rolês e fim que cruza a meia-noite."""
     errs: list[str] = []
     for i, evento in enumerate(eventos):
         if not isinstance(evento, dict):
             continue
         onde = f"evento {i + 1} ({evento.get('id') or evento.get('title') or '?'})"
-        if termina_antes(evento):
+        if termina_antes(evento, fuso):
             errs.append(f"{onde}: termina antes de começar")
         categoria = evento.get("categoria")
         if categoria is not None and categoria not in categorias:
@@ -1368,31 +1545,91 @@ def check_github_yaml(root: Path | None = None) -> list[str]:
     return errs
 
 
-def main() -> int:
-    data = json.loads((ROOT / "data" / "events.json").read_text(encoding="utf-8"))
-    vocab = set(json.loads((ROOT / "data" / "tags.json").read_text(encoding="utf-8"))["tags"])
-    errs = check(data, vocab)
-    bruto = ler_descartados()
-    if isinstance(bruto, str):
-        errs.append(bruto)
+def validar_cidade(
+    cidade: dict,
+    vocab: set[str],
+    vocab_roles: set[str],
+    categorias: set[str],
+    root: Path | None = None,
+) -> tuple[list[str], dict[str, int]]:
+    """Valida todos os arquivos de dados de uma cidade ativa em data/<id>/."""
+    cid = cidade["id"]
+    fuso = ZoneInfo(str(cidade["timezone"]))
+    caminhos = caminhos_cidade(cid, root)
+    errs: list[str] = []
+    prefixo = f"data/{cid}"
+    contagem = {"tech": 0, "roles": 0, "fixos": 0}
+
+    bruto_desc = ler_descartados(caminhos["descartados"])
+    if isinstance(bruto_desc, str):
+        errs.append(f"{prefixo}/descartados.json: {bruto_desc}")
+        descartadas: set[str] = set()
     else:
-        errs.extend(erros_descartados(bruto))
-    roles = json.loads(ROLES.read_text(encoding="utf-8"))
-    vocab_roles, categorias = _vocab_roles()
-    errs.extend(f"roles.json: {e}" if not e.startswith("roles") else e for e in check(roles, vocab_roles))
-    if isinstance(roles.get("events"), list):
-        errs.extend(f"roles.json: {e}" for e in erros_extras_roles(roles["events"], categorias))
-    fixos = json.loads(FIXOS.read_text(encoding="utf-8"))
-    errs.extend(erros_fixos(fixos, vocab_roles, categorias))
-    errs.extend(erros_arquivo_fontes(FONTES_TECH))
-    errs.extend(erros_arquivo_fontes(FONTES_ROLES))
-    errs.extend(check_github_yaml())
+        errs.extend(f"{prefixo}: {e}" for e in erros_descartados(bruto_desc))
+        descartadas = chaves_descartadas(caminhos["descartados"])
+
+    if not caminhos["events"].exists():
+        errs.append(f"{prefixo}/events.json: arquivo ausente")
+    else:
+        data = json.loads(caminhos["events"].read_text(encoding="utf-8"))
+        contagem["tech"] = len(data.get("events") or []) if isinstance(data, dict) else 0
+        errs.extend(f"{prefixo}/events.json: {e}" for e in check(data, vocab, descartadas))
+
+    if caminhos["roles"].exists():
+        roles = json.loads(caminhos["roles"].read_text(encoding="utf-8"))
+        contagem["roles"] = len(roles.get("events") or []) if isinstance(roles, dict) else 0
+        errs.extend(f"{prefixo}/roles.json: {e}" for e in check(roles, vocab_roles, descartadas))
+        if isinstance(roles.get("events"), list):
+            errs.extend(f"{prefixo}/roles.json: {e}" for e in erros_extras_roles(roles["events"], categorias, fuso))
+    elif cid == "rio":
+        errs.append(f"{prefixo}/roles.json: arquivo ausente")
+
+    if caminhos["fixos"].exists():
+        fixos = json.loads(caminhos["fixos"].read_text(encoding="utf-8"))
+        contagem["fixos"] = len(fixos.get("events") or []) if isinstance(fixos, dict) else 0
+        errs.extend(f"{prefixo}/roles_fixos.json: {e}" for e in erros_fixos(fixos, vocab_roles, categorias))
+    elif cid == "rio":
+        errs.append(f"{prefixo}/roles_fixos.json: arquivo ausente")
+
+    return errs, contagem
+
+
+def main(root: Path | None = None) -> int:
+    base = root or ROOT
+    errs: list[str] = []
+    config_path = base / "config.json"
+    if not config_path.exists():
+        print("❌ a agenda tem problemas:\n  - config.json: arquivo ausente")
+        return 1
+    try:
+        config_raw = json.loads(config_path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as exc:
+        print(f"❌ a agenda tem problemas:\n  - config.json não é JSON válido ({exc.msg})")
+        return 1
+    errs.extend(erros_config(config_raw))
+    cidades_todas: list[dict] = []
+    ativas: list[dict] = []
+    if not errs:
+        cidades_todas = carregar_cidades(config_path)
+        ativas = [c for c in cidades_todas if c["ativo"]]
+    vocab = set(json.loads((base / "data" / "tags.json").read_text(encoding="utf-8"))["tags"])
+    vocab_roles, categorias = _vocab_roles(base)
+    totais = {"tech": 0, "roles": 0, "fixos": 0}
+    for cidade in ativas:
+        c_errs, c_totais = validar_cidade(cidade, vocab, vocab_roles, categorias, base)
+        errs.extend(c_errs)
+        for k in totais:
+            totais[k] += c_totais[k]
+    cidades_validas = {c["id"] for c in cidades_todas}
+    if cidades_validas:
+        errs.extend(erros_arquivo_fontes(base / "fontes.json", cidades_validas))
+        errs.extend(erros_arquivo_fontes(base / "fontes_roles.json", cidades_validas))
+    errs.extend(check_github_yaml(base))
     if errs:
         print("❌ a agenda tem problemas:")
         print("\n".join(f"  - {e}" for e in errs))
         return 1
-    n_fixos = len(fixos.get("events") or [])
-    print(f"✅ {len(data['events'])} eventos de tech, {len(roles['events'])} rolês e {n_fixos} fixos válidos.")
+    print(f"✅ {totais['tech']} eventos de tech, {totais['roles']} rolês e {totais['fixos']} fixos válidos.")
     return 0
 
 

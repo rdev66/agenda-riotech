@@ -232,8 +232,8 @@ class TestMigracao(unittest.TestCase):
 
 class TestDadosMigrados(unittest.TestCase):
     def test_amostra_do_repositorio(self):
-        events = json.loads((ROOT / "data" / "events.json").read_text(encoding="utf-8"))["events"]
-        roles = json.loads((ROOT / "data" / "roles.json").read_text(encoding="utf-8"))["events"]
+        events = json.loads((ROOT / "data" / "rio" / "events.json").read_text(encoding="utf-8"))["events"]
+        roles = json.loads((ROOT / "data" / "rio" / "roles.json").read_text(encoding="utf-8"))["events"]
         por_id = {e["id"]: e for e in events}
         por_role = {e["id"]: e for e in roles}
         zap = por_id["2026-04-02-iii-ciclo-do-programa-sandbox-rio"]

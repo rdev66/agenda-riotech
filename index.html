@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Agenda RioTech</title>
-<meta name="description" content="Eventos de tecnologia no Rio: software, IA, ciência, biotech, energia, hardware, fintech, economia criativa…">
-<meta property="og:title" content="Agenda RioTech">
-<meta property="og:description" content="Eventos de tecnologia no Rio: software, IA, ciência, biotech, energia, hardware, fintech, economia criativa…">
+<title>Agenda Tech</title>
+<meta name="description" content="Eventos de tecnologia na sua cidade: software, IA, ciência, biotech, energia, hardware, fintech, economia criativa…">
+<meta property="og:title" content="Agenda Tech">
+<meta property="og:description" content="Eventos de tecnologia na sua cidade: software, IA, ciência, biotech, energia, hardware, fintech, economia criativa…">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://rdev66.github.io/agenda-riotech/">
 <meta property="og:image" content="https://rdev66.github.io/agenda-riotech/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Agenda RioTech — eventos de tecnologia no Rio: software, IA, ciência, biotech…">
+<meta property="og:image:alt" content="Agenda Tech — eventos de tecnologia: software, IA, ciência, biotech…">
 <meta property="og:locale" content="pt_BR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#F3F5F1" media="(prefers-color-scheme: light)">
@@ -28,7 +28,7 @@
     if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
     var hash = (location.hash || "").replace(/^#/, "").toLowerCase();
     var agenda = hash === "roles" ? "roles" : (hash ? "tech" : (localStorage.getItem("riotech.agenda") === "roles" ? "roles" : "tech"));
-    if (agenda === "roles") document.title = "Rolês · Agenda Rio";
+    if (agenda === "roles") document.title = "Rolês · Agenda Tech";
     var key = agenda === "roles" ? "agenda-feedback-roles" : "agenda-feedback-tech";
     var raw = localStorage.getItem(key);
     if (!raw && agenda === "tech") raw = localStorage.getItem("agenda-feedback");
@@ -126,13 +126,26 @@ button { font: inherit; color: inherit; }
 .badge.age, .badge.lang { background: var(--chip); color: var(--ink); }
 .badge.cancel { background: var(--chip); color: var(--muted); }
 h1 {
-  font-family: var(--display); font-weight: 800; font-size: clamp(44px, 9vw, 76px); line-height: .92;
+  font-family: var(--display); font-weight: 800; font-size: clamp(36px, 7.5vw, 68px); line-height: .96;
   letter-spacing: -.035em; margin: 0; text-wrap: balance;
 }
 h1 .sun { color: var(--sun); }
+h1 .sigla {
+  color: var(--accent);
+  background: linear-gradient(transparent 72%, color-mix(in srgb, var(--sun) 42%, transparent) 72%);
+  padding-inline: .06em;
+  border-radius: 4px;
+}
 .tagline { margin: 12px 0 0; color: var(--muted); max-width: 46ch; font-size: 17px; }
 
 .tools { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.city-switcher[hidden] { display: none; }
+.city-select {
+  height: 36px; border: 1px solid var(--line); border-radius: 999px;
+  padding: 0 12px; background: var(--surface); color: var(--ink);
+  font-family: var(--mono); font-size: 12px; font-weight: 600; letter-spacing: .04em;
+  cursor: pointer;
+}
 .lang { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; padding: 3px; background: var(--surface); }
 .lang button {
   display: inline-flex; align-items: center; gap: 6px;
@@ -485,11 +498,14 @@ footer p { margin: 4px 0; }
   <div class="wrap">
     <div class="top-row">
       <div>
-        <p class="kicker" id="kicker" data-i18n="kicker">RioTech</p>
-        <h1>Agenda<span class="sun">.</span></h1>
-        <p class="tagline" data-i18n="tagline">Eventos de tecnologia no Rio, num lugar só. Feito pela comunidade.</p>
+        <p class="kicker" id="kicker" data-i18n="kicker"></p>
+        <h1 id="site-title">Agenda <span class="sigla" id="title-sigla"></span> Tech</h1>
+        <p class="tagline" data-i18n="tagline">Eventos de tecnologia, num lugar só. Feito pela comunidade.</p>
       </div>
       <div class="tools">
+        <div class="city-switcher" id="city-switcher" hidden>
+          <select id="city-select" class="city-select" aria-label="Cidade"></select>
+        </div>
         <div class="lang" role="group" aria-label="Idioma / Language">
           <button type="button" id="lang-pt" data-lang="pt" aria-pressed="true" aria-label="Português">
             <svg class="flag" viewBox="0 0 20 14" aria-hidden="true"><rect width="20" height="14" fill="#009B3A"/><polygon points="10,1.4 18.4,7 10,12.6 1.6,7" fill="#FEDD00"/><circle cx="10" cy="7" r="2.3" fill="#002776"/></svg>
@@ -627,14 +643,15 @@ footer p { margin: 4px 0; }
 
 <footer class="wrap">
   <p id="updated"></p>
-  <p data-i18n="sources">Fontes: Luma, Meetup, Sympla e o grupo da RioTech no WhatsApp. Confira sempre a página oficial antes de ir.</p>
+  <p data-i18n="sources">Fontes: Luma, Meetup, Sympla e a comunidade local. Confira sempre a página oficial antes de ir.</p>
 </footer>
 
 <script>
 (function () {
   "use strict";
-  var CIDADE = { nome: "", fuso: "UTC" };
-  var TZ = CIDADE.fuso;
+  var ACTIVE_CITIES = [];
+  var CIDADE = { id: "", nome: "", sigla: "", pais: "", moeda: "", lang_default: "", timezone: "UTC", aliases: [], bairros: [], ativo: true };
+  var TZ = CIDADE.timezone;
   function tzOffset(date) {
     var nome = "";
     new Intl.DateTimeFormat("en-US", {
@@ -653,7 +670,7 @@ footer p { margin: 4px 0; }
 
   var T = {
     pt: {
-      tagline: "Eventos de tecnologia no Rio, num lugar só. Feito pela comunidade.",
+      tagline: "Eventos de tecnologia em {cidade}, num lugar só. Feito pela comunidade.",
       search: "Buscar evento, lugar ou tema", what: "O que você procura?", loading: "Carregando eventos…",
       free: "Grátis", past: "Mostrar passados",
       count: function (n) { return n === 1 ? "1 evento" : n + " eventos"; },
@@ -674,19 +691,21 @@ footer p { margin: 4px 0; }
       addTitle: "Tem um evento?", addBody: "A agenda é aberta e vive no GitHub. Mande o link e ele entra na próxima atualização.",
       suggest: "Sugerir evento ↗",
       addIssue: "Sugerir pelo GitHub", addPR: "Editar os dados (PR)",
-      addNoRepo: "Por enquanto, mande o link no grupo da RioTech no WhatsApp.",
-      updated: "Atualizado em", sources: "Fontes: Luma, Meetup, Sympla e o grupo da RioTech no WhatsApp. Confira sempre a página oficial antes de ir.",
+      addNoRepo: "Por enquanto, mande o link no grupo da comunidade local.",
+      updated: "Atualizado em", sources: "Fontes: Luma, Meetup, Sympla e a comunidade local. Confira sempre a página oficial antes de ir.",
       fbAsk: "Como a agenda está te servindo?", fbVerde: "Uso sempre", fbAmarelo: "Às vezes", fbVermelho: "Não me serviu",
       fbWent: "Já foi a algum evento que descobriu aqui?", fbYes: "Sim", fbNotYet: "Ainda não",
       fbSuggest: "O que ajudaria?", fbIa: "Mais eventos de IA", fbWa: "Aviso no WhatsApp", fbBairro: "Filtro por bairro", fbGratis: "Eventos gratuitos",
       fbComment: "O que faria você usar mais?", fbSend: "Enviar", fbSkip: "Pular", fbDone: "Valeu! 🙌", fbGithub: "Prefere o GitHub?", fbClose: "Fechar",
       loadErr: "Não deu para carregar os eventos. Tente recarregar a página.", filtering: "Tag", locale: "pt-BR",
-      kicker: "RioTech · {cidade}", title: "Agenda RioTech",
+      kicker: "{cidade}", title: "Agenda {sigla} Tech", cityLabel: "Cidade",
+      metaDesc: "Eventos de tecnologia em {cidade}: software, IA, ciência, biotech, energia, hardware, fintech, economia criativa…",
+      metaAlt: "Agenda {sigla} Tech — eventos de tecnologia em {cidade}: software, IA, ciência, biotech…",
       fixo: "Fixo · confira antes", hoje: "Hoje", fds: "Este fim de semana", ingles: "Em inglês/internacional",
       noteRoles: "Confira sempre a página oficial: horário, preço e classificação etária mudam.", tablist: "Agendas"
     },
     en: {
-      tagline: "Rio's tech events, all in one place. Made by the community.",
+      tagline: "Tech events in {cidade}, all in one place. Made by the community.",
       search: "Search events, venues or topics", what: "What are you after?", loading: "Loading events…",
       free: "Free", past: "Show past events",
       count: function (n) { return n === 1 ? "1 event" : n + " events"; },
@@ -707,19 +726,21 @@ footer p { margin: 4px 0; }
       addTitle: "Got an event?", addBody: "This calendar is open and lives on GitHub. Send the link and it goes in with the next update.",
       suggest: "Suggest an event ↗",
       addIssue: "Suggest on GitHub", addPR: "Edit the data (PR)",
-      addNoRepo: "For now, drop the link in the RioTech WhatsApp group.",
-      updated: "Updated", sources: "Sources: Luma, Meetup, Sympla and the RioTech WhatsApp group. Always check the official page before you go.",
+      addNoRepo: "For now, drop the link in the local community group.",
+      updated: "Updated", sources: "Sources: Luma, Meetup, Sympla and the local community. Always check the official page before you go.",
       fbAsk: "How useful is the agenda for you?", fbVerde: "I use it all the time", fbAmarelo: "Sometimes", fbVermelho: "Not useful",
       fbWent: "Have you been to an event you found here?", fbYes: "Yes", fbNotYet: "Not yet",
       fbSuggest: "What would help?", fbIa: "More AI events", fbWa: "WhatsApp alerts", fbBairro: "Filter by neighborhood", fbGratis: "Free events",
       fbComment: "What would make you use it more?", fbSend: "Send", fbSkip: "Skip", fbDone: "Thanks! 🙌", fbGithub: "Prefer GitHub?", fbClose: "Close",
       loadErr: "Couldn't load the events. Try reloading the page.", filtering: "Tag", locale: "en-GB",
-      kicker: "RioTech · {cidade}", title: "Agenda RioTech",
+      kicker: "{cidade}", title: "Agenda {sigla} Tech", cityLabel: "City",
+      metaDesc: "Tech events in {cidade}: software, AI, science, biotech, energy, hardware, fintech, creative economy…",
+      metaAlt: "Agenda {sigla} Tech — tech events in {cidade}: software, AI, science, biotech…",
       fixo: "Recurring · check first", hoje: "Today", fds: "This weekend", ingles: "In English / international",
       noteRoles: "Always check the official page: time, price and age limit change.", tablist: "Calendars"
     },
     pn: {
-      tagline: "Los eventos tech do Rio, todo junto num lugarcito só. Hecho por la comunidade.",
+      tagline: "Los eventos tech en {cidade}, todo junto num lugarcito só. Hecho por la comunidade.",
       search: "Buscá evento, lugar o tema", what: "¿Qué cê tá buscando, parcero?", loading: "Cargando los eventos…",
       free: "De graça", past: "Ver los que ya pasaron",
       count: function (n) { return n === 1 ? "1 eventito" : n + " eventos"; },
@@ -740,14 +761,16 @@ footer p { margin: 4px 0; }
       addTitle: "¿Tenés un evento?", addBody: "La agenda es abierta y vive no GitHub. Mandá el link y entra na próxima atualização.",
       suggest: "Sugerí un evento ↗",
       addIssue: "Sugerí por GitHub", addPR: "Editá los datos (PR)",
-      addNoRepo: "Por ahora, mandá el link no grupo da RioTech no WhatsApp.",
-      updated: "Actualizado em", sources: "Fuentes: Luma, Meetup, Sympla y el grupo da RioTech no WhatsApp. Chequeá siempre la página oficial antes de ir.",
+      addNoRepo: "Por ahora, mandá el link no grupo da comunidade local.",
+      updated: "Actualizado em", sources: "Fuentes: Luma, Meetup, Sympla y la comunidade local. Chequeá siempre la página oficial antes de ir.",
       fbAsk: "¿Cómo la agenda te está sirviendo?", fbVerde: "La uso sempre", fbAmarelo: "Às veces", fbVermelho: "No me sirvió",
       fbWent: "¿Ya fuiste a algún evento que descubriste acá?", fbYes: "Sí", fbNotYet: "Todavía no",
       fbSuggest: "¿Qué te ayudaría?", fbIa: "Más eventos de IA", fbWa: "Aviso no WhatsApp", fbBairro: "Filtro por barrio", fbGratis: "Eventos de graça",
       fbComment: "¿Qué te haría usarla más?", fbSend: "Mandar", fbSkip: "Pular", fbDone: "¡Valeu! 🙌", fbGithub: "¿Preferís el GitHub?", fbClose: "Cerrar",
       loadErr: "No deu para cargar los eventos. Recargá la página.", filtering: "Tag", locale: "es",
-      kicker: "RioTech · {cidade}", title: "Agenda RioTech",
+      kicker: "{cidade}", title: "Agenda {sigla} Tech", cityLabel: "Ciudad",
+      metaDesc: "Eventos de tecnología en {cidade}: software, IA, ciencia, biotech, energía, hardware, fintech, economía creativa…",
+      metaAlt: "Agenda {sigla} Tech — eventos de tecnología en {cidade}: software, IA, ciencia, biotech…",
       fixo: "Fixo · chequeá antes", hoje: "Hoy", fds: "Este finde", ingles: "En inglés / internacional",
       noteRoles: "Chequeá siempre la página oficial: horário, precio y edad mudan.", tablist: "Agendas"
     }
@@ -756,8 +779,8 @@ footer p { margin: 4px 0; }
   var AGENDA_COPY = {
     roles: {
       pt: {
-        kicker: "{cidade} · Rolês", title: "Rolês · Agenda Rio",
-        tagline: "A vida social do Rio para quem é de tech: festas, rodas, cinema, comunidades e rolê ao ar livre.",
+        kicker: "{cidade} · Rolês", title: "Rolês · Agenda {sigla} Tech",
+        tagline: "A vida social de {cidade} para quem é de tech: festas, rodas, cinema, comunidades e rolê ao ar livre.",
         search: "Buscar rolê, lugar ou estilo", what: "Que rolê?",
         addTitle: "Tem um rolê?", addBody: "Manda o link da página oficial. A agenda confere e publica.",
         suggest: "Sugerir rolê ↗", addIssue: "Sugerir pelo GitHub",
@@ -766,8 +789,8 @@ footer p { margin: 4px 0; }
         fbIa: "Mais rolês de comunidade", fbWa: "Aviso no WhatsApp", fbBairro: "Filtro por bairro", fbGratis: "Rolês gratuitos"
       },
       en: {
-        kicker: "{cidade} · Rolês", title: "Rolês · Rio Agenda",
-        tagline: "Rio's social life for tech people: parties, music, special cinema, communities and the outdoors.",
+        kicker: "{cidade} · Rolês", title: "Rolês · Agenda {sigla} Tech",
+        tagline: "Social life in {cidade} for tech people: parties, music, special cinema, communities and the outdoors.",
         search: "Search a hangout, place or vibe", what: "What kind of hangout?",
         addTitle: "Got a hangout?", addBody: "Send the official page. The agenda checks it and publishes it.",
         suggest: "Suggest a hangout ↗", addIssue: "Suggest on GitHub",
@@ -776,8 +799,8 @@ footer p { margin: 4px 0; }
         fbIa: "More community hangouts", fbWa: "WhatsApp alerts", fbBairro: "Filter by neighborhood", fbGratis: "Free hangouts"
       },
       pn: {
-        kicker: "{cidade} · Rolês", title: "Rolês · Agenda Rio",
-        tagline: "La vida social do Rio pra quem é de tech: festas, rodas, cine, comunidades y rolê al aire libre.",
+        kicker: "{cidade} · Rolês", title: "Rolês · Agenda {sigla} Tech",
+        tagline: "La vida social de {cidade} pra quem é de tech: festas, rodas, cine, comunidades y rolê al aire libre.",
         search: "Buscá rolê, lugar o estilo", what: "¿Qué rolê, parcero?",
         addTitle: "¿Tenés un rolê?", addBody: "Mandá el link de la página oficial. La agenda chequea y publica.",
         suggest: "Sugerí un rolê ↗", addIssue: "Sugerí por GitHub",
@@ -792,7 +815,7 @@ footer p { margin: 4px 0; }
     eletronica: "♪", funk: "♪", "samba-roda": "♪", pagode: "♪", rock: "♪", hiphop: "♪", forro: "♪", lgbtqia: "♥", "festa-popular": "⚑",
     shows: "♪", mostras: "▶", cineclubes: "▶", "pre-estreias": "▶", festivais: "▶", nomades: "✈", expats: "✈", idiomas: "Aa",
     "jogos-tabuleiro": "GG", "nerd-geek": "GG", leitura: "Aa", exposicoes: "▣", palestras: "Mic", corrida: "→", trilha: "↗", volei: "●",
-    web3: "W3", games: "GG", design: "Aa", produto: "PM", startups: "↗", investimento: "R$", founders: "↗",
+    web3: "W3", games: "GG", design: "Aa", produto: "PM", startups: "↗", investimento: "$", founders: "↗",
     empreendedorismo: "↗", inovacao: "✦", networking: "Oi", conferencia: "Mic", meetup: "Oi", workshop: "Lab",
     hackathon: "#", palestra: "Mic", carreira: "CV", educacao: "Edu", comunidade: "Oi", "impacto-social": "♥", diversidade: "♥", "open-source": "OS" };
 
@@ -817,7 +840,8 @@ footer p { margin: 4px 0; }
     gc.count({ path: path, title: title, event: true });
   }
   function countPage() {
-    var path = state.agenda === "roles" ? "/roles" : "/";
+    var base = CIDADE && CIDADE.id && CIDADE.id !== "rio" ? "/" + CIDADE.id : "";
+    var path = state.agenda === "roles" ? base + "/roles" : (base || "/");
     var title = document.title;
     if (state.countedPath === path) return;
     var tries = 0;
@@ -834,10 +858,36 @@ footer p { margin: 4px 0; }
     })();
   }
   function langSlug(code) { return code === "pn" ? "portunhol" : code; }
+  function langForCity(cidade) {
+    var raw = String((cidade && cidade.lang_default) || "").toLowerCase();
+    if (raw.indexOf("en") === 0) return "en";
+    if (raw.indexOf("es") === 0 || raw === "pn") return "pn";
+    if (raw.indexOf("pt") === 0) return "pt";
+    var nav = (navigator.language || "en").toLowerCase();
+    if (nav.indexOf("pt") === 0) return "pt";
+    if (nav.indexOf("es") === 0) return "pn";
+    return "en";
+  }
+  function activeLocale() {
+    var pais = (CIDADE && CIDADE.pais) ? String(CIDADE.pais).toUpperCase() : "";
+    var saved = load("riotech.lang");
+    if (!saved && CIDADE && CIDADE.lang_default) {
+      var dl = String(CIDADE.lang_default).toLowerCase();
+      if (dl.indexOf("-") >= 0) return dl;
+      return pais ? dl + "-" + pais : dl;
+    }
+    if (state.lang === "pt") return pais === "PT" ? "pt-PT" : "pt-BR";
+    if (state.lang === "en") return pais === "US" ? "en-US" : "en-GB";
+    if (state.lang === "pn") return pais === "ES" ? "es-ES" : "es";
+    return (CIDADE && CIDADE.lang_default) || "en";
+  }
   function t(k) {
     var pack = AGENDA_COPY[state.agenda] && AGENDA_COPY[state.agenda][state.lang];
     var v = (pack && Object.prototype.hasOwnProperty.call(pack, k)) ? pack[k] : T[state.lang][k];
-    if (typeof v === "string" && CIDADE.nome) return v.split("{cidade}").join(CIDADE.nome);
+    if (typeof v === "string") {
+      if (CIDADE.nome) v = v.split("{cidade}").join(CIDADE.nome);
+      if (CIDADE.sigla) v = v.split("{sigla}").join(CIDADE.sigla);
+    }
     return v;
   }
   function agendaValor() { return state.agenda === "roles" ? "social" : "tech"; }
@@ -861,7 +911,7 @@ footer p { margin: 4px 0; }
     return new Date(parseStart(e.start).getTime() + 2 * 3600e3);
   }
   function parts(d, opts) {
-    var o = {}; new Intl.DateTimeFormat(t("locale"), Object.assign({ timeZone: TZ }, opts)).formatToParts(d)
+    var o = {}; new Intl.DateTimeFormat(activeLocale(), Object.assign({ timeZone: TZ }, opts)).formatToParts(d)
       .forEach(function (p) { o[p.type] = p.value; }); return o;
   }
   function ymd(d) { var p = new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" }).format(d); return p; }
@@ -876,7 +926,7 @@ footer p { margin: 4px 0; }
     return (new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])).getUTCDay() + 6) % 7;
   }
   function mondayOf(ymdStr) { return addDaysYmd(ymdStr, -weekdayMon0(ymdStr)); }
-  function rioTodayYmd() { return ymd(new Date()); }
+  function cityTodayYmd() { return ymd(new Date()); }
   function spanYmd(e) { return [ymd(parseStart(e.start)), ymd(parseEnd(e))]; }
   // Festa que termina na madrugada seguinte marca só o dia em que começa.
   function displaySpan(e) {
@@ -894,13 +944,23 @@ footer p { margin: 4px 0; }
     return Math.round(ms / 86400000) + 1 > 7;
   }
   function weekendYmds() {
-    var today = rioTodayYmd();
+    var today = cityTodayYmd();
     var wd = weekdayMon0(today);
     var sat = wd === 6 ? addDaysYmd(today, -1) : addDaysYmd(today, 5 - wd);
     return [sat, addDaysYmd(sat, 1)];
   }
-  function zonaDe(e) {
+  function cityZones() {
     var zones = TAGS.zones || [];
+    var bairros = (CIDADE && Array.isArray(CIDADE.bairros)) ? CIDADE.bairros : [];
+    if (!bairros.length) return zones;
+    var set = {};
+    bairros.forEach(function (b) { set[String(b).toLowerCase()] = 1; });
+    return zones.filter(function (z) {
+      return (z.bairros || []).some(function (b) { return !!set[String(b).toLowerCase()]; });
+    });
+  }
+  function zonaDe(e) {
+    var zones = cityZones();
     var alvo = (e.bairro || "").toLowerCase();
     var i, j, nome;
     for (i = 0; i < zones.length; i++) {
@@ -923,7 +983,7 @@ footer p { margin: 4px 0; }
     return best;
   }
   function anchorWeek() {
-    var today = rioTodayYmd();
+    var today = cityTodayYmd();
     var now = new Date();
     var future = DATA.events.filter(function (e) { return parseEnd(e) >= now; })
       .sort(function (a, b) { return parseStart(a.start) - parseStart(b.start); });
@@ -948,7 +1008,7 @@ footer p { margin: 4px 0; }
     b.setAttribute("aria-pressed", dark ? "true" : "false");
     b.setAttribute("aria-label", dark ? t("themeToLight") : t("themeToDark"));
   }
-  function fmtTime(d) { return new Intl.DateTimeFormat(t("locale"), { timeZone: TZ, hour: "2-digit", minute: "2-digit", hour12: false }).format(d); }
+  function fmtTime(d) { return new Intl.DateTimeFormat(activeLocale(), { timeZone: TZ, hour: "2-digit", minute: "2-digit", hour12: false }).format(d); }
   function cap(s) { return s ? s.charAt(0).toUpperCase() + s.slice(1) : s; }
 
   function tagLabel(id) { var x = TAGS.tags[id]; return x ? (x[state.lang] || x.pt) : id; }
@@ -994,7 +1054,7 @@ footer p { margin: 4px 0; }
     if (!state.past && parseEnd(e) < now) return false;
     if (state.free && e.cost.type !== "gratis") return false;
     if (state.agenda === "roles") {
-      var today = rioTodayYmd();
+      var today = cityTodayYmd();
       if (state.hoje && !overlapsReal(e, today, today)) return false;
       if (state.fds) {
         var fds = weekendYmds();
@@ -1020,12 +1080,37 @@ footer p { margin: 4px 0; }
     return true;
   }
 
+  function formatCurrency(amount) {
+    var moeda = (CIDADE && CIDADE.moeda) || "";
+    if (!moeda) return String(amount);
+    try {
+      return new Intl.NumberFormat(activeLocale(), {
+        style: "currency",
+        currency: moeda,
+        minimumFractionDigits: Number.isInteger(amount) ? 0 : 2,
+        maximumFractionDigits: 2
+      }).format(amount);
+    } catch (e) {
+      return moeda + " " + amount;
+    }
+  }
+
   function costText(e) {
     var c = e.cost || { type: "desconhecido" };
-    if (state.lang === "pt" && c.text) return c.text;
     var base = t("cost")[c.type] || t("cost").desconhecido;
-    var m = c.text && c.text.match(/R\$\s?[\d.,]+(\s?[–-]\s?(R\$\s?)?[\d.,]+)?/);
-    return m && c.type !== "gratis" ? base + " · " + m[0] : base;
+    if (c.type === "gratis") return base;
+    if (typeof c.amount === "number" && !isNaN(c.amount)) {
+      return base + " · " + formatCurrency(c.amount);
+    }
+    var txt = c.text ? String(c.text).trim() : "";
+    if (!txt) return base;
+    if (/^\d+(?:[.,]\d{1,2})?$/.test(txt)) {
+      var n = parseFloat(txt.replace(",", "."));
+      if (!isNaN(n)) return base + " · " + formatCurrency(n);
+    }
+    if (state.lang === langForCity(CIDADE)) return txt;
+    var m = txt.match(/(?:(?:R\$|US\$|[€$£]|BRL|EUR|USD|GBP)\s?[\d.,]+(?:\s?[–-]\s?(?:(?:R\$|US\$|[€$£]|BRL|EUR|USD|GBP)\s?)?[\d.,]+)?|[\d.,]+\s?€)/i);
+    return m ? base + " · " + m[0] : base;
   }
 
   function gcalLink(e) {
@@ -1147,7 +1232,7 @@ footer p { margin: 4px 0; }
     document.getElementById("week-label").textContent = formatWeek(start);
     document.getElementById("week-prev").setAttribute("aria-label", t("prevWeek"));
     document.getElementById("week-next").setAttribute("aria-label", t("nextWeek"));
-    var today = rioTodayYmd();
+    var today = cityTodayYmd();
     var box = document.getElementById("week-days");
     box.replaceChildren();
     for (var i = 0; i < 7; i++) {
@@ -1269,7 +1354,7 @@ footer p { margin: 4px 0; }
       items.push({ id: "t-fds", text: t("fds"), flip: function () { state.fds = !state.fds; } });
       items.push({ id: "t-free", text: t("free"), flip: function () { state.free = !state.free; } });
       items.push({ id: "t-ingles", text: t("ingles"), flip: function () { state.ingles = !state.ingles; } });
-      (TAGS.zones || []).forEach(function (z) {
+      cityZones().forEach(function (z) {
         items.push({ id: "z-" + z.id, text: (z.label && (z.label[state.lang] || z.label.pt)) || z.id, flip: function () { state.zonas[z.id] = !state.zonas[z.id]; } });
       });
     } else {
@@ -1307,7 +1392,7 @@ footer p { margin: 4px 0; }
       suggest.href = issue;
       suggest.hidden = false;
       box.appendChild(el("a", { class: "btn primary", href: issue, target: "_blank", rel: "noopener", text: t("addIssue") + " ↗", onclick: function () { track("cta/sugerir", "Sugerir evento"); } }));
-      var arquivo = state.agenda === "roles" ? "data/roles.json" : "data/events.json";
+      var arquivo = "data/" + CIDADE.id + "/" + (state.agenda === "roles" ? "roles.json" : "events.json");
       box.appendChild(el("a", { class: "btn", href: base + "/blob/main/" + arquivo, target: "_blank", rel: "noopener", text: t("addPR") }));
     } else {
       suggest.hidden = true;
@@ -1315,9 +1400,30 @@ footer p { margin: 4px 0; }
     }
   }
 
+  function syncCityTitleAndMeta() {
+    var siglaEl = document.getElementById("title-sigla");
+    if (siglaEl) siglaEl.textContent = CIDADE.sigla || CIDADE.nome || "";
+    var citySelect = document.getElementById("city-select");
+    if (citySelect) citySelect.setAttribute("aria-label", t("cityLabel"));
+    var pageTitle = t("title");
+    document.title = pageTitle;
+    var metaDesc = t("metaDesc");
+    var metaAlt = t("metaAlt");
+    var descEl = document.querySelector('meta[name="description"]');
+    if (descEl) descEl.setAttribute("content", metaDesc);
+    var ogTitle = document.querySelector('meta[property="og:title"]');
+    if (ogTitle) ogTitle.setAttribute("content", pageTitle);
+    var ogDesc = document.querySelector('meta[property="og:description"]');
+    if (ogDesc) ogDesc.setAttribute("content", metaDesc);
+    var ogAlt = document.querySelector('meta[property="og:image:alt"]');
+    if (ogAlt) ogAlt.setAttribute("content", metaAlt);
+    var ogLoc = document.querySelector('meta[property="og:locale"]');
+    if (ogLoc) ogLoc.setAttribute("content", activeLocale().replace("-", "_"));
+  }
+
   function applyLang(lang) {
-    state.lang = T[lang] ? lang : "pt";
-    document.documentElement.lang = state.lang === "en" ? "en" : (state.lang === "pn" ? "es" : "pt-BR");
+    state.lang = T[lang] ? lang : langForCity(CIDADE);
+    document.documentElement.lang = activeLocale();
     document.querySelectorAll("[data-i18n]").forEach(function (n) { var v = t(n.dataset.i18n); if (typeof v === "string") n.textContent = v; });
     document.querySelectorAll("[data-i18n-placeholder]").forEach(function (n) { n.placeholder = t(n.dataset.i18nPlaceholder); });
     document.querySelectorAll("[data-i18n-aria]").forEach(function (n) {
@@ -1326,7 +1432,7 @@ footer p { margin: 4px 0; }
       n.setAttribute("aria-label", v);
       if (n.closest && n.closest("#feedback")) n.title = v;
     });
-    document.title = t("title");
+    syncCityTitleAndMeta();
     var note = document.getElementById("agenda-note");
     if (note) {
       note.hidden = state.agenda !== "roles";
@@ -1338,7 +1444,7 @@ footer p { margin: 4px 0; }
     if (DATA.updated) {
       var d = new Date(DATA.updated + "T12:00:00" + tzOffset());
       document.getElementById("updated").textContent = t("updated") + " " +
-        new Intl.DateTimeFormat(t("locale"), { timeZone: TZ, day: "numeric", month: "long", year: "numeric" }).format(d) + ".";
+        new Intl.DateTimeFormat(activeLocale(), { timeZone: TZ, day: "numeric", month: "long", year: "numeric" }).format(d) + ".";
     }
     if (TAGS.categories && !TAGS.intents) TAGS.intents = TAGS.categories;
     if (state.agenda === "roles" && TAGS.categories) TAGS.intents = TAGS.categories;
@@ -1400,7 +1506,7 @@ footer p { margin: 4px 0; }
     var n = raw ? parseInt(raw, 10) : 0;
     return { n: isNaN(n) ? 0 : n, retorno: "" };
   }
-  function rioDay() {
+  function cityDay() {
     return new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
   }
   function postFeedback(body) {
@@ -1433,13 +1539,13 @@ footer p { margin: 4px 0; }
     var v = readVisits();
     v.n += 1;
     store("agenda-visitas", JSON.stringify({ n: v.n, retorno: v.retorno || "" }));
-    if (v.n < 2 || v.retorno === rioDay()) return v.n;
+    if (v.n < 2 || v.retorno === cityDay()) return v.n;
     var tries = 0;
     (function waitGc() {
       var gc = window.goatcounter;
       if (gc && gc.count && !trackingOff()) {
         gc.count({ path: "retorno", title: "Retorno", event: true });
-        v.retorno = rioDay();
+        v.retorno = cityDay();
         store("agenda-visitas", JSON.stringify({ n: v.n, retorno: v.retorno }));
         return;
       }
@@ -1538,7 +1644,7 @@ footer p { margin: 4px 0; }
     var lang = state.lang === "en" || state.lang === "pn" ? state.lang : "pt";
     saveProgress(resposta, 1, light);
     track("feedback/" + light, light);
-    sendOrQueue({ resposta: resposta, etapa: 1, lang: lang, semaforo: light, visitas: visitasN, agenda: agendaValor() });
+    sendOrQueue({ resposta: resposta, etapa: 1, lang: lang, semaforo: light, visitas: visitasN, agenda: agendaValor(), cidade: CIDADE.id });
     showStep(2);
   }
   function honeypotFilled() {
@@ -1564,6 +1670,7 @@ footer p { margin: 4px 0; }
       resposta: prior.resposta,
       etapa: 2,
       agenda: agendaValor(),
+      cidade: CIDADE.id,
       foi_evento: foi ? foi.value === "sim" : null,
       sugestoes: sugestoes,
       comentario: comentario
@@ -1669,7 +1776,7 @@ footer p { margin: 4px 0; }
     return out;
   }
   function expandirFixos(fixos) {
-    var hoje = rioTodayYmd();
+    var hoje = cityTodayYmd();
     var fim = addDaysYmd(hoje, 28);
     var now = new Date();
     var out = [];
@@ -1704,8 +1811,9 @@ footer p { margin: 4px 0; }
       return r.json();
     });
   }
+  function bundleKey(cidadeId, agenda) { return cidadeId + ":" + agenda; }
   function aplicarBundle(agenda) {
-    var b = bundles[agenda];
+    var b = bundles[bundleKey(CIDADE.id, agenda)];
     if (agenda === "roles") {
       DATA = { updated: b[0].updated, events: (b[0].events || []).concat(expandirFixos(b[2] || { events: [] })) };
       TAGS = b[1];
@@ -1759,14 +1867,27 @@ footer p { margin: 4px 0; }
     if (painel) painel.setAttribute("aria-labelledby", state.agenda === "roles" ? "tab-roles" : "tab-tech");
   }
   function ensure(agenda, done) {
-    if (bundles[agenda]) { done(); return; }
-    var urls = agenda === "roles"
-      ? ["data/roles.json", "data/tags_roles.json", "data/roles_fixos.json"]
-      : ["data/events.json", "data/tags.json"];
-    Promise.all(urls.map(fetchJson)).then(function (res) {
-      bundles[agenda] = res;
-      done();
-    }).catch(function () { done(true); });
+    var cid = CIDADE.id;
+    var key = bundleKey(cid, agenda);
+    if (bundles[key]) { done(); return; }
+    if (agenda === "roles") {
+      Promise.all([
+        fetchJson("data/" + cid + "/roles.json"),
+        fetchJson("data/tags_roles.json"),
+        fetchJson("data/" + cid + "/roles_fixos.json").catch(function () { return { events: [] }; })
+      ]).then(function (res) {
+        bundles[key] = res;
+        done();
+      }).catch(function () { done(true); });
+    } else {
+      Promise.all([
+        fetchJson("data/" + cid + "/events.json"),
+        fetchJson("data/tags.json")
+      ]).then(function (res) {
+        bundles[key] = res;
+        done();
+      }).catch(function () { done(true); });
+    }
   }
   function selectAgenda(agenda, opts) {
     opts = opts || {};
@@ -1781,10 +1902,11 @@ footer p { margin: 4px 0; }
     syncTabs();
     syncFeedback();
     var list = document.getElementById("list");
-    var pedido = agenda;
-    if (!bundles[agenda]) list.replaceChildren(el("p", { class: "empty", text: t("loading") }));
+    var pedidoAgenda = agenda;
+    var pedidoCidade = CIDADE.id;
+    if (!bundles[bundleKey(pedidoCidade, pedidoAgenda)]) list.replaceChildren(el("p", { class: "empty", text: t("loading") }));
     ensure(agenda, function (err) {
-      if (state.agenda !== pedido) return;
+      if (state.agenda !== pedidoAgenda || CIDADE.id !== pedidoCidade) return;
       if (err) {
         list.replaceChildren(el("p", { class: "empty", text: t("loadErr") }));
         return;
@@ -1793,6 +1915,115 @@ footer p { margin: 4px 0; }
       if (mudou) restaurarFiltros(agenda);
       applyLang(state.lang);
       countPage();
+    });
+  }
+
+  function parseConfig(cfg) {
+    if (cfg && Array.isArray(cfg.cidades) && cfg.cidades.length) {
+      return cfg.cidades.map(function (c) {
+        return {
+          id: String(c.id || "").trim().toLowerCase(),
+          nome: c.nome || "",
+          sigla: c.sigla || c.nome || "",
+          pais: c.pais || "",
+          moeda: c.moeda || "",
+          lang_default: c.lang_default || "",
+          timezone: c.timezone || c.fuso || "UTC",
+          aliases: Array.isArray(c.aliases) ? c.aliases : [],
+          bairros: Array.isArray(c.bairros) ? c.bairros : [],
+          ativo: c.ativo !== false
+        };
+      }).filter(function (c) { return c.id && c.nome && c.timezone; });
+    }
+    if (cfg && cfg.cidade && cfg.cidade.nome && cfg.cidade.fuso) {
+      var old = cfg.cidade;
+      var id = String(old.id || "rio").trim().toLowerCase();
+      return [{
+        id: id,
+        nome: old.nome,
+        sigla: old.sigla || (id === "rio" ? "Rio" : old.nome),
+        pais: old.pais || "BR",
+        moeda: old.moeda || "BRL",
+        lang_default: old.lang_default || "pt",
+        timezone: old.fuso,
+        aliases: Array.isArray(old.variantes) ? old.variantes : [],
+        bairros: Array.isArray(old.bairros) ? old.bairros : [],
+        ativo: old.ativo !== false
+      }];
+    }
+    return [];
+  }
+
+  function findActiveCity(id) {
+    var alvo = String(id || "").trim().toLowerCase();
+    for (var i = 0; i < ACTIVE_CITIES.length; i++) {
+      if (ACTIVE_CITIES[i].id === alvo) return ACTIVE_CITIES[i];
+    }
+    return null;
+  }
+
+  function resolveInitialCity() {
+    var param = "";
+    try {
+      param = new URLSearchParams(location.search).get("cidade") || "";
+    } catch (e) {}
+    var fromUrl = findActiveCity(param);
+    if (fromUrl) {
+      store("agenda.cidade", fromUrl.id);
+      return fromUrl;
+    }
+    var fromStorage = findActiveCity(load("agenda.cidade"));
+    if (fromStorage) return fromStorage;
+    return findActiveCity("rio") || ACTIVE_CITIES[0];
+  }
+
+  function syncCitySelector() {
+    var wrap = document.getElementById("city-switcher");
+    var sel = document.getElementById("city-select");
+    if (!wrap || !sel) return;
+    if (ACTIVE_CITIES.length <= 1) {
+      wrap.hidden = true;
+      sel.replaceChildren();
+      return;
+    }
+    sel.replaceChildren();
+    ACTIVE_CITIES.forEach(function (c) {
+      var opt = el("option", { value: c.id, text: c.nome });
+      if (c.id === CIDADE.id) opt.selected = true;
+      sel.appendChild(opt);
+    });
+    sel.value = CIDADE.id;
+    wrap.hidden = false;
+  }
+
+  function selectCity(nextId, opts) {
+    opts = opts || {};
+    var next = findActiveCity(nextId);
+    if (!next || next.id === CIDADE.id) return;
+    CIDADE = next;
+    TZ = next.timezone;
+    store("agenda.cidade", next.id);
+    if (!opts.keepUrl) {
+      try {
+        var params = new URLSearchParams(location.search);
+        params.set("cidade", next.id);
+        var qs = params.toString();
+        history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + (state.agenda === "roles" ? "#roles" : ""));
+      } catch (e) {}
+    }
+    var savedLang = load("riotech.lang");
+    state.lang = (savedLang && T[savedLang]) ? savedLang : langForCity(CIDADE);
+    state.weekStart = null;
+    state.zonas = {};
+    filtros = { tech: null, roles: null };
+    syncCitySelector();
+    selectAgenda(state.agenda, { fromHash: true });
+  }
+
+  var citySelectEl = document.getElementById("city-select");
+  if (citySelectEl) {
+    citySelectEl.addEventListener("change", function () {
+      selectCity(citySelectEl.value);
     });
   }
 
@@ -1816,18 +2047,16 @@ footer p { margin: 4px 0; }
     if (agenda !== state.agenda) selectAgenda(agenda, { fromHash: true });
   });
 
-  // Idioma inicial: escolha salva, senão o do navegador.
-  var saved = load("riotech.lang");
-  var nav = (navigator.language || "pt").toLowerCase();
-  var initial = saved || (nav.indexOf("pt") === 0 ? "pt" : (nav.indexOf("es") === 0 ? "pn" : (nav.indexOf("en") === 0 ? "en" : "pt")));
-  state.lang = T[initial] ? initial : "pt";
   fetchJson("config.json").then(function (cfg) {
-    var c = cfg && cfg.cidade;
-    if (!c || !c.nome || !c.fuso) throw new Error("cidade");
-    CIDADE = c;
-    TZ = c.fuso;
-    var desc = document.querySelector('meta[name="description"]');
-    if (desc) desc.setAttribute("content", "Eventos de tecnologia no " + c.nome + ": software, IA, ciência, biotech, energia, hardware, fintech, economia criativa…");
+    ACTIVE_CITIES = parseConfig(cfg).filter(function (c) { return c.ativo; });
+    if (!ACTIVE_CITIES.length) throw new Error("cidade");
+    CIDADE = resolveInitialCity();
+    TZ = CIDADE.timezone;
+    // Idioma inicial: escolha salva do usuário, senão lang_default da cidade ativa.
+    var saved = load("riotech.lang");
+    state.lang = (saved && T[saved]) ? saved : langForCity(CIDADE);
+    syncCitySelector();
+    syncCityTitleAndMeta();
     selectAgenda(agendaInicial());
   }).catch(function () {
     var list = document.getElementById("list");

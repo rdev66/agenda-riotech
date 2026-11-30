@@ -89,30 +89,40 @@ def _gravar(path: Path, dados: dict) -> None:
 
 
 def migrar_arquivos(root: Path | None = None, datas: set[str] | None = None) -> dict[str, int]:
-    """Atualiza events.json, roles.json e descartados.json. Devolve quantos mudaram."""
+    """Atualiza events.json, roles.json e descartados.json das cidades ativas. Devolve quantos mudaram."""
     base = root or ROOT
     tabela = validar.tabela_fontes(base)
     dias = datas if datas is not None else datas_whatsapp(base)
+    cfg = base / "config.json"
+    cidades = validar.cidades_ativas(cfg) if cfg.exists() else validar.cidades_ativas()
     contagem: dict[str, int] = {}
-    for nome in ("events.json", "roles.json"):
-        path = base / "data" / nome
-        dados = json.loads(path.read_text(encoding="utf-8"))
-        n = 0
-        for ev in dados.get("events") or []:
-            if isinstance(ev, dict) and migrar_evento(ev, tabela, dias):
-                n += 1
-        if n:
-            _gravar(path, dados)
-        contagem[nome] = n
-    path = base / "data" / "descartados.json"
-    dados = json.loads(path.read_text(encoding="utf-8"))
-    n = 0
-    for item in dados.get("urls") or []:
-        if isinstance(item, dict) and migrar_descarte(item, tabela, dias):
-            n += 1
-    if n:
-        _gravar(path, dados)
-    contagem["descartados.json"] = n
+    for cidade in cidades:
+        pasta = base / "data" / cidade["id"]
+        if not pasta.exists() and (base / "data" / "events.json").exists():
+            pasta = base / "data"
+        prefixo = "" if len(cidades) == 1 else f"{cidade['id']}/"
+        for nome in ("events.json", "roles.json"):
+            path = pasta / nome
+            if not path.exists():
+                continue
+            dados = json.loads(path.read_text(encoding="utf-8"))
+            n = 0
+            for ev in dados.get("events") or []:
+                if isinstance(ev, dict) and migrar_evento(ev, tabela, dias):
+                    n += 1
+            if n:
+                _gravar(path, dados)
+            contagem[prefixo + nome] = n
+        path = pasta / "descartados.json"
+        if path.exists():
+            dados = json.loads(path.read_text(encoding="utf-8"))
+            n = 0
+            for item in dados.get("urls") or []:
+                if isinstance(item, dict) and migrar_descarte(item, tabela, dias):
+                    n += 1
+            if n:
+                _gravar(path, dados)
+            contagem[prefixo + "descartados.json"] = n
     return contagem
 
 
