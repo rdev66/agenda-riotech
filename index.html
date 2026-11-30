@@ -26,6 +26,20 @@
   try {
     var t = localStorage.getItem("riotech.theme");
     if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+    /* Cidade antes da pintura, para o cabeçalho não piscar o skyline do Rio. */
+    var cidade = "rio";
+    var param = (new URLSearchParams(location.search).get("cidade") || "").trim().toLowerCase();
+    var salva = (localStorage.getItem("agenda.cidade") || "").trim().toLowerCase();
+    if (param === "rio" || param === "sp") cidade = param;
+    else if (salva === "rio" || salva === "sp") cidade = salva;
+    document.documentElement.setAttribute("data-cidade", cidade);
+    if (cidade === "sp") {
+      var preload = document.createElement("link");
+      preload.rel = "preload";
+      preload.as = "image";
+      preload.href = "img/sp-ponte-octavio-frias.jpg";
+      document.head.appendChild(preload);
+    }
     var hash = (location.hash || "").replace(/^#/, "").toLowerCase();
     var agenda = hash === "roles" ? "roles" : (hash ? "tech" : (localStorage.getItem("riotech.agenda") === "roles" ? "roles" : "tech"));
     if (agenda === "roles") document.title = "Rolês · Agenda Tech";
@@ -510,6 +524,25 @@ footer p { margin: 4px 0; }
 .sk-city { fill: var(--sk-city); } .sk-win { fill: var(--sk-win); opacity: .75; }
 .ly { will-change: transform; }
 @media (max-width: 600px) { .skyline { right: 0; bottom: 8px; height: auto; width: 34%; } }
+/* Ponte Estaiada Octávio Frias: mesmo vão do skyline, com fade e tema. */
+.skyline-sp { display: none; }
+html[data-cidade="sp"] .skyline-rio { display: none; }
+html[data-cidade="sp"] .skyline-sp { display: block; }
+.skyline-sp img {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  object-fit: cover; object-position: center 42%;
+  filter: saturate(.84) contrast(1.04);
+}
+.skyline-sp::after {
+  content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background:
+    linear-gradient(90deg, var(--bg) 0%, color-mix(in srgb, var(--bg) 55%, transparent) 14%, transparent 42%),
+    linear-gradient(to top, var(--bg) 0%, transparent 16%);
+}
+:root[data-theme="dark"] .skyline-sp img { filter: brightness(.62) saturate(.72) contrast(1.06); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .skyline-sp img { filter: brightness(.62) saturate(.72) contrast(1.06); }
+}
 </style>
 </head>
 <body>
@@ -546,12 +579,25 @@ footer p { margin: 4px 0; }
       </div>
     </div>
   </div>
-  <div class="skyline" aria-hidden="true"><svg viewBox="0 0 800 260" preserveAspectRatio="xMaxYMax meet">
+  <div class="skyline skyline-rio" aria-hidden="true"><svg viewBox="0 0 800 260" preserveAspectRatio="xMaxYMax meet">
 <g class="ly" data-d="0.55"><circle class="sk-sun" cx="452" cy="168" r="20"/></g>
 <g class="ly" data-d="0.32"><path class="sk-far" d="M150 260 L190 205 C205 185 215 160 230 140 C240 128 250 122 262 121 L360 118 C378 118 388 128 398 145 C415 175 440 210 470 260 Z"/></g>
 <g class="ly" data-d="0.18"><path class="sk-mid" d="M400 260 C440 230 470 180 495 145 C510 124 525 112 540 112 C556 112 566 126 574 140 C580 150 586 150 592 138 C605 108 622 74 645 66 C668 58 690 74 706 104 C724 138 752 196 800 252 L800 260 Z"/></g>
 <g class="ly" data-d="0.06"><g class="sk-city"><rect x="0" y="238" width="22" height="22"/><rect x="22" y="242" width="14" height="18"/><rect x="36" y="220" width="30" height="40"/><rect x="66" y="234" width="30" height="26"/><rect x="99" y="242" width="18" height="18"/><rect x="119" y="242" width="30" height="18"/><rect x="152" y="226" width="22" height="34"/><rect x="176" y="220" width="22" height="40"/><rect x="198" y="220" width="26" height="40"/><rect x="224" y="214" width="14" height="46"/><rect x="241" y="226" width="30" height="34"/><rect x="271" y="238" width="26" height="22"/><rect x="300" y="242" width="14" height="18"/><rect x="314" y="226" width="22" height="34"/><rect x="339" y="234" width="14" height="26"/><rect x="356" y="230" width="14" height="30"/><rect x="372" y="226" width="30" height="34"/><rect x="402" y="214" width="22" height="46"/><rect x="426" y="242" width="22" height="18"/><rect x="450" y="242" width="22" height="18"/><rect x="472" y="246" width="18" height="14"/><rect x="493" y="214" width="18" height="46"/><rect x="511" y="246" width="18" height="14"/><rect x="529" y="226" width="30" height="34"/><rect x="559" y="238" width="18" height="22"/><rect x="580" y="228" width="30" height="32"/><rect x="613" y="248" width="30" height="12"/><rect x="643" y="244" width="30" height="16"/><rect x="675" y="234" width="14" height="26"/><rect x="689" y="244" width="18" height="16"/><rect x="707" y="250" width="22" height="10"/></g><g class="sk-win"><rect x="11" y="243" width="2.2" height="2.6"/><rect x="4" y="251" width="2.2" height="2.6"/><rect x="26" y="255" width="2.2" height="2.6"/><rect x="40" y="225" width="2.2" height="2.6"/><rect x="47" y="233" width="2.2" height="2.6"/><rect x="61" y="233" width="2.2" height="2.6"/><rect x="54" y="241" width="2.2" height="2.6"/><rect x="84" y="239" width="2.2" height="2.6"/><rect x="91" y="239" width="2.2" height="2.6"/><rect x="70" y="247" width="2.2" height="2.6"/><rect x="123" y="247" width="2.2" height="2.6"/><rect x="144" y="247" width="2.2" height="2.6"/><rect x="130" y="255" width="2.2" height="2.6"/><rect x="170" y="247" width="2.2" height="2.6"/><rect x="180" y="241" width="2.2" height="2.6"/><rect x="202" y="249" width="2.2" height="2.6"/><rect x="209" y="249" width="2.2" height="2.6"/><rect x="228" y="227" width="2.2" height="2.6"/><rect x="228" y="243" width="2.2" height="2.6"/><rect x="252" y="239" width="2.2" height="2.6"/><rect x="245" y="255" width="2.2" height="2.6"/><rect x="259" y="255" width="2.2" height="2.6"/><rect x="266" y="255" width="2.2" height="2.6"/><rect x="275" y="243" width="2.2" height="2.6"/><rect x="289" y="243" width="2.2" height="2.6"/><rect x="332" y="231" width="2.2" height="2.6"/><rect x="325" y="247" width="2.2" height="2.6"/><rect x="343" y="255" width="2.2" height="2.6"/><rect x="383" y="247" width="2.2" height="2.6"/><rect x="383" y="255" width="2.2" height="2.6"/><rect x="413" y="243" width="2.2" height="2.6"/><rect x="420" y="243" width="2.2" height="2.6"/><rect x="437" y="247" width="2.2" height="2.6"/><rect x="437" y="255" width="2.2" height="2.6"/><rect x="476" y="251" width="2.2" height="2.6"/><rect x="504" y="227" width="2.2" height="2.6"/><rect x="497" y="235" width="2.2" height="2.6"/><rect x="547" y="231" width="2.2" height="2.6"/><rect x="540" y="255" width="2.2" height="2.6"/><rect x="554" y="255" width="2.2" height="2.6"/><rect x="563" y="243" width="2.2" height="2.6"/><rect x="563" y="251" width="2.2" height="2.6"/><rect x="570" y="251" width="2.2" height="2.6"/><rect x="591" y="233" width="2.2" height="2.6"/><rect x="661" y="249" width="2.2" height="2.6"/><rect x="679" y="247" width="2.2" height="2.6"/><rect x="718" y="255" width="2.2" height="2.6"/></g></g>
 </svg></div>
+  <!-- Ponte Estaiada Octávio Frias de Oliveira e o skyline da Marginal Pinheiros.
+       Wilfredor, 2014. CC0. https://commons.wikimedia.org/wiki/File:Oct%C3%A1vio_Frias_de_Oliveira_Bridge,_2014.jpg
+       Recorte 1600×520, o mesmo vão do skyline do Rio. -->
+  <div class="skyline skyline-sp" aria-hidden="true">
+    <img id="skyline-sp-img" alt="" width="1600" height="520" decoding="async">
+  </div>
+  <script>
+  (function () {
+    if (document.documentElement.getAttribute("data-cidade") !== "sp") return;
+    var img = document.getElementById("skyline-sp-img");
+    if (img) img.src = "img/sp-ponte-octavio-frias.jpg";
+  })();
+  </script>
   <div class="wave" aria-hidden="true"></div>
 </header>
 
@@ -1421,7 +1467,16 @@ footer p { margin: 4px 0; }
     }
   }
 
+  function syncCityHeader() {
+    var id = (CIDADE && CIDADE.id) || "rio";
+    document.documentElement.setAttribute("data-cidade", id);
+    if (id !== "sp") return;
+    var img = document.getElementById("skyline-sp-img");
+    if (img && !img.getAttribute("src")) img.src = "img/sp-ponte-octavio-frias.jpg";
+  }
+
   function syncCityTitleAndMeta() {
+    syncCityHeader();
     var siglaEl = document.getElementById("title-sigla");
     if (siglaEl) siglaEl.textContent = CIDADE.sigla || CIDADE.nome || "";
     var citySelect = document.getElementById("city-select");
@@ -2024,6 +2079,7 @@ footer p { margin: 4px 0; }
     CIDADE = next;
     TZ = next.timezone;
     store("agenda.cidade", next.id);
+    syncCityHeader();
     if (!opts.keepUrl) {
       try {
         var params = new URLSearchParams(location.search);
@@ -2073,6 +2129,7 @@ footer p { margin: 4px 0; }
     if (!ACTIVE_CITIES.length) throw new Error("cidade");
     CIDADE = resolveInitialCity();
     TZ = CIDADE.timezone;
+    syncCityHeader();
     // Idioma inicial: escolha salva do usuário, senão lang_default da cidade ativa.
     var saved = load("riotech.lang");
     state.lang = (saved && T[saved]) ? saved : langForCity(CIDADE);
