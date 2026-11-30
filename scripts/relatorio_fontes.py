@@ -192,12 +192,18 @@ def main(argv=None) -> int:
     import validar
     hoje = dt.date.fromisoformat(args.hoje) if args.hoje else dt.datetime.now(validar.FUSO).date()
     eventos: list[dict] = []
-    for nome in ("events.json", "roles.json"):
-        dados = json.loads((ROOT / "data" / nome).read_text(encoding="utf-8"))
-        eventos.extend(ev for ev in dados.get("events") or [] if isinstance(ev, dict))
-    bruto = validar.ler_descartados(ROOT / "data" / "descartados.json")
-    descartes = bruto.get("urls") if isinstance(bruto, dict) else []
-    sys.stdout.write(relatorio(eventos, descartes or [], hoje))
+    descartes: list[dict] = []
+    for cidade in validar.cidades_ativas():
+        caminhos = validar.caminhos_cidade(cidade["id"], ROOT)
+        for chave in ("events", "roles"):
+            if not caminhos[chave].exists():
+                continue
+            dados = json.loads(caminhos[chave].read_text(encoding="utf-8"))
+            eventos.extend(ev for ev in dados.get("events") or [] if isinstance(ev, dict))
+        bruto = validar.ler_descartados(caminhos["descartados"])
+        if isinstance(bruto, dict):
+            descartes.extend(bruto.get("urls") or [])
+    sys.stdout.write(relatorio(eventos, descartes, hoje))
     return 0
 
 

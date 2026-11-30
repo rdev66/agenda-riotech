@@ -275,7 +275,7 @@ class TestImportar(unittest.TestCase):
         self.assertIn("⚠️ revisar", texto)
         self.assertIn("não parece tech", texto)
         self.assertIn("cidade não é Rio", texto)
-        self.assertIn("data/descartados.json", importar.RODAPE)
+        self.assertIn("descartados.json", importar.RODAPE)
 
     def test_relatorio_tech_no_rio_sem_aviso(self):
         ev = {
@@ -554,7 +554,7 @@ class TestImportar(unittest.TestCase):
 
     def test_repositorio_mantem_a_sprint_e_o_resto(self):
         root = Path(__file__).resolve().parents[1]
-        eventos = json.loads((root / "data" / "events.json").read_text(encoding="utf-8"))["events"]
+        eventos = json.loads((root / "data" / "rio" / "events.json").read_text(encoding="utf-8"))["events"]
         saida = importar.colapsar_dias_seguidos(eventos)
         self.assertEqual([e.get("id") for e in saida], [e.get("id") for e in eventos])
         sprint = [e for e in saida if "46pdj4ls" in (e.get("url") or "")]
@@ -569,7 +569,7 @@ class TestImportar(unittest.TestCase):
 class TestValidar(unittest.TestCase):
     def test_dados_do_repositorio(self):
         root = Path(__file__).resolve().parents[1]
-        data = json.loads((root / "data" / "events.json").read_text(encoding="utf-8"))
+        data = json.loads((root / "data" / "rio" / "events.json").read_text(encoding="utf-8"))
         vocab = set(json.loads((root / "data" / "tags.json").read_text(encoding="utf-8"))["tags"])
         self.assertEqual(validar.check(data, vocab), [])
         summit = [e for e in data["events"] if e.get("title") == "Web Summit Rio"]
@@ -578,7 +578,7 @@ class TestValidar(unittest.TestCase):
         self.assertEqual(summit[0]["start"][:10], "2027-06-14")
         self.assertEqual(summit[0]["venue"], "Riocentro")
         self.assertFalse(any("FRC Rio x Common Ground" in (e.get("title") or "") for e in data["events"]))
-        roles = json.loads((root / "data" / "roles.json").read_text(encoding="utf-8"))["events"]
+        roles = json.loads((root / "data" / "rio" / "roles.json").read_text(encoding="utf-8"))["events"]
         self.assertTrue(any(e.get("title") == "FRC Rio x Common Ground x More Hostels" for e in roles))
 
     def test_detecta_erros(self):
@@ -598,7 +598,7 @@ class TestValidar(unittest.TestCase):
 
     def test_descartados_tem_os_seis(self):
         root = Path(__file__).resolve().parents[1]
-        data = json.loads((root / "data" / "descartados.json").read_text(encoding="utf-8"))
+        data = json.loads((root / "data" / "rio" / "descartados.json").read_text(encoding="utf-8"))
         self.assertEqual(validar.erros_descartados(data), [])
         chaves = {validar.url_chave(i["url"]) for i in data["urls"]}
         for slug in ("kcgfyftk", "y1z3ue5c", "pve8emb2", "m6gfhf1y", "fmp2ldvv", "4cy8s78q"):
@@ -1106,8 +1106,8 @@ class TestPaginasLuma(unittest.TestCase):
         try:
             with tempfile.TemporaryDirectory() as tmp:
                 raiz = Path(tmp)
-                dados = raiz / "data"
-                dados.mkdir()
+                dados = raiz / "data" / "rio"
+                dados.mkdir(parents=True)
                 (dados / "events.json").write_text(
                     json.dumps({"updated": "2026-11-24", "events": conhecidos}),
                     encoding="utf-8",
@@ -1118,7 +1118,7 @@ class TestPaginasLuma(unittest.TestCase):
                 )
                 fontes = raiz / "fontes.json"
                 fontes.write_text(json.dumps({"fontes": [{
-                    "nome": "Luma", "tipo": "ics", "url": calendario,
+                    "nome": "Luma", "cidade": "rio", "tipo": "ics", "url": calendario,
                 }]}), encoding="utf-8")
                 importar.ROOT = raiz
                 importar.fetch = fake

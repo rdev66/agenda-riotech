@@ -30,8 +30,8 @@ import validar
 
 ROOT = Path(__file__).resolve().parents[1]
 DESTINOS = {
-    "tech": ROOT / "data" / "events.json",
-    "roles": ROOT / "data" / "roles.json",
+    "tech": ROOT / "data" / validar.CIDADE["id"] / "events.json",
+    "roles": ROOT / "data" / validar.CIDADE["id"] / "roles.json",
 }
 NOMES = {"tech": "Tech", "roles": "Rolês"}
 MODELO = "claude-haiku-5-5"
@@ -197,18 +197,40 @@ def _gravar(path: Path, data: dict) -> None:
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
+def destinos_ativos(root: Path | None = None) -> list[tuple[str, str, Path]]:
+    """Lista (cidade_id, agenda, path) para todas as cidades ativas."""
+    base = root or ROOT
+    cfg = base / "config.json"
+    cidades = validar.cidades_ativas(cfg) if cfg.exists() else validar.cidades_ativas()
+    saida: list[tuple[str, str, Path]] = []
+    for cidade in cidades:
+        cid = cidade["id"]
+        saida.append((cid, "tech", base / "data" / cid / "events.json"))
+        saida.append((cid, "roles", base / "data" / cid / "roles.json"))
+    return saida
+
+
 def rodar(agendas: list[str], hoje: dt.date, chamar, destinos: dict[str, Path] | None = None, gravar: bool = True) -> str:
     """Preenche resumo nos eventos futuros que ainda não têm. Devolve o relatório."""
-    destinos = destinos or DESTINOS
+    if destinos is not None:
+        pares: list[tuple[str | None, str, Path]] = [(None, agenda, destinos[agenda]) for agenda in agendas]
+    else:
+        ativos = destinos_ativos()
+        cidades_unicas = {cid for cid, _, _ in ativos}
+        pares = [
+            (cid if len(cidades_unicas) > 1 else None, agenda, path)
+            for cid, agenda, path in ativos
+            if agenda in agendas and path.exists()
+        ]
     cache: dict[str, dict | None] = {}
     entrada = saida = falhas = 0
     linhas: list[str] = []
-    for agenda in agendas:
-        path = destinos[agenda]
+    for cid, agenda, path in pares:
+        rotulo = NOMES.get(agenda, agenda) if not cid else f"{NOMES.get(agenda, agenda)} ({cid})"
         data = json.loads(path.read_text(encoding="utf-8"))
         eventos = data.get("events") if isinstance(data, dict) else None
         if not isinstance(eventos, list):
-            linhas.append(f"{NOMES.get(agenda, agenda)}: arquivo sem lista de eventos")
+            linhas.append(f"{rotulo}: arquivo sem lista de eventos")
             continue
         novos = sem = passados = ja = fracos = 0
         mudou = False
@@ -249,7 +271,7 @@ def rodar(agendas: list[str], hoje: dt.date, chamar, destinos: dict[str, Path] |
             data["updated"] = hoje.isoformat()
             _gravar(path, data)
         linhas.append(
-            f"{NOMES.get(agenda, agenda)}: {novos} resumos · {ja} já tinham · {sem} sem descrição · {fracos} sem informação · {passados} passados"
+            f"{rotulo}: {novos} resumos · {ja} já tinham · {sem} sem descrição · {fracos} sem informação · {passados} passados"
         )
     linhas.append(f"tokens: entrada {entrada} · saída {saida}")
     if falhas:

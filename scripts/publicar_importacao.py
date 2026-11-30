@@ -31,11 +31,18 @@ from dataclasses import dataclass
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+import validar
+
 ROOT = Path(__file__).resolve().parents[1]
 RIO = ZoneInfo("America/Sao_Paulo")
 BOT_EMAIL = "41898282+github-actions[bot]@users.noreply.github.com"
 BOT_NOME = "github-actions[bot]"
-PERMITIDOS = frozenset({"data/events.json", "data/roles.json"})
+PERMITIDO_RE = re.compile(r"^data/[a-z0-9]+(?:-[a-z0-9]+)*/(events|roles)\.json$")
+PERMITIDOS = frozenset(
+    f"data/{c['id']}/{arq}"
+    for c in validar.cidades_ativas()
+    for arq in ("events.json", "roles.json")
+)
 TENTATIVAS = 3
 
 
@@ -82,10 +89,14 @@ def _limpar_segredo(texto: str) -> str:
     return texto
 
 
+def _permitido(path: str) -> bool:
+    return bool(PERMITIDO_RE.fullmatch(path))
+
+
 def _recusar(paths: list[str]) -> None:
     for path in paths:
         nome = Path(path).name
-        if nome == "_chat.txt" or nome.endswith(".zip") or "WhatsApp" in path or path not in PERMITIDOS:
+        if nome == "_chat.txt" or nome.endswith(".zip") or "WhatsApp" in path or not _permitido(path):
             raise RuntimeError(f"não vou gravar {path}")
 
 
@@ -101,13 +112,18 @@ def _py() -> str:
     return sys.executable
 
 
+def _arquivos_ativas(nomes: tuple[str, ...]) -> tuple[str, ...]:
+    cidades = validar.cidades_ativas()
+    return tuple(f"data/{c['id']}/{arq}" for c in cidades for arq in nomes)
+
+
 def planos(fluxo: str) -> list[Plano]:
     py = _py()
     if fluxo == "diario":
         return [
             Plano(
                 "tech",
-                ("data/events.json",),
+                _arquivos_ativas(("events.json",)),
                 (
                     (py, "scripts/importar.py", "--agenda", "tech", "--fontes", "fontes.json",
                      "--relatorio", "relatorio-tech.md"),
@@ -117,7 +133,7 @@ def planos(fluxo: str) -> list[Plano]:
             ),
             Plano(
                 "roles",
-                ("data/roles.json",),
+                _arquivos_ativas(("roles.json",)),
                 (
                     (py, "scripts/importar.py", "--agenda", "roles", "--fontes", "fontes_roles.json",
                      "--relatorio", "relatorio-roles.md"),
@@ -130,7 +146,7 @@ def planos(fluxo: str) -> list[Plano]:
         return [
             Plano(
                 "correio",
-                ("data/events.json", "data/roles.json"),
+                _arquivos_ativas(("events.json", "roles.json")),
                 (
                     (py, "scripts/importar_correio.py", "--relatorio", "relatorio-correio.md"),
                     (py, "scripts/resumir.py"),
@@ -276,12 +292,14 @@ class Git:
             if not self.mudancas(etapa.arquivos):
                 continue
             _recusar(etapa.arquivos)
-            self._run(["add", "--", *etapa.arquivos])
+            existentes = [p for p in etapa.arquivos if (self.cwd / p).exists()]
+            if existentes:
+                self._run(["add", "--", *existentes])
             nomes = [n for n in self._run(["diff", "--cached", "--name-only"]).stdout.splitlines() if n.strip()]
             if not nomes:
                 continue
             for nome in nomes:
-                if nome not in PERMITIDOS:
+                if not _permitido(nome):
                     self._run(["reset", "HEAD"], check=False)
                     raise RuntimeError(f"não vou gravar {nome}")
             msg = mensagem_commit(etapa.agenda, dia)

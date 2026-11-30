@@ -200,11 +200,20 @@ def main(argv=None) -> int:
     args = ap.parse_args(argv)
 
     hoje = dt.datetime.now(RIO).date()
-    events = json.loads((ROOT / "data" / "events.json").read_text(encoding="utf-8"))["events"]
-    eventos = list(events)
-    roles = ROOT / "data" / "roles.json"
-    if roles.exists():
-        eventos += json.loads(roles.read_text(encoding="utf-8")).get("events") or []
+    events: list[dict] = []
+    eventos: list[dict] = []
+    descartes: list[dict] = []
+    for cidade in validar.cidades_ativas():
+        caminhos = validar.caminhos_cidade(cidade["id"], ROOT)
+        if caminhos["events"].exists():
+            lista_tech = json.loads(caminhos["events"].read_text(encoding="utf-8")).get("events") or []
+            events.extend(lista_tech)
+            eventos.extend(lista_tech)
+        if caminhos["roles"].exists():
+            eventos.extend(json.loads(caminhos["roles"].read_text(encoding="utf-8")).get("events") or [])
+        bruto = validar.ler_descartados(caminhos["descartados"])
+        if isinstance(bruto, dict):
+            descartes.extend(bruto.get("urls") or [])
     n14, n30 = contar(events, hoje)
     linhas = []
     for fonte in json.loads((ROOT / "fontes.json").read_text(encoding="utf-8")).get("fontes", []):
@@ -216,11 +225,9 @@ def main(argv=None) -> int:
             fonte_preocupa(ativo, status, n, ultima, hoje),
         ))
     prs, erro = listar_prs()
-    bruto = validar.ler_descartados()
-    descartes = bruto.get("urls") if isinstance(bruto, dict) else []
     texto = anexar_fontes(
         montar(hoje, n14, n30, linhas, prs or [], erro),
-        relatorio_fontes.relatorio(eventos, descartes or [], hoje).rstrip()
+        relatorio_fontes.relatorio(eventos, descartes, hoje).rstrip()
         + "\n\n"
         + relatorio_fontes.a_revisar(eventos),
     )

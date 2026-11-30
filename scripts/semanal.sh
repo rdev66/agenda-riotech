@@ -177,14 +177,14 @@ git switch -c "$rama"
 python3 scripts/importar.py --whatsapp "$chat" --desde "$desde"
 python3 scripts/validar.py
 
-git add -- data/events.json
+git add -- data/rio/events.json
 if git diff --cached --name-only | grep -q '_chat.txt'; then
   echo "Abortado: _chat.txt está no stage." >&2
   exit 1
 fi
-outros=$(git diff --cached --name-only | grep -v '^data/events.json$' || true)
+outros=$(git diff --cached --name-only | grep -v '^data/rio/events.json$' || true)
 if [[ -n "${outros}" ]]; then
-  echo "Abortado: só data/events.json pode entrar no commit." >&2
+  echo "Abortado: só data/rio/events.json pode entrar no commit." >&2
   printf '%s\n' "$outros" >&2
   exit 1
 fi
@@ -199,7 +199,7 @@ git commit -m "Importa eventos do WhatsApp ($data)."
 git push -u origin "$rama"
 url=$(gh pr create --title "Eventos do WhatsApp ($data)" --body "Importação do chat do grupo (links de eventos, desde $desde).
 
-Para descartar um evento, acrescente a URL dele em data/descartados.json neste mesmo PR.")
+Para descartar um evento, acrescente a URL dele em data/rio/descartados.json neste mesmo PR.")
 echo "$url"
 if [[ "${AGENDA_ABRIR_PR:-}" == "1" ]] && command -v open >/dev/null 2>&1; then
   open "$url"

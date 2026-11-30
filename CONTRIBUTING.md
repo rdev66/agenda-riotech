@@ -7,7 +7,7 @@
 3. **Descrição com as suas palavras**, em 1–2 frases (máx. 280 caracteres). Não copie o texto do organizador.
 4. **Uma URL por evento.** Sem parâmetros de rastreio (`?tk=`, `utm_…`).
 
-## Campos de `data/events.json`
+## Campos de `data/<cidade>/events.json`
 
 | Campo | Obrigatório | Valores |
 |---|---|---|
@@ -42,7 +42,7 @@ A aba Rolês segue o mesmo cartão e a mesma faixa da semana. Os arquivos são o
 3. **Descrição com as suas palavras**, em 1–2 frases (máx. 280 caracteres). Não copie o texto do organizador.
 4. **O cartão aponta só para a página oficial.**
 
-`data/roles.json` usa os mesmos campos de `events.json`, inclusive `fonte`, `via`, `vistos` e `historico`, mais estes, todos opcionais:
+`data/<cidade>/roles.json` usa os mesmos campos de `events.json`, inclusive `fonte`, `via`, `vistos` e `historico`, mais estes, todos opcionais:
 
 | Campo | Valores |
 |---|---|
@@ -54,7 +54,7 @@ A aba Rolês segue o mesmo cartão e a mesma faixa da semana. Os arquivos são o
 
 As tags vêm de `data/tags_roles.json`. Concerto e show entram em Música ao vivo. Evento gratuito na rua ou na praia também leva a tag De graça.
 
-`data/roles_fixos.json` guarda o que se repete. Cada item precisa de `rrule` (`FREQ=WEEKLY` ou `FREQ=MONTHLY`, com `BYDAY`), `time`, `fonte` (URL que confirma, não o id da origem) e `verificado_em` (`AAAA-MM-DD`). `end_time` no dia seguinte, como `00:00`, vale. A página gera as próximas 4 semanas. O cartão mostra «Fixo · confira antes».
+`data/<cidade>/roles_fixos.json` guarda o que se repete. Cada item precisa de `rrule` (`FREQ=WEEKLY` ou `FREQ=MONTHLY`, com `BYDAY`), `time`, `fonte` (URL que confirma, não o id da origem) e `verificado_em` (`AAAA-MM-DD`). `end_time` no dia seguinte, como `00:00`, vale. A página gera as próximas 4 semanas. O cartão mostra «Fixo · confira antes».
 
 O importador da Rolês é `python3 scripts/importar.py --agenda roles --fontes fontes_roles.json`. Só lê iCal ou JSON-LD, e só de fonte cujo `robots.txt` e termos deixam. **InterNations não se importa:** é só para membros. Quem for membro sugere o encontro pela issue, com a agenda Rolês.
 
