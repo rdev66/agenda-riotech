@@ -212,46 +212,6 @@
       ]
     },
     {
-      "title": "Passeio de Balão por Boituva",
-      "start": "2026-12-03",
-      "end": "2029-12-19",
-      "time_known": false,
-      "venue": "São Paulo",
-      "address": "",
-      "city": "São Paulo",
-      "format": "presencial",
-      "cost": {
-        "type": "pago",
-        "text": "A partir de R$4.450"
-      },
-      "registration": "ingresso",
-      "url": "https://agendaculturalsaopaulo.com/eventos/passeio-de-balao-por-boituva",
-      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2025/01/paseo-globo-boituva.jpg",
-      "organizer": "",
-      "description": {
-        "pt": "🎈 Passeio de Balão por Boituva 🎈 Sem avaliações ainda Cancelamento gratuito disponível | Recolha no hotel incluída Preço por grupo: A partir de R$4.450 Voe pelos céus de Boituva e contemple paisagens deslumbrantes de…"
-      },
-      "tags": [
-        "shows",
-        "eletronica"
-      ],
-      "status": "confirmado",
-      "descricao_completa": "🎈 Passeio de Balão por Boituva 🎈 Sem avaliações ainda Cancelamento gratuito disponível | Recolha no hotel incluída Preço por grupo: A partir de R$4.450 Voe pelos céus de Boituva e contemple paisagens deslumbrantes de campos, rios e montanhas enquanto aprecia o nascer do sol. Uma experiência inesquecível para quem busca aventura e tranquilidade em meio à natureza! 📅 Itinerário 20:00: Recolha no hotel em São Paulo. Viagem de 1h30 até uma pousada rural em Boituva. Tempo livre para jantar e descansar antes da aventura. 05:00: Preparação para o voo de balão. Decolagem às 5:50, momentos antes do amanhecer. Sobrevoe as paisagens verdes da região por aproximadamente 1 hora, alcançando alturas entre 300 e 500 metros. Após o voo: Café da manhã tipo buffet. Brinde com champanhe para celebrar a experiência. 16:00: Retorno ao hotel em São Paulo. 🛌 Hospedagem Inclui 1 noite em uma pousada rural ou hotel 2/3 estrelas em Boituva, com café da manhã incluso. ℹ️ Informações Importantes Duração total: 1 dia. Inclui: Transporte em micro-ônibus (ida e volta). Passeio de balão com fotos profissionais. Café da manhã tipo buffet e brinde com champanhe. Guia em português. Não inclui: Comidas e bebidas adicionais. Acessibilidade: Disponível para cadeiras de rodas (indicar na reserva). 🛎 Ponto de Recolha Hotéis no raio de 5 km do Hotel Unique. Caso esteja fora da área, o ponto de encontro será no Hotel Unique. 🌱 Sustentabilidade Todos os serviços cumprem o Código de Sustentabilidade, garantindo uma experiência segura e responsável. 🎟 Reserve Agora Pode reservar até 24 horas antes, dependendo da disponibilidade. Confirmação imediata. 📱 Voucher eletrônico: Leve no seu telemóvel. 🔗 Garanta sua reserva e viva essa experiência única! Ver Disponibilidade 🎈 Hot Air Balloon Ride in Boituva 🎈 No reviews yet Free cancellation available | Hotel pick-up included Price per group: From R$4,450 Soar above Boituva’s breathtaking landscapes of fields, rivers, and mountains while witnessing a stunning sunrise. A serene and unforgettable adventure awaits you! 📅 Itinerary 8:00 PM: Hotel pick-up in São Paulo. 1.5-hour drive to a rural lodge in Boituva. Free time for dinner and rest. 5:00 AM: Balloon ride preparations. 5:50 AM: Take-off, just before sunrise. Enjoy a 1-hour flight, reaching altitudes of 300-500 meters. After the flight: Buffet breakfast. Champagne toast to celebrate the experience. 4:00 PM: Return to São Paulo. 🛌 Accommodation Includes 1 night in a rural lodge or 2/3-star hotel in Boituva, with breakfast. ℹ️ Key Information Total duration: 1 day. Includes: Round-trip transportation via minibus. Hot air balloon ride with professional photos. Buffet breakfast and champagne toast. Portuguese-speaking guide. Excludes: Additional food and drinks. Accessibility: Wheelchair accessible (must be noted when booking). 🛎 Pick-Up Point Hotels within 5 km of Hotel Unique. If outside this area, meet at Hotel Unique. 🌱 Sustainability All services adhere to the Sustainability Code, ensuring a safe and responsible experience. 🎟 Book Now Reservations accepted up to 24 hours in advance, subject to availability. Immediate confirmation. 📱 Electronic Voucher: Show it on your phone.",
-      "categoria": "shows",
-      "source": "Agenda Cultural SP — Fim de semana",
-      "fonte": "agendacultural:sp-fim-de-semana",
-      "via": "feed",
-      "id": "2026-12-03-passeio-de-balao-por-boituva",
-      "added": "2026-11-30",
-      "vistos": [
-        {
-          "fonte": "agendacultural:sp-fim-de-semana",
-          "via": "feed",
-          "data": "2026-11-30"
-        }
-      ]
-    },
-    {
       "title": "São Paulo Escola de Dança realiza “Seminário Internacional de Dança: Conexões em Movimento”, com oficinas, mesas de discussão e palestras",
       "start": "2026-12-04",
       "end": "2026-12-06",
@@ -443,6 +403,51 @@
         "en": "Launch of Irma Brown's book on Maumau, an independent, community-run art space in Espinheiro, Recife, active since 2009. Launch events are set for Recife (Dec 3), São Paulo (Dec 5 and 10) and Rio de Janeiro (Dec 13).",
         "es": "Lanzamiento del libro de Irma Brown sobre Maumau, espacio independiente y comunitario de arte en Espinheiro, Recife, activo desde 2009. Los lanzamientos son en Recife (3/12), São Paulo (5 y 10/12) y Río de Janeiro (13/12)."
       }
+    },
+    {
+      "title": "Primavera Sound São Paulo 2026",
+      "start": "2026-12-05T12:00:00-03:00",
+      "end": "2026-12-06T23:59:00-03:00",
+      "time_known": false,
+      "venue": "Autódromo de Interlagos",
+      "address": "Av. Senador Teotônio Vilela, 261 — Interlagos, São Paulo - SP",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://www.riotimesonline.com/primavera-sound-sao-paulo-5-6-december-2026/",
+      "image": null,
+      "organizer": "Primavera Sound",
+      "description": {
+        "pt": "Festival de dois dias em Interlagos com Gorillaz, The Strokes, FKA twigs, Lily Allen, Courtney Barnett e Yung Lean, além de Gaby Amarantos, Duquesa e Ana Frango Elétrico. Horários a confirmar.",
+        "en": "Two-day festival at Interlagos with Gorillaz, The Strokes, FKA twigs, Lily Allen, Courtney Barnett and Yung Lean, plus Gaby Amarantos, Duquesa and Ana Frango Elétrico. Times TBC."
+      },
+      "tags": [
+        "festival-musica",
+        "shows"
+      ],
+      "status": "confirmado",
+      "bairro": "Interlagos",
+      "source": "Curadoria manual",
+      "categoria": "shows",
+      "idioma": "pt",
+      "id": "2026-12-05-primavera-sound-sao-paulo-2026",
+      "added": "2026-11-30",
+      "urls": [
+        "https://www.riotimesonline.com/primavera-sound-sao-paulo-5-6-december-2026/"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-11-30"
+        }
+      ]
     },
     {
       "title": "Sarauzin + Sarau Brasilis: a collab dos sonhos! A nossa festa de fim de ano!",
