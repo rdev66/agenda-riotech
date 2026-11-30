@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "events": [
     {
       "title": "Maquete de LEGO® do Rio de Janeiro I Exposição Permanente na Cidade das Artes",
@@ -2519,9 +2519,6 @@
           "via": "feed",
           "data": "2026-11-28"
         }
-      ],
-      "urls": [
-        "https://agendaculturalriodejaneiro.com/events/arvore-de-natal-da-lagoa-30-anos-da-arvore-do-rio"
       ]
     },
     {
@@ -3577,14 +3574,52 @@
           "data": "2026-11-28"
         }
       ],
-      "urls": [
-        "https://agendaculturalriodejaneiro.com/events/arena-samba-pretinho-da-serrinha-e-convidados-na-brava-arena-jockey"
-      ],
       "resumo": {
         "pt": "Série de encontros de samba com Pretinho da Serrinha e convidados na Brava Arena Jockey, no Rio de Janeiro, em 3, 10, 17 e 25 de dezembro de 2026, às 19h. Classificação indicativa de 16 anos; a bilheteria vende cada data separadamente.",
         "en": "Samba series featuring Pretinho da Serrinha and guests at Brava Arena Jockey in Rio de Janeiro, on December 3, 10, 17 and 25, 2026, at 7 pm. Rated 16+; each date is sold separately.",
         "es": "Serie de encuentros de samba con Pretinho da Serrinha e invitados en Brava Arena Jockey, en Río de Janeiro, los días 3, 10, 17 y 25 de diciembre de 2026, a las 19 h. Clasificación 16 años; cada fecha se vende por separado."
       }
+    },
+    {
+      "title": "Rio Speaks English",
+      "start": "2026-12-03T19:00:00-03:00",
+      "end": "2026-12-03T20:30:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/rio-de-janeiro-esl-friends-meetup-group/events/317637875",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Rio Speaks English *Em português:* Um encontro presencial e descontraído para praticar inglês de verdade, todo sábado de manhã, no coração de Botafogo. A cada semana escolhemos um tema para puxar a conversa — mas o…"
+      },
+      "tags": [
+        "idiomas"
+      ],
+      "status": "confirmado",
+      "categoria": "comunidades",
+      "idioma": "multi",
+      "bairro": "Botafogo",
+      "descricao_completa": "Rio Speaks English\n*Em português:*\nUm encontro presencial e descontraído para praticar inglês de verdade, todo sábado de manhã, no coração de Botafogo. A cada semana escolhemos um tema para puxar a conversa — mas o foco é conversar, se soltar e conhecer gente nova.\n\nTodos os níveis são bem-vindos, do avançado ao iniciante. Não tem prova, não tem pressão — é só uma mesa amigável onde todo mundo se ajuda. Se você está aprendendo inglês, aqui é o lugar para finalmente falar sem medo de errar.\n\nAnfitrião: Jader\n\n📍 Onde: Café no 2º andar da Livraria Travessa, Botafogo\n🕥 Quando: Toda quinta-feira, 19h – 20:30\n👥 Vagas: Até 16 pessoas\n☕ Valor: R25 (Pix ou dinheiro) / R30 (cartão), pago no local\nEntre no nosso grupo do WhatsApp!\n\n👉 **Link do grupo:** [https://chat.whatsapp.com/JRCxwCcTb9eFn9RSI9rCIa?s=cl&p=a&ilr=4](https://chat.whatsapp.com/JRCxwCcTb9eFn9RSI9rCIa?s=cl&p=a&ilr=4)\n\n*In English:*\nJoin us for a relaxed, in-person English conversation meetup in the heart of Botafogo. Each week we pick a theme — culture, travel, ideas, life in Rio, whatever gets us talking — and dive into a real conversation. The goal isn't a lesson; it's practice, connection, and a good excuse to meet interesting people.\n\nAll levels are welcome, from confident speakers to nervous beginners. There's no test and no pressure — just a friendly table where everyone helps each other out. We wander off-topic, we laugh, and the weekly themes are simply there to break the ice.\n\nLocals and foreigners mix equally here. If you're learning English, it's a safe space to actually speak it. If you're new to Rio, it's a great way to meet Cariocas and make friends.\n\nYour host is Jader.\n\n📍 Where: Café on the 2nd floor of Livraria Travessa, Botafogo\n🕥 When: Every Thursday, 07:00 PM – 08:30 PM\n👥 Group size: Up to 16 people\n☕ Cost: R25 (Pix or cash) / R30 (credit card), paid at the meetup\n\nJoin our WhatsApp group!\n👉 **Group link:** [https://chat.whatsapp.com/JRCxwCcTb9eFn9RSI9rCIa?s=cl&p=a&ilr=4](https://chat.whatsapp.com/JRCxwCcTb9eFn9RSI9rCIa?s=cl&p=a&ilr=4)",
+      "source": "Meetup · Rio de Janeiro ESL Friends",
+      "fonte": "meetup:rio-de-janeiro-esl-friends-meetup-group",
+      "via": "feed",
+      "id": "2026-12-03-rio-speaks-english",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "meetup:rio-de-janeiro-esl-friends-meetup-group",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ]
     },
     {
       "title": "Luan Pureza — SambOyá: homenagem a Iansã no Teatro Rival Petrobras",
@@ -3763,9 +3798,6 @@
           "via": "feed",
           "data": "2026-11-28"
         }
-      ],
-      "urls": [
-        "https://agendaculturalriodejaneiro.com/events/6a-mostra-de-cinema-arabe-feminino-no-ccbb-rio"
       ]
     },
     {
@@ -3955,9 +3987,6 @@
           "via": "feed",
           "data": "2026-11-28"
         }
-      ],
-      "urls": [
-        "https://agendaculturalriodejaneiro.com/events/guilherme-arantes-50-anos-luz-na-brava-arena-jockey"
       ]
     },
     {
@@ -4328,6 +4357,56 @@
       ]
     },
     {
+      "title": "Fábio Jr, Roupa Nova e Paulo Ricardo celebram grandes sucessos no Clássicos do Brasil",
+      "start": "2026-12-05T17:00:00-03:00",
+      "end": "2026-12-05T19:00:00-03:00",
+      "time_known": true,
+      "venue": "Marina da Glória - Rio de Janeiro, RJ",
+      "address": "Av. Infante Dom Henrique, S/N - Glória, Rio de Janeiro - RJ, 20021-140, Brasil",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 120,00"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/fabio-jr-new-clothes-and-paulo-ricardo-celebrate-great-successes-in-brazilian-classics",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/06/logo-classicos-do-brasil.png",
+      "organizer": "",
+      "description": {
+        "pt": "A programação do Clássicos do Brasil na Marina da Glória recebe Fábio Jr, Roupa Nova e Paulo Ricardo em uma noite voltada para canções românticas, pop nacional e sucessos que fazem parte da memória afetiva de várias…"
+      },
+      "tags": [
+        "festival-musica"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A programação do Clássicos do Brasil na Marina da Glória recebe Fábio Jr, Roupa Nova e Paulo Ricardo em uma noite voltada para canções românticas, pop nacional e sucessos que fazem parte da memória afetiva de várias gerações. O encontro reúne artistas de trajetória consolidada na música brasileira, com repertórios conhecidos pelo público e forte ligação com grandes momentos do rádio, da televisão e dos palcos nacionais. O festival oferece setores Arena e Lounge, com estrutura de bares, banheiros, pavilhão de experiências, área frontal do palco e espaços de convivência. 📅 Data: Sábado, 5 de dezembro de 2026 ⏰ Horário: 17h00 📍 Local: Marina da Glória, Rio de Janeiro 💸 Ingressos: A partir de R$ 120,00 🎟️ Compra oficial: https://www.bilheteriadigital.com/classicos-do-brasil-fabio-jr-roupa-nova-paulo-ricardo-05-de-dezembro",
+      "categoria": "shows",
+      "bairro": "Glória",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-05-fabio-jr-roupa-nova-e-paulo-ricardo-celebram-gra",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-11-30"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-30"
+        },
+        {
+          "fonte": "agendacultural:marina-da-gloria",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ]
+    },
+    {
       "title": "Jazz Proibidão — edição 10 (grátis, local secreto)",
       "start": "2026-12-05T18:00:00-03:00",
       "end": "2026-12-05T20:00:00-03:00",
@@ -4424,7 +4503,12 @@
           "via": "feed",
           "data": "2026-11-28"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Concerto gratuito do Coro da Associação de Canto Coral, sob regência de Jésus Figueiredo, com as três primeiras cantatas do Oratório de Natal de Bach, em 5/12/2026, às 18h, na Igreja Batista Itacuruçá, Tijuca, Rio de Janeiro.",
+        "en": "Free concert by the Associação de Canto Coral choir, conducted by Jésus Figueiredo, performing the first three cantatas of Bach's Christmas Oratorio on 5 Dec 2026 at 6 pm, at Igreja Batista Itacuruçá in Tijuca, Rio de Janeiro.",
+        "es": "Concierto gratuito del coro de la Associação de Canto Coral, dirigido por Jésus Figueiredo, con las tres primeras cantatas del Oratorio de Navidad de Bach el 5/12/2026 a las 18h, en la Igreja Batista Itacuruçá, Tijuca, Río de Janeiro."
+      }
     },
     {
       "title": "Clássicos do Brasil: Paulo Ricardo, Fábio Jr. e Roupa Nova",
@@ -5433,6 +5517,51 @@
       ]
     },
     {
+      "title": "PT-BR — Mostra de Teatro Brasil no CCBB Rio",
+      "start": "2026-12-09T19:00:00-03:00",
+      "end": "2026-12-20T20:15:00-03:00",
+      "time_known": true,
+      "venue": "Centro Cultural Banco do Brasil Rio de Janeiro, Rua Primeiro de Março, 66, Centro, Rio de Janeiro - RJ, 20010-000, Teatro I",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 30 (inteira) e R$ 15 (meia-entrada) Organização: CCBB Rio de Janeiro / Palavra Z Produções Culturais Ingressos e informações:"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/pt-br-mostra-de-teatro-brasil-no-ccbb-rio",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/Antes-que-me-contem-outras-historias-2-scaled.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O CCBB Rio de Janeiro recebe a Mostra de Teatro Brasil entre 9 e 20 de dezembro. Depois de circular por Portugal e países africanos de língua portuguesa, o projeto realiza sua primeira edição em território brasileiro,…"
+      },
+      "tags": [
+        "mostras"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O CCBB Rio de Janeiro recebe a Mostra de Teatro Brasil entre 9 e 20 de dezembro. Depois de circular por Portugal e países africanos de língua portuguesa, o projeto realiza sua primeira edição em território brasileiro, com uma programação de teatro, dança e reflexão sobre as artes cênicas. Entre as oito montagens anunciadas estão Antes que me contem outras histórias, De qualquer moda dança, Esperando..., Latitudes dos cavalos, Mãe preta, Meu amor é cego, Migraaaantes e Quando a gente ama. Os trabalhos abordam temas como memória, afetos, deslocamentos, identidade e inclusão. A residência Notícias em cena explora a transformação de acontecimentos jornalísticos em material dramatúrgico. Também estão previstas conversas sobre circulação internacional e intercâmbio entre festivais. A fotografia de divulgação corresponde à peça Antes que me contem outras histórias, integrante da mostra. Data: 09 a 20/12/2026 Horário: sessões às 19h nos dias 9, 10, 11, 12, 16, 17, 18, 19 e 20; dia 13 às 18h. Debates nos dias 10 e 17 às 10h Classificação indicativa: varia por espetáculo Local: Centro Cultural Banco do Brasil Rio de Janeiro, Rua Primeiro de Março, 66, Centro, Rio de Janeiro - RJ, 20010-000, Teatro I Ingressos: R$ 30 (inteira) e R$ 15 (meia-entrada) Organização: CCBB Rio de Janeiro / Palavra Z Produções Culturais Ingressos e informações: https://ccbb.com.br/rio-de-janeiro/programacao/pt-br-mostra-de-teatro-brasil/ Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "cinema",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-09-pt-br-mostra-de-teatro-brasil-no-ccbb-rio",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-11-30"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ]
+    },
+    {
       "title": "Mundo Lingo Rio - Botafogo",
       "start": "2026-12-10T19:00:00-03:00",
       "end": "2026-12-11T05:00:00-03:00",
@@ -5526,6 +5655,47 @@
         "en": "Running meetup in Rio de Janeiro, at the Maracanã, every Tuesday and Thursday at 7:30 PM. Relaxed runs at a pace of 5:30 to 6:30 per km, meant to build a habit and encourage one another.",
         "es": "Encuentro de running en Río de Janeiro, en el Maracanã, todos los martes y jueves a las 19:30. Carreras tranquilas, a un ritmo de 5:30 a 6:30 por km, para crear el hábito y animarse entre sí."
       }
+    },
+    {
+      "title": "Rio Speaks English",
+      "start": "2026-12-10T19:00:00-03:00",
+      "end": "2026-12-10T20:30:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/rio-de-janeiro-esl-friends-meetup-group/events/317638126",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Rio Speaks English *Em português:* Um encontro presencial e descontraído para praticar inglês de verdade, todo sábado de manhã, no coração de Botafogo. A cada semana escolhemos um tema para puxar a conversa — mas o…"
+      },
+      "tags": [
+        "idiomas"
+      ],
+      "status": "confirmado",
+      "categoria": "comunidades",
+      "idioma": "multi",
+      "bairro": "Botafogo",
+      "descricao_completa": "Rio Speaks English\n*Em português:*\nUm encontro presencial e descontraído para praticar inglês de verdade, todo sábado de manhã, no coração de Botafogo. A cada semana escolhemos um tema para puxar a conversa — mas o foco é conversar, se soltar e conhecer gente nova.\n\nTodos os níveis são bem-vindos, do avançado ao iniciante. Não tem prova, não tem pressão — é só uma mesa amigável onde todo mundo se ajuda. Se você está aprendendo inglês, aqui é o lugar para finalmente falar sem medo de errar.\n\nAnfitrião: Jader\n\n📍 Onde: Café no 2º andar da Livraria Travessa, Botafogo\n🕥 Quando: Toda quinta-feira, 19h – 20:30\n👥 Vagas: Até 16 pessoas\n☕ Valor: R25 (Pix ou dinheiro) / R30 (cartão), pago no local\nEntre no nosso grupo do WhatsApp!\n\n👉 **Link do grupo:** [https://chat.whatsapp.com/JRCxwCcTb9eFn9RSI9rCIa?s=cl&p=a&ilr=4](https://chat.whatsapp.com/JRCxwCcTb9eFn9RSI9rCIa?s=cl&p=a&ilr=4)\n\n*In English:*\nJoin us for a relaxed, in-person English conversation meetup in the heart of Botafogo. Each week we pick a theme — culture, travel, ideas, life in Rio, whatever gets us talking — and dive into a real conversation. The goal isn't a lesson; it's practice, connection, and a good excuse to meet interesting people.\n\nAll levels are welcome, from confident speakers to nervous beginners. There's no test and no pressure — just a friendly table where everyone helps each other out. We wander off-topic, we laugh, and the weekly themes are simply there to break the ice.\n\nLocals and foreigners mix equally here. If you're learning English, it's a safe space to actually speak it. If you're new to Rio, it's a great way to meet Cariocas and make friends.\n\nYour host is Jader.\n\n📍 Where: Café on the 2nd floor of Livraria Travessa, Botafogo\n🕥 When: Every Thursday, 07:00 PM – 08:30 PM\n👥 Group size: Up to 16 people\n☕ Cost: R25 (Pix or cash) / R30 (credit card), paid at the meetup\n\nJoin our WhatsApp group!\n👉 **Group link:** [https://chat.whatsapp.com/JRCxwCcTb9eFn9RSI9rCIa?s=cl&p=a&ilr=4](https://chat.whatsapp.com/JRCxwCcTb9eFn9RSI9rCIa?s=cl&p=a&ilr=4)",
+      "source": "Meetup · Rio de Janeiro ESL Friends",
+      "fonte": "meetup:rio-de-janeiro-esl-friends-meetup-group",
+      "via": "feed",
+      "id": "2026-12-10-rio-speaks-english",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "meetup:rio-de-janeiro-esl-friends-meetup-group",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ]
     },
     {
       "title": "Baile Charme Essência Black 11/12",
@@ -6001,6 +6171,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-11-28"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-11-30"
         }
       ]
     },
@@ -6041,6 +6216,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-11-29"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-11-30"
         }
       ]
     },
@@ -6592,6 +6772,52 @@
       }
     },
     {
+      "title": "Blitz e Nenhum de Nós — Noites de Verão no Morro da Urca",
+      "start": "2026-12-12T22:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Morro da Urca, Urca, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 160"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/blitz-e-nenhum-de-nos-noites-de-verao-no-morro-da-urca",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/1788482838.4583745.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O projeto Noites de Verão reúne Blitz e Nenhum de Nós em uma noite dedicada ao rock brasileiro no Morro da Urca. As duas bandas construíram repertórios que atravessam gerações e ocupam um lugar de destaque na memória…"
+      },
+      "tags": [
+        "shows",
+        "rock"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O projeto Noites de Verão reúne Blitz e Nenhum de Nós em uma noite dedicada ao rock brasileiro no Morro da Urca. As duas bandas construíram repertórios que atravessam gerações e ocupam um lugar de destaque na memória musical do país. O encontro de dezembro oferece ao público a possibilidade de acompanhar as duas atrações em uma mesma programação. O show acontece em um dos cenários mais conhecidos do Rio de Janeiro, reunindo música ao vivo e a experiência de uma noite no Morro da Urca. Data: 12/12/2026 Horário: 22:00 Local: Morro da Urca, Urca, Rio de Janeiro - RJ Ingressos: A partir de R$ 160, conforme Riotur. Ingressos e informações: https://www.ingresse.com/blitz-nenhum-de-nos-noites-de-verao-2026/ Imagem: divulgação / Ingresse / Noites de Verão Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Urca",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-12-blitz-e-nenhum-de-nos-noites-de-verao-no-morro-d",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ],
+      "resumo": {
+        "pt": "Show das bandas Blitz e Nenhum de Nós no projeto Noites de Verão, no Morro da Urca, Rio de Janeiro, em 12/12/2026 às 22h, dedicado ao rock brasileiro. Ingressos a partir de R$ 160.",
+        "en": "Concert by Blitz and Nenhum de Nós as part of the Noites de Verão series, at Morro da Urca in Rio de Janeiro, on 12/12/2026 at 10 pm, dedicated to Brazilian rock. Tickets from R$ 160.",
+        "es": "Concierto de Blitz y Nenhum de Nós dentro del proyecto Noites de Verão, en el Morro da Urca de Río de Janeiro, el 12/12/2026 a las 22 h, dedicado al rock brasileño. Entradas desde R$ 160."
+      }
+    },
+    {
       "title": "Barko Abrindo o Verão leva baile funk e techno à Marina da Glória",
       "start": "2026-12-13T14:00:00-03:00",
       "end": "2026-12-13T19:00:00-03:00",
@@ -6887,6 +7113,47 @@
       },
       "urls": [
         "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/317610403"
+      ]
+    },
+    {
+      "title": "Rio Speaks English",
+      "start": "2026-12-17T19:00:00-03:00",
+      "end": "2026-12-17T20:30:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/rio-de-janeiro-esl-friends-meetup-group/events/317638128",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Rio Speaks English *Em português:* Um encontro presencial e descontraído para praticar inglês de verdade, todo sábado de manhã, no coração de Botafogo. A cada semana escolhemos um tema para puxar a conversa — mas o…"
+      },
+      "tags": [
+        "idiomas"
+      ],
+      "status": "confirmado",
+      "categoria": "comunidades",
+      "idioma": "multi",
+      "bairro": "Botafogo",
+      "descricao_completa": "Rio Speaks English\n*Em português:*\nUm encontro presencial e descontraído para praticar inglês de verdade, todo sábado de manhã, no coração de Botafogo. A cada semana escolhemos um tema para puxar a conversa — mas o foco é conversar, se soltar e conhecer gente nova.\n\nTodos os níveis são bem-vindos, do avançado ao iniciante. Não tem prova, não tem pressão — é só uma mesa amigável onde todo mundo se ajuda. Se você está aprendendo inglês, aqui é o lugar para finalmente falar sem medo de errar.\n\nAnfitrião: Jader\n\n📍 Onde: Café no 2º andar da Livraria Travessa, Botafogo\n🕥 Quando: Toda quinta-feira, 19h – 20:30\n👥 Vagas: Até 16 pessoas\n☕ Valor: R25 (Pix ou dinheiro) / R30 (cartão), pago no local\nEntre no nosso grupo do WhatsApp!\n\n👉 **Link do grupo:** [https://chat.whatsapp.com/JRCxwCcTb9eFn9RSI9rCIa?s=cl&p=a&ilr=4](https://chat.whatsapp.com/JRCxwCcTb9eFn9RSI9rCIa?s=cl&p=a&ilr=4)\n\n*In English:*\nJoin us for a relaxed, in-person English conversation meetup in the heart of Botafogo. Each week we pick a theme — culture, travel, ideas, life in Rio, whatever gets us talking — and dive into a real conversation. The goal isn't a lesson; it's practice, connection, and a good excuse to meet interesting people.\n\nAll levels are welcome, from confident speakers to nervous beginners. There's no test and no pressure — just a friendly table where everyone helps each other out. We wander off-topic, we laugh, and the weekly themes are simply there to break the ice.\n\nLocals and foreigners mix equally here. If you're learning English, it's a safe space to actually speak it. If you're new to Rio, it's a great way to meet Cariocas and make friends.\n\nYour host is Jader.\n\n📍 Where: Café on the 2nd floor of Livraria Travessa, Botafogo\n🕥 When: Every Thursday, 07:00 PM – 08:30 PM\n👥 Group size: Up to 16 people\n☕ Cost: R25 (Pix or cash) / R30 (credit card), paid at the meetup\n\nJoin our WhatsApp group!\n👉 **Group link:** [https://chat.whatsapp.com/JRCxwCcTb9eFn9RSI9rCIa?s=cl&p=a&ilr=4](https://chat.whatsapp.com/JRCxwCcTb9eFn9RSI9rCIa?s=cl&p=a&ilr=4)",
+      "source": "Meetup · Rio de Janeiro ESL Friends",
+      "fonte": "meetup:rio-de-janeiro-esl-friends-meetup-group",
+      "via": "feed",
+      "id": "2026-12-17-rio-speaks-english",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "meetup:rio-de-janeiro-esl-friends-meetup-group",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
       ]
     },
     {
@@ -7928,6 +8195,47 @@
         "en": "Open literary meeting in Rio de Janeiro where new group members introduce themselves. It takes place every two weeks on Tuesdays, and attendees will set days and times for each literary style and creative writing workshops.",
         "es": "Encuentro literario abierto en Río de Janeiro para que los nuevos integrantes del grupo se presenten. Se realiza cada quince días los martes; allí se definirán días y horarios para cada estilo literario y talleres de escritura creativa."
       }
+    },
+    {
+      "title": "Rio Speaks English",
+      "start": "2027-01-07T19:00:00-03:00",
+      "end": "2027-01-07T20:30:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/rio-de-janeiro-esl-friends-meetup-group/events/317638132",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Rio Speaks English *Em português:* Um encontro presencial e descontraído para praticar inglês de verdade, todo sábado de manhã, no coração de Botafogo. A cada semana escolhemos um tema para puxar a conversa — mas o…"
+      },
+      "tags": [
+        "idiomas"
+      ],
+      "status": "confirmado",
+      "categoria": "comunidades",
+      "idioma": "multi",
+      "bairro": "Botafogo",
+      "descricao_completa": "Rio Speaks English\n*Em português:*\nUm encontro presencial e descontraído para praticar inglês de verdade, todo sábado de manhã, no coração de Botafogo. A cada semana escolhemos um tema para puxar a conversa — mas o foco é conversar, se soltar e conhecer gente nova.\n\nTodos os níveis são bem-vindos, do avançado ao iniciante. Não tem prova, não tem pressão — é só uma mesa amigável onde todo mundo se ajuda. Se você está aprendendo inglês, aqui é o lugar para finalmente falar sem medo de errar.\n\nAnfitrião: Jader\n\n📍 Onde: Café no 2º andar da Livraria Travessa, Botafogo\n🕥 Quando: Toda quinta-feira, 19h – 20:30\n👥 Vagas: Até 16 pessoas\n☕ Valor: R25 (Pix ou dinheiro) / R30 (cartão), pago no local\nEntre no nosso grupo do WhatsApp!\n\n👉 **Link do grupo:** [https://chat.whatsapp.com/JRCxwCcTb9eFn9RSI9rCIa?s=cl&p=a&ilr=4](https://chat.whatsapp.com/JRCxwCcTb9eFn9RSI9rCIa?s=cl&p=a&ilr=4)\n\n*In English:*\nJoin us for a relaxed, in-person English conversation meetup in the heart of Botafogo. Each week we pick a theme — culture, travel, ideas, life in Rio, whatever gets us talking — and dive into a real conversation. The goal isn't a lesson; it's practice, connection, and a good excuse to meet interesting people.\n\nAll levels are welcome, from confident speakers to nervous beginners. There's no test and no pressure — just a friendly table where everyone helps each other out. We wander off-topic, we laugh, and the weekly themes are simply there to break the ice.\n\nLocals and foreigners mix equally here. If you're learning English, it's a safe space to actually speak it. If you're new to Rio, it's a great way to meet Cariocas and make friends.\n\nYour host is Jader.\n\n📍 Where: Café on the 2nd floor of Livraria Travessa, Botafogo\n🕥 When: Every Thursday, 07:00 PM – 08:30 PM\n👥 Group size: Up to 16 people\n☕ Cost: R25 (Pix or cash) / R30 (credit card), paid at the meetup\n\nJoin our WhatsApp group!\n👉 **Group link:** [https://chat.whatsapp.com/JRCxwCcTb9eFn9RSI9rCIa?s=cl&p=a&ilr=4](https://chat.whatsapp.com/JRCxwCcTb9eFn9RSI9rCIa?s=cl&p=a&ilr=4)",
+      "source": "Meetup · Rio de Janeiro ESL Friends",
+      "fonte": "meetup:rio-de-janeiro-esl-friends-meetup-group",
+      "via": "feed",
+      "id": "2027-01-07-rio-speaks-english",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "meetup:rio-de-janeiro-esl-friends-meetup-group",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ]
     },
     {
       "title": "70 anos da Velha Guarda Musical da Mangueira — show gratuito",
@@ -9133,7 +9441,12 @@
       ],
       "urls": [
         "https://agendaculturalriodejaneiro.com/events/front-love-songs-brings-valentines-day-atmosphere-to-baiuca-djbar"
-      ]
+      ],
+      "resumo": {
+        "pt": "A-Front: Love Songs é uma festa com clima de Dia dos Namorados no Baiúca DJBar, em Santo Cristo, Rio de Janeiro, no sábado, 12 de junho de 2027, às 18h. A programação mistura R&B, hip hop e pop, com EFFY no lineup.",
+        "en": "A-Front: Love Songs is a Valentine's Day-themed party at Baiúca DJBar in Santo Cristo, Rio de Janeiro, on Saturday, June 12, 2027, starting at 6 PM. It mixes R&B, hip hop and pop, with EFFY on the lineup.",
+        "es": "A-Front: Love Songs es una fiesta con ambiente de Día de los Enamorados en el Baiúca DJBar, en Santo Cristo, Río de Janeiro, el sábado 12 de junio de 2027, a las 18 h. Mezcla R&B, hip hop y pop, con EFFY en el lineup."
+      }
     }
   ]
 }

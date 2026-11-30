@@ -1,4 +1,695 @@
 {
   "updated": "2026-11-30",
-  "events": []
+  "events": [
+    {
+      "title": "Meu Caminho: Paulo Kaetano apresenta show de música e poesia em São Paulo",
+      "start": "2026-11-30",
+      "end": "2026-11-30",
+      "time_known": false,
+      "venue": "Centro cultural viva Arouche",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 30 (+ taxas) 🔗 Ingressos e informações:"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/meu-caminho-paulo-kaetano-apresenta-show-de-musica-e-poesia-em-sao-paulo",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/11/inbound501071907490261640.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "No dia 28 de novembro, o cantor, compositor e escritor Paulo Kaetano apresenta o espetáculo “Meu Caminho”, no espaço Viva Arouche, no centro de São Paulo. Uma noite que promete reunir música autoral, poesia, histórias…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "No dia 28 de novembro, o cantor, compositor e escritor Paulo Kaetano apresenta o espetáculo “Meu Caminho”, no espaço Viva Arouche, no centro de São Paulo. Uma noite que promete reunir música autoral, poesia, histórias de vida e muita emoção. Mais do que uma apresentação musical, o espetáculo convida o público a uma viagem pelos sentimentos, memórias e experiências que fazem parte da vida. Com uma proposta intimista e sensível, Paulo Kaetano transforma vivências pessoais em canções e reflexões sobre vulnerabilidade, conexão e autoconhecimento. A apresentação conta com a participação especial de Silvia Maria, além do acompanhamento musical de Vitor Munhoz, no violão, e Henrique Hanesaka, no piano. Uma oportunidade para descobrir a música autoral brasileira em um encontro que une arte, sensibilidade e conexão humana. Informações do evento 📅 Data: 28 de novembro de 2026 (sábado) 🕖 Horário: 19h às 22h 📍 Local: Viva Arouche – Rua do Arouche, 126, próximo ao Metrô República, São Paulo – SP 🎟️ Ingressos: R$ 30 (+ taxas) 🔗 Ingressos e informações: https://www.sympla.com.br/evento/show-meu-caminho/3634504",
+      "categoria": "shows",
+      "bairro": "Centro",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-11-30-meu-caminho-paulo-kaetano-apresenta-show-de-musi",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-11-30"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title": "Doce²",
+      "start": "2026-11-30",
+      "end": "2026-11-30",
+      "time_known": false,
+      "venue": "Teatro de Arena Eugênio Kusnet",
+      "address": "Rua Dr. Teodoro Baima, 94 - Vila Buarque, São Paulo - SP",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/doce%c2%b2",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/08/grupo-cia-k.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A Cia KÀ de Teatro apresenta DOCE², um espetáculo de dança-teatro que mergulha nos labirintos da mente humana, explorando seus estados de angústia, confusão e fuga. A montagem convida o público a atravessar, por meio…"
+      },
+      "tags": [
+        "festival-musica"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Cia KÀ de Teatro apresenta DOCE², um espetáculo de dança-teatro que mergulha nos labirintos da mente humana, explorando seus estados de angústia, confusão e fuga. A montagem convida o público a atravessar, por meio do corpo, experiências emocionais intensas que oscilam entre a euforia e o pânico, traçando uma linha tênue entre realidade e alucinação. A trajetória do espetáculo é marcada por sucessos no circuito teatral, que incluem os prêmios de Melhor Espetáculo e Melhor Técnica no Festival de Teatro de Pinhais, homenagem no Festival de Pontal e a abertura oficial do Festival de Teatro de Paranaguá. Inspirado na solo performance DOCE (desilusão), o espetáculo ganha novos contornos cênicos e estéticos ao ser adaptado por Caio Frankiu e Kelvin Millarch, resultando em uma obra expandida, sensorial e impactante. A versão atual foi concebida para dialogar com diferentes tipos de espaço, permitindo maior conexão entre público e intérpretes. Com uma linguagem corporal potente e simbólica, DOCE² se debruça sobre temas como o descontrole psíquico, os estados de colapso e o desejo por alívio, provocando reflexões sobre a fragilidade humana frente às próprias emoções e à pressão do mundo exterior, por meio de um fluxo poético de imagens e movimentos.",
+      "categoria": "shows",
+      "source": "Agenda Cultural SP — Fim de semana",
+      "fonte": "agendacultural:sp-fim-de-semana",
+      "via": "feed",
+      "id": "2026-11-30-doce2",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title": "Tour Privado Sem Fila no MASP – Museu de Arte de São Paulo",
+      "start": "2026-12-01",
+      "end": "2027-11-30",
+      "time_known": false,
+      "venue": "MASP",
+      "address": "Avenida Paulista, 1578, São Paulo - SP",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/tour-privado-sem-fila-no-masp-museu-de-arte-de-sao-paulo",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/03/6502fc36120eeade2248c6d93a043addca3489de9cd2b0db5a6f519458532a3f.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Powered by GetYourGuide Tour Privado Sem Fila no MASP – Museu de Arte de São PauloDescubra o icônico Museu de Arte de São Paulo (MASP), um símbolo da arquitetura modernista e lar de obras-primas de Van Gogh, Portinari…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Powered by GetYourGuide Tour Privado Sem Fila no MASP – Museu de Arte de São PauloDescubra o icônico Museu de Arte de São Paulo (MASP), um símbolo da arquitetura modernista e lar de obras-primas de Van Gogh, Portinari e outros artistas renomados. Com um guia licenciado 5 estrelas, mergulhe em histórias fascinantes e explore a arte de forma exclusiva, sem enfrentar filas.📅 Data: Consulte disponibilidade (reserva prévia necessária)⏰ Horário: Tours disponíveis em horários variados; duração aproximada de 2 horas📍 Local: Avenida Paulista, 1811 – Bela Vista, São Paulo – SP💰 Ingressos: Consulte preços e reserve online sem pagamento imediato👥 Classificação etária: Livre (recomendado para adultos e jovens interessados em arte)Explore a coleção permanente do MASP, incluindo mestres europeus como Van Gogh, Renoir e Rembrandt, e ícones latino-americanos como Candido Portinari. Admire a inovadora arquitetura de Lina Bo Bardi, com suas obras suspensas em cavaletes de vidro, e conheça o contexto histórico-cultural de São Paulo. O tour é totalmente personalizado, focando nos interesses do seu grupo, seja impressionismo europeu, arte moderna brasileira ou o estilo curatorial único do museu.Não perca esta oportunidade de viver uma experiência exclusiva e enriquecedora no coração cultural de São Paulo. Reserve agora o seu tour particular e garanta uma visita inesquecível!Descubra mais sobre teatro em São Paulo https://agendaculturalsaopaulo.com/programacao-teatro-sao-paulo/ — Confira todos os espetáculos e peças na cidade!Veja o que fazer neste fim de semana em São Paulo https://agendaculturalsaopaulo.com/programacao-fim-de-semana-em-sao-paulo-2/ — Sugestões imperdíveis para aproveitar a cidade!Confira os melhores shows de Stand-Up Comedy https://agendaculturalsaopaulo.com/shows-de-stand-up-comedy-sao-paulo/ — Risadas garantidas com os principais comediantes da cidade!",
+      "categoria": "shows",
+      "bairro": "Paulista",
+      "source": "Agenda Cultural SP — Fim de semana",
+      "fonte": "agendacultural:sp-fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-01-tour-privado-sem-fila-no-masp-museu-de-arte-de-s",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ],
+      "resumo": {
+        "pt": "Tour privado guiado pelo MASP, na Avenida Paulista, 1811, em São Paulo, com duração aproximada de 2 horas e roteiro personalizado conforme os interesses do grupo. Reserva prévia e horários variados, consultados online.",
+        "en": "Private guided tour of the MASP museum at Avenida Paulista, 1811, São Paulo, lasting about 2 hours and personalized to the group's interests. Advance booking required; times vary and are checked online.",
+        "es": "Visita guiada privada al MASP, en la Avenida Paulista, 1811, São Paulo, de unas 2 horas y personalizada según los intereses del grupo. Requiere reserva previa; los horarios varían y se consultan en línea."
+      }
+    },
+    {
+      "title": "Festa Audição Exclusiva \"Tons de Marrom - HIDE Remix\"",
+      "start": "2026-12-02T19:30:00-03:00",
+      "end": "2026-12-02T23:00:00-03:00",
+      "time_known": true,
+      "venue": "Casa Pretal",
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://luma.com/4x6h4v3p",
+      "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/kl/64b20991-4bd7-4027-abb6-7aa83aabd86d.png",
+      "organizer": "Thiago Hideki",
+      "description": {
+        "pt": "Para encerrar o ano com chave de ouro, Ryan Fidelis reúne amigos e fãs em uma festa especial. O evento terá audição exclusiva do EP \"Tons de Marrom - HIDE Remix\", produzido por JOK3R e Lucchini, com participações de…"
+      },
+      "tags": [
+        "eletronica"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Para encerrar o ano com chave de ouro, Ryan Fidelis reúne amigos e fãs em uma festa especial. O evento terá audição exclusiva do EP \"Tons de Marrom - HIDE Remix\", produzido por JOK3R e Lucchini, com participações de franBia e Gondim, que será lançado no dia 04 de dezembro. Com foco no verão, o trabalho recria algumas faixas do último álbum de Ryan reimaginadas em ritmos como Afro House, Amapiano, Afrobeats e Chill Baile.\nServiço:\nFesta Audição Exclusiva \"Tons de Marrom - HIDE Remix\"\nAtrações: Dj Philli, Gondim\nData: 02/12\nHora: 19h30\nLocal: Casa Pretal\nEndereço: Rua Camilo, 717, São Paulo",
+      "categoria": "festas",
+      "source": "Luma (SP)",
+      "fonte": "luma:sp",
+      "via": "feed",
+      "id": "2026-12-02-festa-audicao-exclusiva-tons-de-marrom-hide-remi",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "luma:sp",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title": "Parque Trianon recebe exposição gratuita com games gigantes e arte digital interativa em São Paulo",
+      "start": "2026-12-03",
+      "end": "2026-12-15",
+      "time_known": false,
+      "venue": "Parque Trianon",
+      "address": "Rua Peixoto Gomide, 949 - Cerqueira César",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalsaopaulo.com/eventos/parque-trianon-recebe-exposicao-gratuita-com-games-gigantes-e-arte-digital-interativa-em-sao-paulo",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/11/Mostra-PLAY-2026-_-Foto-por-Marilia-Pasculli-3-scaled.jpeg",
+      "organizer": "",
+      "description": {
+        "pt": "Já imaginou transformar um parque em um grande espaço de videogames e arte digital? De 3 a 15 de dezembro, o Parque Trianon, na Avenida Paulista, recebe a 7ª edição da Mostra PLAY! – Arte Interativa Urbana, que promete…"
+      },
+      "tags": [
+        "nerd-geek",
+        "mostras",
+        "exposicoes"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Já imaginou transformar um parque em um grande espaço de videogames e arte digital? De 3 a 15 de dezembro, o Parque Trianon, na Avenida Paulista, recebe a 7ª edição da Mostra PLAY! – Arte Interativa Urbana, que promete transformar o espaço público em um ambiente de diversão, tecnologia e criatividade. A entrada é gratuita! A exposição apresenta seis obras de arte digital, sendo duas interativas, nas quais os visitantes poderão jogar, e quatro instalações visuais que exploram diferentes linguagens dos games, da animação e da cultura digital. Entre os destaques está SANEA.BOT, um jogo inspirado no clássico Super Mario Bros., em que o público controla um robô responsável por recuperar o funcionamento de uma estação de tratamento de água e esgoto. Já Gamemaker convida os participantes a interagir com elementos de pixel art em um jogo que aborda temas como sustentabilidade e bullying. A programação também inclui obras que despertam a nostalgia dos videogames clássicos, com referências a Tetris, Space Invaders, Mario Kart e Super Nintendo, além de experiências audiovisuais que misturam dança, memória afetiva, natureza e tecnologia. Realizada desde 2013, a Mostra PLAY! tem como proposta aproximar a arte digital do cotidiano das cidades, transformando espaços urbanos em ambientes de experimentação e interação. Em 2026, o projeto também passou por Santo André, Boituva e Cotia, ampliando seu alcance para além da capital paulista. Uma oportunidade para crianças, jovens e adultos explorarem o universo dos games de uma forma diferente, ao ar livre e sem pagar nada! Informações do evento 📅 Data: 3 a 15 de dezembro de 2026 🕙 Horário: Das 10h às 17h30 📍 Local: Parque Trianon (Parque Tenente Siqueira Campos) – Rua Peixoto Gomide, 949, Cerqueira César, São Paulo – SP 🎟️ Entrada: Gratuita 🎮 Atrações: Seis obras de arte digital, incluindo dois games interativos e quatro experiências visuais. 👨‍👩‍👧‍👦 Público: Visitantes de diferentes idades. A Mostra PLAY! é produzida pela Cult.Bit, com curadoria de Marília Pasculli, patrocínio da Sabesp e realização do Ministério da Cultura e Governo Federal.",
+      "categoria": "comunidades",
+      "bairro": "Paulista",
+      "source": "Agenda Cultural SP — Grátis",
+      "fonte": "agendacultural:sp-gratuitos",
+      "via": "feed",
+      "id": "2026-12-03-parque-trianon-recebe-exposicao-gratuita-com-gam",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-gratuitos",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title": "Passeio de Balão por Boituva",
+      "start": "2026-12-03",
+      "end": "2029-12-19",
+      "time_known": false,
+      "venue": "São Paulo",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$4.450"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/passeio-de-balao-por-boituva",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2025/01/paseo-globo-boituva.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "🎈 Passeio de Balão por Boituva 🎈 Sem avaliações ainda Cancelamento gratuito disponível | Recolha no hotel incluída Preço por grupo: A partir de R$4.450 Voe pelos céus de Boituva e contemple paisagens deslumbrantes de…"
+      },
+      "tags": [
+        "shows",
+        "eletronica"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "🎈 Passeio de Balão por Boituva 🎈 Sem avaliações ainda Cancelamento gratuito disponível | Recolha no hotel incluída Preço por grupo: A partir de R$4.450 Voe pelos céus de Boituva e contemple paisagens deslumbrantes de campos, rios e montanhas enquanto aprecia o nascer do sol. Uma experiência inesquecível para quem busca aventura e tranquilidade em meio à natureza! 📅 Itinerário 20:00: Recolha no hotel em São Paulo. Viagem de 1h30 até uma pousada rural em Boituva. Tempo livre para jantar e descansar antes da aventura. 05:00: Preparação para o voo de balão. Decolagem às 5:50, momentos antes do amanhecer. Sobrevoe as paisagens verdes da região por aproximadamente 1 hora, alcançando alturas entre 300 e 500 metros. Após o voo: Café da manhã tipo buffet. Brinde com champanhe para celebrar a experiência. 16:00: Retorno ao hotel em São Paulo. 🛌 Hospedagem Inclui 1 noite em uma pousada rural ou hotel 2/3 estrelas em Boituva, com café da manhã incluso. ℹ️ Informações Importantes Duração total: 1 dia. Inclui: Transporte em micro-ônibus (ida e volta). Passeio de balão com fotos profissionais. Café da manhã tipo buffet e brinde com champanhe. Guia em português. Não inclui: Comidas e bebidas adicionais. Acessibilidade: Disponível para cadeiras de rodas (indicar na reserva). 🛎 Ponto de Recolha Hotéis no raio de 5 km do Hotel Unique. Caso esteja fora da área, o ponto de encontro será no Hotel Unique. 🌱 Sustentabilidade Todos os serviços cumprem o Código de Sustentabilidade, garantindo uma experiência segura e responsável. 🎟 Reserve Agora Pode reservar até 24 horas antes, dependendo da disponibilidade. Confirmação imediata. 📱 Voucher eletrônico: Leve no seu telemóvel. 🔗 Garanta sua reserva e viva essa experiência única! Ver Disponibilidade 🎈 Hot Air Balloon Ride in Boituva 🎈 No reviews yet Free cancellation available | Hotel pick-up included Price per group: From R$4,450 Soar above Boituva’s breathtaking landscapes of fields, rivers, and mountains while witnessing a stunning sunrise. A serene and unforgettable adventure awaits you! 📅 Itinerary 8:00 PM: Hotel pick-up in São Paulo. 1.5-hour drive to a rural lodge in Boituva. Free time for dinner and rest. 5:00 AM: Balloon ride preparations. 5:50 AM: Take-off, just before sunrise. Enjoy a 1-hour flight, reaching altitudes of 300-500 meters. After the flight: Buffet breakfast. Champagne toast to celebrate the experience. 4:00 PM: Return to São Paulo. 🛌 Accommodation Includes 1 night in a rural lodge or 2/3-star hotel in Boituva, with breakfast. ℹ️ Key Information Total duration: 1 day. Includes: Round-trip transportation via minibus. Hot air balloon ride with professional photos. Buffet breakfast and champagne toast. Portuguese-speaking guide. Excludes: Additional food and drinks. Accessibility: Wheelchair accessible (must be noted when booking). 🛎 Pick-Up Point Hotels within 5 km of Hotel Unique. If outside this area, meet at Hotel Unique. 🌱 Sustainability All services adhere to the Sustainability Code, ensuring a safe and responsible experience. 🎟 Book Now Reservations accepted up to 24 hours in advance, subject to availability. Immediate confirmation. 📱 Electronic Voucher: Show it on your phone.",
+      "categoria": "shows",
+      "source": "Agenda Cultural SP — Fim de semana",
+      "fonte": "agendacultural:sp-fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-03-passeio-de-balao-por-boituva",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title": "São Paulo Escola de Dança realiza “Seminário Internacional de Dança: Conexões em Movimento”, com oficinas, mesas de discussão e palestras",
+      "start": "2026-12-04",
+      "end": "2026-12-06",
+      "time_known": false,
+      "venue": "Várias localizações",
+      "address": "Todas as casas são próximas à Rua Augusta, e com fácil acesso ao metrô Consolação, na Av Paulista.",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/sao-paulo-escola-de-danca-realiza-seminario-internacional-de-danca-conexoes-em-movimento-com-oficinas-mesas-de-discussao-e-palestras",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/11/Seminario-Internacional-Foto-Rafael-Frydman.jpeg",
+      "organizer": "",
+      "description": {
+        "pt": "A São Paulo Escola de Dança (SPED), vinculada à Secretaria da Cultura, Economia e Indústria Criativas do Governo do Estado de São Paulo, sob a gestão da Associação Pró-Dança e direção artística e educacional de Inês…"
+      },
+      "tags": [
+        "palestras"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A São Paulo Escola de Dança (SPED), vinculada à Secretaria da Cultura, Economia e Indústria Criativas do Governo do Estado de São Paulo, sob a gestão da Associação Pró-Dança e direção artística e educacional de Inês Bogéa, realiza nos dias 4, 5 e 6 de dezembro, o “Seminário Internacional de Dança: Conexões em Movimento”, na sede da SPED e no auditório da Secretaria da Cultura, com uma programação que articula teoria e prática por meio de conferências, mesas-redondas e oficinas formativas, além de receber painelistas internacionais de três continentes. As inscrições são gratuitas e podem ser realizadas a partir deste formulário. O evento acontece de forma híbrida — com vivências presenciais e transmissões online — e tem como objetivo promover intercâmbios nacionais e internacionais, relacionando a prática artística com a educação. As atividades são destinadas a pesquisadores, docentes, professores de arte, bailarinos, estudantes e profissionais da dança, com foco na pedagogia da dança e na dança-educação. A programação conta com cinco mesas de discussão, duas palestras e oito oficinas formativas, com 40 vagas cada uma, além de conferências. O evento terá emissão de certificado. “Ensinar dança é criar condições para que a experiência se transforme em conhecimento. Isso exige técnica, sensibilidade e atenção aos diferentes modos de aprender. No Seminário Internacional Conexões em Movimento: Dança e Educação, artistas, educadores e instituições refletem sobre o que fazem e descobrem, juntos, o que ainda podem inventar”, comenta Inês Bogéa, diretora artística e educacional da São Paulo Escola de Dança. A programação incluirá discussões sobre eixos centrais, como a memória artística na educação, diretrizes curriculares, formação de professores, inclusão, inovação pedagógica e fortalecimento de laços com a comunidade. Além disso, será enfatizada a importância da dança como um elemento fundamental para o desenvolvimento humano e a criação de redes de cooperação entre artistas e educadores. “A realização deste evento reafirma o compromisso da São Paulo Escola de Dança com o fortalecimento de políticas de formação e com a valorização da dança como campo de conhecimento, pesquisa e transformação social. Ao reunir diferentes perspectivas e trajetórias, a iniciativa contribui para ampliar o alcance das ações institucionais e consolidar a escola como um espaço de referência para o desenvolvimento da dança e de seus profissionais”, afirma José Simões, superintendente educacional da SPED.   Ministério da Cultura apresenta: São Paulo Escola de Dança - Plano Anual 2026 via Lei de Incentivo à Cultura. Patrocínio: SAP Brasil. Parceria: Linktel e Giuliana Flores. Realização do Ministério da Cultura.   Confira aqui a programação:   4 DE DEZEMBRO   Auditório da Secretaria da Cultura   18h50 às 19h30 Mesa – Abertura Institucional: Política pública de formação em dança no Estado de São Paulo​ Inês Bogéa, diretora artística e educacional da SPED; representante da Secretaria da Cultura, Economia e Indústria Criativas do Estado de São Paulo; mediação de Luiz Anastácio, gerente educacional da SPED.   19h30 às 20h30 Conferência de abertura – Pedagogia da Dança - a coreografia como um campo de saberes ​ Marie-Pierre Chopin, diretora do Cultures et Diffusion des Savoirs - CeDS; mediação de José Simões, superintendente educacional da SPED.   20h30 às 21h30 Mesa – Dança, Formação e Processos Pedagógicos Andreia Yonashiro, coordenadora da São Paulo Companhia Jovem de Dança; Sayonara Pereira, professora, coordenadora e autora; mediação de Flávio Lima, coordenador dos Cursos Regulares da SPED.   5 DE DEZEMBRO   Auditório da Secretaria da Cultura   10h às 11h Palestra – Corpos que Transformam: Dança, Comunidade e Inclusão Henrique Amoedo, coreógrafo e diretor artístico; mediação da professora Gisela Tapioca.   11h45 às 13h15 Mesa – Memória como Prática Educativa Ana Vitória Freire, coreógrafa, bailarina e diretora artística; Prof.ª Dr.ª Mirian Tavares e Prof.ª Dr.ª Cecília Salles; com mediação de Paula Giusto, coordenadora do Dança nas Escolas da SPED.   São Paulo Escola de Dança   15h às 16h15 Oficinas: Dança e Educação Fernanda Amaral, coreógrafa, intérprete e educadora.   Criação e Improvisação em Dança Jussara Miller, bailarina, coreógrafa e professora de dança e educação somática.   Danças Urbanas Lee Anderson, dançarino e videomaker.   Dança Contemporânea/Moderna Key Sawao, diretora, coreógrafa e dançarina.   6 DE DEZEMBRO   Auditório da Secretaria da Cultura   10h às 11h Palestra – Dança, Experiência e Afeto na Prática Educacional Lisa Wilson, professora, artista e educadora internacional; mediação de Luiz Anastácio, gerente educacional da SPED.   11h30 às 12h30 Mesa – Dança na Escola: Currículos e Práticas Docentes Thiago Assis, professor doutor e pesquisador; Luciane Ramos-Silva, artista da dança e antropóloga; mediação de Junior Oliveira, gerente educacional da SPED.   15h às 15h40 Mesa – Sessão de Partilha de Experiências Roda de conversa com os participantes, com mediação de Esmeralda Gazal, coordenadora dos Cursos Livres e de Extensão da SPED.   15h40 às 16h Encerramento Inês Bogéa, diretora artística e educacional; José Simões, superintendente educacional.   São Paulo Escola de Dança   13h30 às 14h45 Oficinas: Danças do Brasil e Contextos Educativos Maria Eugênia Tita, dançarina e pesquisadora.   Corpo, Inclusão e Acessibilidade Jânia Santos, artista, intérprete-criadora e pesquisadora.   Danças Negras Silvana de Jesus, artista-educadora.   Corpo, Musicalidade e Escuta em Movimento Kanzelumuka, artista cênica, pesquisadora e docente da área das artes cênicas.   Serviço: Seminário Internacional Conexões em Movimento. 4, 5 e 6/12. São Paulo Escola de Dança e Secretaria da Cultura (Rua Mauá, 51 - Luz). Inscrições pelo formulário",
+      "categoria": "cultura",
+      "bairro": "Consolação",
+      "source": "Agenda Cultural SP — Grátis",
+      "fonte": "agendacultural:sp-gratuitos",
+      "via": "feed",
+      "id": "2026-12-04-sao-paulo-escola-de-danca-realiza-seminario-inte",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-gratuitos",
+          "via": "feed",
+          "data": "2026-11-30"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title": "FUSA FESTIVAL GASTRONOMIA",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "time_known": false,
+      "venue": null,
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalsaopaulo.com/eventos/fusa-festival-gastronomia",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/11/file_00000000c9ac820ea2251eaa8cc23238.webp",
+      "organizer": "",
+      "description": {
+        "pt": "Olá, tudo bem? Meu nome é Paulo Contiero Junior, sou o Paulinho, produtor do FUSA – Festival da Família. Gostaria de contar com a ajuda de vocês para divulgar o evento na agenda cultural. O FUSA acontece no sábado, 5…"
+      },
+      "tags": [
+        "shows",
+        "festival-musica",
+        "exposicoes"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Olá, tudo bem? Meu nome é Paulo Contiero Junior, sou o Paulinho, produtor do FUSA – Festival da Família. Gostaria de contar com a ajuda de vocês para divulgar o evento na agenda cultural. O FUSA acontece no sábado, 5 de dezembro, das 10h às 21h, no Parque da Mooca, com entrada gratuita. O festival vai reunir sabores do Peru, Espanha, Japão, Itália, Portugal, Grécia, Turquia, Líbano, México e Austrália, além de pratos brasileiros como acarajé e especialidades da culinária cearense. Teremos também o Mundo Doce, com churros, brigadeiros, sorvetes e outras sobremesas, além de feira de artesanato, música ao vivo e DJs. Para as famílias, a programação inclui exposição de carros antigos, espaço kids com brinquedos e pintura facial, além de fotos com o Papai Noel. Quem quiser contribuir poderá levar brinquedos, roupas e alimentos para a campanha de arrecadação com a Mooca Solidária. A AdotaMooca vai realizar uma ação de adoção de cães e gatos, e o Instituto Um Novo Olhar estará presente para acolher e orientar mulheres em situação de violência doméstica. Também estamos buscando uma parceria com o Instituto Lagarta Vira Pupa para oferecer acolhimento a crianças neurodivergentes e orientação às famílias durante o festival. Como a entrada é gratuita, gostaríamos muito de contar com a divulgação de vocês para que mais famílias da Mooca e de toda São Paulo possam conhecer a programação e participar. Posso enviar fotos, vídeos e a programação completa para a produção. FUSA – Festival da Família Sábado, 5 de dezembro, das 10h às 21h Parque da Mooca — Rua Taquari, 549, Mooca, São Paulo Entrada gratuita Obrigado pela atenção! Paulinho | Produção do FUSA 11 94574-6464",
+      "categoria": "shows",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-05-fusa-festival-gastronomia",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-11-30"
+        },
+        {
+          "fonte": "agendacultural:sp-gratuitos",
+          "via": "feed",
+          "data": "2026-11-30"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title": "Cara Delevingne no Primavera Sound São Paulo 2026 em Interlagos",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "time_known": false,
+      "venue": "Autódromo de Interlagos, São Paulo",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/cara-delevingne-no-primavera-sound-sao-paulo-2026-em-interlagos",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/06/24904097.jpeg",
+      "organizer": "",
+      "description": {
+        "pt": "Cara Delevingne no Primavera Sound São Paulo 2026 em Interlagos Cara Delevingne se apresenta no ~Primavera Sound São Paulo 2026, no Autódromo de Interlagos, em São Paulo. O evento integra a programação de grandes…"
+      },
+      "tags": [
+        "shows",
+        "eletronica",
+        "festival-musica"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Cara Delevingne no Primavera Sound São Paulo 2026 em Interlagos Cara Delevingne se apresenta no ~Primavera Sound São Paulo 2026, no Autódromo de Interlagos, em São Paulo. O evento integra a programação de grandes encontros musicais no circuito paulistano, com foco em pop, festival e música ao vivo e experiência de público em formato de festival. A apresentação reforça a força do Autódromo de Interlagos como palco de grandes eventos, recebendo artistas nacionais e internacionais em uma agenda voltada para fãs de música ao vivo, pistas eletrônicas e festivais de grande porte na cidade de São Paulo. 📅 Data: 05/12/2026 ⏰ Horário: 15h00 📍 Local: Autódromo de Interlagos, São Paulo 💸 Ingressos: Informação disponível na bilheteria oficial Compra oficial: https://www.bandsintown.com/pt/e/1038974530-cara-delevingne-at-autodromo-interlagos?came_from=253&utm_medium=web&utm_source=venue_page&utm_campaign=event",
+      "categoria": "shows",
+      "bairro": "Interlagos",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-05-cara-delevingne-no-primavera-sound-sao-paulo-202",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-11-30"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title": "Maumau Galeria e Outros Organismos Vivos: A Arte Contemporânea no Cotidiano Coletivo",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "time_known": false,
+      "venue": null,
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalsaopaulo.com/eventos/maumau-galeria-e-outros-organismos-vivos-a-arte-contemporanea-no-cotidiano-coletivo",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2022/09/AGENDA-CULTURAL-SAO-PAULO.png",
+      "organizer": "",
+      "description": {
+        "pt": "Maumau Galeria e Outros Organismos Vivos: A Arte Contemporânea no Cotidiano Coletivo Livro de Irma Brown narra história da Maumau Galeria, espaço independente e comunitário de produção artística na zona norte do…"
+      },
+      "tags": [
+        "palestras"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Maumau Galeria e Outros Organismos Vivos: A Arte Contemporânea no Cotidiano Coletivo Livro de Irma Brown narra história da Maumau Galeria, espaço independente e comunitário de produção artística na zona norte do Recife, em atividade desde 2009 Lançamento: Recife (03/12, Maumau), São Paulo (05/12, Casa do Povo e 10/12, Tarântula) e Rio de Janeiro (13/12, Casa Comadre) ➡️Press Kit Publicação da editora Propágulo, com 256 páginas, de autoria da artista visual, gestora e pesquisadora Irma Brown, registra a história do espaço independente de artes e cultura, localizado no bairro do Espinheiro, zona norte do Recife, a Maumau. Em atuação desde 2009, o espaço transcende definições. É casa, galeria, ateliê, teatro, escola, bar e pista de dança. Mantida de forma independente e comunitária, por isso organismo vivo, se tornou um ponto de encontro e de difusão de arte no cenário pulsante da cidade. Agora, essa história ganha uma versão passional e intensa, costurada com outras vozes (13 depoimentos de artistas que integram e/ou integraram esse organismo); pontuada por fatos históricos que permeiam a trajetória da artista, dos demais integrantes da comunidade, da casa e da cidade. LANÇAMENTO O lançamento do livro está previsto para ocorrer primeiro na casa sede, quinta-feira 3 de dezembro (20h). Em São Paulo, o livro será lançado na Casa do Povo, sábado, 5 de dezembro, e no espaço de arte Tarântula, quinta-feira 10 de dezembro. No Rio de Janeiro, ocorre um lançamento na Casa Comadre, domingo, 13 de dezembro. A pub licação tem distribuição gratuita para gestores(as) de espaços e coletivos de arte, bibliotecas, universidades, etc. O LIVRO Na escrita afiada de Irma, a precariedade dos modos contemporâneos de trabalho na esfera da arte e cultura, a vulnerabilidade da mulher que acumula o cuidado e a profissão como obrigações, os limites impostos pela sociedade patriarcal decadente em que vivemos e outras questões da cultura urbana, como a resistência à especulação imobiliária, ganham vida paralela à própria história íntima da artista, família, paixões, em um retrato corajoso e cru, como a arte que alimenta a galeria. O texto deriva da disser­tação de mestrado no Programa de Pós-graduação em Artes Visuais (PPGAV) da Universidade do Estado de Santa Catarina (UDESC), que Irma conclui em 2024. A partir do livro, um recorte da cena artística independente dos anos 1990 e 2000 ganha um documento que registra a atividade de grupos como os Moluscos Lama, a Telephone Colorido e o Submarino, além da própria Maumau. A permanência da casa no contexto do bairro de classe média, transformado pela especulação imobiliária, já é um ato de determinação. Soma-se a isso as tentativas de abraçar outros movimentos de resistência, como o cicloativismo e o cultivo de hortas no contexto urbano, que moveram atividades no histórico da casa. Esse histórico é composto ainda por dezenas de eventos, exposições e projetos. Alguns deles destacados na narrativa e em plena atividade, como o coletivo de gravuras Gráfica Lenta e a formação em teatro para crianças Tangolomango. Pela casa passaram diversas gerações de artistas em atuação no Recife. Sobre o livro, a autora afirma: “a escrita nasce em pausas curtas de uma rotina imersa à maternidade sola, que, por sua vez, é um tanto caótica e enlouquecedora. Mas, ao mesmo tempo, me nutre. Abracei esse caos, que recorta e picota o texto como uma lâmina afiada. Interfere de maneira profunda no que aqui apresento. Considero o trabalho em aberto, como um corte bruto. A escrita segue permeada por textos de divulgação da Maumau, fotografias, flyers e obras. De maneira que a pesquisa seja interpretada não só através da escrita, mas também através da compreensão do tempo que a atravessa, a partir das imagens, diagramação, obras, memes, etc.“ O lançamento do livro Maumau Galeria e Outros Organismos Vivos: A Arte Contemporânea no Cotidiano Coletivo é uma realização da Fundação de Cultura da Cidade do Recife, da Secretaria Municipal de Cultura, da Prefeitura do Recife, da Secretaria Estadual de Cultura e do Governo de Pernambuco por meio do Sistema Nacional de Cultura e da Política Nacional Aldir Blanc de Fomento à Cultura do Ministério da Cultura do Governo do Brasil.   Serviço Lançamento Maumau Galeria e Outros Organismos Vivos: A Arte Contemporânea no Cotidiano Coletivo Editora Propágulo, 256 páginas, 2026 03/12, Recife - Maumau Galeria, (Rua Nicarágua, 173, Espinheiro) Horário 20h - O evento terá uma conversa com Irma Brown, com acessibilidade em Libras. Bebidas e comidas da Cervejaria artesanal Turvalina e Dhuzati Antiespecista.   05/12, São Paulo - Casa do Povo, dentro do Nossa Voz (Rua Três Rios, 252 , Bom Retiro) Horário das 17h às 20h - Lançamento em conjunto com a edição #1026 da publicação Nossa Voz (participação da Roda de Código, coletivo residente na Casa do Povo e da artista Raphaela Melsohn).   10/12, São Paulo - Tarântula (Rua Barra Funda, 759, Barra Funda) Horário: 19h - Conversa com Beatriz Toledo, Diana Rietveld, Irma Brown e Wallace Masuko. Som, Gigante César). 13/12, Rio de Janeiro - Casa Comadre (Rua Maria Eugênia, 177, Humaitá)   Assessoria de imprensa: Ana Nogueira (81) 99184817 Carlos Costa (11) 937002035 carloscost@gmail.com Cristiane Batista cristianebatista@gmail.com (11) 996640754",
+      "categoria": "cultura",
+      "bairro": "Barra Funda",
+      "source": "Agenda Cultural SP — Grátis",
+      "fonte": "agendacultural:sp-gratuitos",
+      "via": "feed",
+      "id": "2026-12-05-maumau-galeria-e-outros-organismos-vivos-a-arte-",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-gratuitos",
+          "via": "feed",
+          "data": "2026-11-30"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ],
+      "resumo": {
+        "pt": "Lançamento do livro de Irma Brown sobre a Maumau, espaço independente e comunitário de arte no Espinheiro, Recife, em atividade desde 2009. Os lançamentos acontecem em Recife (3/12), São Paulo (5 e 10/12) e Rio de Janeiro (13/12).",
+        "en": "Launch of Irma Brown's book on Maumau, an independent, community-run art space in Espinheiro, Recife, active since 2009. Launch events are set for Recife (Dec 3), São Paulo (Dec 5 and 10) and Rio de Janeiro (Dec 13).",
+        "es": "Lanzamiento del libro de Irma Brown sobre Maumau, espacio independiente y comunitario de arte en Espinheiro, Recife, activo desde 2009. Los lanzamientos son en Recife (3/12), São Paulo (5 y 10/12) y Río de Janeiro (13/12)."
+      }
+    },
+    {
+      "title": "Sarauzin + Sarau Brasilis: a collab dos sonhos! A nossa festa de fim de ano!",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "time_known": false,
+      "venue": null,
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/sarauzin-sarau-brasilis-a-collab-dos-sonhos-a-nossa-festa-de-fim-de-ano",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/11/inbound2428410263812845500.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Há tempos, Sarauzin e Sarau Brasilis se acompanham, se admiram e torcem um pelo outro. Agora chegou a hora de unir forças para fazer o que mais amamos: reunir artistas independentes, celebrar a música brasileira e…"
+      },
+      "tags": [
+        "samba-roda",
+        "leitura"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Há tempos, Sarauzin e Sarau Brasilis se acompanham, se admiram e torcem um pelo outro. Agora chegou a hora de unir forças para fazer o que mais amamos: reunir artistas independentes, celebrar a música brasileira e promover encontros musicais! E TEM NOÇÃO DO QUE VAI SER ESSA ÚLTIMA EDIÇÃO DO ANO? Veja só: Abertura especial com um showzaço da BANDA BRASILIS! Depois, DOIS PALCOS ABERTOS PARA JAM! Um dedicado ao nosso forrozinho amado e outro às muitas brasilidades: choro, samba, MPB, jazz, música instrumental e outras surpresas que podem surgir desses encontros! Onde? Num casarão maravilhoso no Pacaembu, com comidas, bebidas e espaço para tocar, cantar, dançar e curtir! Uma noite para reunir os músicos e públicos dos dois saraus, incentivar novas parcerias e celebrar a diversidade da nossa música! Ingressos antecipados com desconto! Também teremos venda na porta, sujeita à lotação. VEM PRA ESSA COLLAB! ❤️",
+      "categoria": "festas",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-06-sarauzin-sarau-brasilis-a-collab-dos-sonhos-a-no",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-11-30"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title": "✶ Happy Hour ✶ Mulheres LBTQ+",
+      "start": "2026-12-09T19:00:00-03:00",
+      "end": "2026-12-09T23:00:00-03:00",
+      "time_known": true,
+      "venue": "UP Frei Caneca",
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://luma.com/3jgvteps",
+      "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/fe/ae2dcb71-ec27-4362-ba66-4c7e3afa3b65.png",
+      "organizer": "Debora Gepp",
+      "description": {
+        "pt": "Venha fechar o ano com chave de ouro se conectando com outras mulheres lésbicas, bissexuais, trans e queer. Uma noite para trocar experiências, fazer novas conexões e brindar tudo o que construímos juntas em 2026. Pode…"
+      },
+      "tags": [
+        "lgbtqia"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Venha fechar o ano com chave de ouro se conectando com outras mulheres lésbicas, bissexuais, trans e queer. Uma noite para trocar experiências, fazer novas conexões e brindar tudo o que construímos juntas em 2026.\n\nPode encaminhar e convidar quem você quiser!",
+      "categoria": "festas",
+      "source": "Luma (SP)",
+      "fonte": "luma:sp",
+      "via": "feed",
+      "id": "2026-12-09-happy-hour-mulheres-lbtq",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "luma:sp",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ],
+      "resumo": {
+        "pt": "Happy hour para mulheres lésbicas, bissexuais, trans e queer, para fechar o ano com troca de experiências, novas conexões e um brinde ao que foi construído em 2026. Pode ser encaminhado a quem quiser.",
+        "en": "A happy hour for lesbian, bisexual, trans and queer women to close the year with experience sharing, new connections and a toast to what they built together in 2026. Attendees are welcome to forward the invitation.",
+        "es": "Un happy hour para mujeres lesbianas, bisexuales, trans y queer para cerrar el año compartiendo experiencias, creando nuevas conexiones y brindando por lo logrado juntas en 2026. Se puede reenviar a quien se quiera."
+      }
+    },
+    {
+      "title": "Ingrid Silva estreia primeira coreografia no Brasil com espetáculo gratuito em São Paulo",
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "time_known": false,
+      "venue": null,
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalsaopaulo.com/eventos/ingrid-silva-estreia-primeira-coreografia-no-brasil-com-espetaculo-gratuito-em-sao-paulo",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/11/Trama-de-Nos-Fotos_-Gabriel-de-Franca-03-1-scaled.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "No dia 20 de novembro, Dia da Consciência Negra, a São Paulo Companhia Jovem de Dança apresenta a pré-estreia de “Trama de Nós”, primeira criação coreográfica no Brasil da bailarina e coreógrafa internacional Ingrid…"
+      },
+      "tags": [
+        "pre-estreias"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "No dia 20 de novembro, Dia da Consciência Negra, a São Paulo Companhia Jovem de Dança apresenta a pré-estreia de “Trama de Nós”, primeira criação coreográfica no Brasil da bailarina e coreógrafa internacional Ingrid Silva. O espetáculo acontece às 20h, no Teatro Municipal Miguel Mônico, em Garça, no interior de São Paulo, com entrada gratuita. Inspirada na riqueza cultural do Nordeste brasileiro, a obra celebra a identidade, a ancestralidade e a coletividade por meio de uma combinação de dança neoclássica, música instrumental brasileira e tecnologia. A coreografia também incorpora o uso de inteligência artificial em seu processo criativo, explorando novas possibilidades para a música, os figurinos e os elementos visuais do espetáculo. Reconhecida internacionalmente por sua trajetória como primeira bailarina do Dance Theatre of Harlem, em Nova York, Ingrid Silva retorna ao Brasil como coreógrafa para compartilhar sua experiência com uma nova geração de bailarinos. Além de “Trama de Nós”, a apresentação reúne outras duas obras: “Aroeira”, de Anelita Gallo, que aborda resistência e renovação, e “Quando o Sol Encontrou a Lua”, de Antonio Gomes, um dueto sobre a descoberta do primeiro amor. Após a pré-estreia em Garça, o espetáculo chega à capital paulista no dia 10 de dezembro, no Teatro do Colégio Santa Cruz, também com entrada gratuita. Informações do evento 📅 Data: 20 de novembro de 2026 (sexta-feira) 🕗 Horário: 20h 📍 Local: Teatro Municipal Miguel Mônico – Av. Dr. Rafael Paes de Barros, 550, Williams, Garça – SP 🎟️ Entrada: Gratuita 🎫 Ingressos: Distribuição no local a partir das 19h, uma hora antes do espetáculo. Estreia na capital paulista 📅 Data: 10 de dezembro de 2026 (quinta-feira) 🕖 Horário: 19h 📍 Local: Teatro do Colégio Santa Cruz – Rua Orobó, 277, Alto de Pinheiros, São Paulo – SP 🎟️ Entrada: Gratuita, com distribuição de ingressos a partir das 18h.",
+      "categoria": "cinema",
+      "bairro": "Pinheiros",
+      "source": "Agenda Cultural SP — Grátis",
+      "fonte": "agendacultural:sp-gratuitos",
+      "via": "feed",
+      "id": "2026-12-10-ingrid-silva-estreia-primeira-coreografia-no-bra",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-gratuitos",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title": "Replit Executive Brunch",
+      "start": "2026-12-10T08:00:00-03:00",
+      "end": "2026-12-10T11:00:00-03:00",
+      "time_known": true,
+      "venue": "AI House Brasil",
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://luma.com/ryisgdhu",
+      "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/6v/e82cf566-294a-41f5-8878-cb416b0d89a8.png",
+      "organizer": "NewHack",
+      "description": {
+        "pt": "Start the day with a conversation about what it means to build software in the age of AI. We're hosting a morning brunch for leaders and executives at AI House Brasil to talk about how teams are turning ideas into…"
+      },
+      "tags": [
+        "eletronica"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Start the day with a conversation about what it means to build software in the age of AI.\nWe're hosting a morning brunch for leaders and executives at AI House Brasil to talk about how teams are turning ideas into working software faster, and what that changes for companies in Brazil.\nAgenda 8:00 AM: Check-in and welcome coffee 8:30 AM: Program begins 11:30 AM: Wrap-up (approximate)\nThe morning also leaves time for open conversation and exchange between participants, so come ready to share what you're seeing in your company and learn from peers facing the same questions.\nJoin the Replit team for a morning of ideas, practical insight and new connections.",
+      "categoria": "festas",
+      "source": "Luma (SP)",
+      "fonte": "luma:sp",
+      "via": "feed",
+      "id": "2026-12-10-replit-executive-brunch",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "luma:sp",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title": "Legião Urbana Tributo",
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "time_known": false,
+      "venue": "Teatro Claro SP",
+      "address": "Rua Olimpíadas, 360 - 5° Piso, São Paulo - São Paulo",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 80,00"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/legiao-urbana-tributo",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/06/46857-tcsp-uhuu-banner-desktop-template.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "🎤 Legião Urbana Tributo em São Paulo Tributo ao Legião Urbana comandado pelo intérprete Nathã Mariani, com repertório dedicado aos maiores sucessos da banda e proposta de reviver a energia de um show do Legião. 📅 Data:…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "🎤 Legião Urbana Tributo em São Paulo Tributo ao Legião Urbana comandado pelo intérprete Nathã Mariani, com repertório dedicado aos maiores sucessos da banda e proposta de reviver a energia de um show do Legião. 📅 Data: Terça-feira, 15 de dezembro de 2026 ⏰ Horário: 20h00 📍 Local: Teatro Claro MAIS SP 💸 Ingressos: Ingressos a partir de R$ 80,00 Bilheteira: https://uhuu.com/evento/sp/sao-paulo/legiao-urbana-15801",
+      "categoria": "shows",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-15-legiao-urbana-tributo",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title": "Candlelight: Clássicos de Natal",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time_known": false,
+      "venue": "Museu de Arte de São Paulo Assis Chateaubriand - MASP, São Paulo - Avenida Paulista, 1578 - Bela Vista, São Paulo, 01310-200",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 65,00"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/candlelight-classicos-de-natal",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/05/ed0a3082-1a8f-11f0-95bb-f62d5ea4b178.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "🎤 Candlelight: Clássicos de Natal Uma experiência Candlelight em São Paulo, com apresentação ao vivo em atmosfera intimista iluminada por velas. O concerto destaca repertórios marcantes e oferece uma programação…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "🎤 Candlelight: Clássicos de Natal Uma experiência Candlelight em São Paulo, com apresentação ao vivo em atmosfera intimista iluminada por velas. O concerto destaca repertórios marcantes e oferece uma programação cultural especial para quem procura música ao vivo na cidade. 📅 Data: 19/12/2026 ⏰ Horário: 17:00 📍 Local: Museu de Arte de São Paulo Assis Chateaubriand - MASP, São Paulo 💸 Ingressos: A partir de R$ 65,00 Bilheteira: https://fever.pxf.io/2ajZzQ",
+      "categoria": "shows",
+      "bairro": "Paulista",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-19-candlelight-classicos-de-natal",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ]
+    }
+  ]
 }
