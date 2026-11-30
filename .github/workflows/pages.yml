@@ -27,6 +27,9 @@ jobs:
           (site / "data").mkdir(parents=True, exist_ok=True)
           for arq in ("index.html", "og.png", "favicon.svg", "config.json"):
               shutil.copy2(arq, site / arq)
+          img_src = Path("img")
+          if img_src.is_dir():
+              shutil.copytree(img_src, site / "img", dirs_exist_ok=True)
           for arq in ("tags.json", "tags_roles.json"):
               shutil.copy2(Path("data") / arq, site / "data" / arq)
 
@@ -80,10 +83,19 @@ jobs:
               if not (site / path).is_file():
                   faltando.append(path)
 
+          for path in sorted(set(re.findall(
+              r"""["']((?:img/)?[A-Za-z0-9][A-Za-z0-9_.-]*(?:/[A-Za-z0-9][A-Za-z0-9_.-]*)*\.(?:jpg|jpeg|png|svg|webp|gif))["']""",
+              html,
+          ))):
+              if not (site / path).is_file():
+                  faltando.append(path)
+              else:
+                  print(f"ok: {path}")
+
           if faltando:
               for path in sorted(set(faltando)):
                   print(f"faltando em _site: {path}")
-              print("O _site não tem todos os JSON que index.html pede.")
+              print("O _site não tem todos os arquivos que index.html pede.")
               sys.exit(1)
           PY
       - uses: actions/configure-pages@v6
