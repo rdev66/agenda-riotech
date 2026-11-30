@@ -167,7 +167,12 @@
           "via": "feed",
           "data": "2026-11-30"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Festa com audição exclusiva do EP \"Tons de Marrom - HIDE Remix\", de Ryan Fidelis, com participações de franBia e Gondim, no dia 02/12, às 19h30, na Casa Pretal (Rua Camilo, 717, São Paulo). Atrações: DJ Philli e Gondim.",
+        "en": "Party with an exclusive listening session of Ryan Fidelis's EP \"Tons de Marrom - HIDE Remix,\" featuring franBia and Gondim, on Dec 2 at 7:30 PM at Casa Pretal (Rua Camilo, 717, São Paulo). Performers: DJ Philli and Gondim.",
+        "es": "Fiesta con escucha exclusiva del EP \"Tons de Marrom - HIDE Remix\" de Ryan Fidelis, con participaciones de franBia y Gondim, el 2 de diciembre a las 19:30 en Casa Pretal (Rua Camilo, 717, São Paulo). Artistas: DJ Philli y Gondim."
+      }
     },
     {
       "title": "Parque Trianon recebe exposição gratuita com games gigantes e arte digital interativa em São Paulo",

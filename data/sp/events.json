@@ -361,7 +361,12 @@
           "via": "feed",
           "data": "2026-11-30"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "O PHPSP Pub é um encontro presencial, na segunda quinta-feira do mês, para quem se interessa por PHP e pela comunidade. Há networking das 19h às 20h, anúncios e a dinâmica Sharkbowl das 20h às 22h, e conversa informal depois.",
+        "en": "PHPSP Pub is an in-person meetup on the second Thursday of each month for PHP fans and the community. It runs networking from 7pm to 8pm, announcements and the Sharkbowl dynamic from 8pm to 10pm, then informal chat.",
+        "es": "PHPSP Pub es un encuentro presencial el segundo jueves de cada mes para interesados en PHP y la comunidad. Incluye networking de 19 h a 20 h, anuncios y la dinámica Sharkbowl de 20 h a 22 h, y charla informal después."
+      }
     },
     {
       "title": "PHPSP Pub",

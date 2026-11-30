@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "events": [
     {
       "title": "III Ciclo do programa SandBox.Rio",
@@ -6924,8 +6924,14 @@
           "fonte": "luma",
           "via": "whatsapp",
           "data": "2026-11-10"
+        },
+        {
+          "fonte": "correio:luma",
+          "via": "correio",
+          "data": "2026-11-30"
         }
-      ]
+      ],
+      "descricao_completa": "Tem uma ideia parada porque você acha que precisaria saber programar?\nNo Build Day, você tira essa ideia do papel em uma tarde.\nO Lovable Build Day Rio é um encontro presencial e gratuito, realizado em parceria pelo Instituto 12 e pela Lovable, para transformar ideias em projetos reais. Ao longo do dia, os participantes irão desenvolver e publicar seus próprios aplicativos ou sites utilizando a plataforma Lovable, por meio de comandos em linguagem simples.\nVocê chega com uma ideia e sai com ela no ar, com um link para mostrar para clientes, amigos ou quem mais quiser.\nPara quem é?\nPara quem tem uma ideia e quer ver ela funcionando: empreendedores, profissionais liberais, criadores de conteúdo, gente de marketing, educação, saúde, eventos, RH... Não precisa saber programar nem já ter criado nenhum software. Se você nunca abriu o Lovable, este encontro é para você.\nO que você vai fazer\nConhecer a turma e contar o que quer construir\nVer exemplos reais de produtos feitos com o Lovable que já estão no ar\nTransformar a sua ideia em um plano, conversando com o Lovable\nConstruir e publicar o seu projeto, com ajuda individual o tempo todo"
     },
     {
       "title": "#63 AWS re:cap",
