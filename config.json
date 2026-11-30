@@ -76,6 +76,40 @@
         "Vargem Pequena"
       ],
       "ativo": true
+    },
+    {
+      "id": "sp",
+      "nome": "São Paulo",
+      "sigla": "SP",
+      "pais": "BR",
+      "moeda": "BRL",
+      "lang_default": "pt",
+      "timezone": "America/Sao_Paulo",
+      "aliases": [
+        "São Paulo",
+        "Sao Paulo",
+        "SP",
+        "São Paulo - SP"
+      ],
+      "bairros": [
+        "Pinheiros",
+        "Vila Madalena",
+        "Itaim Bibi",
+        "Vila Olímpia",
+        "Faria Lima",
+        "Paulista",
+        "Centro",
+        "Barra Funda",
+        "Moema",
+        "Brooklin",
+        "Liberdade",
+        "Consolação",
+        "Butantã",
+        "Interlagos",
+        "Anhembi",
+        "Ibirapuera"
+      ],
+      "ativo": true
     }
   ]
 }
