@@ -172,15 +172,17 @@ h1 .sun { color: var(--sun); }
   font-family: var(--mono); font-size: 11.5px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase;
   color: var(--muted); margin: 0 0 8px;
 }
+.filters { display: grid; gap: 8px; }
+.filters .label { margin: 0; }
 .chip-bleed { display: contents; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
 .chip {
   border: 1px solid var(--line); background: var(--surface); border-radius: 999px;
   padding: 7px 13px; cursor: pointer; font-size: 14px; font-weight: 600; line-height: 1.2;
 }
+.chip.ghost { background: transparent; }
 .chip:hover { border-color: var(--ink); }
 .chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
-.chip.ghost { background: transparent; }
 .status-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
 .count { font-family: var(--mono); font-size: 13px; color: var(--muted); margin: 0; font-variant-numeric: tabular-nums; }
 .active-tag {
@@ -413,10 +415,26 @@ footer p { margin: 4px 0; }
 
 @media (min-width: 601px) {
   .top { padding-block: 18px 0; }
-  .controls { padding-block: 12px 4px; }
+  .controls { padding-block: 12px 4px; gap: 10px; }
+  .controls .chips { gap: 6px; }
+  .controls .chip { padding: 5px 10px; font-size: 13px; }
+  .controls #toggles .chip { padding: 4px 10px; font-size: 12.5px; }
+  .filters { gap: 8px 12px; }
+  .filters[data-toggles="head"] {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+  }
+  .filters[data-toggles="head"] .label { grid-column: 1; grid-row: 1; }
+  .filters[data-toggles="head"] .toggles-bleed {
+    display: block; grid-column: 2; grid-row: 1; justify-self: end;
+  }
+  .filters[data-toggles="head"] #toggles { justify-content: flex-end; }
+  .filters[data-toggles="head"] .intents-bleed {
+    display: block; grid-column: 1 / -1; grid-row: 2;
+  }
 }
 @media (max-width: 600px) {
-  .controls > * { min-width: 0; }
+  .controls > *, .filters > * { min-width: 0; }
   .chip-bleed {
     display: block; position: relative; min-width: 0;
     margin-left: calc(-1 * max(16px, env(safe-area-inset-left, 0px)));
@@ -440,6 +458,7 @@ footer p { margin: 4px 0; }
   .wave { margin-top: 8px; height: 12px; }
   .controls { padding-block: 10px 2px; gap: 8px; }
   .label { margin-bottom: 4px; }
+  .filters .label { margin-bottom: -4px; }
   .week { margin-top: 8px; }
   .week-days { margin-top: 6px; }
   .month { margin-top: 12px; }
@@ -578,17 +597,17 @@ footer p { margin: 4px 0; }
   </section>
   <section class="controls" aria-label="Filtros">
     <input id="q" class="search" type="search" autocomplete="off" data-i18n-placeholder="search" placeholder="Buscar evento, lugar ou tema">
-    <div>
+    <div class="filters" id="filters" data-toggles="head">
       <p class="label" data-i18n="what">O que você procura?</p>
-      <div class="chip-bleed">
+      <div class="chip-bleed intents-bleed">
         <ul class="chips" id="intents"></ul>
       </div>
-    </div>
-    <div class="chip-bleed">
-    <ul class="chips" id="toggles">
-      <li><button type="button" class="chip ghost" id="t-free" aria-pressed="false" data-i18n="free">Grátis</button></li>
-      <li><button type="button" class="chip ghost" id="t-past" aria-pressed="false" data-i18n="past">Mostrar passados</button></li>
-    </ul>
+      <div class="chip-bleed toggles-bleed">
+        <ul class="chips" id="toggles">
+          <li><button type="button" class="chip ghost" id="t-free" aria-pressed="false" data-i18n="free">Grátis</button></li>
+          <li><button type="button" class="chip ghost" id="t-past" aria-pressed="false" data-i18n="past">Mostrar passados</button></li>
+        </ul>
+      </div>
     </div>
     <div class="status-row">
       <p class="count" id="count" aria-live="polite"></p>
@@ -1276,6 +1295,8 @@ footer p { margin: 4px 0; }
       items.push({ id: "t-free", text: t("free"), flip: function () { state.free = !state.free; } });
       items.push({ id: "t-past", text: t("past"), flip: function () { state.past = !state.past; } });
     }
+    var filters = document.getElementById("filters");
+    if (filters) filters.setAttribute("data-toggles", items.length <= 2 ? "head" : "row");
     items.forEach(function (it) {
       ul.appendChild(el("li", null, [el("button", {
         type: "button", class: "chip ghost", id: it.id, "aria-pressed": "false", text: it.text,
