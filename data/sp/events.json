@@ -1,4 +1,695 @@
 {
   "updated": "2026-11-30",
-  "events": []
+  "events": [
+    {
+      "title": "Cloud Sessions #4 - Gestão de Nuvem e IA [Exclusivo para CTOs]",
+      "start": "2026-11-30T16:00:00-03:00",
+      "end": "2026-11-30T18:00:00-03:00",
+      "time_known": true,
+      "venue": "Distrito",
+      "address": "Distrito",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "inscricao",
+      "url": "https://luma.com/nu4qlbmt",
+      "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/xu/5aed600a-3dda-41af-87db-8ea03f43d5e4.png",
+      "organizer": "Rafael Calixto",
+      "description": {
+        "pt": "Data: 30/11 | Horário: 16-18h (Happy Hour após) | Local: Distrito, GenAI Lab Cloud Sessions #4 — Gestão de Nuvem e IA Exclusivo para CTOs Quase metade das empresas brasileiras já havia estourado o orçamento de cloud no…"
+      },
+      "tags": [
+        "ia",
+        "cloud"
+      ],
+      "status": "confirmado",
+      "source": "Luma São Paulo (Luma)",
+      "fonte": "luma:sp",
+      "via": "feed",
+      "descricao_completa": "Data: 30/11 | Horário: 16-18h (Happy Hour após) | Local: Distrito, GenAI Lab\n\nCloud Sessions #4 — Gestão de Nuvem e IA Exclusivo para CTOs\nQuase metade das empresas brasileiras já havia estourado o orçamento de cloud no meio do ano passado. Mais de 60% admitem que os custos estão acima do normal. E 1 em cada 3 reais gastos com cloud na América Latina é desperdiçado.\nEsses são dados do Radar da Nuvem: o maior benchmark de custos de cloud do Brasil, com mais de 3.000 dados coletados de 130+ empresas.\nApós feedbacks positivos sobre a 1ª, 2ª e 3ª edição, o Radar da Nuvem volta com o Cloud Sessions #4, em parceria com o Distrito e a comunidade CTO Real, e reúne 15 CTOs para debater esses números ao vivo: o que eles significam, onde está o desperdício na prática e o que as empresas mais eficientes estão fazendo diferente.\nSem câmeras, sem gente de fora ouvindo, é o momento ideal para CTOs trocarem figurinhas e criarem conexões reais!\n\nO que vamos cobrir:\n— Os principais achados do Radar da Nuvem\n— Por que mais de 60% das empresas sentem que pagam mais do que deveriam\n— Como as empresas que controlam bem o cloud e IA fazem isso sem perder velocidade\n— FinOps e DevOps na prática: o que funciona e o que é só processo que não resolve\nFormato: roundtable fechado, 15 participantes, sem palco. Todos sentados, todos falando.\nVenha e trabalhe o dia inteiro no Distrito!\n\nCaso venha de carro, estacione a 20m do Distrito\nLimeira Park Estacionamento, localizado na Av. Rebouças, 1605\nInvite Only.",
+      "id": "2026-11-30-cloud-sessions-4-gestao-de-nuvem-e-ia-exclusivo-",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "luma:sp",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title": "FIAP Meetup | Engenharia de software na era da IA: o que vem depois do código?",
+      "start": "2026-12-01T19:00:00-03:00",
+      "end": "2026-12-01T20:30:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/fiapmeetups/events/317287668",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "FIAP Se a IA consegue gerar código, onde está o valor do engenheiro de software? Neste meetup, vamos responder essa pergunta com exemplos práticos e troca de experiências entre professores e profissionais, explorando o…"
+      },
+      "tags": [
+        "ia",
+        "dados",
+        "meetup"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "FIAP\nSe a IA consegue gerar código, onde está o valor do engenheiro de software?\n\nNeste meetup, vamos responder essa pergunta com exemplos práticos e troca de experiências entre professores e profissionais, explorando o caminho entre gerar código e entregar sistemas seguros, confiáveis e capazes de evoluir. Isso envolve compreender problemas, tomar decisões de arquitetura, integrar soluções, validar resultados e operar em produção.\n\nO foco será mostrar como combinar fundamentos de engenharia, uso criterioso da IA e visão de negócio para construir uma trajetória profissional consistente.\n\nA conversa será conduzida pelos hosts Eduardo Floriano e Thiago Yamamoto, coordenadores de MBAs da FIAP, e contará com os convidados Luis Real, Forward Deployed Engineer, e Leonardo Gasparini, desenvolvedor .NET, especialista em arquitetura de software e educador.\n\n**Data:** 01/12\n**Horário:** das 19h às 20h30\n**Formato:** Híbrido \\\\| Presencial na FIAP Paulista \\\\+ YouTube\n**Local:** FIAP Paulista - Av. Paulista, 1106 - 6º andar, São Paulo/SP\n\nEsperamos por você.\nFIAP\n\n**Hosts:**\nEduardo Floriano: IT Operations VP & Data & AI Executive @ Softtek e Coordenador dos MBAs FIAP\nTiago Lara: C\\\\-Level \\\\| Growth\\\\, Marketing & Technology\n\n**Speakers:**\nLuis Real: Forward Deployed Engineer\nLeonardo Gasparini: Dev \\\\.NET \\\\| Software Architect Especialist \\\\| Educator",
+      "source": "FIAP (Meetup)",
+      "fonte": "meetup:fiapmeetups",
+      "via": "feed",
+      "id": "2026-12-01-fiap-meetup-engenharia-de-software-na-era-da-ia-",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "meetup:fiapmeetups",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title": "Construindo IA em Escala: da Engenharia ao Impacto no Cliente",
+      "start": "2026-12-03T08:30:00-03:00",
+      "end": "2026-12-03T12:00:00-03:00",
+      "time_known": true,
+      "venue": "Cubo Itaú",
+      "address": "Cubo Itaú",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "inscricao",
+      "url": "https://luma.com/gb0prlff",
+      "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/8l/da7a1029-3343-4e35-b598-78f6c79446ff.png",
+      "organizer": "WoMakersCode",
+      "description": {
+        "pt": "Uma manhã para explorar como construir soluções de inteligência artificial em escala, da engenharia ao impacto na experiência do cliente! 👩🏻‍💻⚡ Para preservar a proposta de troca, pertencimento e protagonismo feminino,…"
+      },
+      "tags": [
+        "ia"
+      ],
+      "status": "confirmado",
+      "source": "Luma São Paulo (Luma)",
+      "fonte": "luma:sp",
+      "via": "feed",
+      "descricao_completa": "Uma manhã para explorar como construir soluções de inteligência artificial em escala, da engenharia ao impacto na experiência do cliente! 👩🏻‍💻⚡\nPara preservar a proposta de troca, pertencimento e protagonismo feminino, este encontro é direcionado exclusivamente para mulheres.\nNeste encontro no Cubo, em parceria com a WoMakersCode e a iniciativa IA Delas, reuniremos mulheres da tecnologia para sair do conceito e olhar para a IA acontecendo na prática. Vamos conhecer cases reais de inteligência artificial, discutir novos desafios de liderança, conferir demonstrações de produtividade e explorar o que vem pela frente nessa nova onda de inovação. 🚀\n\n🛍️ Lojinha Social WoMakersCode: Teremos um espaço especial com a nossa lojinha social presencial! Toda a renda arrecadada com a venda dos produtos é 100% revertida para o fundo de bolsas do curso de Ciência de Dados para mulheres de baixa renda. Participe e garanta seus itens apoiando a formação de novos talentos!\n📅 Programação\n✅ 08h30 — Credenciamento\n👋 09h15 – 09h40 | Boas-Vindas\nAbertura com Comunidade Cubo, WoMakersCode e Time Itaú.\n🍊 09h40 – 10h10 | Keynote: Case da Laranjinha, com Maína Alexandre e Jéssica Avila\nDa necessidade de negócio à aplicação de inteligência artificial: conheça um case real e os desafios de transformar tecnologia em uma solução aplicada.\n🎤 10h10 – 10h50 | Painel — Liderança no Tempo da Inteligência Artificial, com Débora Mioranzza, Eduarda Alves Souza e Priscila Rocha\nComo a IA está transformando a forma de trabalhar, tomar decisões e liderar? Uma conversa sobre pessoas, tecnologia, novas competências e os desafios de liderar em um cenário de transformação constante.\n☕ 10h50 – 11h30 — Coffee-break & Networking\n🛠️ 11h30 – 12h00 | Keynote: Produtividade com GitHub Copilot App, com Ana Licia Braga\nAplicações práticas para impulsionar seu fluxo de trabalho e potencializar a produtividade no dia a dia do desenvolvimento.\n💡 12h10 | Encerramento\nEspaço para conexões, troca de experiências e conversas entre participantes.\nSobre as Palestrantes\nAna Licia Braga: Senior Customer Success Architect no GitHub com experiência em DevSecOps, atuando no suporte a times de engenharia e no treinamento e adoção de ferramentas GitHub para empresas e desenvolvedores.\nDébora Mioranzza: Executiva GTM na Figma na América Latina, com mais de uma década de experiência na escala de times comerciais, liderança focada em pessoas e construção de culturas inclusivas.\nJéssica Avila: Analista de Produtos Sênior na Rede, atuando na evolução da experiência da Laranjinha Smart com foco em inovação e soluções impulsionadas por inteligência artificial.\nMaína Alexandre: Engenheira de Machine Learning no ICTi e mestranda em Engenharia Biomédica na UFABC, pesquisando a aplicação de modelos de inteligência artificial no auxílio ao diagnóstico da Doença de Parkinson.\nPriscila Rocha: Embaixadora Itaú Creator e executiva com 31 anos de trajetória no Itaú, atuou como CTO liderando iniciativas de transformação digital, DevOps, inteligência artificial generativa e formação de novas lideranças femininas.\nSobre a Organização\nWoMakersCode: ONG de inclusão produtiva de mulheres diversas na área de tecnologia, que atua por meio de programas gratuitos de capacitação técnica, mentoria de carreira e conexão direta com o mercado de trabalho. Desde 2015, já impactou mais de 450 mil mulheres na América Latina e reúne reconhecimentos como Pacto Global da ONU, Prêmio Nelson Mandela e Women in Tech LATAM Awards.\nIA Delas: Iniciativa interna do Itaú criada para fortalecer a presença feminina nas discussões sobre inteligência artificial, dados, carreira e liderança.\nCubo Itaú: Um dos principais hubs de inovação da América Latina, conectando startups, corporações e talentos para gerar impacto no mercado.",
+      "id": "2026-12-03-construindo-ia-em-escala-da-engenharia-ao-impact",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "luma:sp",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title": "FIAP Meetup | Cybersecurity + AI: a nova engenharia da defesa",
+      "start": "2026-12-03T19:00:00-03:00",
+      "end": "2026-12-03T20:30:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/fiapmeetups/events/317298463",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "FIAP A inteligência artificial já mudou a dinâmica da cibersegurança. Enquanto atacantes usam IA generativa para escalar phishing, malware e novas formas de exploração, os times de defesa precisam automatizar detecção,…"
+      },
+      "tags": [
+        "ia",
+        "dados",
+        "seguranca",
+        "meetup"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "FIAP\nA inteligência artificial já mudou a dinâmica da cibersegurança. Enquanto atacantes usam IA generativa para escalar phishing, malware e novas formas de exploração, os times de defesa precisam automatizar detecção, threat hunting e resposta a incidentes na mesma velocidade.\n\nNeste meetup, especialistas discutem como aplicar LLMs, Machine Learning e agentes autônomos à Engenharia de Segurança e também como proteger os próprios sistemas de IA contra ameaças como Prompt Injection, Data Poisoning e ataques adversariais. Uma conversa sobre o que já está acontecendo no mercado e os novos desafios para quem trabalha na linha de frente da Cybersecurity.\n\n**Quando:** 03/12\n**Horário:** das 19h às 20h30\n**Formato:** Híbrido \\\\| Presencial na FIAP Paulista \\\\+ YouTube\n**Local:** FIAP Paulista - Av. Paulista, 1106 - 6º andar, São Paulo/SP\n\nEsperamos por você.\nFIAP\n\n**Host:**\nVinicius Vieira - Coordenador da PosTech na FIAP\n\n**Speakers:**\nRodrigo Monteiro - CSIRT Lead na Trustly Inc\nTiago Caldas - CISO no [Gov.br](http://gov.br/)",
+      "source": "FIAP (Meetup)",
+      "fonte": "meetup:fiapmeetups",
+      "via": "feed",
+      "id": "2026-12-03-fiap-meetup-cybersecurity-ai-a-nova-engenharia-d",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "meetup:fiapmeetups",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title": "Grok Bot Workshop São Paulo",
+      "start": "2026-12-04T14:00:00-03:00",
+      "end": "2026-12-04T18:00:00-03:00",
+      "time_known": true,
+      "venue": "Zup IT Innovation",
+      "address": "Zup IT Innovation",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "inscricao",
+      "url": "https://luma.com/7a3wkm3q",
+      "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/v8/f7e773cd-c936-436c-a414-5a51795265b4.png",
+      "organizer": "SpaceXSI for Sao Paulo, Brazil",
+      "description": {
+        "pt": "Grok Bot Workshop em São Paulo! Organizado por um Build Ambassador da comunidade SpaceXSI. Um Workshop presencial para aprender a contratar bots para fazer o trabalho e aplicá-los nos seus próximos desafios. Traga um…"
+      },
+      "tags": [
+        "inovacao",
+        "workshop"
+      ],
+      "status": "confirmado",
+      "source": "Luma São Paulo (Luma)",
+      "fonte": "luma:sp",
+      "via": "feed",
+      "descricao_completa": "Grok Bot Workshop em São Paulo!\nOrganizado por um Build Ambassador da comunidade SpaceXSI.\nUm Workshop presencial para aprender a contratar bots para fazer o trabalho e aplicá-los nos seus próximos desafios.\n\nTraga um laptop. Técnicos e não técnicos são bem-vindos.\n\n14h-18h:\nBoas-Vindas (30 min)\nApresentação (10 min)\nInspiração: 5 casos de uso do Grok Bot (30 min)\nCofee e Network (30 min)\nDefinição de caso de uso: cada participante define pelo menos um desafio (20 min)\nColocando bots para trabalhar. (50 min)\nFechamento (10 min)\n\nA sessão será em português.",
+      "id": "2026-12-04-grok-bot-workshop-sao-paulo",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "luma:sp",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title": "Hotter. Sharper. Louder. Wiser.",
+      "start": "2026-12-07T19:00:00-03:00",
+      "end": "2026-12-07T21:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/producttank-sao-paulo/events/317601966",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "ProductTank São Paulo ProductTank São Paulo apresenta: **Hotter. Sharper. Louder. Wiser.** Na véspera do Product Camp, dois palestrantes internacionais e uma brasileira que construiu a carreira em três continentes…"
+      },
+      "tags": [
+        "ia",
+        "produto",
+        "startups",
+        "investimento",
+        "founders"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "ProductTank São Paulo\nProductTank São Paulo apresenta:\n**Hotter. Sharper. Louder. Wiser.**\n\nNa véspera do Product Camp, dois palestrantes internacionais e uma brasileira que construiu a carreira em três continentes sobem ao palco do ProductTank São Paulo para fazer algo que não poderão fazer no dia seguinte: provocar a plateia e ser confrontados por ela.\n\nO evento vai ser no formato de hot take. Cada palestrante apresentará uma opinião, possivelmente surpreendente, sobre temas relevantes para a comunidade de produto. Os outros dois debatem o que foi apresentado. Em seguida a plateia entra na conversa e dá a sua contribuição.\n\nVocê sai com uma prévia de algumas ideias que eles vão apresentar no Product Camp na manhã seguinte, e com uma opinião própria sobre cada uma.\n\n**Quem vai estar no palco:**\n**Mike Belsito**\nHead of Product Evangelism da Pendo e da Mind the Product, e um dos maiores conectores da comunidade de produto no mundo. Foi cofundador do Product Collective, casa do INDUSTRY: The Product Conference. Atuou como fundador, executivo e um dos primeiros funcionários em várias startups e empresas de tecnologia. Está escrevendo The Future Proof Product Manager, com publicação pela Wiley em fevereiro de 2027. Seu trabalho já foi destaque no New York Times, The Atlantic, CNN, NPR e PBS. Keynote speaker do Product Camp 2026.\n\n**Dan Olsen**\nAutor do best seller The Lean Product Playbook, uma das referências mais usadas em gestão de produto no mundo. É trainer e consultor em produto e IA, com clientes como Google, Meta, Amazon, Walmart, Box e Uber, e fundador do Lean Product Meetup, uma comunidade com 12.800 membros. Keynote speaker do Product Camp 2026.\n\n**Gabrielle Bufrem**\nEx-executiva de produto, hoje executive coach de CPOs e founders, com clientes como SAP, Disney e Capital One. Citada no livro \"Transformed\", de Marty Cagan, construiu produtos em nove indústrias diferentes e treinou centenas de Product Managers, de startups a empresas da Fortune 500. Já palestrou no Mind the Product, Turing Fest, New York Product Conference e Product at Heart. Brasileira, já morou e trabalhou na América do Norte, Europa e Ásia, e hoje mora no Rio de Janeiro, onde surfa antes das reuniões. Palestrante do Product Camp 2026.\n\n**Detalhes do evento:**\nQuando: 07 de dezembro de 2026\nHorário: Das 19h às 21h\nOnde: Avenue, Rua Maria Carolina 624, 4º andar, Pinheiros, São Paulo SP\nValor: Grátis!\nModelo: Somente presencial\nIdioma: Inglês. Perguntas e comentários podem ser em português.\n\n**Nossos patrocinadores:**\n**Avenue:** Fintech de serviços financeiros e investimentos internacionais, que conecta investidores brasileiros diretamente ao mercado financeiro dos Estados Unidos por meio de contas globais, corretora de valores e serviços bancários em dólar. A Avenue faz parte do grupo Itaú.\n\n**Pendo:** Plataforma que oferece o contexto completo sobre o que os usuários fazem, o que dizem e como seu produto performa — e então o transforma na correção, no incentivo ou na próxima versão que impulsiona a adoção, retém clientes e aumenta a receita.\n\nDepois da discussão, fica o nosso Happy Hour. É a melhor parte: a chance de continuar a conversa com os speakers e a comunidade sem o microfone no meio.\n\n**Avisos importantes:**\nConfirme sua presença com antecedência, pois a capacidade do espaço é limitada. O evento poderá ser fotografado e filmado para fins de divulgação da comunidade.",
+      "source": "ProductTank São Paulo (Meetup)",
+      "fonte": "meetup:producttank-sao-paulo",
+      "via": "feed",
+      "id": "2026-12-07-hotter-sharper-louder-wiser",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "meetup:producttank-sao-paulo",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title": "PHPSP Pub",
+      "start": "2026-12-10T19:00:00-03:00",
+      "end": "2026-12-10T22:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/php-sp/events/316554179",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "PHPSP O **PHPSP Pub** é o *evento mais antigo* da comunidade e acontece no ***formato*** ***presencial*** há mais de 10 anos sempre na **segunda quinta-feira do mês** com a proposta de reunir a descontração de um pub e…"
+      },
+      "tags": [
+        "devops",
+        "networking",
+        "carreira",
+        "comunidade"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "PHPSP\nO **PHPSP Pub** é o *evento mais antigo* da comunidade e acontece no ***formato*** ***presencial*** há mais de 10 anos sempre na **segunda quinta-feira do mês** com a proposta de reunir a descontração de um pub e o conhecimento da comunidade.\n\nQue tal reunir PHP, bebida gelada e comida boa em um só lugar?\n\n**FORMATO**\n\nA gente bota cerveja (não alcoólica também vale), opinião e muito conhecimento na mesma roda de discussão. Agile, DevOps, mercado de TI, novidades, respeito ao próximo e obviamente muito PHP são postos para discussão, para todo mundo interagir, tirar dúvidas e espalhar conhecimento.\n\n**AGENDA**\n\n- *19h às 20h* – Networking\n- *20h às 22h* – Anúncios (eventos e vagas) e Dinâmica Sharkbowl\n- *22h às 22h15* – Encerramento oficial do evento\n- *22h15 em diante* – Papo descontraído com a galera que ainda estiver no local e/ou continuação da dinâmica caso o pessoal achar interessante.\n\n**FAÇA PARTE DA COMUNIDADE NO SLACK**\n\nNão deixe de participar da nossa comunidade no Slack em [bit.ly/vem-pro-slack-phpsp](https://bit.ly/vem-pro-slack-phpsp) que hoje conta com mais de 2.000 pessoas - espalhadas não só pelo Brasil mas pelo mundo todo - dispostas a ajudar uns aos outros!\n\n**FEEDBACK**\n\nPara nós, é muito importante saber como foi a experiência de participar do PHPSP Live. Nos esforçamos ao máximo para entregar o melhor evento para vocês, mas podemos melhorar sempre! E, para isso, contamos com o seu importante feedback.\n\n**CONTATO/DÚVIDAS**\n\nE-mail: [contato@phpsp.org.br](http://contato@phpsp.org.br/)\nTwitter: [@phpsp](https://twitter.com/phpsp)\n\nCom carinho, a comunidade! :)",
+      "source": "PHPSP (Meetup)",
+      "fonte": "meetup:php-sp",
+      "via": "feed",
+      "id": "2026-12-10-phpsp-pub",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "meetup:php-sp",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title": "Encontro de IA empresarial em dezembro",
+      "start": "2026-12-17T18:30:00-03:00",
+      "end": "2026-12-17T21:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/aidev-saopaulo/events/317616654",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "São Paulo AI Developer Group Bem-vindo ao encontro de IA em São Paulo. Junte-se a nós para palestras técnicas fundamentais e aprofundadas sobre IA, IA generativa, LLMs e machine learning, além de comida, bebida e…"
+      },
+      "tags": [
+        "ia",
+        "networking",
+        "palestra",
+        "comunidade"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "São Paulo AI Developer Group\nBem-vindo ao encontro de IA em São Paulo. Junte-se a nós para palestras técnicas fundamentais e aprofundadas sobre IA, IA generativa, LLMs e machine learning, além de comida, bebida e oportunidades de networking com palestrantes, gestores e outros desenvolvedores.\n\nSe você tem interesse em palestrar para a nossa comunidade, convidamos você a enviar sugestões de tópicos para análise: [heitor@massimus.com](mailto:heitor@massimus.com)\n\n**Agenda:**\n​**18:30 Abertura AICamp**\n​**18:35 Oracle Innovators Club - 10 min**\n​**18:45 Palestra #1 - 40 min**\n​**19:25 Palestra #2 - 40 min**\n​**20:05 Palestra #3 - 40 min**\n​**20:45 Q&A - 10 min**\n​**20:55 Encerramento**\n​\n​**Palestrantes/Tópicos:**\n​**Tech Talk 1: Your agent is only as good as its harness**\n​Coding agents write code and tests fast, but most teams still steer them with long prompts and an ever-growing [CLAUDE.md](https://claude.md/?utm_source=luma). That works until it doesn't: instructions get skipped, tests agree with whatever the code does, and every session starts from scratch. This session is a guided tour of what a good harness needs: context that loads where it applies (a small [CLAUDE.md](https://claude.md/?utm_source=luma), .claude/rules, ADRs), executable specs and enforced TDD, mutation testing on the diff to catch weak AI-written tests, and the same checks running from Claude Code hooks, pre-commit and pre-push. Then we ship the change, with Claude Code's /ship or an alternative of your own, all against your gates. We close with always-on agents and the \"dark factory\": agents that wake on events and schedules and ship without a human at the keyboard, and why the harness is what makes that safe.\n​**Marcos Barbero, SW Engineering Manager, Camunda**\n​[/marcosbarbero](https://linkedin.com/in/marcosbarbero?utm_source=luma)\n​\n​**Tech talk 2: Preocupações com AI Safety**\n​***Descrição a ser publicada***\n​**Dra. Paula Coelho, CEO AI Safety**\n​[/paulacoelhoconectacientista](https://www.linkedin.com/in/paulacoelhoconectacientista/?utm_source=luma)\n​\n​**Tech Talk 3: tbd**\n\n**Patrocinadores**\nEstamos buscando ativamente patrocinadores para apoiar a comunidade de desenvolvedores de IA. Seja oferecendo espaços para eventos, fornecendo alimentos ou por meio de patrocínio financeiro. Os patrocinadores não apenas terão a oportunidade de palestrar nos encontros e receberão reconhecimento de destaque, mas também terão visibilidade para nossa ampla base de membros, composta por mais de 7.000 desenvolvedores e emtusiastas de IA em São Paulo e mais de 500.000 em todo o mundo. Interessados enviar email para [heitor@massimus.com](mailto:heitor@massimus.com)",
+      "source": "São Paulo AI Developer Group (Meetup)",
+      "fonte": "meetup:aidev-saopaulo",
+      "via": "feed",
+      "id": "2026-12-17-encontro-de-ia-empresarial-em-dezembro",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "meetup:aidev-saopaulo",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title": "PHPSP Pub",
+      "start": "2027-01-14T19:00:00-03:00",
+      "end": "2027-01-14T22:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/php-sp/events/jtztdtykccbsb",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "PHPSP O **PHPSP Pub** é o *evento mais antigo* da comunidade e acontece no ***formato*** ***presencial*** há mais de 10 anos sempre na **segunda quinta-feira do mês** com a proposta de reunir a descontração de um pub e…"
+      },
+      "tags": [
+        "devops",
+        "networking",
+        "carreira",
+        "comunidade"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "PHPSP\nO **PHPSP Pub** é o *evento mais antigo* da comunidade e acontece no ***formato*** ***presencial*** há mais de 10 anos sempre na **segunda quinta-feira do mês** com a proposta de reunir a descontração de um pub e o conhecimento da comunidade.\n\nQue tal reunir PHP, bebida gelada e comida boa em um só lugar?\n\n**FORMATO**\n\nA gente bota cerveja (não alcoólica também vale), opinião e muito conhecimento na mesma roda de discussão. Agile, DevOps, mercado de TI, novidades, respeito ao próximo e obviamente muito PHP são postos para discussão, para todo mundo interagir, tirar dúvidas e espalhar conhecimento.\n\n**AGENDA**\n\n- *19h às 20h* – Networking\n- *20h às 22h* – Anúncios (eventos e vagas) e Dinâmica Sharkbowl\n- *22h às 22h15* – Encerramento oficial do evento\n- *22h15 em diante* – Papo descontraído com a galera que ainda estiver no local e/ou continuação da dinâmica caso o pessoal achar interessante.\n\n**FAÇA PARTE DA COMUNIDADE NO SLACK**\n\nNão deixe de participar da nossa comunidade no Slack em [bit.ly/vem-pro-slack-phpsp](https://bit.ly/vem-pro-slack-phpsp) que hoje conta com mais de 2.000 pessoas - espalhadas não só pelo Brasil mas pelo mundo todo - dispostas a ajudar uns aos outros!\n\n**FEEDBACK**\n\nPara nós, é muito importante saber como foi a experiência de participar do PHPSP Live. Nos esforçamos ao máximo para entregar o melhor evento para vocês, mas podemos melhorar sempre! E, para isso, contamos com o seu importante feedback.\n\n**CONTATO/DÚVIDAS**\n\nE-mail: [contato@phpsp.org.br](http://contato@phpsp.org.br/)\nTwitter: [@phpsp](https://twitter.com/phpsp)\n\nCom carinho, a comunidade! :)",
+      "source": "PHPSP (Meetup)",
+      "fonte": "meetup:php-sp",
+      "via": "feed",
+      "id": "2027-01-14-phpsp-pub",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "meetup:php-sp",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title": "PHPSP Pub",
+      "start": "2027-02-11T19:00:00-03:00",
+      "end": "2027-02-11T22:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/php-sp/events/jtztdtykcdbpb",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "PHPSP O **PHPSP Pub** é o *evento mais antigo* da comunidade e acontece no ***formato*** ***presencial*** há mais de 10 anos sempre na **segunda quinta-feira do mês** com a proposta de reunir a descontração de um pub e…"
+      },
+      "tags": [
+        "devops",
+        "networking",
+        "carreira",
+        "comunidade"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "PHPSP\nO **PHPSP Pub** é o *evento mais antigo* da comunidade e acontece no ***formato*** ***presencial*** há mais de 10 anos sempre na **segunda quinta-feira do mês** com a proposta de reunir a descontração de um pub e o conhecimento da comunidade.\n\nQue tal reunir PHP, bebida gelada e comida boa em um só lugar?\n\n**FORMATO**\n\nA gente bota cerveja (não alcoólica também vale), opinião e muito conhecimento na mesma roda de discussão. Agile, DevOps, mercado de TI, novidades, respeito ao próximo e obviamente muito PHP são postos para discussão, para todo mundo interagir, tirar dúvidas e espalhar conhecimento.\n\n**AGENDA**\n\n- *19h às 20h* – Networking\n- *20h às 22h* – Anúncios (eventos e vagas) e Dinâmica Sharkbowl\n- *22h às 22h15* – Encerramento oficial do evento\n- *22h15 em diante* – Papo descontraído com a galera que ainda estiver no local e/ou continuação da dinâmica caso o pessoal achar interessante.\n\n**FAÇA PARTE DA COMUNIDADE NO SLACK**\n\nNão deixe de participar da nossa comunidade no Slack em [bit.ly/vem-pro-slack-phpsp](https://bit.ly/vem-pro-slack-phpsp) que hoje conta com mais de 2.000 pessoas - espalhadas não só pelo Brasil mas pelo mundo todo - dispostas a ajudar uns aos outros!\n\n**FEEDBACK**\n\nPara nós, é muito importante saber como foi a experiência de participar do PHPSP Live. Nos esforçamos ao máximo para entregar o melhor evento para vocês, mas podemos melhorar sempre! E, para isso, contamos com o seu importante feedback.\n\n**CONTATO/DÚVIDAS**\n\nE-mail: [contato@phpsp.org.br](http://contato@phpsp.org.br/)\nTwitter: [@phpsp](https://twitter.com/phpsp)\n\nCom carinho, a comunidade! :)",
+      "source": "PHPSP (Meetup)",
+      "fonte": "meetup:php-sp",
+      "via": "feed",
+      "id": "2027-02-11-phpsp-pub",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "meetup:php-sp",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title": "PHPSP Pub",
+      "start": "2027-03-11T19:00:00-03:00",
+      "end": "2027-03-11T22:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/php-sp/events/jtztdtykcfbpb",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "PHPSP O **PHPSP Pub** é o *evento mais antigo* da comunidade e acontece no ***formato*** ***presencial*** há mais de 10 anos sempre na **segunda quinta-feira do mês** com a proposta de reunir a descontração de um pub e…"
+      },
+      "tags": [
+        "devops",
+        "networking",
+        "carreira",
+        "comunidade"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "PHPSP\nO **PHPSP Pub** é o *evento mais antigo* da comunidade e acontece no ***formato*** ***presencial*** há mais de 10 anos sempre na **segunda quinta-feira do mês** com a proposta de reunir a descontração de um pub e o conhecimento da comunidade.\n\nQue tal reunir PHP, bebida gelada e comida boa em um só lugar?\n\n**FORMATO**\n\nA gente bota cerveja (não alcoólica também vale), opinião e muito conhecimento na mesma roda de discussão. Agile, DevOps, mercado de TI, novidades, respeito ao próximo e obviamente muito PHP são postos para discussão, para todo mundo interagir, tirar dúvidas e espalhar conhecimento.\n\n**AGENDA**\n\n- *19h às 20h* – Networking\n- *20h às 22h* – Anúncios (eventos e vagas) e Dinâmica Sharkbowl\n- *22h às 22h15* – Encerramento oficial do evento\n- *22h15 em diante* – Papo descontraído com a galera que ainda estiver no local e/ou continuação da dinâmica caso o pessoal achar interessante.\n\n**FAÇA PARTE DA COMUNIDADE NO SLACK**\n\nNão deixe de participar da nossa comunidade no Slack em [bit.ly/vem-pro-slack-phpsp](https://bit.ly/vem-pro-slack-phpsp) que hoje conta com mais de 2.000 pessoas - espalhadas não só pelo Brasil mas pelo mundo todo - dispostas a ajudar uns aos outros!\n\n**FEEDBACK**\n\nPara nós, é muito importante saber como foi a experiência de participar do PHPSP Live. Nos esforçamos ao máximo para entregar o melhor evento para vocês, mas podemos melhorar sempre! E, para isso, contamos com o seu importante feedback.\n\n**CONTATO/DÚVIDAS**\n\nE-mail: [contato@phpsp.org.br](http://contato@phpsp.org.br/)\nTwitter: [@phpsp](https://twitter.com/phpsp)\n\nCom carinho, a comunidade! :)",
+      "source": "PHPSP (Meetup)",
+      "fonte": "meetup:php-sp",
+      "via": "feed",
+      "id": "2027-03-11-phpsp-pub",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "meetup:php-sp",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title": "PHPSP Pub",
+      "start": "2027-04-08T19:00:00-03:00",
+      "end": "2027-04-08T22:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/php-sp/events/jtztdtykcgblb",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "PHPSP O **PHPSP Pub** é o *evento mais antigo* da comunidade e acontece no ***formato*** ***presencial*** há mais de 10 anos sempre na **segunda quinta-feira do mês** com a proposta de reunir a descontração de um pub e…"
+      },
+      "tags": [
+        "devops",
+        "networking",
+        "carreira",
+        "comunidade"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "PHPSP\nO **PHPSP Pub** é o *evento mais antigo* da comunidade e acontece no ***formato*** ***presencial*** há mais de 10 anos sempre na **segunda quinta-feira do mês** com a proposta de reunir a descontração de um pub e o conhecimento da comunidade.\n\nQue tal reunir PHP, bebida gelada e comida boa em um só lugar?\n\n**FORMATO**\n\nA gente bota cerveja (não alcoólica também vale), opinião e muito conhecimento na mesma roda de discussão. Agile, DevOps, mercado de TI, novidades, respeito ao próximo e obviamente muito PHP são postos para discussão, para todo mundo interagir, tirar dúvidas e espalhar conhecimento.\n\n**AGENDA**\n\n- *19h às 20h* – Networking\n- *20h às 22h* – Anúncios (eventos e vagas) e Dinâmica Sharkbowl\n- *22h às 22h15* – Encerramento oficial do evento\n- *22h15 em diante* – Papo descontraído com a galera que ainda estiver no local e/ou continuação da dinâmica caso o pessoal achar interessante.\n\n**FAÇA PARTE DA COMUNIDADE NO SLACK**\n\nNão deixe de participar da nossa comunidade no Slack em [bit.ly/vem-pro-slack-phpsp](https://bit.ly/vem-pro-slack-phpsp) que hoje conta com mais de 2.000 pessoas - espalhadas não só pelo Brasil mas pelo mundo todo - dispostas a ajudar uns aos outros!\n\n**FEEDBACK**\n\nPara nós, é muito importante saber como foi a experiência de participar do PHPSP Live. Nos esforçamos ao máximo para entregar o melhor evento para vocês, mas podemos melhorar sempre! E, para isso, contamos com o seu importante feedback.\n\n**CONTATO/DÚVIDAS**\n\nE-mail: [contato@phpsp.org.br](http://contato@phpsp.org.br/)\nTwitter: [@phpsp](https://twitter.com/phpsp)\n\nCom carinho, a comunidade! :)",
+      "source": "PHPSP (Meetup)",
+      "fonte": "meetup:php-sp",
+      "via": "feed",
+      "id": "2027-04-08-phpsp-pub",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "meetup:php-sp",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title": "PHPSP Pub",
+      "start": "2027-05-13T19:00:00-03:00",
+      "end": "2027-05-13T22:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/php-sp/events/jtztdtykchbrb",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "PHPSP O **PHPSP Pub** é o *evento mais antigo* da comunidade e acontece no ***formato*** ***presencial*** há mais de 10 anos sempre na **segunda quinta-feira do mês** com a proposta de reunir a descontração de um pub e…"
+      },
+      "tags": [
+        "devops",
+        "networking",
+        "carreira",
+        "comunidade"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "PHPSP\nO **PHPSP Pub** é o *evento mais antigo* da comunidade e acontece no ***formato*** ***presencial*** há mais de 10 anos sempre na **segunda quinta-feira do mês** com a proposta de reunir a descontração de um pub e o conhecimento da comunidade.\n\nQue tal reunir PHP, bebida gelada e comida boa em um só lugar?\n\n**FORMATO**\n\nA gente bota cerveja (não alcoólica também vale), opinião e muito conhecimento na mesma roda de discussão. Agile, DevOps, mercado de TI, novidades, respeito ao próximo e obviamente muito PHP são postos para discussão, para todo mundo interagir, tirar dúvidas e espalhar conhecimento.\n\n**AGENDA**\n\n- *19h às 20h* – Networking\n- *20h às 22h* – Anúncios (eventos e vagas) e Dinâmica Sharkbowl\n- *22h às 22h15* – Encerramento oficial do evento\n- *22h15 em diante* – Papo descontraído com a galera que ainda estiver no local e/ou continuação da dinâmica caso o pessoal achar interessante.\n\n**FAÇA PARTE DA COMUNIDADE NO SLACK**\n\nNão deixe de participar da nossa comunidade no Slack em [bit.ly/vem-pro-slack-phpsp](https://bit.ly/vem-pro-slack-phpsp) que hoje conta com mais de 2.000 pessoas - espalhadas não só pelo Brasil mas pelo mundo todo - dispostas a ajudar uns aos outros!\n\n**FEEDBACK**\n\nPara nós, é muito importante saber como foi a experiência de participar do PHPSP Live. Nos esforçamos ao máximo para entregar o melhor evento para vocês, mas podemos melhorar sempre! E, para isso, contamos com o seu importante feedback.\n\n**CONTATO/DÚVIDAS**\n\nE-mail: [contato@phpsp.org.br](http://contato@phpsp.org.br/)\nTwitter: [@phpsp](https://twitter.com/phpsp)\n\nCom carinho, a comunidade! :)",
+      "source": "PHPSP (Meetup)",
+      "fonte": "meetup:php-sp",
+      "via": "feed",
+      "id": "2027-05-13-phpsp-pub",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "meetup:php-sp",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title": "PHPSP Pub",
+      "start": "2027-06-10T19:00:00-03:00",
+      "end": "2027-06-10T22:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/php-sp/events/jtztdtykcjbnb",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "PHPSP O **PHPSP Pub** é o *evento mais antigo* da comunidade e acontece no ***formato*** ***presencial*** há mais de 10 anos sempre na **segunda quinta-feira do mês** com a proposta de reunir a descontração de um pub e…"
+      },
+      "tags": [
+        "devops",
+        "networking",
+        "carreira",
+        "comunidade"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "PHPSP\nO **PHPSP Pub** é o *evento mais antigo* da comunidade e acontece no ***formato*** ***presencial*** há mais de 10 anos sempre na **segunda quinta-feira do mês** com a proposta de reunir a descontração de um pub e o conhecimento da comunidade.\n\nQue tal reunir PHP, bebida gelada e comida boa em um só lugar?\n\n**FORMATO**\n\nA gente bota cerveja (não alcoólica também vale), opinião e muito conhecimento na mesma roda de discussão. Agile, DevOps, mercado de TI, novidades, respeito ao próximo e obviamente muito PHP são postos para discussão, para todo mundo interagir, tirar dúvidas e espalhar conhecimento.\n\n**AGENDA**\n\n- *19h às 20h* – Networking\n- *20h às 22h* – Anúncios (eventos e vagas) e Dinâmica Sharkbowl\n- *22h às 22h15* – Encerramento oficial do evento\n- *22h15 em diante* – Papo descontraído com a galera que ainda estiver no local e/ou continuação da dinâmica caso o pessoal achar interessante.\n\n**FAÇA PARTE DA COMUNIDADE NO SLACK**\n\nNão deixe de participar da nossa comunidade no Slack em [bit.ly/vem-pro-slack-phpsp](https://bit.ly/vem-pro-slack-phpsp) que hoje conta com mais de 2.000 pessoas - espalhadas não só pelo Brasil mas pelo mundo todo - dispostas a ajudar uns aos outros!\n\n**FEEDBACK**\n\nPara nós, é muito importante saber como foi a experiência de participar do PHPSP Live. Nos esforçamos ao máximo para entregar o melhor evento para vocês, mas podemos melhorar sempre! E, para isso, contamos com o seu importante feedback.\n\n**CONTATO/DÚVIDAS**\n\nE-mail: [contato@phpsp.org.br](http://contato@phpsp.org.br/)\nTwitter: [@phpsp](https://twitter.com/phpsp)\n\nCom carinho, a comunidade! :)",
+      "source": "PHPSP (Meetup)",
+      "fonte": "meetup:php-sp",
+      "via": "feed",
+      "id": "2027-06-10-phpsp-pub",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "meetup:php-sp",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title": "PHPSP Pub",
+      "start": "2027-07-08T19:00:00-03:00",
+      "end": "2027-07-08T22:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/php-sp/events/jtztdtykckblb",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "PHPSP O **PHPSP Pub** é o *evento mais antigo* da comunidade e acontece no ***formato*** ***presencial*** há mais de 10 anos sempre na **segunda quinta-feira do mês** com a proposta de reunir a descontração de um pub e…"
+      },
+      "tags": [
+        "devops",
+        "networking",
+        "carreira",
+        "comunidade"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "PHPSP\nO **PHPSP Pub** é o *evento mais antigo* da comunidade e acontece no ***formato*** ***presencial*** há mais de 10 anos sempre na **segunda quinta-feira do mês** com a proposta de reunir a descontração de um pub e o conhecimento da comunidade.\n\nQue tal reunir PHP, bebida gelada e comida boa em um só lugar?\n\n**FORMATO**\n\nA gente bota cerveja (não alcoólica também vale), opinião e muito conhecimento na mesma roda de discussão. Agile, DevOps, mercado de TI, novidades, respeito ao próximo e obviamente muito PHP são postos para discussão, para todo mundo interagir, tirar dúvidas e espalhar conhecimento.\n\n**AGENDA**\n\n- *19h às 20h* – Networking\n- *20h às 22h* – Anúncios (eventos e vagas) e Dinâmica Sharkbowl\n- *22h às 22h15* – Encerramento oficial do evento\n- *22h15 em diante* – Papo descontraído com a galera que ainda estiver no local e/ou continuação da dinâmica caso o pessoal achar interessante.\n\n**FAÇA PARTE DA COMUNIDADE NO SLACK**\n\nNão deixe de participar da nossa comunidade no Slack em [bit.ly/vem-pro-slack-phpsp](https://bit.ly/vem-pro-slack-phpsp) que hoje conta com mais de 2.000 pessoas - espalhadas não só pelo Brasil mas pelo mundo todo - dispostas a ajudar uns aos outros!\n\n**FEEDBACK**\n\nPara nós, é muito importante saber como foi a experiência de participar do PHPSP Live. Nos esforçamos ao máximo para entregar o melhor evento para vocês, mas podemos melhorar sempre! E, para isso, contamos com o seu importante feedback.\n\n**CONTATO/DÚVIDAS**\n\nE-mail: [contato@phpsp.org.br](http://contato@phpsp.org.br/)\nTwitter: [@phpsp](https://twitter.com/phpsp)\n\nCom carinho, a comunidade! :)",
+      "source": "PHPSP (Meetup)",
+      "fonte": "meetup:php-sp",
+      "via": "feed",
+      "id": "2027-07-08-phpsp-pub",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "meetup:php-sp",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title": "PHPSP Pub",
+      "start": "2027-08-12T19:00:00-03:00",
+      "end": "2027-08-12T22:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/php-sp/events/jtztdtykclbqb",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "PHPSP O **PHPSP Pub** é o *evento mais antigo* da comunidade e acontece no ***formato*** ***presencial*** há mais de 10 anos sempre na **segunda quinta-feira do mês** com a proposta de reunir a descontração de um pub e…"
+      },
+      "tags": [
+        "devops",
+        "networking",
+        "carreira",
+        "comunidade"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "PHPSP\nO **PHPSP Pub** é o *evento mais antigo* da comunidade e acontece no ***formato*** ***presencial*** há mais de 10 anos sempre na **segunda quinta-feira do mês** com a proposta de reunir a descontração de um pub e o conhecimento da comunidade.\n\nQue tal reunir PHP, bebida gelada e comida boa em um só lugar?\n\n**FORMATO**\n\nA gente bota cerveja (não alcoólica também vale), opinião e muito conhecimento na mesma roda de discussão. Agile, DevOps, mercado de TI, novidades, respeito ao próximo e obviamente muito PHP são postos para discussão, para todo mundo interagir, tirar dúvidas e espalhar conhecimento.\n\n**AGENDA**\n\n- *19h às 20h* – Networking\n- *20h às 22h* – Anúncios (eventos e vagas) e Dinâmica Sharkbowl\n- *22h às 22h15* – Encerramento oficial do evento\n- *22h15 em diante* – Papo descontraído com a galera que ainda estiver no local e/ou continuação da dinâmica caso o pessoal achar interessante.\n\n**FAÇA PARTE DA COMUNIDADE NO SLACK**\n\nNão deixe de participar da nossa comunidade no Slack em [bit.ly/vem-pro-slack-phpsp](https://bit.ly/vem-pro-slack-phpsp) que hoje conta com mais de 2.000 pessoas - espalhadas não só pelo Brasil mas pelo mundo todo - dispostas a ajudar uns aos outros!\n\n**FEEDBACK**\n\nPara nós, é muito importante saber como foi a experiência de participar do PHPSP Live. Nos esforçamos ao máximo para entregar o melhor evento para vocês, mas podemos melhorar sempre! E, para isso, contamos com o seu importante feedback.\n\n**CONTATO/DÚVIDAS**\n\nE-mail: [contato@phpsp.org.br](http://contato@phpsp.org.br/)\nTwitter: [@phpsp](https://twitter.com/phpsp)\n\nCom carinho, a comunidade! :)",
+      "source": "PHPSP (Meetup)",
+      "fonte": "meetup:php-sp",
+      "via": "feed",
+      "id": "2027-08-12-phpsp-pub",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "meetup:php-sp",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title": "PHPSP Pub",
+      "start": "2027-09-09T19:00:00-03:00",
+      "end": "2027-09-09T22:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/php-sp/events/jtztdtykcmbmb",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "PHPSP O **PHPSP Pub** é o *evento mais antigo* da comunidade e acontece no ***formato*** ***presencial*** há mais de 10 anos sempre na **segunda quinta-feira do mês** com a proposta de reunir a descontração de um pub e…"
+      },
+      "tags": [
+        "devops",
+        "networking",
+        "carreira",
+        "comunidade"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "PHPSP\nO **PHPSP Pub** é o *evento mais antigo* da comunidade e acontece no ***formato*** ***presencial*** há mais de 10 anos sempre na **segunda quinta-feira do mês** com a proposta de reunir a descontração de um pub e o conhecimento da comunidade.\n\nQue tal reunir PHP, bebida gelada e comida boa em um só lugar?\n\n**FORMATO**\n\nA gente bota cerveja (não alcoólica também vale), opinião e muito conhecimento na mesma roda de discussão. Agile, DevOps, mercado de TI, novidades, respeito ao próximo e obviamente muito PHP são postos para discussão, para todo mundo interagir, tirar dúvidas e espalhar conhecimento.\n\n**AGENDA**\n\n- *19h às 20h* – Networking\n- *20h às 22h* – Anúncios (eventos e vagas) e Dinâmica Sharkbowl\n- *22h às 22h15* – Encerramento oficial do evento\n- *22h15 em diante* – Papo descontraído com a galera que ainda estiver no local e/ou continuação da dinâmica caso o pessoal achar interessante.\n\n**FAÇA PARTE DA COMUNIDADE NO SLACK**\n\nNão deixe de participar da nossa comunidade no Slack em [bit.ly/vem-pro-slack-phpsp](https://bit.ly/vem-pro-slack-phpsp) que hoje conta com mais de 2.000 pessoas - espalhadas não só pelo Brasil mas pelo mundo todo - dispostas a ajudar uns aos outros!\n\n**FEEDBACK**\n\nPara nós, é muito importante saber como foi a experiência de participar do PHPSP Live. Nos esforçamos ao máximo para entregar o melhor evento para vocês, mas podemos melhorar sempre! E, para isso, contamos com o seu importante feedback.\n\n**CONTATO/DÚVIDAS**\n\nE-mail: [contato@phpsp.org.br](http://contato@phpsp.org.br/)\nTwitter: [@phpsp](https://twitter.com/phpsp)\n\nCom carinho, a comunidade! :)",
+      "source": "PHPSP (Meetup)",
+      "fonte": "meetup:php-sp",
+      "via": "feed",
+      "id": "2027-09-09-phpsp-pub",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "meetup:php-sp",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ]
+    }
+  ]
 }
