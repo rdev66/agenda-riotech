@@ -969,7 +969,7 @@ def first(x):
 
 # Hosts que publicam offers.price = 0 em evento pago. Preço 0 ali não quer dizer grátis;
 # o texto da descrição ainda pode marcar «grátis» ou «a partir de R$».
-PRECO_ZERO_SEM_VALOR = {"agendaculturalriodejaneiro.com"}
+PRECO_ZERO_SEM_VALOR = {"agendaculturalriodejaneiro.com", "agendaculturalsaopaulo.com"}
 
 
 def _texto_limpo(valor) -> str:
@@ -1313,6 +1313,10 @@ def event_from_page(page: str, url: str, agenda: str = "tech", cidade: dict | No
 def events_from_page(page: str, url: str, agenda: str = "tech", cidade: dict | None = None) -> list[dict]:
     """Uma página pode ter vários Event no JSON-LD (a lista do Luma, por exemplo)."""
     if agenda != "roles":
+        lds = jsonld_events(page)
+        if len(lds) > 1:
+            meta = meta_tags(page)
+            return [from_jsonld(ld, url, meta, agenda, cidade=cidade) for ld in lds]
         ev = event_from_page(page, url, agenda, cidade=cidade)
         return [ev] if ev else []
     meta = meta_tags(page)
@@ -1331,6 +1335,8 @@ def refinar_pagina(ev: dict, pagina_url: str, cidade: dict | None = None) -> dic
         return ev
     try:
         corpo, motivo = ler_permitido(destino)
+    except LumaLimite:
+        raise
     except Exception:  # noqa: BLE001
         return ev
     if motivo or not corpo:
@@ -1503,6 +1509,7 @@ def enriquecer_paginas_luma(
     pausar=None,
     limite: int = MAX_PAGINAS_LUMA,
     cidade: dict | None = None,
+    pausar_primeira: bool = False,
 ) -> dict:
     """Abre até `limite` páginas. O restante espera a próxima rodada.
 
@@ -1540,7 +1547,7 @@ def enriquecer_paginas_luma(
     for chave in ordem:
         if abertas >= limite:
             break
-        if abertas:
+        if abertas or pausar_primeira:
             pausar(PAUSA_PAGINAS_LUMA)
         primeiro = grupos[chave][0]
         try:
@@ -2592,8 +2599,12 @@ def _importar_para_cidade(
         except Exception as exc:  # noqa: BLE001
             candidates.append((u, None, f"erro ao abrir: {exc.__class__.__name__}"))
 
+    luma_abertas = 0
+    luma_adiadas = 0
     for f in fontes:
         try:
+            if parar_luma and _e_luma(f.get("url")):
+                continue
             if agenda == "roles":
                 corpo_fonte, motivo = ler_permitido(f["url"])
                 if motivo:
@@ -2609,7 +2620,36 @@ def _importar_para_cidade(
                     if not lidos:
                         report.append(f"⚠️ Fonte «{f.get('nome')}»: sem schema.org/Event em JSON-LD")
                         continue
-                    lidos = [refinar_pagina(ev, f["url"], cidade=cidade) for ev in lidos]
+                    refinados = []
+                    for ev in lidos:
+                        ev_url = ev.get("url") or ""
+                        eh_pagina_luma = (
+                            _e_luma(ev_url)
+                            and str(ev_url).startswith("https://")
+                            and validar.url_chave(ev_url) != validar.url_chave(f["url"])
+                        )
+                        if eh_pagina_luma:
+                            if parar_luma or luma_abertas >= MAX_PAGINAS_LUMA:
+                                luma_adiadas += 1
+                                refinados.append(ev)
+                                continue
+                            if luma_abertas:
+                                time.sleep(PAUSA_PAGINAS_LUMA)
+                            try:
+                                ev = refinar_pagina(ev, f["url"], cidade=cidade)
+                            except LumaLimite:
+                                parar_luma = True
+                                luma_adiadas += 1
+                                report.append(
+                                    f"⚠️ Fonte «{f.get('nome')}»: a Luma respondeu 429; a rodada para de abrir páginas"
+                                )
+                                refinados.append(ev)
+                                continue
+                            luma_abertas += 1
+                            refinados.append(ev)
+                        else:
+                            refinados.append(refinar_pagina(ev, f["url"], cidade=cidade))
+                    lidos = refinados
                 for ev in lidos:
                     _marcar_fonte(ev, f)
                     aplicar_agendacultural(ev)
@@ -2628,7 +2668,27 @@ def _importar_para_cidade(
                     _marcar_fonte(ev, f)
                     pendentes_luma.append(ev)
                     candidates.append((ev.get("url") or f["url"], ev, None))
-            elif f["tipo"] in {"url", "jsonld"}:
+            elif f["tipo"] == "jsonld":
+                if chave_url(f["url"]) in bloqueadas:
+                    candidates.append((f["url"], None, "descartado"))
+                else:
+                    corpo_fonte, motivo = ler_permitido(f["url"])
+                    if motivo:
+                        report.append(f"⚠️ Fonte «{f.get('nome')}»: {motivo}")
+                        continue
+                    lidos = events_from_page(corpo_fonte or "", f["url"], "tech", cidade=cidade)
+                    if not lidos:
+                        report.append(f"⚠️ Fonte «{f.get('nome')}»: sem schema.org/Event em JSON-LD")
+                        continue
+                    filtrar_tech = len(lidos) > 1 and _e_luma(f["url"])
+                    for ev in lidos:
+                        _marcar_fonte(ev, f)
+                        if filtrar_tech and not parece_tech(ev):
+                            continue
+                        if _e_luma(ev.get("url")):
+                            pendentes_luma.append(ev)
+                        candidates.append((ev.get("url") or f["url"], ev, None))
+            elif f["tipo"] == "url":
                 if chave_url(f["url"]) in bloqueadas:
                     candidates.append((f["url"], None, "descartado"))
                 else:
@@ -2653,10 +2713,18 @@ def _importar_para_cidade(
             agenda_atual=events,
             outra=outra,
             bloqueadas=bloqueadas,
+            limite=max(0, MAX_PAGINAS_LUMA - luma_abertas),
             cidade=cidade,
+            pausar_primeira=luma_abertas > 0,
         )
+        conta_luma["abertas"] += luma_abertas
+        conta_luma["adiadas"] += luma_adiadas
     else:
-        conta_luma = {"abertas": 0, "adiadas": 0, "parou_429": parar_luma}
+        conta_luma = {
+            "abertas": luma_abertas,
+            "adiadas": luma_adiadas,
+            "parou_429": parar_luma,
+        }
 
     counts: dict[str, int] = {}
     tabela: dict[str, dict[str, int]] = {}

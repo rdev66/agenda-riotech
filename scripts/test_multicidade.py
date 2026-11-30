@@ -114,12 +114,12 @@ class TestConfigCompatibilidade(unittest.TestCase):
             self.assertEqual(validar.cidade_por_id("teste", cfg)["moeda"], "EUR")
             self.assertEqual(validar.carregar_cidade(cfg)["id"], "rio")
 
-    def test_config_do_repositorio_so_rio_ativo_sem_sp(self):
+    def test_config_do_repositorio_tem_rio_e_sp_ativos(self):
         todas = validar.carregar_cidades()
         ativas = validar.cidades_ativas()
-        self.assertEqual([c["id"] for c in ativas], ["rio"])
-        self.assertFalse(any(c["id"] == "sp" for c in todas))
-        rio = ativas[0]
+        self.assertEqual([c["id"] for c in ativas], ["rio", "sp"])
+        self.assertEqual([c["id"] for c in todas], ["rio", "sp"])
+        rio, sp = ativas
         self.assertEqual(rio["sigla"], "Rio")
         self.assertEqual(rio["pais"], "BR")
         self.assertEqual(rio["moeda"], "BRL")
@@ -127,6 +127,17 @@ class TestConfigCompatibilidade(unittest.TestCase):
         self.assertEqual(rio["timezone"], "America/Sao_Paulo")
         self.assertIn("niteroi", rio["aliases"])
         self.assertIn("Botafogo", rio["bairros"])
+
+        self.assertEqual(sp["nome"], "São Paulo")
+        self.assertEqual(sp["sigla"], "SP")
+        self.assertEqual(sp["pais"], "BR")
+        self.assertEqual(sp["moeda"], "BRL")
+        self.assertEqual(sp["lang_default"], "pt")
+        self.assertEqual(sp["timezone"], "America/Sao_Paulo")
+        self.assertIn("São Paulo", sp["aliases"])
+        self.assertIn("SP", sp["aliases"])
+        self.assertIn("Interlagos", sp["bairros"])
+        self.assertIn("Pinheiros", sp["bairros"])
 
 
 class TestValidarMultiCidade(unittest.TestCase):
@@ -159,12 +170,21 @@ class TestValidarMultiCidade(unittest.TestCase):
             self.assertTrue(any("falta «cidade»" in e for e in errs))
             self.assertTrue(any("desconhecida" in e for e in errs))
 
-    def test_fontes_do_repositorio_tem_cidade_rio(self):
+    def test_fontes_do_repositorio_tem_cidades_validas_rio_e_sp(self):
+        validas = {c["id"] for c in validar.carregar_cidades()}
         for nome in ("fontes.json", "fontes_roles.json"):
             dados = json.loads((ROOT / nome).read_text(encoding="utf-8"))
             self.assertTrue(dados["fontes"])
+            por_cidade: dict[str, list[dict]] = {}
             for fonte in dados["fontes"]:
-                self.assertEqual(fonte.get("cidade"), "rio", f"{nome}: {fonte.get('id')}")
+                cid = fonte.get("cidade")
+                self.assertIn(cid, validas, f"{nome}: {fonte.get('id')}")
+                por_cidade.setdefault(cid, []).append(fonte)
+            self.assertTrue(por_cidade.get("rio"), f"{nome} sem fontes rio")
+            self.assertTrue(por_cidade.get("sp"), f"{nome} sem fontes sp")
+            for fonte in por_cidade["sp"]:
+                nota = str(fonte.get("nota") or "").lower()
+                self.assertIn("robots.txt", nota, f"{nome}: {fonte.get('id')} sem nota de robots.txt")
 
 
 class TestImportarCidadeTeste(unittest.TestCase):
@@ -416,6 +436,376 @@ class TestCorreioRoteamentoMultiCidade(unittest.TestCase):
         cidade, descartar = correio._cidade_do_bloco(bloco, "https://www.songkick.com/concerts/999", bloco, cidades=[CIDADE_RIO, CIDADE_TESTE])
         self.assertFalse(descartar)
         self.assertEqual(cidade, "Cidade Teste")
+
+    def test_interlagos_roteia_para_sp_e_circo_voador_fica_no_rio(self):
+        cidades = validar.cidades_ativas()
+        rio = next(c for c in cidades if c["id"] == "rio")
+        sp = next(c for c in cidades if c["id"] == "sp")
+
+        # Filtro direto do importador: Interlagos entra em SP e sai do Rio; Circo Voador/Lapa entra no Rio e sai de SP.
+        ev_interlagos = {
+            "title": "Festival em Interlagos",
+            "start": "2030-07-10T16:00:00-03:00",
+            "venue": "Autódromo de Interlagos",
+            "city": "Interlagos",
+            "format": "presencial",
+            "cost": {"type": "pago", "text": "R$ 300"},
+            "registration": "ingresso",
+            "url": "https://exemplo.org/festival-interlagos",
+            "tags": ["show"],
+        }
+        ev_circo = {
+            "title": "Show no Circo Voador",
+            "start": "2030-07-12T22:00:00-03:00",
+            "venue": "Circo Voador",
+            "address": "Rua dos Arcos, s/n - Lapa",
+            "city": "Rio de Janeiro",
+            "format": "presencial",
+            "cost": {"type": "pago", "text": "R$ 90"},
+            "registration": "ingresso",
+            "url": "https://exemplo.org/show-circo-voador",
+            "tags": ["show"],
+        }
+        lista_sp: list[dict] = []
+        lista_rio: list[dict] = []
+        self.assertEqual(importar.merge(lista_sp, dict(ev_interlagos), HOJE, set(), agenda="roles", cidade=sp), "novo")
+        self.assertEqual(importar.merge(lista_rio, dict(ev_interlagos), HOJE, set(), agenda="roles", cidade=rio), "fora do Rio")
+        self.assertEqual(importar.merge(lista_rio, dict(ev_circo), HOJE, set(), agenda="roles", cidade=rio), "novo")
+        self.assertEqual(importar.merge(lista_sp, dict(ev_circo), HOJE, set(), agenda="roles", cidade=sp), "fora de SP")
+        self.assertEqual([e["title"] for e in lista_sp], ["Festival em Interlagos"])
+        self.assertEqual([e["title"] for e in lista_rio], ["Show no Circo Voador"])
+
+        # Roteamento por bloco (newsletters)
+        bloco_sp = "Festival de Música\nAutódromo de Interlagos\nSaturday 10 July 2030\nhttps://www.songkick.com/concerts/1001"
+        cid_sp, desc_sp = correio._cidade_do_bloco(bloco_sp, "https://www.songkick.com/concerts/1001", bloco_sp, cidades=cidades)
+        self.assertFalse(desc_sp)
+        self.assertEqual(cid_sp, "São Paulo")
+
+        bloco_rio = "Banda ao Vivo\nCirco Voador\nFriday 12 July 2030\nhttps://www.songkick.com/concerts/1002"
+        cid_rio, desc_rio = correio._cidade_do_bloco(bloco_rio, "https://www.songkick.com/concerts/1002", bloco_rio, cidades=cidades)
+        self.assertFalse(desc_rio)
+        self.assertEqual(cid_rio, "Rio de Janeiro")
+
+        # Roteamento fim-a-fim pelo correio: mesmo sem campo «city», Interlagos cai em data/sp/ e Circo Voador fica em data/rio/.
+        with tempfile.TemporaryDirectory() as tmp:
+            raiz = Path(tmp)
+            destinos = {
+                "rio": {
+                    "tech": raiz / "data" / "rio" / "events.json",
+                    "roles": raiz / "data" / "rio" / "roles.json",
+                },
+                "sp": {
+                    "tech": raiz / "data" / "sp" / "events.json",
+                    "roles": raiz / "data" / "sp" / "roles.json",
+                },
+            }
+            for cid in ("rio", "sp"):
+                (raiz / "data" / cid).mkdir(parents=True)
+                for arq in ("events.json", "roles.json"):
+                    (raiz / "data" / cid / arq).write_text(
+                        json.dumps({"updated": "2026-11-30", "events": []}),
+                        encoding="utf-8",
+                    )
+
+            def modelo_fake(texto: str):
+                return ([
+                    {
+                        "title": "Festival em Interlagos",
+                        "start": "2030-07-10T16:00:00-03:00",
+                        "end": None,
+                        "venue": "Autódromo de Interlagos",
+                        "address": "Av. Sen. Teotônio Vilela, 261",
+                        "city": None,
+                        "format": "presencial",
+                        "cost": "R$ 300",
+                        "url": "https://exemplo.org/festival-interlagos",
+                        "description_pt": "Grande show e festival no Autódromo de Interlagos.",
+                        "language": "pt",
+                    },
+                    {
+                        "title": "Show no Circo Voador",
+                        "start": "2030-07-12T22:00:00-03:00",
+                        "end": None,
+                        "venue": "Circo Voador",
+                        "address": "Rua dos Arcos, s/n - Lapa",
+                        "city": None,
+                        "format": "presencial",
+                        "cost": "R$ 90",
+                        "url": "https://exemplo.org/show-circo-voador",
+                        "description_pt": "Show ao vivo no Circo Voador.",
+                        "language": "pt",
+                    },
+                ], 100, 30)
+
+            caixa = correio.CaixaTrabalho(
+                nome="Rolês",
+                user="agenda.rio.roles@gmail.com",
+                agenda="roles",
+                mensagens=[("201", _email("Agenda de shows", "Festival em Interlagos e show no Circo Voador", para="agenda.rio.roles@gmail.com"))],
+            )
+            relatorio, codigo = correio.rodar(
+                [caixa],
+                hoje=HOJE,
+                destinos=destinos,
+                abrir_redirect=lambda u: u,
+                eventos_da_url=lambda u, a: ([], "sem json-ld"),
+                modelo=modelo_fake,
+                cidades=cidades,
+            )
+            self.assertEqual(codigo, 0, relatorio)
+            rio_roles = json.loads(destinos["rio"]["roles"].read_text(encoding="utf-8"))["events"]
+            sp_roles = json.loads(destinos["sp"]["roles"].read_text(encoding="utf-8"))["events"]
+            self.assertEqual([e["title"] for e in sp_roles], ["Festival em Interlagos"])
+            self.assertEqual([e["title"] for e in rio_roles], ["Show no Circo Voador"])
+
+
+class TestLimitesLumaPorCidade(unittest.TestCase):
+    def _ics_luma(self, prefixo: str, n: int, cidade_txt: str) -> str:
+        linhas = ["BEGIN:VCALENDAR", "VERSION:2.0"]
+        for i in range(1, n + 1):
+            linhas.extend([
+                "BEGIN:VEVENT",
+                f"SUMMARY:AI Meetup {prefixo} {i}",
+                f"DTSTART:203008{i:02d}T190000Z",
+                f"LOCATION:Hub {cidade_txt}",
+                f"URL:https://luma.com/{prefixo}-{i}",
+                f"DESCRIPTION:Get up-to-date information at: https://luma.com/{prefixo}-{i}",
+                "END:VEVENT",
+            ])
+        linhas.append("END:VCALENDAR")
+        return "\r\n".join(linhas) + "\r\n"
+
+    def _pagina_luma(self, titulo: str, url: str, cidade_txt: str) -> str:
+        doc = {
+            "@context": "https://schema.org",
+            "@type": "Event",
+            "name": titulo,
+            "startDate": "2030-08-05T19:00:00-03:00",
+            "url": url,
+            "description": f"Descrição completa da página Luma para {titulo} em {cidade_txt}.",
+            "location": {
+                "@type": "Place",
+                "name": f"Hub {cidade_txt}",
+                "address": {"@type": "PostalAddress", "addressLocality": cidade_txt},
+            },
+        }
+        return f'<html><head><script type="application/ld+json">{json.dumps(doc)}</script></head><body></body></html>'
+
+    def test_orcamento_luma_25_por_cidade_com_pausa_1s(self):
+        cidades = validar.cidades_ativas()
+        ics_rio = self._ics_luma("rio", 27, "Rio de Janeiro")
+        ics_sp = self._ics_luma("sp", 27, "São Paulo")
+        abertas_por_prefixo = {"rio": [], "sp": []}
+        pausas: list[float] = []
+
+        def fake_fetch(url: str, timeout: int = 20) -> str:
+            if url == "https://api.lu.ma/ics/get?entity=calendar&id=cal-rio":
+                return ics_rio
+            if url == "https://api.lu.ma/ics/get?entity=calendar&id=cal-sp":
+                return ics_sp
+            if url.startswith("https://luma.com/rio-"):
+                abertas_por_prefixo["rio"].append(url)
+                return self._pagina_luma("AI Meetup rio", url, "Rio de Janeiro")
+            if url.startswith("https://luma.com/sp-"):
+                abertas_por_prefixo["sp"].append(url)
+                return self._pagina_luma("AI Meetup sp", url, "São Paulo")
+            raise AssertionError(f"URL inesperada: {url}")
+
+        original_root = importar.ROOT
+        original_fetch = importar.fetch
+        original_sleep = importar.time.sleep
+        try:
+            with tempfile.TemporaryDirectory() as tmp:
+                raiz = Path(tmp)
+                (raiz / "config.json").write_text(json.dumps({"cidades": cidades}), encoding="utf-8")
+                (raiz / "data").mkdir()
+                (raiz / "data" / "tags.json").write_text((ROOT / "data" / "tags.json").read_text(encoding="utf-8"), encoding="utf-8")
+                (raiz / "data" / "tags_roles.json").write_text((ROOT / "data" / "tags_roles.json").read_text(encoding="utf-8"), encoding="utf-8")
+                for cid in ("rio", "sp"):
+                    (raiz / "data" / cid).mkdir()
+                    (raiz / "data" / cid / "events.json").write_text(json.dumps({"updated": "2026-11-30", "events": []}), encoding="utf-8")
+
+                fontes = raiz / "fontes.json"
+                fontes.write_text(json.dumps({"fontes": [
+                    {"id": "luma:rio-teste", "nome": "Luma Rio", "cidade": "rio", "tipo": "ics", "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-rio"},
+                    {"id": "luma:sp-teste", "nome": "Luma SP", "cidade": "sp", "tipo": "ics", "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-sp"},
+                ]}), encoding="utf-8")
+
+                importar.ROOT = raiz
+                importar.fetch = fake_fetch
+                importar.time.sleep = lambda seg: pausas.append(seg)
+                buf = io.StringIO()
+                with contextlib.redirect_stdout(buf):
+                    code = importar.main(["--agenda", "tech", "--fontes", str(fontes)])
+
+                self.assertEqual(code, 0, buf.getvalue())
+                # Cada cidade recebe seu próprio teto de 25 páginas (não um teto global de 25).
+                self.assertEqual(len(abertas_por_prefixo["rio"]), importar.MAX_PAGINAS_LUMA)
+                self.assertEqual(len(abertas_por_prefixo["sp"]), importar.MAX_PAGINAS_LUMA)
+                # Pausa de 1s entre pedidos consecutivos dentro de cada cidade (24 pausas por cidade).
+                self.assertEqual(pausas, [importar.PAUSA_PAGINAS_LUMA] * (2 * (importar.MAX_PAGINAS_LUMA - 1)))
+        finally:
+            importar.ROOT = original_root
+            importar.fetch = original_fetch
+            importar.time.sleep = original_sleep
+
+    def test_luma_jsonld_roles_respeita_429_e_limite_por_cidade(self):
+        import urllib.error
+
+        cidades = validar.cidades_ativas()
+
+        def lista_html(prefixo: str, n: int, cidade_txt: str) -> str:
+            itens = []
+            for i in range(1, n + 1):
+                itens.append({
+                    "@type": "Event",
+                    "name": f"Show de Jazz {prefixo} {i}",
+                    "startDate": f"2030-08-{i:02d}T20:00:00-03:00",
+                    "url": f"https://luma.com/{prefixo}-role-{i}",
+                    "location": {
+                        "@type": "Place",
+                        "name": f"Bar {cidade_txt}",
+                        "address": {"@type": "PostalAddress", "addressLocality": cidade_txt},
+                    },
+                })
+            doc = {"@context": "https://schema.org", "@type": "ItemList", "itemListElement": itens}
+            return f'<html><head><script type="application/ld+json">{json.dumps(doc)}</script></head><body></body></html>'
+
+        abertas_rio: list[str] = []
+        abertas_sp: list[str] = []
+        pausas: list[float] = []
+
+        def fake_fetch(url: str, timeout: int = 20) -> str:
+            if url == "https://luma.com/robots.txt":
+                return "User-agent: *\nAllow: /\n"
+            if url == "https://luma.com/rio":
+                return lista_html("rio", 5, "Rio de Janeiro")
+            if url == "https://luma.com/saopaulo":
+                return lista_html("sp", 27, "São Paulo")
+            if url.startswith("https://luma.com/rio-role-"):
+                abertas_rio.append(url)
+                if len(abertas_rio) == 2:
+                    raise urllib.error.HTTPError(url, 429, "Too Many Requests", email.message.EmailMessage(), None)
+                return self._pagina_luma("Show de Jazz rio", url, "Rio de Janeiro")
+            if url.startswith("https://luma.com/sp-role-"):
+                abertas_sp.append(url)
+                return self._pagina_luma("Show de Jazz sp", url, "São Paulo")
+            raise AssertionError(f"URL inesperada: {url}")
+
+        original_root = importar.ROOT
+        original_fetch = importar.fetch
+        original_sleep = importar.time.sleep
+        try:
+            with tempfile.TemporaryDirectory() as tmp:
+                raiz = Path(tmp)
+                (raiz / "config.json").write_text(json.dumps({"cidades": cidades}), encoding="utf-8")
+                (raiz / "data").mkdir()
+                (raiz / "data" / "tags.json").write_text((ROOT / "data" / "tags.json").read_text(encoding="utf-8"), encoding="utf-8")
+                (raiz / "data" / "tags_roles.json").write_text((ROOT / "data" / "tags_roles.json").read_text(encoding="utf-8"), encoding="utf-8")
+                for cid in ("rio", "sp"):
+                    (raiz / "data" / cid).mkdir()
+                    (raiz / "data" / cid / "roles.json").write_text(json.dumps({"updated": "2026-11-30", "events": []}), encoding="utf-8")
+
+                fontes = raiz / "fontes_roles.json"
+                fontes.write_text(json.dumps({"fontes": [
+                    {"id": "luma:rio", "nome": "Luma (Rio)", "cidade": "rio", "tipo": "jsonld", "url": "https://luma.com/rio", "ativo": True},
+                    {"id": "luma:sp", "nome": "Luma (SP)", "cidade": "sp", "tipo": "jsonld", "url": "https://luma.com/saopaulo", "ativo": True},
+                ]}), encoding="utf-8")
+
+                importar.ROOT = raiz
+                importar.fetch = fake_fetch
+                importar.time.sleep = lambda seg: pausas.append(seg)
+                buf = io.StringIO()
+                with contextlib.redirect_stdout(buf):
+                    code = importar.main(["--agenda", "roles", "--fontes", str(fontes)])
+
+                self.assertEqual(code, 0, buf.getvalue())
+                # Rio parou no 429 na 2a página (não tentou 3, 4, 5).
+                self.assertEqual(len(abertas_rio), 2)
+                # SP ainda teve seu orçamento próprio de 25 páginas.
+                self.assertEqual(len(abertas_sp), importar.MAX_PAGINAS_LUMA)
+                # Pausas: 1 pausa no Rio (antes da 2a) + 24 pausas em SP.
+                self.assertEqual(len(pausas), 1 + (importar.MAX_PAGINAS_LUMA - 1))
+                self.assertTrue(all(p == importar.PAUSA_PAGINAS_LUMA for p in pausas))
+        finally:
+            importar.ROOT = original_root
+            importar.fetch = original_fetch
+            importar.time.sleep = original_sleep
+
+    def test_luma_sp_jsonld_tech_filtra_so_eventos_tech(self):
+        cidades = validar.cidades_ativas()
+        doc = {
+            "@context": "https://schema.org",
+            "@type": "ItemList",
+            "itemListElement": [
+                {
+                    "@type": "Event",
+                    "name": "AI & Cloud Builders SP",
+                    "startDate": "2030-08-10T19:00:00-03:00",
+                    "url": "https://luma.com/ai-builders-sp",
+                    "location": {
+                        "@type": "Place",
+                        "name": "Cubo Itaú",
+                        "address": {"@type": "PostalAddress", "addressLocality": "São Paulo"},
+                    },
+                },
+                {
+                    "@type": "Event",
+                    "name": "Happy Hour de Sexta na Vila Madalena",
+                    "startDate": "2030-08-11T20:00:00-03:00",
+                    "url": "https://luma.com/happy-hour-sp",
+                    "location": {
+                        "@type": "Place",
+                        "name": "Bar Vila Madalena",
+                        "address": {"@type": "PostalAddress", "addressLocality": "São Paulo"},
+                    },
+                },
+            ],
+        }
+        pagina_lista = f'<html><head><script type="application/ld+json">{json.dumps(doc)}</script></head><body></body></html>'
+        abertas: list[str] = []
+
+        def fake_fetch(url: str, timeout: int = 20) -> str:
+            if url == "https://luma.com/robots.txt":
+                return "User-agent: *\nAllow: /\n"
+            if url == "https://luma.com/saopaulo":
+                return pagina_lista
+            if url == "https://luma.com/ai-builders-sp":
+                abertas.append(url)
+                return self._pagina_luma("AI & Cloud Builders SP", url, "São Paulo")
+            raise AssertionError(f"URL inesperada: {url}")
+
+        original_root = importar.ROOT
+        original_fetch = importar.fetch
+        try:
+            with tempfile.TemporaryDirectory() as tmp:
+                raiz = Path(tmp)
+                (raiz / "config.json").write_text(json.dumps({"cidades": cidades}), encoding="utf-8")
+                (raiz / "data").mkdir()
+                (raiz / "data" / "tags.json").write_text((ROOT / "data" / "tags.json").read_text(encoding="utf-8"), encoding="utf-8")
+                (raiz / "data" / "tags_roles.json").write_text((ROOT / "data" / "tags_roles.json").read_text(encoding="utf-8"), encoding="utf-8")
+                for cid in ("rio", "sp"):
+                    (raiz / "data" / cid).mkdir()
+                    (raiz / "data" / cid / "events.json").write_text(json.dumps({"updated": "2026-11-30", "events": []}), encoding="utf-8")
+
+                fontes = raiz / "fontes.json"
+                fontes.write_text(json.dumps({"fontes": [
+                    {"id": "luma:sp", "nome": "Luma São Paulo (Luma)", "cidade": "sp", "tipo": "jsonld", "url": "https://luma.com/saopaulo"},
+                ]}), encoding="utf-8")
+
+                importar.ROOT = raiz
+                importar.fetch = fake_fetch
+                buf = io.StringIO()
+                with contextlib.redirect_stdout(buf):
+                    code = importar.main(["--agenda", "tech", "--fontes", str(fontes)])
+
+                self.assertEqual(code, 0, buf.getvalue())
+                sp_evs = json.loads((raiz / "data" / "sp" / "events.json").read_text(encoding="utf-8"))["events"]
+                self.assertEqual([e["title"] for e in sp_evs], ["AI & Cloud Builders SP"])
+                self.assertEqual(abertas, ["https://luma.com/ai-builders-sp"])
+        finally:
+            importar.ROOT = original_root
+            importar.fetch = original_fetch
 
 
 class TestMigracaoESite(unittest.TestCase):

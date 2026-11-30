@@ -430,6 +430,56 @@
       "ativo": true,
       "metodo": "jsonld",
       "nota": "Agregador WordPress (agendaculturalriodejaneiro.com). Meta robots «index, follow»; o rodapé diz «Todos os direitos reservados» e aponta «Direitos autorais e remoção» para o contato, sem proibir leitura automática. As listagens trazem schema.org/Event em JSON-LD (startDate, offers, link da bilheteria oficial na descrição). Sugerida por Jaime em 25/11/2026. Se o robots.txt bloquear, o importador pula sozinho."
+    },
+    {
+      "id": "luma:sp",
+      "nome": "Luma (SP)",
+      "cidade": "sp",
+      "tipo": "jsonld",
+      "url": "https://luma.com/saopaulo",
+      "ativo": true,
+      "metodo": "jsonld",
+      "nota": "robots.txt não bloqueia /saopaulo (só bloqueia /social-share, /in/, /company/ e /session-* para Googlebot). A página traz ItemList com schema.org/Event. O ToS público não proíbe a leitura. A lista mistura tech e rolê, e o classificador fica só com o que casa a categoria."
+    },
+    {
+      "id": "songkick:sp",
+      "nome": "Songkick (SP)",
+      "cidade": "sp",
+      "tipo": "jsonld",
+      "url": "https://www.songkick.com/metro-areas/27274-brazil-sao-paulo",
+      "ativo": false,
+      "metodo": "jsonld",
+      "nota": "Há MusicEvent em JSON-LD (shows e festivais da região metropolitana de São Paulo) e o robots.txt deixa /metro-areas/27274-brazil-sao-paulo, mas o ToS (3.3.6) proíbe robôs e scrapers de copiar ou republicar o conteúdo."
+    },
+    {
+      "id": "agendacultural:sp-shows",
+      "nome": "Agenda Cultural SP — Shows",
+      "cidade": "sp",
+      "tipo": "jsonld",
+      "url": "https://agendaculturalsaopaulo.com/shows-em-sao-paulo-musica/",
+      "ativo": true,
+      "metodo": "jsonld",
+      "nota": "Agregador WordPress (agendaculturalsaopaulo.com). robots.txt permite as listagens e páginas de evento (só bloqueia /wp-admin/, /?s=, /search/, /feed/ e method=ical). Meta robots «index, follow»; o rodapé não proíbe leitura automática. As listagens trazem schema.org/Event em JSON-LD (startDate, offers, link da bilheteria oficial na descrição). Se o robots.txt bloquear, o importador pula sozinho."
+    },
+    {
+      "id": "agendacultural:sp-gratuitos",
+      "nome": "Agenda Cultural SP — Grátis",
+      "cidade": "sp",
+      "tipo": "jsonld",
+      "url": "https://agendaculturalsaopaulo.com/eventos-gratuitos-em-sao-paulo/",
+      "ativo": true,
+      "metodo": "jsonld",
+      "nota": "Agregador WordPress (agendaculturalsaopaulo.com). robots.txt permite as listagens e páginas de evento (só bloqueia /wp-admin/, /?s=, /search/, /feed/ e method=ical). Meta robots «index, follow»; o rodapé não proíbe leitura automática. As listagens trazem schema.org/Event em JSON-LD (startDate, offers, link da bilheteria oficial na descrição). Se o robots.txt bloquear, o importador pula sozinho."
+    },
+    {
+      "id": "agendacultural:sp-fim-de-semana",
+      "nome": "Agenda Cultural SP — Fim de semana",
+      "cidade": "sp",
+      "tipo": "jsonld",
+      "url": "https://agendaculturalsaopaulo.com/programacao-fim-de-semana-em-sao-paulo-2/",
+      "ativo": true,
+      "metodo": "jsonld",
+      "nota": "Agregador WordPress (agendaculturalsaopaulo.com). robots.txt permite as listagens e páginas de evento (só bloqueia /wp-admin/, /?s=, /search/, /feed/ e method=ical). Meta robots «index, follow»; o rodapé não proíbe leitura automática. As listagens trazem schema.org/Event em JSON-LD (startDate, offers, link da bilheteria oficial na descrição). Se o robots.txt bloquear, o importador pula sozinho."
     }
   ]
 }
