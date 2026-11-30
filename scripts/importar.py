@@ -63,11 +63,12 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import validar
 
 ROOT = Path(__file__).resolve().parents[1]
-EVENTS = ROOT / "data" / "events.json"
+EVENTS = ROOT / "data" / validar.CIDADE["id"] / "events.json"
 TAGS = ROOT / "data" / "tags.json"
 RIO = validar.FUSO
 NOME_CIDADE = validar.CIDADE["nome"]
@@ -267,7 +268,7 @@ def fetch(url: str, timeout: int = 20) -> str:
         return r.read().decode(charset, errors="replace")
 
 
-def to_iso(value: str | None) -> str | None:
+def to_iso(value: str | None, fuso: ZoneInfo | None = None) -> str | None:
     """Normaliza datas para ISO no fuso da cidade. Datas sem hora ficam AAAA-MM-DD."""
     if not value:
         return None
@@ -286,9 +287,10 @@ def to_iso(value: str | None) -> str | None:
         d = dt.datetime.fromisoformat(v)
     except ValueError:
         return None
+    tz = fuso or RIO
     if d.tzinfo is None:
-        d = d.replace(tzinfo=RIO)
-    return d.astimezone(RIO).replace(microsecond=0).isoformat()
+        d = d.replace(tzinfo=tz)
+    return d.astimezone(tz).replace(microsecond=0).isoformat()
 
 
 def _sem_fim_invertido(ev: dict) -> bool:
@@ -421,17 +423,24 @@ def rank_url(url: str) -> int:
     return 1 if _host(url) in AGREGADORES else 0
 
 
-def inferir_bairro(texto: str | None) -> str | None:
-    """Acha um bairro de data/tags_roles.json no texto. O nome mais longo ganha."""
-    caminho = ROOT / "data" / "tags_roles.json"
-    if not caminho.exists():
-        return None
-    zonas = json.loads(caminho.read_text(encoding="utf-8")).get("zones") or []
+def inferir_bairro(texto: str | None, cidade: dict | None = None) -> str | None:
+    """Acha um bairro da cidade (config.json ou tags_roles.json) no texto. O nome mais longo ganha."""
     hay = _sem_acento(texto or "")
+    if not hay:
+        return None
     nomes: list[tuple[str, str]] = []
-    for zona in zonas:
-        for bairro in zona.get("bairros") or []:
+    bairros_cfg = (cidade or {}).get("bairros") if isinstance(cidade, dict) else None
+    if isinstance(bairros_cfg, list) and bairros_cfg:
+        for bairro in bairros_cfg:
             nomes.append((_sem_acento(str(bairro)), str(bairro)))
+    elif cidade is None or cidade.get("id") == "rio":
+        caminho = ROOT / "data" / "tags_roles.json"
+        if not caminho.exists():
+            return None
+        zonas = json.loads(caminho.read_text(encoding="utf-8")).get("zones") or []
+        for zona in zonas:
+            for bairro in zona.get("bairros") or []:
+                nomes.append((_sem_acento(str(bairro)), str(bairro)))
     nomes.sort(key=lambda item: len(item[0]), reverse=True)
     for normal, original in nomes:
         if normal and re.search(r"(?<!\w)" + re.escape(normal) + r"(?!\w)", hay):
@@ -1051,7 +1060,8 @@ def _texto_limpo(valor) -> str:
     return re.sub(r"\s+", " ", texto).strip()
 
 
-def from_jsonld(ld: dict, url: str, meta: dict, agenda: str = "tech") -> dict:
+def from_jsonld(ld: dict, url: str, meta: dict, agenda: str = "tech", cidade: dict | None = None) -> dict:
+    fuso = ZoneInfo(str(cidade["timezone"])) if cidade else RIO
     loc = first(ld.get("location")) or {}
     venue = address = city = None
     fmt = "presencial"
@@ -1114,7 +1124,7 @@ def from_jsonld(ld: dict, url: str, meta: dict, agenda: str = "tech") -> dict:
     title = _texto_limpo(ld.get("name")) or (_texto_limpo(meta.get("og:title")) if mesmo_pagina else "")
     desc_bruta = ld.get("description") or (meta.get("og:description") if mesmo_pagina else None)
     cheia, curta, desc = preparar_descricao(desc_bruta)
-    start = to_iso(ld.get("startDate"))
+    start = to_iso(ld.get("startDate"), fuso=fuso)
     proprio = ld.get("url") or url
     if isinstance(proprio, list):
         proprio = proprio[0] if proprio else url
@@ -1124,7 +1134,7 @@ def from_jsonld(ld: dict, url: str, meta: dict, agenda: str = "tech") -> dict:
     evento = {
         "title": title,
         "start": start,
-        "end": to_iso(ld.get("endDate")),
+        "end": to_iso(ld.get("endDate"), fuso=fuso),
         "time_known": bool(start and len(start) > 10),
         "venue": venue,
         "address": address,
@@ -1165,7 +1175,7 @@ def from_jsonld(ld: dict, url: str, meta: dict, agenda: str = "tech") -> dict:
         idioma = idioma_de(blob, tags)
         if idioma:
             evento["idioma"] = idioma
-        bairro = inferir_bairro(" ".join(filter(None, [venue, address, title, city, desc])))
+        bairro = inferir_bairro(" ".join(filter(None, [venue, address, title, city, desc])), cidade=cidade)
         if bairro:
             evento["bairro"] = bairro
         idade = ld.get("typicalAgeRange")
@@ -1359,11 +1369,11 @@ def _completar(base: dict | None, extra: dict | None) -> dict | None:
     return base or extra
 
 
-def event_from_page(page: str, url: str, agenda: str = "tech") -> dict | None:
+def event_from_page(page: str, url: str, agenda: str = "tech", cidade: dict | None = None) -> dict | None:
     url = clean_url(url)
     meta = meta_tags(page)
     evs = jsonld_events(page)
-    base = from_jsonld(evs[0], url, meta, agenda) if evs else None
+    base = from_jsonld(evs[0], url, meta, agenda, cidade=cidade) if evs else None
     if agenda == "roles":
         return base
     extra = _completar(from_sympla_next(page, url, meta), from_luma_next(page, url, meta))
@@ -1375,7 +1385,7 @@ def event_from_page(page: str, url: str, agenda: str = "tech") -> dict | None:
         cheia, curta, colapsada = preparar_descricao(meta.get("og:description"))
         saida = {
             "title": meta["og:title"], "start": None, "end": None, "time_known": False,
-            "venue": None, "address": None, "city": NOME_CIDADE, "format": "presencial",
+            "venue": None, "address": None, "city": (cidade["nome"] if cidade else NOME_CIDADE), "format": "presencial",
             "cost": {"type": "desconhecido", "text": None}, "registration": "inscricao", "url": url,
             "image": meta.get("og:image"), "organizer": None,
             "description": {"pt": curta} if curta else {},
@@ -1388,19 +1398,19 @@ def event_from_page(page: str, url: str, agenda: str = "tech") -> dict | None:
     return None
 
 
-def events_from_page(page: str, url: str, agenda: str = "tech") -> list[dict]:
+def events_from_page(page: str, url: str, agenda: str = "tech", cidade: dict | None = None) -> list[dict]:
     """Uma página pode ter vários Event no JSON-LD (a lista do Luma, por exemplo)."""
     if agenda != "roles":
-        ev = event_from_page(page, url, agenda)
+        ev = event_from_page(page, url, agenda, cidade=cidade)
         return [ev] if ev else []
     meta = meta_tags(page)
     saida = []
     for ld in jsonld_events(page):
-        saida.append(from_jsonld(ld, url, meta, "roles"))
+        saida.append(from_jsonld(ld, url, meta, "roles", cidade=cidade))
     return saida
 
 
-def refinar_pagina(ev: dict, pagina_url: str) -> dict:
+def refinar_pagina(ev: dict, pagina_url: str, cidade: dict | None = None) -> dict:
     """A lista só aponta o rolê. A página do evento tem o JSON-LD completo."""
     destino = ev.get("url") or ""
     if not str(destino).startswith("https://"):
@@ -1413,7 +1423,7 @@ def refinar_pagina(ev: dict, pagina_url: str) -> dict:
         return ev
     if motivo or not corpo:
         return ev
-    melhor = event_from_page(corpo, destino, "roles")
+    melhor = event_from_page(corpo, destino, "roles", cidade=cidade)
     if not melhor or not melhor.get("title"):
         return ev
     if ev.get("source"):
@@ -1421,9 +1431,9 @@ def refinar_pagina(ev: dict, pagina_url: str) -> dict:
     return fill_empty(melhor, ev)
 
 
-def event_from_url(url: str, agenda: str = "tech") -> dict | None:
+def event_from_url(url: str, agenda: str = "tech", cidade: dict | None = None) -> dict | None:
     url = clean_url(url)
-    return event_from_page(fetch(url), url, agenda)
+    return event_from_page(fetch(url), url, agenda, cidade=cidade)
 
 
 def _e_luma(url: str | None) -> bool:
@@ -1530,6 +1540,7 @@ def merece_pagina_luma(
     agenda_atual: list[dict],
     outra: list[dict] | None = None,
     bloqueadas: set[str] | None = None,
+    cidade: dict | None = None,
 ) -> bool:
     """True se este VEVENT já passou nos filtros e ainda precisa da página.
 
@@ -1554,7 +1565,7 @@ def merece_pagina_luma(
     if fim < today:
         return False
     city = ev.get("city") or ""
-    if city and not cidade_rio(city):
+    if city and not casa_cidade(city, cidade):
         return False
     if any(_chave_bate(ev, item) for item in (outra or [])):
         return False
@@ -1579,6 +1590,7 @@ def enriquecer_paginas_luma(
     baixar=None,
     pausar=None,
     limite: int = MAX_PAGINAS_LUMA,
+    cidade: dict | None = None,
 ) -> dict:
     """Abre até `limite` páginas. O restante espera a próxima rodada.
 
@@ -1595,6 +1607,7 @@ def enriquecer_paginas_luma(
             agenda_atual=agenda_atual,
             outra=outra,
             bloqueadas=bloqueadas,
+            cidade=cidade,
         ):
             continue
         chave = chave_url(ev.get("url") or "")
@@ -1648,7 +1661,9 @@ def linha_paginas_luma(conta: dict) -> str | None:
 
 
 # ------------------------------------------------------------------ iCal
-def ics_events(text: str, agenda: str = "tech") -> list[dict]:
+def ics_events(text: str, agenda: str = "tech", cidade: dict | None = None) -> list[dict]:
+    cid_obj = cidade or validar.CIDADE
+    fuso = ZoneInfo(str(cid_obj["timezone"]))
     text = re.sub(r"\r?\n[ \t]", "", text)  # desdobra linhas
     out = []
     for block in re.findall(r"BEGIN:VEVENT(.*?)END:VEVENT", text, re.S):
@@ -1670,8 +1685,8 @@ def ics_events(text: str, agenda: str = "tech") -> list[dict]:
             if params.get("VALUE") == "DATE" or re.fullmatch(r"\d{8}", v):
                 return f"{v[:4]}-{v[4:6]}-{v[6:8]}"
             d = dt.datetime.strptime(v.rstrip("Z"), "%Y%m%dT%H%M%S")
-            d = d.replace(tzinfo=dt.timezone.utc) if v.endswith("Z") else d.replace(tzinfo=RIO)
-            return d.astimezone(RIO).isoformat()
+            d = d.replace(tzinfo=dt.timezone.utc) if v.endswith("Z") else d.replace(tzinfo=fuso)
+            return d.astimezone(fuso).isoformat()
 
         def unesc(s):
             return s.replace("\\n", " ").replace("\\,", ",").replace("\\;", ";") if s else s
@@ -1702,7 +1717,7 @@ def ics_events(text: str, agenda: str = "tech") -> list[dict]:
         evento = {
             "title": summary, "start": start, "end": ics_date("DTEND"),
             "time_known": bool(start and len(start) > 10),
-            "venue": None if online else loc, "address": None, "city": NOME_CIDADE,
+            "venue": None if online else loc, "address": None, "city": cid_obj["nome"],
             "format": "online" if online else "presencial",
             "cost": {"type": "desconhecido", "text": None}, "registration": "inscricao",
             "url": clean_url(url) if url else None, "image": None, "organizer": None,
@@ -1721,7 +1736,7 @@ def ics_events(text: str, agenda: str = "tech") -> list[dict]:
             idioma = idioma_de(blob, tags)
             if idioma:
                 evento["idioma"] = idioma
-            bairro = inferir_bairro(blob)
+            bairro = inferir_bairro(blob, cidade=cid_obj)
             if bairro:
                 evento["bairro"] = bairro
         bruto = val("DESCRIPTION")
@@ -1761,7 +1776,7 @@ def whatsapp_links(path: Path, since: dt.date | None = None) -> list[str]:
 
 # ------------------------------------------------------------------ mescla
 RODAPE = (
-    "Para descartar um evento, acrescente a URL dele em data/descartados.json "
+    "Para descartar um evento, acrescente a URL dele em data/<cidade>/descartados.json "
     "neste mesmo PR, com «fonte», «via», «motivo» e «data»."
 )
 
@@ -1769,29 +1784,57 @@ def key_of(e: dict) -> tuple:
     return (e.get("url") or "").lower(), slug(e.get("title") or ""), (e.get("start") or "")[:10]
 
 
-def _variantes_cidade() -> list[str]:
-    """Nome de exibição e as grafias de config.json, sem acento."""
-    vistas: list[str] = []
-    itens = [validar.CIDADE.get("nome"), *(validar.CIDADE.get("variantes") or [])]
+def _cidades_config() -> list[dict]:
+    cfg = ROOT / "config.json"
+    if cfg.exists():
+        return validar.cidades_ativas(cfg)
+    return list(validar.CIDADES_ATIVAS)
+
+
+def _variantes_cidade(cidade: dict | None = None, *, incluir_bairros: bool = True) -> tuple[list[str], list[str]]:
+    """Devolve (aliases_norm, bairros_norm) da cidade em config.json, sem acento."""
+    alvo = cidade or validar.CIDADE
+    aliases: list[str] = []
+    itens = [alvo.get("nome"), alvo.get("sigla"), *(alvo.get("aliases") or alvo.get("variantes") or [])]
     for item in itens:
-        texto = _sem_acento(str(item or ""))
-        if texto and texto not in vistas:
-            vistas.append(texto)
-    return vistas
+        texto = _sem_acento(str(item or "")).strip()
+        if texto and texto not in aliases:
+            aliases.append(texto)
+    bairros: list[str] = []
+    if incluir_bairros:
+        for item in alvo.get("bairros") or []:
+            texto = _sem_acento(str(item or "")).strip()
+            if texto and texto not in bairros:
+                bairros.append(texto)
+    return aliases, bairros
 
 
-def cidade_rio(city: str | None) -> bool:
-    """True se a cidade casa o nome ou uma variante de config.json."""
+def _termo_casa(termo: str, norm: str, *, borda_estrita: bool = False) -> bool:
+    if not termo:
+        return False
+    if borda_estrita or (" " not in termo and len(termo) <= 3):
+        return bool(re.search(r"(?<![a-z0-9])" + re.escape(termo) + r"(?![a-z0-9])", norm))
+    return termo in norm
+
+
+def casa_cidade(city: str | None, cidade: dict | None = None, *, incluir_bairros: bool = True) -> bool:
+    """True se o texto casa nome, sigla, aliases (ou bairros) da cidade em config.json."""
     if not city:
         return False
     norm = _sem_acento(city)
-    for variante in _variantes_cidade():
-        if " " in variante or len(variante) > 3:
-            if variante in norm:
-                return True
-        elif re.search(r"(?<![a-z0-9])" + re.escape(variante) + r"(?![a-z0-9])", norm):
+    aliases, bairros = _variantes_cidade(cidade, incluir_bairros=incluir_bairros)
+    for variante in aliases:
+        if _termo_casa(variante, norm, borda_estrita=False):
+            return True
+    for bairro in bairros:
+        if _termo_casa(bairro, norm, borda_estrita=True):
             return True
     return False
+
+
+def cidade_rio(city: str | None, cidade: dict | None = None) -> bool:
+    """True se a cidade casa nome, aliases ou bairros da cidade configurada."""
+    return casa_cidade(city, cidade or validar.CIDADE, incluir_bairros=True)
 
 
 def _palavras_tech() -> list[str]:
@@ -1840,7 +1883,8 @@ def parece_tech(ev: dict) -> bool:
     return False
 
 
-def bloco_novo(ev: dict, url: str, agenda: str = "tech") -> str:
+def bloco_novo(ev: dict, url: str, agenda: str = "tech", cidade: dict | None = None) -> str:
+    cid_obj = cidade or validar.CIDADE
     lugar = " · ".join(p for p in (ev.get("venue"), ev.get("address"), ev.get("city")) if p) or "—"
     fonte = ev.get("source") or urllib.parse.urlsplit(ev.get("url") or url or "").netloc.replace("www.", "") or "—"
     tags = ", ".join(ev.get("tags") or []) or "—"
@@ -1859,8 +1903,8 @@ def bloco_novo(ev: dict, url: str, agenda: str = "tech") -> str:
             avisos.append("sem categoria")
     elif not parece_tech(ev):
         avisos.append("não parece tech")
-    if not cidade_rio(ev.get("city")):
-        avisos.append(f"cidade não é {NOME_CIDADE}")
+    if not casa_cidade(ev.get("city"), cid_obj):
+        avisos.append(f"cidade não é {cid_obj['nome']}")
     if avisos:
         linhas.append("- ⚠️ revisar: " + "; ".join(avisos))
     return "\n".join(linhas)
@@ -2422,7 +2466,7 @@ def chaves_bloqueadas(descartadas: set[str] | None) -> set[str]:
     return {chave_url(item) for item in (descartadas or set()) if chave_url(item)}
 
 
-def merge(existing: list[dict], new: dict, today: dt.date, descartadas: set[str] | None = None, historico: bool = False, agenda: str = "tech", outra: list[dict] | None = None) -> str:
+def merge(existing: list[dict], new: dict, today: dt.date, descartadas: set[str] | None = None, historico: bool = False, agenda: str = "tech", outra: list[dict] | None = None, cidade: dict | None = None) -> str:
     """Devolve 'novo', 'completado', 'igual', 'online' ou o motivo de ter ficado de fora.
 
     Com historico=True, evento passado e evento de outra cidade entram.
@@ -2438,8 +2482,9 @@ def merge(existing: list[dict], new: dict, today: dt.date, descartadas: set[str]
     vai até o último dia e a URL nova fica em «urls». URL que já está em
     «urls» não cria outro evento, nem encolhe o intervalo.
     """
+    cid_obj = cidade or validar.CIDADE
     if descartadas is None:
-        descartadas = validar.chaves_descartadas()
+        descartadas = validar.chaves_descartadas(ROOT / "data" / cid_obj["id"] / "descartados.json")
     bloqueadas = chaves_bloqueadas(descartadas)
     new = dict(new)
     normalizar_urls_evento(new)
@@ -2488,13 +2533,13 @@ def merge(existing: list[dict], new: dict, today: dt.date, descartadas: set[str]
 
     if any(_chave_bate(new, item) for item in (outra or [])):
         return "já na outra agenda"
-    if not historico and (new.get("city") or "") and not cidade_rio(new.get("city")):
-        return "fora do Rio"
+    if not historico and (new.get("city") or "") and not casa_cidade(new.get("city"), cid_obj):
+        return "fora do Rio" if cid_obj["id"] == "rio" else f"fora de {cid_obj['sigla']}"
     new = dict(new)
     _tirar_descricao_generica(new)
     if isinstance(new.get("vistos"), list):
         new["vistos"] = [dict(v) if isinstance(v, dict) else v for v in new["vistos"]]
-    new["city"] = new.get("city") or NOME_CIDADE
+    new["city"] = new.get("city") or cid_obj["nome"]
     if new.get("end") and str(new["end"])[:10] < start[:10]:
         new["end"] = None
 
@@ -2580,32 +2625,23 @@ def ler_permitido(url: str) -> tuple[str | None, str | None]:
 
 
 # -------------------------------------------------------------------- main
-def main(argv=None) -> int:
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--agenda", choices=["tech", "roles"], help="tech (padrão) ou roles")
-    ap.add_argument("--url", action="append", default=[])
-    ap.add_argument("--whatsapp", type=Path)
-    ap.add_argument("--desde", help="AAAA-MM-DD: só links do WhatsApp a partir desta data")
-    ap.add_argument("--historico", action="store_true",
-                    help="guarda passados e qualquer cidade; online continua de fora; não corta eventos com mais de 3 meses")
-    ap.add_argument("--fontes", type=Path)
-    ap.add_argument("--corpo", help="corpo da issue, para achar Agenda e Categoria")
-    ap.add_argument("--dry-run", action="store_true", help="não grava o JSON")
-    ap.add_argument("--relatorio", type=Path, help="grava um resumo em Markdown (corpo do PR)")
-    args = ap.parse_args(argv)
-
-    corpo = args.corpo if args.corpo is not None else os.environ.get("AGENDA_CORPO", "")
-    hint = None
-    agenda = args.agenda
-    if corpo:
-        da_issue, hint = agenda_e_categoria(corpo)
-        if agenda is None:
-            agenda = da_issue
-    if agenda is None:
-        agenda = "tech"
-
-    today = dt.datetime.now(RIO).date()
-    destino = ROOT / "data" / ("roles.json" if agenda == "roles" else "events.json")
+def _importar_para_cidade(
+    cidade: dict,
+    *,
+    agenda: str,
+    urls: list[str],
+    via_por_chave: dict[str, str],
+    fontes: list[dict],
+    hint: str | None,
+    historico: bool,
+    dry_run: bool,
+    report_prefix: list[str],
+) -> tuple[list[str], dict[str, int], dict[str, int], dict[str, dict[str, int]], dict]:
+    cid = cidade["id"]
+    fuso = ZoneInfo(str(cidade["timezone"]))
+    today = dt.datetime.now(fuso).date()
+    pasta = ROOT / "data" / cid
+    destino = pasta / ("roles.json" if agenda == "roles" else "events.json")
     if destino.exists():
         data = json.loads(destino.read_text(encoding="utf-8"))
     else:
@@ -2631,30 +2667,17 @@ def main(argv=None) -> int:
         for ev in events:
             if isinstance(ev, dict) and aplicar_agendacultural(ev):
                 mudou_agenda = True
-    report: list[str] = []
-    descartadas = validar.chaves_descartadas()
+
+    report: list[str] = list(report_prefix)
+    descartadas = validar.chaves_descartadas(pasta / "descartados.json")
     bloqueadas = chaves_bloqueadas(descartadas)
-    outro = ROOT / "data" / ("events.json" if agenda == "roles" else "roles.json")
+    outro = pasta / ("events.json" if agenda == "roles" else "roles.json")
     outra: list[dict] = []
     if outro.exists():
         bruto_outro = json.loads(outro.read_text(encoding="utf-8"))
         if isinstance(bruto_outro, dict) and isinstance(bruto_outro.get("events"), list):
             outra = bruto_outro["events"]
     por_fonte: dict[str, int] = {}
-
-    via_por_chave: dict[str, str] = {}
-    via_link = "sugestao" if corpo else "manual"
-    for u in args.url:
-        via_por_chave[chave_url(u)] = via_link
-    urls = list(args.url)
-    if args.whatsapp:
-        since = dt.date.fromisoformat(args.desde) if args.desde else None
-        found = whatsapp_links(args.whatsapp, since)
-        report.append(f"WhatsApp: {len(found)} links de eventos encontrados.")
-        for u in found:
-            via_por_chave[chave_url(u)] = "whatsapp"
-        urls += found
-    urls = unicos_por_chave(urls)
 
     candidates: list[tuple[str, dict | None, str | None]] = []
     pendentes_luma: list[dict] = []
@@ -2670,7 +2693,7 @@ def main(argv=None) -> int:
                 if motivo:
                     candidates.append((u, None, motivo))
                     continue
-                lista = events_from_page(corpo_pagina or "", u, "roles")
+                lista = events_from_page(corpo_pagina or "", u, "roles", cidade=cidade)
                 if not lista:
                     candidates.append((u, None, "sem iCal nem schema.org/Event em JSON-LD"))
                     continue
@@ -2679,65 +2702,62 @@ def main(argv=None) -> int:
                         aplicar_padrao(ev, None, hint)
                     candidates.append((ev.get("url") or u, ev, None))
             else:
-                candidates.append((u, event_from_url(u), None))
+                candidates.append((u, event_from_url(u, cidade=cidade), None))
         except Exception as exc:  # noqa: BLE001
             candidates.append((u, None, f"erro ao abrir: {exc.__class__.__name__}"))
 
-    if args.fontes:
-        for f in json.loads(args.fontes.read_text(encoding="utf-8")).get("fontes", []):
-            if f.get("ativo") is False or f.get("tipo") == "manual":
-                continue
-            try:
-                if agenda == "roles":
-                    corpo_fonte, motivo = ler_permitido(f["url"])
-                    if motivo:
-                        report.append(f"⚠️ Fonte «{f.get('nome')}»: {motivo}")
+    for f in fontes:
+        try:
+            if agenda == "roles":
+                corpo_fonte, motivo = ler_permitido(f["url"])
+                if motivo:
+                    report.append(f"⚠️ Fonte «{f.get('nome')}»: {motivo}")
+                    continue
+                if f.get("tipo") == "ics":
+                    if "BEGIN:VCALENDAR" not in (corpo_fonte or ""):
+                        report.append(f"⚠️ Fonte «{f.get('nome')}»: a resposta não é um iCal")
                         continue
+                    lidos = list(ics_events(corpo_fonte or "", agenda="roles", cidade=cidade))
+                else:
+                    lidos = events_from_page(corpo_fonte or "", f["url"], "roles", cidade=cidade)
+                    if not lidos:
+                        report.append(f"⚠️ Fonte «{f.get('nome')}»: sem schema.org/Event em JSON-LD")
+                        continue
+                    lidos = [refinar_pagina(ev, f["url"], cidade=cidade) for ev in lidos]
+                for ev in lidos:
+                    _marcar_fonte(ev, f)
+                    aplicar_agendacultural(ev)
+                    aplicar_padrao(ev, f, hint)
                     if f.get("tipo") == "ics":
-                        if "BEGIN:VCALENDAR" not in (corpo_fonte or ""):
-                            report.append(f"⚠️ Fonte «{f.get('nome')}»: a resposta não é um iCal")
-                            continue
-                        lidos = list(ics_events(corpo_fonte or "", agenda="roles"))
-                    else:
-                        lidos = events_from_page(corpo_fonte or "", f["url"], "roles")
-                        if not lidos:
-                            report.append(f"⚠️ Fonte «{f.get('nome')}»: sem schema.org/Event em JSON-LD")
-                            continue
-                        lidos = [refinar_pagina(ev, f["url"]) for ev in lidos]
-                    for ev in lidos:
-                        _marcar_fonte(ev, f)
-                        aplicar_agendacultural(ev)
-                        aplicar_padrao(ev, f, hint)
-                        if f.get("tipo") == "ics":
-                            pendentes_luma.append(ev)
-                        candidates.append((ev.get("url") or f["url"], ev, None))
-                elif f["tipo"] == "ics":
-                    try:
-                        corpo_ics = fetch(f["url"])
-                    except urllib.error.HTTPError as exc:
-                        if exc.code == 429 and _e_luma(f.get("url")):
-                            raise LumaLimite() from None
-                        raise
-                    for ev in ics_events(corpo_ics):
-                        _marcar_fonte(ev, f)
                         pendentes_luma.append(ev)
-                        candidates.append((ev.get("url") or f["url"], ev, None))
-                elif f["tipo"] == "url":
-                    if chave_url(f["url"]) in bloqueadas:
-                        candidates.append((f["url"], None, "descartado"))
-                    else:
-                        pagina = event_from_url(f["url"])
-                        if pagina:
-                            _marcar_fonte(pagina, f)
-                        candidates.append((f["url"], pagina, None))
-            except LumaLimite:
-                parar_luma = True
-                report.append(
-                    f"⚠️ Fonte «{f.get('nome')}»: a Luma respondeu 429; a rodada para de abrir páginas"
-                )
-                break
-            except Exception as exc:  # noqa: BLE001
-                report.append(f"⚠️ Fonte «{f.get('nome')}» falhou: {exc.__class__.__name__}")
+                    candidates.append((ev.get("url") or f["url"], ev, None))
+            elif f["tipo"] == "ics":
+                try:
+                    corpo_ics = fetch(f["url"])
+                except urllib.error.HTTPError as exc:
+                    if exc.code == 429 and _e_luma(f.get("url")):
+                        raise LumaLimite() from None
+                    raise
+                for ev in ics_events(corpo_ics, cidade=cidade):
+                    _marcar_fonte(ev, f)
+                    pendentes_luma.append(ev)
+                    candidates.append((ev.get("url") or f["url"], ev, None))
+            elif f["tipo"] in {"url", "jsonld"}:
+                if chave_url(f["url"]) in bloqueadas:
+                    candidates.append((f["url"], None, "descartado"))
+                else:
+                    pagina = event_from_url(f["url"], cidade=cidade)
+                    if pagina:
+                        _marcar_fonte(pagina, f)
+                    candidates.append((f["url"], pagina, None))
+        except LumaLimite:
+            parar_luma = True
+            report.append(
+                f"⚠️ Fonte «{f.get('nome')}»: a Luma respondeu 429; a rodada para de abrir páginas"
+            )
+            break
+        except Exception as exc:  # noqa: BLE001
+            report.append(f"⚠️ Fonte «{f.get('nome')}» falhou: {exc.__class__.__name__}")
 
     if pendentes_luma and not parar_luma:
         conta_luma = enriquecer_paginas_luma(
@@ -2747,6 +2767,7 @@ def main(argv=None) -> int:
             agenda_atual=events,
             outra=outra,
             bloqueadas=bloqueadas,
+            cidade=cidade,
         )
     else:
         conta_luma = {"abertas": 0, "adiadas": 0, "parou_429": parar_luma}
@@ -2774,8 +2795,6 @@ def main(argv=None) -> int:
             result = "sem dados de evento"
         else:
             if agenda == "roles":
-                fonte = {"categoria": hint} if hint else {}
-                # A fonte já gravou source; o padrão de tags veio no próprio evento.
                 if not ev.get("tags") and hint:
                     aplicar_padrao(ev, None, hint)
                 if not ev.get("tags"):
@@ -2794,13 +2813,22 @@ def main(argv=None) -> int:
                 via = via_por_chave.get(chave_url(url)) or via_por_chave.get(chave_url(ev.get("url") or ""))
                 if via:
                     ev["via"] = via
-            result = merge(events, ev, today, descartadas, historico=args.historico, agenda=agenda, outra=outra)
+            result = merge(
+                events,
+                ev,
+                today,
+                descartadas,
+                historico=historico,
+                agenda=agenda,
+                outra=outra,
+                cidade=cidade,
+            )
         counts[result] = counts.get(result, 0) + 1
         registrar(url, ev, result)
         if result == "novo":
             origem = (ev or {}).get("source") or _host(url)
             por_fonte[origem] = por_fonte.get(origem, 0) + 1
-            report.append(bloco_novo(ev, url, agenda))
+            report.append(bloco_novo(ev, url, agenda, cidade=cidade))
             report.append("")
         elif result == "completado":
             report.append(f"- **completado**: [{ev['title']}]({ev.get('url') or url}) · {(ev.get('start') or 'sem data')[:16]}")
@@ -2814,6 +2842,119 @@ def main(argv=None) -> int:
         mudou_agenda = True
     events.sort(key=lambda e: e.get("start") or "9999")
     data["updated"] = today.isoformat()
+
+    if not dry_run and (counts.get("novo") or counts.get("completado") or mudou_agenda):
+        destino.parent.mkdir(parents=True, exist_ok=True)
+        destino.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    return report, counts, por_fonte, tabela, conta_luma
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--agenda", choices=["tech", "roles"], help="tech (padrão) ou roles")
+    ap.add_argument("--cidade", help="id da cidade (ex.: rio). Sem isso, processa as cidades ativas das fontes.")
+    ap.add_argument("--url", action="append", default=[])
+    ap.add_argument("--whatsapp", type=Path)
+    ap.add_argument("--desde", help="AAAA-MM-DD: só links do WhatsApp a partir desta data")
+    ap.add_argument("--historico", action="store_true",
+                    help="guarda passados e qualquer cidade; online continua de fora; não corta eventos com mais de 3 meses")
+    ap.add_argument("--fontes", type=Path)
+    ap.add_argument("--corpo", help="corpo da issue, para achar Agenda e Categoria")
+    ap.add_argument("--dry-run", action="store_true", help="não grava o JSON")
+    ap.add_argument("--relatorio", type=Path, help="grava um resumo em Markdown (corpo do PR)")
+    args = ap.parse_args(argv)
+
+    corpo = args.corpo if args.corpo is not None else os.environ.get("AGENDA_CORPO", "")
+    hint = None
+    agenda = args.agenda
+    if corpo:
+        da_issue, hint = agenda_e_categoria(corpo)
+        if agenda is None:
+            agenda = da_issue
+    if agenda is None:
+        agenda = "tech"
+
+    ativas = _cidades_config()
+    cidades_por_id = {c["id"]: c for c in ativas}
+    if args.cidade:
+        cid_arg = args.cidade.strip().lower()
+        if cid_arg not in cidades_por_id:
+            print(f"❌ cidade desconhecida ou inativa: {args.cidade}", file=sys.stderr)
+            return 1
+        cidade_padrao = cidades_por_id[cid_arg]
+    else:
+        cidade_padrao = cidades_por_id.get("rio") or ativas[0]
+
+    report_prefix: list[str] = []
+    via_por_chave: dict[str, str] = {}
+    via_link = "sugestao" if corpo else "manual"
+    for u in args.url:
+        via_por_chave[chave_url(u)] = via_link
+    urls = list(args.url)
+    if args.whatsapp:
+        since = dt.date.fromisoformat(args.desde) if args.desde else None
+        found = whatsapp_links(args.whatsapp, since)
+        report_prefix.append(f"WhatsApp: {len(found)} links de eventos encontrados.")
+        for u in found:
+            via_por_chave[chave_url(u)] = "whatsapp"
+        urls += found
+    urls = unicos_por_chave(urls)
+
+    fontes_por_cidade: dict[str, list[dict]] = {}
+    ordem_cidades: list[str] = []
+    if args.fontes:
+        for f in json.loads(args.fontes.read_text(encoding="utf-8")).get("fontes", []):
+            if f.get("ativo") is False or f.get("tipo") == "manual":
+                continue
+            cid = str(f.get("cidade") or cidade_padrao["id"]).strip().lower()
+            if args.cidade and cid != cidade_padrao["id"]:
+                continue
+            if cid not in cidades_por_id:
+                continue
+            if cid not in fontes_por_cidade:
+                fontes_por_cidade[cid] = []
+                ordem_cidades.append(cid)
+            fontes_por_cidade[cid].append(f)
+
+    if urls or not ordem_cidades:
+        if cidade_padrao["id"] not in ordem_cidades:
+            ordem_cidades.insert(0, cidade_padrao["id"])
+
+    report: list[str] = []
+    counts: dict[str, int] = {}
+    por_fonte: dict[str, int] = {}
+    tabela: dict[str, dict[str, int]] = {}
+    conta_luma = {"abertas": 0, "adiadas": 0, "parou_429": False}
+
+    for cid in ordem_cidades:
+        cidade = cidades_por_id[cid]
+        urls_cid = urls if cid == cidade_padrao["id"] else []
+        pref_cid = report_prefix if cid == cidade_padrao["id"] else []
+        r_cid, c_cid, pf_cid, tab_cid, luma_cid = _importar_para_cidade(
+            cidade,
+            agenda=agenda,
+            urls=urls_cid,
+            via_por_chave=via_por_chave,
+            fontes=fontes_por_cidade.get(cid, []),
+            hint=hint,
+            historico=args.historico,
+            dry_run=args.dry_run,
+            report_prefix=pref_cid,
+        )
+        report.extend(r_cid)
+        for k, v in c_cid.items():
+            counts[k] = counts.get(k, 0) + v
+        for k, v in pf_cid.items():
+            por_fonte[k] = por_fonte.get(k, 0) + v
+        for nome, linha in tab_cid.items():
+            dest = tabela.setdefault(nome, {"encontrados": 0, "novos": 0, "online": 0})
+            for campo in ("encontrados", "novos", "online"):
+                dest[campo] += linha[campo]
+        conta_luma["abertas"] += luma_cid.get("abertas", 0)
+        conta_luma["adiadas"] += luma_cid.get("adiadas", 0)
+        conta_luma["parou_429"] = conta_luma["parou_429"] or bool(luma_cid.get("parou_429"))
+
     summary = " · ".join(f"{k}: {v}" for k, v in sorted(counts.items())) or "nada a importar"
     report.insert(0, f"Resumo ({agenda}): {summary}")
     offset = 1
@@ -2835,8 +2976,6 @@ def main(argv=None) -> int:
                 f"| {celula} | {linha['encontrados']} | {linha['novos']} | {linha['online']} |"
             )
 
-    if not args.dry_run and (counts.get("novo") or counts.get("completado") or mudou_agenda):
-        destino.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     if args.relatorio:
         args.relatorio.write_text(
             "\n".join(report).rstrip() + "\n\nRevise datas, preço e tags antes de aprovar.\n" + RODAPE + "\n",

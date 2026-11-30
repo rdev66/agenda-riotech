@@ -35,8 +35,8 @@ def _repos(tmp: Path):
     seed = tmp / "seed"
     subprocess.check_call(["git", "init", "-b", "main", str(seed)])
     _identidade(seed)
-    dados = seed / "data"
-    dados.mkdir()
+    dados = seed / "data" / "rio"
+    dados.mkdir(parents=True)
     (dados / "events.json").write_text('{"events":[]}\n', encoding="utf-8")
     (dados / "roles.json").write_text('{"events":[]}\n', encoding="utf-8")
     (seed / "README").write_text("base\n", encoding="utf-8")
@@ -98,8 +98,8 @@ class TestRelatorio(unittest.TestCase):
     def test_comandos_em_serie(self):
         diario = pub.planos("diario")
         self.assertEqual([p.agenda for p in diario], ["tech", "roles"])
-        self.assertEqual(diario[0].arquivos, ("data/events.json",))
-        self.assertEqual(diario[1].arquivos, ("data/roles.json",))
+        self.assertEqual(diario[0].arquivos, ("data/rio/events.json",))
+        self.assertEqual(diario[1].arquivos, ("data/rio/roles.json",))
         self.assertEqual(
             diario[0].comandos[0][1:],
             ("scripts/importar.py", "--agenda", "tech", "--fontes", "fontes.json", "--relatorio", "relatorio-tech.md"),
@@ -113,7 +113,7 @@ class TestRelatorio(unittest.TestCase):
         self.assertEqual(diario[1].comandos[1][1:], ("scripts/resumir.py", "--agenda", "roles"))
         correio = pub.planos("correio")
         self.assertEqual(len(correio), 1)
-        self.assertEqual(correio[0].arquivos, ("data/events.json", "data/roles.json"))
+        self.assertEqual(correio[0].arquivos, ("data/rio/events.json", "data/rio/roles.json"))
         self.assertEqual(
             correio[0].comandos[0][1:],
             ("scripts/importar_correio.py", "--relatorio", "relatorio-correio.md"),
@@ -195,15 +195,15 @@ class TestPublicar(unittest.TestCase):
             work, _other = _repos(Path(tmp))
 
             def gravar():
-                (work / "data" / "events.json").write_text('{"events":[{"id":"a"}]}\n', encoding="utf-8")
+                (work / "data" / "rio" / "events.json").write_text('{"events":[{"id":"a"}]}\n', encoding="utf-8")
 
             git = pub.Git(work)
             resultado = pub.conduzir(
-                git, [self._etapa("tech", "data/events.json", gravar)], lambda: (True, ""), "2026-11-24",
+                git, [self._etapa("tech", "data/rio/events.json", gravar)], lambda: (True, ""), "2026-11-24",
             )
             self.assertTrue(resultado.publicado)
             self.assertFalse(resultado.revisar)
-            self.assertEqual(_ler(work, "data/events.json"), '{"events":[{"id":"a"}]}\n')
+            self.assertEqual(_ler(work, "data/rio/events.json"), '{"events":[{"id":"a"}]}\n')
             self.assertIn("Importação automática (tech, 2026-11-24)", _log(work))
             self.assertEqual(
                 _git(work, "rev-parse", "HEAD").stdout,
@@ -216,17 +216,17 @@ class TestPublicar(unittest.TestCase):
             work, _other = _repos(Path(tmp))
 
             def tech():
-                (work / "data" / "events.json").write_text('{"events":[{"id":"t"}]}\n', encoding="utf-8")
+                (work / "data" / "rio" / "events.json").write_text('{"events":[{"id":"t"}]}\n', encoding="utf-8")
 
             def roles():
-                (work / "data" / "roles.json").write_text('{"events":[{"id":"r"}]}\n', encoding="utf-8")
+                (work / "data" / "rio" / "roles.json").write_text('{"events":[{"id":"r"}]}\n', encoding="utf-8")
 
             git = pub.Git(work)
             resultado = pub.conduzir(
                 git,
                 [
-                    self._etapa("tech", "data/events.json", tech),
-                    self._etapa("roles", "data/roles.json", roles),
+                    self._etapa("tech", "data/rio/events.json", tech),
+                    self._etapa("roles", "data/rio/roles.json", roles),
                 ],
                 lambda: (True, ""),
                 "2026-11-24",
@@ -248,7 +248,7 @@ class TestPublicar(unittest.TestCase):
 
             git = pub.Git(work)
             resultado = pub.conduzir(
-                git, [pub.Etapa("correio", ["data/events.json"], rodar)], lambda: (True, ""), "2026-11-24",
+                git, [pub.Etapa("correio", ["data/rio/events.json"], rodar)], lambda: (True, ""), "2026-11-24",
             )
             self.assertFalse(resultado.revisar)
             self.assertFalse(resultado.publicado)
@@ -260,12 +260,12 @@ class TestPublicar(unittest.TestCase):
             work, _other = _repos(Path(tmp))
 
             def rodar():
-                (work / "data" / "events.json").write_text("parcial\n", encoding="utf-8")
+                (work / "data" / "rio" / "events.json").write_text("parcial\n", encoding="utf-8")
                 return 1, "não gravei tudo", "parcial"
 
             git = pub.Git(work)
             resultado = pub.conduzir(
-                git, [pub.Etapa("correio", ["data/events.json"], rodar)], lambda: (True, ""), "2026-11-24",
+                git, [pub.Etapa("correio", ["data/rio/events.json"], rodar)], lambda: (True, ""), "2026-11-24",
             )
             self.assertTrue(resultado.revisar)
             self.assertFalse(resultado.publicado)
@@ -279,7 +279,7 @@ class TestPublicar(unittest.TestCase):
             git = pub.Git(work)
             resultado = pub.conduzir(
                 git,
-                [self._etapa("correio", "data/events.json", lambda: None)],
+                [self._etapa("correio", "data/rio/events.json", lambda: None)],
                 lambda: (True, ""),
                 "2026-11-24",
             )
@@ -294,12 +294,12 @@ class TestPublicar(unittest.TestCase):
             antes = _log(work)
 
             def gravar():
-                (work / "data" / "events.json").write_text("ruim\n", encoding="utf-8")
+                (work / "data" / "rio" / "events.json").write_text("ruim\n", encoding="utf-8")
 
             git = pub.Git(work)
             resultado = pub.conduzir(
                 git,
-                [self._etapa("correio", "data/events.json", gravar)],
+                [self._etapa("correio", "data/rio/events.json", gravar)],
                 lambda: (False, "validar.py falhou"),
                 "2026-11-24",
             )
@@ -307,7 +307,7 @@ class TestPublicar(unittest.TestCase):
             self.assertTrue(resultado.revisar)
             self.assertEqual(resultado.agenda, "correio")
             self.assertEqual(_log(work), antes)
-            self.assertEqual(_git(work, "status", "--porcelain").stdout.strip(), "M data/events.json")
+            self.assertEqual(_git(work, "status", "--porcelain").stdout.strip(), "M data/rio/events.json")
             self.assertIn("validar.py falhou", resultado.relatorio)
             self.assertIn("relatório correio", resultado.relatorio)
             self.assertIn("## Erro", resultado.relatorio)
@@ -321,8 +321,8 @@ class TestPublicar(unittest.TestCase):
                 if feito["n"]:
                     return
                 feito["n"] = 1
-                (other / "data" / "roles.json").write_text('{"events":[{"id":"deles"}]}\n', encoding="utf-8")
-                _git(other, "add", "data/roles.json")
+                (other / "data" / "rio" / "roles.json").write_text('{"events":[{"id":"deles"}]}\n', encoding="utf-8")
+                _git(other, "add", "data/rio/roles.json")
                 _git(other, "commit", "-m", "lado")
                 _git(other, "push", "origin", "HEAD:main")
 
@@ -332,18 +332,18 @@ class TestPublicar(unittest.TestCase):
                     return super().push()
 
             def gravar():
-                (work / "data" / "events.json").write_text('{"events":[{"id":"nosso"}]}\n', encoding="utf-8")
+                (work / "data" / "rio" / "events.json").write_text('{"events":[{"id":"nosso"}]}\n', encoding="utf-8")
 
             resultado = pub.conduzir(
                 Empurra(work),
-                [self._etapa("tech", "data/events.json", gravar)],
+                [self._etapa("tech", "data/rio/events.json", gravar)],
                 lambda: (True, ""),
                 "2026-11-24",
             )
             self.assertTrue(resultado.publicado, resultado.falha)
             self.assertFalse(resultado.revisar)
-            self.assertEqual(_ler(work, "data/events.json"), '{"events":[{"id":"nosso"}]}\n')
-            self.assertEqual(_ler(work, "data/roles.json"), '{"events":[{"id":"deles"}]}\n')
+            self.assertEqual(_ler(work, "data/rio/events.json"), '{"events":[{"id":"nosso"}]}\n')
+            self.assertEqual(_ler(work, "data/rio/roles.json"), '{"events":[{"id":"deles"}]}\n')
             self.assertIn("Importação automática (tech, 2026-11-24)", _log(work))
             self.assertIn("lado", _log(work))
 
@@ -356,14 +356,14 @@ class TestPublicar(unittest.TestCase):
             def gravar():
                 chamadas["n"] += 1
                 texto = "mesclado\n" if chamadas["n"] > 1 else "nosso\n"
-                (work / "data" / "events.json").write_text(texto, encoding="utf-8")
+                (work / "data" / "rio" / "events.json").write_text(texto, encoding="utf-8")
 
             def antes(_n):
                 if lado["n"]:
                     return
                 lado["n"] = 1
-                (other / "data" / "events.json").write_text("deles\n", encoding="utf-8")
-                _git(other, "add", "data/events.json")
+                (other / "data" / "rio" / "events.json").write_text("deles\n", encoding="utf-8")
+                _git(other, "add", "data/rio/events.json")
                 _git(other, "commit", "-m", "lado")
                 _git(other, "push", "origin", "HEAD:main")
 
@@ -374,13 +374,13 @@ class TestPublicar(unittest.TestCase):
 
             resultado = pub.conduzir(
                 Empurra(work),
-                [self._etapa("tech", "data/events.json", gravar)],
+                [self._etapa("tech", "data/rio/events.json", gravar)],
                 lambda: (True, ""),
                 "2026-11-24",
             )
             self.assertTrue(resultado.publicado, resultado.falha)
             self.assertGreaterEqual(chamadas["n"], 2)
-            self.assertEqual(_ler(work, "data/events.json"), "mesclado\n")
+            self.assertEqual(_ler(work, "data/rio/events.json"), "mesclado\n")
             self.assertIn("Importação automática (tech, 2026-11-24)", _log(work))
             self.assertFalse((work / ".git" / "rebase-merge").exists())
 
@@ -390,7 +390,7 @@ class TestPublicar(unittest.TestCase):
             n = {"push": 0}
 
             def gravar():
-                (work / "data" / "events.json").write_text("nosso\n", encoding="utf-8")
+                (work / "data" / "rio" / "events.json").write_text("nosso\n", encoding="utf-8")
 
             def antes(vez):
                 (other / "README").write_text(f"lado {vez}\n", encoding="utf-8")
@@ -406,7 +406,7 @@ class TestPublicar(unittest.TestCase):
 
             resultado = pub.conduzir(
                 Empurra(work),
-                [self._etapa("tech", "data/events.json", gravar)],
+                [self._etapa("tech", "data/rio/events.json", gravar)],
                 lambda: (True, ""),
                 "2026-11-24",
                 tentativas=3,
@@ -416,7 +416,7 @@ class TestPublicar(unittest.TestCase):
             self.assertFalse(resultado.publicado)
             self.assertIn("3 tentativas", resultado.relatorio)
             self.assertEqual(_git(work, "rev-list", "--count", "origin/main..HEAD").stdout.strip(), "0")
-            self.assertIn("nosso", _ler(work, "data/events.json"))
+            self.assertIn("nosso", _ler(work, "data/rio/events.json"))
             self.assertNotIn("Importação automática", "\n".join(_log(work)))
             self.assertFalse((work / ".git" / "rebase-merge").exists())
 
@@ -425,7 +425,7 @@ class TestPublicar(unittest.TestCase):
             work, _other = _repos(Path(tmp))
 
             def gravar():
-                (work / "data" / "events.json").write_text("x\n", encoding="utf-8")
+                (work / "data" / "rio" / "events.json").write_text("x\n", encoding="utf-8")
 
             class Recusa(pub.Git):
                 def push(self):
@@ -434,7 +434,7 @@ class TestPublicar(unittest.TestCase):
             antes = _log(work)
             resultado = pub.conduzir(
                 Recusa(work),
-                [self._etapa("tech", "data/events.json", gravar)],
+                [self._etapa("tech", "data/rio/events.json", gravar)],
                 lambda: (True, ""),
                 "2026-11-24",
             )
@@ -452,13 +452,13 @@ class TestPublicar(unittest.TestCase):
             caixas = []
 
             def gravar():
-                (work / "data" / "events.json").write_text(
+                (work / "data" / "rio" / "events.json").write_text(
                     '{"events":[{"id":"a"}]}\n', encoding="utf-8",
                 )
 
             with self._senhas():
                 resultado = self._conduzir_com_rotulo(
-                    work, self._etapa("correio", "data/events.json", gravar),
+                    work, self._etapa("correio", "data/rio/events.json", gravar),
                     lambda: (True, ""), arquivo, caixas,
                 )
             texto = arquivo.read_text(encoding="utf-8")
@@ -488,11 +488,11 @@ class TestPublicar(unittest.TestCase):
             caixas = []
 
             def gravar():
-                (work / "data" / "events.json").write_text("ruim\n", encoding="utf-8")
+                (work / "data" / "rio" / "events.json").write_text("ruim\n", encoding="utf-8")
 
             with self._senhas():
                 resultado = self._conduzir_com_rotulo(
-                    work, self._etapa("correio", "data/events.json", gravar),
+                    work, self._etapa("correio", "data/rio/events.json", gravar),
                     lambda: (False, "validar.py falhou"), arquivo, caixas,
                 )
         self.assertTrue(resultado.revisar)
@@ -511,12 +511,12 @@ class TestPublicar(unittest.TestCase):
 
             with self._senhas():
                 sem_diff = self._conduzir_com_rotulo(
-                    work, pub.Etapa("correio", ["data/events.json"], rodar),
+                    work, pub.Etapa("correio", ["data/rio/events.json"], rodar),
                     lambda: (True, ""), arquivo, caixas,
                 )
 
             def gravar():
-                (work / "data" / "events.json").write_text("x\n", encoding="utf-8")
+                (work / "data" / "rio" / "events.json").write_text("x\n", encoding="utf-8")
 
             class Recusa(pub.Git):
                 def push(self):
@@ -524,7 +524,7 @@ class TestPublicar(unittest.TestCase):
 
             with self._senhas():
                 recusado = self._conduzir_com_rotulo(
-                    work, self._etapa("correio", "data/events.json", gravar),
+                    work, self._etapa("correio", "data/rio/events.json", gravar),
                     lambda: (True, ""), arquivo, caixas, git=Recusa(work),
                 )
         self.assertFalse(sem_diff.publicado)
@@ -543,7 +543,7 @@ class TestPublicar(unittest.TestCase):
             caixas = []
             with self._senhas():
                 resultado = self._conduzir_com_rotulo(
-                    work, self._etapa("correio", "data/events.json", lambda: None),
+                    work, self._etapa("correio", "data/rio/events.json", lambda: None),
                     lambda: (True, ""), arquivo, caixas,
                 )
         self.assertFalse(resultado.publicado)
@@ -620,8 +620,8 @@ class TestWorkflows(unittest.TestCase):
             )
             self.assertIs(pr["with"]["delete-branch"], False)
             self.assertEqual(pr["with"]["body-path"], "relatorio.md")
-            self.assertIn("data/events.json", texto)
-            self.assertIn("data/roles.json", texto)
+        self.assertIn("data/*/events.json", texto)
+        self.assertIn("data/*/roles.json", texto)
         diario, _doc = self._doc("importar.yml")
         correio, doc_correio = self._doc("importar-correio.yml")
         self.assertIn('cron: "17 11 * * *"', diario)

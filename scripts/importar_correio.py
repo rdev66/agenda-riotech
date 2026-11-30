@@ -61,6 +61,7 @@ import urllib.request
 from collections.abc import Callable
 from email import policy
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import importar
 import validar
@@ -306,11 +307,18 @@ class CaixaTrabalho:
         self.truncou = truncou
 
 
-def caminhos() -> dict[str, Path]:
+def caminhos(cidade_id: str | None = None) -> dict[str, Path]:
+    cid = (cidade_id or validar.CIDADE["id"]).strip().lower()
+    pasta = importar.ROOT / "data" / cid
     return {
-        "tech": importar.EVENTS,
-        "roles": importar.ROOT / "data" / "roles.json",
+        "tech": pasta / "events.json",
+        "roles": pasta / "roles.json",
     }
+
+
+def caminhos_cidades(cidades: list[dict] | None = None) -> dict[str, dict[str, Path]]:
+    lista = cidades if cidades is not None else importar._cidades_config()
+    return {c["id"]: caminhos(c["id"]) for c in lista}
 
 
 def limpar_privacidade(texto: str) -> str:
@@ -750,25 +758,72 @@ def interpretar_custo(valor: str) -> dict:
     return {"type": "desconhecido", "text": None}
 
 
-def cidade_ok(city: str | None) -> bool:
+def cidade_ok(city: str | None, cidade: dict | None = None) -> bool:
     if not city or not str(city).strip():
         return False
-    if importar.cidade_rio(city):
+    alvo = cidade or validar.CIDADE
+    if importar.casa_cidade(city, alvo, incluir_bairros=True):
         return True
-    return importar._sem_acento(CIDADE) in importar._sem_acento(city)
+    if cidade is None:
+        return importar._sem_acento(CIDADE) in importar._sem_acento(city)
+    return False
 
 
-def motivo_formato_cidade(ev: dict) -> str | None:
+def _cidade_padrao(cidades: list[dict]) -> dict:
+    for cidade in cidades:
+        if cidade["id"] == "rio":
+            return cidade
+    return cidades[0]
+
+
+def _motivo_fora(cidade: dict) -> str:
+    return "fora do Rio" if cidade["id"] == "rio" else f"fora de {cidade['sigla']}"
+
+
+def identificar_cidade(
+    ev: dict,
+    cidades: list[dict] | None = None,
+    cidade_padrao: dict | None = None,
+) -> tuple[dict | None, str | None]:
+    """Identifica a qual cidade ativa o evento pertence, ou devolve o motivo de descarte."""
+    ativas = list(cidades) if cidades else [validar.CIDADE]
+    padrao = cidade_padrao or _cidade_padrao(ativas)
+    outras = [c for c in ativas if c["id"] != padrao["id"]]
+    ordem = [padrao, *outras]
+
+    city = str(ev.get("city") or "").strip()
+    if city:
+        for cid in ordem:
+            if importar.casa_cidade(city, cid, incluir_bairros=False):
+                return cid, None
+        for cid in ordem:
+            if importar.casa_cidade(city, cid, incluir_bairros=True):
+                return cid, None
+        if padrao["id"] == "rio" and importar._sem_acento(CIDADE) in importar._sem_acento(city):
+            return padrao, None
+        return None, _motivo_fora(padrao)
+
+    txt = texto_evento(ev)
+    for cid in ordem:
+        if importar.casa_cidade(txt, cid, incluir_bairros=False):
+            return cid, None
+    if OUTRA_CIDADE.search(txt):
+        return None, _motivo_fora(padrao)
+    por_bairro = [cid for cid in ordem if importar.casa_cidade(txt, cid, incluir_bairros=True)]
+    if len(por_bairro) == 1:
+        return por_bairro[0], None
+    return padrao, None
+
+
+def motivo_formato_cidade(ev: dict, cidades: list[dict] | None = None) -> str | None:
     formato = normalizar_formato(str(ev.get("format") or ""))
     if formato == "online":
         return "formato online"
     if formato not in {"presencial", "hibrido"}:
         return "sem formato"
-    city = str(ev.get("city") or "").strip()
-    if city and not cidade_ok(city):
-        return "fora do Rio"
-    if not city and OUTRA_CIDADE.search(texto_evento(ev)) and not importar.cidade_rio(texto_evento(ev)):
-        return "fora do Rio"
+    destino, motivo = identificar_cidade(ev, cidades)
+    if destino is None:
+        return motivo
     return None
 
 
@@ -805,12 +860,12 @@ def limpar_campos(ev: dict) -> None:
         ev["description"] = limpo
 
 
-def garantir_minimo(ev: dict) -> None:
-    ev["start"] = importar.to_iso(ev.get("start"))
-    ev["end"] = importar.to_iso(ev.get("end")) if ev.get("end") else None
+def garantir_minimo(ev: dict, fuso=None) -> None:
+    ev["start"] = importar.to_iso(ev.get("start"), fuso=fuso)
+    ev["end"] = importar.to_iso(ev.get("end"), fuso=fuso) if ev.get("end") else None
     if ev.get("start"):
         ev["time_known"] = len(str(ev["start"])) > 10
-    if ev.get("end") and ev.get("start") and validar.termina_antes(ev):
+    if ev.get("end") and ev.get("start") and validar.termina_antes(ev, fuso=fuso):
         ev["end"] = None
     formato = normalizar_formato(str(ev.get("format") or ""))
     if formato:
@@ -842,7 +897,7 @@ def completar_tech(ev: dict, substituir: bool) -> str | None:
     return None
 
 
-def completar_roles(ev: dict, categoria_dica: str | None, substituir: bool) -> str | None:
+def completar_roles(ev: dict, categoria_dica: str | None, substituir: bool, cidade: dict | None = None) -> str | None:
     blob = texto_evento(ev)
     tags, categoria = importar.classificar_roles(blob)
     vocab, categorias = validar._vocab_roles()
@@ -868,13 +923,13 @@ def completar_roles(ev: dict, categoria_dica: str | None, substituir: bool) -> s
         ev.pop("idioma", None)
     if ev.get("cost", {}).get("type") == "gratis" and ev.get("registration") in (None, "", "inscricao"):
         ev["registration"] = "livre"
-    bairro = importar.inferir_bairro(blob)
+    bairro = importar.inferir_bairro(blob, cidade=cidade)
     if bairro and not ev.get("bairro"):
         ev["bairro"] = bairro
     return None
 
 
-def motivo_antes(ev: dict, exigir_hora: bool) -> str | None:
+def motivo_antes(ev: dict, exigir_hora: bool, cidades: list[dict] | None = None) -> str | None:
     if not str(ev.get("title") or "").strip():
         return "sem título"
     if not str(ev.get("url") or "").startswith("https://"):
@@ -883,28 +938,33 @@ def motivo_antes(ev: dict, exigir_hora: bool) -> str | None:
         return "sem data"
     if exigir_hora and len(str(ev["start"])) <= 10:
         return "sem hora"
-    return motivo_formato_cidade(ev)
+    return motivo_formato_cidade(ev, cidades=cidades)
 
 
-def problemas(ev: dict, agenda: str) -> list[str]:
+def problemas(ev: dict, agenda: str, fuso: ZoneInfo | None = None) -> list[str]:
     copia = copiar_evento(ev)
     copia["id"] = "2030-01-01-" + (importar.slug(str(ev.get("title") or "evento")) or "evento")
     dados = {"updated": "2026-11-15", "events": [copia]}
     if agenda == "roles":
         vocab, categorias = validar._vocab_roles()
         erros = validar.check(dados, vocab, descartadas=set())
-        return erros + validar.erros_extras_roles([copia], categorias)
+        return erros + validar.erros_extras_roles([copia], categorias, fuso=fuso)
     return validar.check(dados, vocab_tech(), descartadas=set())
 
 
-def arquivo_ok(data: dict, agenda: str) -> list[str]:
+def arquivo_ok(
+    data: dict,
+    agenda: str,
+    descartadas: set[str] | None = None,
+    fuso: ZoneInfo | None = None,
+) -> list[str]:
     if agenda == "roles":
         vocab, categorias = validar._vocab_roles()
-        erros = validar.check(data, vocab)
+        erros = validar.check(data, vocab, descartadas=descartadas)
         if isinstance(data.get("events"), list):
-            erros += validar.erros_extras_roles(data["events"], categorias)
+            erros += validar.erros_extras_roles(data["events"], categorias, fuso=fuso)
         return erros
-    return validar.check(data, vocab_tech())
+    return validar.check(data, vocab_tech(), descartadas=descartadas)
 
 
 def linha(ev: dict, url: str | None = None) -> str:
@@ -1043,41 +1103,55 @@ def evento_do_modelo(item: dict, abrir: Callable[[str], str | None],
 
 
 def incorporar(ev: dict, dica: str, categoria_dica: str | None, exigir_hora: bool, substituir: bool,
-               hoje, listas: dict, descartadas: set[str], resumo: ResumoCaixa) -> None:
+               hoje, listas: dict, descartadas: set[str] | dict[str, set[str]], resumo: ResumoCaixa,
+               cidades: list[dict] | None = None) -> None:
     link = str(ev.get("url") or "")
     if link and url_irrelevante(link):
         return
     resumo.encontrados += 1
     ev = copiar_evento(ev)
     limpar_campos(ev)
-    garantir_minimo(ev)
+    ativas = list(cidades) if cidades else [validar.CIDADE]
+    padrao = _cidade_padrao(ativas)
+    cidade_destino, _ = identificar_cidade(ev, ativas, padrao)
+    cid_alvo = cidade_destino or padrao
+    fuso = ZoneInfo(str(cid_alvo["timezone"]))
+    garantir_minimo(ev, fuso=fuso)
     quando = hoje.isoformat() if hasattr(hoje, "isoformat") else str(hoje)[:10]
     validar.preencher_origem(ev, "correio", quando)
-    motivo = motivo_antes(ev, exigir_hora)
+    motivo = motivo_antes(ev, exigir_hora, cidades=ativas)
     if motivo:
         resumo.descartar(f"{motivo}: {linha(ev)}", ev.get("url"))
         return
     agenda, mudou = escolher_agenda(ev, dica)
     if agenda == "roles":
-        erro = completar_roles(ev, categoria_dica, substituir or mudou)
+        erro = completar_roles(ev, categoria_dica, substituir or mudou, cidade=cid_alvo)
     else:
         erro = completar_tech(ev, substituir or mudou)
     if erro:
         resumo.descartar(f"{erro}: {linha(ev)}", ev.get("url"))
         return
     if not str(ev.get("city") or "").strip():
-        ev["city"] = CIDADE
-    erros = problemas(ev, agenda)
+        ev["city"] = cid_alvo["nome"]
+    erros = problemas(ev, agenda, fuso=fuso)
     if erros:
         resumo.descartar("validação: " + "; ".join(erros), ev.get("url"))
         return
     outra = "roles" if agenda == "tech" else "tech"
+    if isinstance(listas.get(cid_alvo["id"]), dict):
+        alvo_listas = listas[cid_alvo["id"]]
+    else:
+        alvo_listas = listas
+    if isinstance(descartadas, dict):
+        desc_cid = descartadas.get(cid_alvo["id"], set())
+    else:
+        desc_cid = descartadas
     resultado = importar.merge(
-        listas[agenda], ev, hoje, descartadas, agenda=agenda, outra=listas.get(outra),
+        alvo_listas[agenda], ev, hoje, desc_cid, agenda=agenda, outra=alvo_listas.get(outra), cidade=cid_alvo,
     )
     if resultado == "novo":
-        gravado = listas[agenda][-1]
-        resumo.novos.append(importar.bloco_novo(gravado, gravado.get("url") or "", agenda))
+        gravado = alvo_listas[agenda][-1]
+        resumo.novos.append(importar.bloco_novo(gravado, gravado.get("url") or "", agenda, cidade=cid_alvo))
         if mudou:
             resumo.reclassificados.append(
                 f"«{gravado.get('title') or 'Sem título'}» foi para a agenda {nome_agenda(agenda)}; "
@@ -1287,23 +1361,38 @@ def _songkick_lista_rio(url: str, texto_mail: str) -> bool:
     return bool(_SONGKICK_LISTA_RIO.search(importar._sem_acento(texto_mail or "")))
 
 
-def _cidade_do_bloco(bloco: str, url: str, texto_mail: str) -> tuple[str | None, bool]:
+def _cidade_do_bloco(bloco: str, url: str, texto_mail: str, cidades: list[dict] | None = None) -> tuple[str | None, bool]:
     """Cidade pelo bloco. Devolve (cidade, descartar).
 
-    Rio se o bloco cita Rio, RJ ou uma casa conhecida. Outra cidade (São Paulo,
-    SP, BH e o mesmo tipo) descarta o evento. O restante do e-mail não decide,
-    salvo o Songkick «concerts this week in Rio».
+    Verifica primeiro as cidades ativas (por aliases e bairros). Se o bloco cita
+    outra cidade que não está ativa, descarta o evento. O restante do e-mail não
+    decide, salvo o Songkick «concerts this week in Rio».
     """
+    ativas = list(cidades) if cidades else [validar.CIDADE]
+    padrao = _cidade_padrao(ativas)
     low = importar._sem_acento(bloco or "")
     menciona_rio = bool(_RIO_NO_BLOCO.search(low))
+    # Primeiro: outra cidade ativa mencionada explicitamente por nome/sigla/aliases.
+    for cidade in ativas:
+        if cidade["id"] == "rio":
+            continue
+        if importar.casa_cidade(bloco, cidade, incluir_bairros=False):
+            return cidade["nome"], False
     if _outra_cidade_no_bloco(low) and not menciona_rio:
         return None, True
-    if menciona_rio or _casa_do_rio(bloco) or _songkick_lista_rio(url, texto_mail):
+    if any(c["id"] == "rio" for c in ativas) and (menciona_rio or _casa_do_rio(bloco) or _songkick_lista_rio(url, texto_mail)):
         return CIDADE, False
+    for cidade in ativas:
+        if cidade["id"] == "rio":
+            continue
+        if importar.casa_cidade(bloco, cidade, incluir_bairros=True):
+            return cidade["nome"], False
+    if padrao["id"] != "rio" and importar.casa_cidade(bloco, padrao, incluir_bairros=True):
+        return padrao["nome"], False
     return None, False
 
 
-def _evento_do_bloco(bloco: str, url: str, texto_mail: str) -> dict | None:
+def _evento_do_bloco(bloco: str, url: str, texto_mail: str, cidades: list[dict] | None = None) -> dict | None:
     linhas = _linhas_evento(bloco)
     inicio = None
     indice = None
@@ -1343,7 +1432,7 @@ def _evento_do_bloco(bloco: str, url: str, texto_mail: str) -> dict | None:
         link = sem_rastreio(url)
     except Exception:
         link = url
-    cidade, descartar = _cidade_do_bloco(bloco, url, texto_mail)
+    cidade, descartar = _cidade_do_bloco(bloco, url, texto_mail, cidades=cidades)
     if descartar:
         return None
     return {
@@ -1383,7 +1472,7 @@ def _fatias_lista(texto: str) -> list[str]:
     return fatias
 
 
-def eventos_da_lista(texto: str) -> list[dict]:
+def eventos_da_lista(texto: str, cidades: list[dict] | None = None) -> list[dict]:
     """Songkick, Eventim e Resident Advisor: cada item da lista, não só o primeiro."""
     saida = []
     vistos: set[str] = set()
@@ -1395,7 +1484,7 @@ def eventos_da_lista(texto: str) -> list[dict]:
         chave = importar.chave_url(url)
         if not chave or chave in vistos:
             continue
-        ev = _evento_do_bloco(fatia, url, texto or "")
+        ev = _evento_do_bloco(fatia, url, texto or "", cidades=cidades)
         if not ev:
             continue
         vistos.add(chave)
@@ -1410,7 +1499,8 @@ def _somar_tokens(resumo: ResumoCaixa, conta: ContaTokens, entrada: int, saida: 
 
 
 def _pelo_modelo(texto: str, dica: str, categoria: str | None, filtro: FiltroLinks, abrir, eventos_url,
-                 modelo, conta: ContaTokens, resumo: ResumoCaixa, hoje, listas, descartadas) -> bool:
+                 modelo, conta: ContaTokens, resumo: ResumoCaixa, hoje, listas, descartadas,
+                 cidades: list[dict] | None = None) -> bool:
     if modelo is None:
         resumo.adiados.append("ANTHROPIC_API_KEY ausente")
         return False
@@ -1440,17 +1530,17 @@ def _pelo_modelo(texto: str, dica: str, categoria: str | None, filtro: FiltroLin
                 for ev in eventos:
                     ev = copiar_evento(ev)
                     ev["url"] = limpar_url_evento(str(ev.get("url") or url), abrir, filtro) or url
-                    incorporar(ev, dica, categoria, False, False, hoje, listas, descartadas, resumo)
+                    incorporar(ev, dica, categoria, False, False, hoje, listas, descartadas, resumo, cidades=cidades)
                 continue
             if erro and not falha_pede_texto(erro):
                 resumo.descartar(f"{erro}: {url}", url)
                 continue
-        incorporar(evento_do_modelo(item, abrir, filtro), dica, categoria, True, True, hoje, listas, descartadas, resumo)
+        incorporar(evento_do_modelo(item, abrir, filtro), dica, categoria, True, True, hoje, listas, descartadas, resumo, cidades=cidades)
     return True
 
 
 def processar_mensagem(raw: bytes, dica: str, *, hoje, listas, descartadas, abrir, eventos_url, modelo,
-                       conta: ContaTokens, resumo: ResumoCaixa) -> bool:
+                       conta: ContaTokens, resumo: ResumoCaixa, cidades: list[dict] | None = None) -> bool:
     """Processa uma mensagem. Devolve True se ela pode ganhar a etiqueta."""
     resumo.novo_mail()
     try:
@@ -1484,24 +1574,24 @@ def processar_mensagem(raw: bytes, dica: str, *, hoje, listas, descartadas, abri
                 if isinstance(ev, dict):
                     ev = copiar_evento(ev)
                     ev["url"] = limpar_url_evento(str(ev.get("url") or url), abrir, filtro) or url
-                    incorporar(ev, dica, categoria, False, False, hoje, listas, descartadas, resumo)
+                    incorporar(ev, dica, categoria, False, False, hoje, listas, descartadas, resumo, cidades=cidades)
         if pedir_texto and not algum:
             return _pelo_modelo(
                 texto, dica, categoria, filtro, abrir, eventos_url, modelo, conta, resumo,
-                hoje, listas, descartadas,
+                hoje, listas, descartadas, cidades=cidades,
             )
         if falhas_rede and not algum:
             return False
         return True
 
-    lista = eventos_da_lista(texto)
+    lista = eventos_da_lista(texto, cidades=cidades)
     if lista:
         for ev in lista:
-            incorporar(ev, dica, categoria, False, True, hoje, listas, descartadas, resumo)
+            incorporar(ev, dica, categoria, False, True, hoje, listas, descartadas, resumo, cidades=cidades)
         return True
     return _pelo_modelo(
         texto, dica, categoria, filtro, abrir, eventos_url, modelo, conta, resumo,
-        hoje, listas, descartadas,
+        hoje, listas, descartadas, cidades=cidades,
     )
 
 
@@ -1562,19 +1652,46 @@ def montar_relatorio(resumos: list[ResumoCaixa], conta: ContaTokens, avisos: lis
     return "\n".join(linhas).rstrip() + "\n"
 
 
-def rodar(caixas: list[CaixaTrabalho], *, hoje, destinos: dict[str, Path], abrir_redirect, eventos_da_url,
+def rodar(caixas: list[CaixaTrabalho], *, hoje, destinos: dict, abrir_redirect, eventos_da_url,
           modelo, dry_run: bool = False, avisos: list[str] | None = None,
-          arquivo_uids: Path | None = None) -> tuple[str, int]:
+          arquivo_uids: Path | None = None, cidades: list[dict] | None = None) -> tuple[str, int]:
     avisos = list(avisos or [])
     conta = ContaTokens()
-    listas = {}
-    mudou = {"tech": False, "roles": False}
-    for agenda, path in destinos.items():
-        dados = carregar(path, hoje)
-        listas[agenda] = dados.setdefault("events", [])
-        dados["updated"] = hoje.isoformat()
-        listas[agenda + ":doc"] = dados
-    descartadas = validar.chaves_descartadas()
+
+    multi = bool(destinos) and all(isinstance(v, dict) for v in destinos.values())
+    if multi:
+        todas = list(cidades) if cidades is not None else importar._cidades_config()
+        por_id = {c["id"]: c for c in todas}
+        cidades_lista = [por_id[cid] for cid in destinos if cid in por_id]
+        if not cidades_lista:
+            cidades_lista = [validar.CIDADE]
+        destinos_por_cidade = destinos
+    else:
+        cidades_lista = list(cidades) if cidades is not None else [validar.CIDADE]
+        padrao = _cidade_padrao(cidades_lista)
+        cidades_lista = [padrao]
+        destinos_por_cidade = {padrao["id"]: destinos}
+
+    por_id = {c["id"]: c for c in cidades_lista}
+    listas_por_cidade: dict[str, dict] = {}
+    descartadas_por_cidade: dict[str, set[str]] = {}
+    mudou: dict[tuple[str, str], bool] = {}
+
+    for cid, paths in destinos_por_cidade.items():
+        if cid not in por_id:
+            continue
+        bloco: dict = {}
+        for agenda in ("tech", "roles"):
+            path = paths[agenda]
+            dados = carregar(path, hoje)
+            bloco[agenda] = dados.setdefault("events", [])
+            dados["updated"] = hoje.isoformat()
+            bloco[agenda + ":doc"] = dados
+            mudou[(cid, agenda)] = False
+        listas_por_cidade[cid] = bloco
+        desc_path = paths["tech"].parent / "descartados.json"
+        descartadas_por_cidade[cid] = validar.chaves_descartadas(desc_path)
+
     resumos: list[ResumoCaixa] = []
     salvos: list[dict] = []
     for caixa in caixas:
@@ -1586,9 +1703,10 @@ def rodar(caixas: list[CaixaTrabalho], *, hoje, destinos: dict[str, Path], abrir
         uids: list[str] = []
         for uid, raw in caixa.mensagens:
             pode = processar_mensagem(
-                raw, caixa.agenda, hoje=hoje, listas=listas, descartadas=descartadas,
-                abrir=abrir_redirect, eventos_url=eventos_da_url, modelo=modelo,
-                conta=conta, resumo=resumo,
+                raw, caixa.agenda, hoje=hoje, listas=listas_por_cidade,
+                descartadas=descartadas_por_cidade, abrir=abrir_redirect,
+                eventos_url=eventos_da_url, modelo=modelo, conta=conta,
+                resumo=resumo, cidades=cidades_lista,
             )
             if pode:
                 resumo.lidos += 1
@@ -1598,31 +1716,42 @@ def rodar(caixas: list[CaixaTrabalho], *, hoje, destinos: dict[str, Path], abrir
         if uids:
             salvos.append({"senha_env": senha_env_do_user(caixa.user), "uids": uids})
         resumos.append(resumo)
-    for agenda in ("tech", "roles"):
-        doc = listas[agenda + ":doc"]
-        antes = carregar(destinos[agenda], hoje).get("events") or []
-        if len(listas[agenda]) != len(antes) or listas[agenda] != antes:
-            mudou[agenda] = True
-            doc["events"] = listas[agenda]
-            doc["events"].sort(key=lambda e: e.get("start") or "9999")
-            doc["updated"] = hoje.isoformat()
+
+    for cid, paths in destinos_por_cidade.items():
+        if cid not in listas_por_cidade:
+            continue
+        bloco = listas_por_cidade[cid]
+        for agenda in ("tech", "roles"):
+            doc = bloco[agenda + ":doc"]
+            antes = carregar(paths[agenda], hoje).get("events") or []
+            if len(bloco[agenda]) != len(antes) or bloco[agenda] != antes:
+                mudou[(cid, agenda)] = True
+                doc["events"] = bloco[agenda]
+                doc["events"].sort(key=lambda e: e.get("start") or "9999")
+                doc["updated"] = hoje.isoformat()
+
     codigo = 0
     falhas: list[str] = []
-    for agenda in ("tech", "roles"):
-        if not mudou[agenda]:
+    for (cid, agenda), alterado in mudou.items():
+        if not alterado:
             continue
-        for erro in arquivo_ok(listas[agenda + ":doc"], agenda):
-            falhas.append(f"{nome_agenda(agenda)}: {erro}")
+        fuso = ZoneInfo(str(por_id[cid]["timezone"]))
+        doc = listas_por_cidade[cid][agenda + ":doc"]
+        for erro in arquivo_ok(doc, agenda, descartadas=descartadas_por_cidade[cid], fuso=fuso):
+            rotulo = nome_agenda(agenda) if len(destinos_por_cidade) == 1 else f"{nome_agenda(agenda)} ({cid})"
+            falhas.append(f"{rotulo}: {erro}")
     if falhas:
         codigo = 1
         avisos.append("não gravei os JSON: " + " | ".join(falhas))
-        mudou = {"tech": False, "roles": False}
+        mudou = {k: False for k in mudou}
     elif not dry_run:
-        for agenda in ("tech", "roles"):
-            if not mudou[agenda]:
+        for (cid, agenda), alterado in mudou.items():
+            if not alterado:
                 continue
-            destinos[agenda].write_text(
-                json.dumps(listas[agenda + ":doc"], ensure_ascii=False, indent=2) + "\n",
+            path = destinos_por_cidade[cid][agenda]
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(
+                json.dumps(listas_por_cidade[cid][agenda + ":doc"], ensure_ascii=False, indent=2) + "\n",
                 encoding="utf-8",
             )
         if arquivo_uids is not None:
@@ -1927,7 +2056,7 @@ def main(argv=None) -> int:
         relatorio, codigo = rodar(
             caixas,
             hoje=hoje,
-            destinos=caminhos(),
+            destinos=caminhos_cidades(),
             abrir_redirect=seguir,
             eventos_da_url=eventos_da_url,
             modelo=modelo,

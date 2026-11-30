@@ -4,6 +4,7 @@
     {
       "id": "ra",
       "nome": "Resident Advisor (Rio)",
+      "cidade": "rio",
       "tipo": "jsonld",
       "url": "https://ra.co/events/br/rio-de-janeiro",
       "ativo": false,
@@ -13,6 +14,7 @@
     {
       "id": "shotgun",
       "nome": "Shotgun (Rio)",
+      "cidade": "rio",
       "tipo": "jsonld",
       "url": "https://shotgun.live/pt-br/cities/rio-de-janeiro",
       "ativo": false,
@@ -22,6 +24,7 @@
     {
       "id": "sympla",
       "nome": "Sympla (festas, shows, cultura, Rio)",
+      "cidade": "rio",
       "tipo": "jsonld",
       "url": "https://www.sympla.com.br/eventos/rio-de-janeiro-rj",
       "ativo": false,
@@ -31,6 +34,7 @@
     {
       "id": "luma:rio",
       "nome": "Luma (Rio)",
+      "cidade": "rio",
       "tipo": "jsonld",
       "url": "https://luma.com/rio",
       "ativo": true,
@@ -40,6 +44,7 @@
     {
       "id": "fever",
       "nome": "Fever (Rio)",
+      "cidade": "rio",
       "tipo": "jsonld",
       "url": "https://feverup.com/pt/rio-de-janeiro",
       "ativo": false,
@@ -49,6 +54,7 @@
     {
       "id": "eventbrite",
       "nome": "Eventbrite (Rio)",
+      "cidade": "rio",
       "tipo": "jsonld",
       "url": "https://www.eventbrite.com/d/brazil--rio-de-janeiro/music/",
       "ativo": false,
@@ -58,6 +64,7 @@
     {
       "id": "bandsintown",
       "nome": "Bandsintown (Rio)",
+      "cidade": "rio",
       "tipo": "jsonld",
       "url": "https://www.bandsintown.com/c/rio-de-janeiro-brazil",
       "ativo": false,
@@ -67,6 +74,7 @@
     {
       "id": "songkick",
       "nome": "Songkick (Rio)",
+      "cidade": "rio",
       "tipo": "jsonld",
       "url": "https://www.songkick.com/metro-areas/27232-brazil-rio-de-janeiro",
       "ativo": false,
@@ -76,6 +84,7 @@
     {
       "id": "nomads",
       "nome": "Nomads.com (Rio)",
+      "cidade": "rio",
       "tipo": "jsonld",
       "url": "https://nomads.com/meetups/rio-de-janeiro",
       "ativo": false,
@@ -85,6 +94,7 @@
     {
       "id": "meetup:mundo-lingo-rio",
       "nome": "Meetup · Mundo Lingo Rio",
+      "cidade": "rio",
       "tipo": "ics",
       "url": "https://www.meetup.com/mundo-lingo-rio/events/ical/",
       "ativo": true,
@@ -99,6 +109,7 @@
     {
       "id": "meetup:meetup-de-corrida-rio-de-janeiro",
       "nome": "Meetup · Corrida Rio de Janeiro",
+      "cidade": "rio",
       "tipo": "ics",
       "url": "https://www.meetup.com/Meetup-de-Corrida-Rio-de-Janeiro/events/ical/",
       "ativo": true,
@@ -112,6 +123,7 @@
     {
       "id": "meetup:rio-de-janeiro-esl-friends-meetup-group",
       "nome": "Meetup · Rio de Janeiro ESL Friends",
+      "cidade": "rio",
       "tipo": "ics",
       "url": "https://www.meetup.com/rio-de-janeiro-esl-friends-meetup-group/events/ical/",
       "ativo": true,
@@ -126,6 +138,7 @@
     {
       "id": "meetup:english-portuguese-in-leme",
       "nome": "Meetup · English & Portuguese in Leme",
+      "cidade": "rio",
       "tipo": "ics",
       "url": "https://www.meetup.com/english-portuguese-in-leme/events/ical/",
       "ativo": true,
@@ -140,6 +153,7 @@
     {
       "id": "meetup:founders-running-club-rio-de-janeiro",
       "nome": "Meetup · Founders Running Club Rio",
+      "cidade": "rio",
       "tipo": "ics",
       "url": "https://www.meetup.com/founders-running-club-rio-de-janeiro/events/ical/",
       "ativo": true,
@@ -153,6 +167,7 @@
     {
       "id": "meetup:rio-de-janeiro-food-and-history",
       "nome": "Meetup · Rio Food and History",
+      "cidade": "rio",
       "tipo": "ics",
       "url": "https://www.meetup.com/rio-de-janeiro-food-and-history/events/ical/",
       "ativo": true,
@@ -167,6 +182,7 @@
     {
       "id": "meetup:rio-de-janeiro-yoga-meetup",
       "nome": "Meetup · Rio de Janeiro Yoga",
+      "cidade": "rio",
       "tipo": "ics",
       "url": "https://www.meetup.com/Rio-de-Janeiro-Yoga-Meetup/events/ical/",
       "ativo": true,
@@ -180,6 +196,7 @@
     {
       "id": "meetup:arte-viva-atelier",
       "nome": "Meetup · Arte Viva Atelier",
+      "cidade": "rio",
       "tipo": "ics",
       "url": "https://www.meetup.com/Arte-Viva-Atelier/events/ical/",
       "ativo": true,
@@ -194,6 +211,7 @@
     {
       "id": "meetup:literatura-rio-de-janeiro",
       "nome": "Meetup · Literatura Rio de Janeiro",
+      "cidade": "rio",
       "tipo": "ics",
       "url": "https://www.meetup.com/Literatura-Rio-de-Janeiro/events/ical/",
       "ativo": true,
@@ -207,6 +225,7 @@
     {
       "id": "meetup:clubepoliglotarj",
       "nome": "Meetup · Clube Poliglota RJ",
+      "cidade": "rio",
       "tipo": "ics",
       "url": "https://www.meetup.com/clubepoliglotarj/events/ical/",
       "ativo": true,
@@ -221,6 +240,7 @@
     {
       "id": "meetup:ultimate-frisbee-in-leblon",
       "nome": "Meetup · Ultimate Frisbee In Leblon",
+      "cidade": "rio",
       "tipo": "ics",
       "url": "https://www.meetup.com/ultimate-frisbee-in-leblon/events/ical/",
       "ativo": true,
@@ -230,6 +250,7 @@
     {
       "id": "meetup:dokodemo-world-in-rio",
       "nome": "Meetup · Dokodemo World in Rio",
+      "cidade": "rio",
       "tipo": "ics",
       "url": "https://www.meetup.com/dokodemo-world-in-rio/events/ical/",
       "ativo": true,
@@ -239,6 +260,7 @@
     {
       "id": "meetup:meetup-de-jogos-de-tabuleiro-niteroi",
       "nome": "Meetup · Jogos de Tabuleiro Niterói",
+      "cidade": "rio",
       "tipo": "ics",
       "url": "https://www.meetup.com/meetup-de-jogos-de-tabuleiro-niteroi/events/ical/",
       "ativo": true,
@@ -252,6 +274,7 @@
     {
       "id": "meetup:rio-de-janeiro-espanhol",
       "nome": "Meetup · Rio de Janeiro Espanhol",
+      "cidade": "rio",
       "tipo": "ics",
       "url": "https://www.meetup.com/rio-de-janeiro-espanhol/events/ical/",
       "ativo": false,
@@ -261,6 +284,7 @@
     {
       "id": "mundolingo",
       "nome": "Mundo Lingo (site)",
+      "cidade": "rio",
       "tipo": "jsonld",
       "url": "https://mundolingo.org/rio-de-janeiro",
       "ativo": false,
@@ -270,15 +294,17 @@
     {
       "id": "prefeitura-rio",
       "nome": "Agenda cultural da Prefeitura do Rio",
+      "cidade": "rio",
       "tipo": "jsonld",
       "url": "https://cultura.prefeitura.rio/agenda/",
       "ativo": false,
       "metodo": "jsonld",
-      "nota": "cultura.prefeitura.rio/agenda/ e riotur.rio não trazem schema.org/Event nem iCal. A Riotur confirma rodas fixas à mão, em data/roles_fixos.json, não por raspagem."
+      "nota": "cultura.prefeitura.rio/agenda/ e riotur.rio não trazem schema.org/Event nem iCal. A Riotur confirma rodas fixas à mão, em data/rio/roles_fixos.json, não por raspagem."
     },
     {
       "id": "ccbb",
       "nome": "CCBB Rio",
+      "cidade": "rio",
       "tipo": "jsonld",
       "url": "https://ccbb.com.br/rio-de-janeiro/programacao/",
       "ativo": false,
@@ -288,6 +314,7 @@
     {
       "id": "ims",
       "nome": "IMS",
+      "cidade": "rio",
       "tipo": "jsonld",
       "url": "https://ims.com.br/programacao/",
       "ativo": false,
@@ -297,6 +324,7 @@
     {
       "id": "mam",
       "nome": "Cinemateca do MAM",
+      "cidade": "rio",
       "tipo": "jsonld",
       "url": "https://mam.rio/programacao/",
       "ativo": false,
@@ -306,6 +334,7 @@
     {
       "id": "estacao-net",
       "nome": "Estação NET",
+      "cidade": "rio",
       "tipo": "jsonld",
       "url": "https://www.grupoestacao.com.br/",
       "ativo": false,
@@ -315,6 +344,7 @@
     {
       "id": "sesc",
       "nome": "Sesc RJ",
+      "cidade": "rio",
       "tipo": "jsonld",
       "url": "https://www.sescrio.org.br/programacao/",
       "ativo": false,
@@ -324,6 +354,7 @@
     {
       "id": "arte-que-acontece",
       "nome": "Arte que Acontece",
+      "cidade": "rio",
       "tipo": "jsonld",
       "url": "https://www.artequeacontece.com.br/",
       "ativo": false,
@@ -333,6 +364,7 @@
     {
       "id": "internations",
       "nome": "InterNations Rio",
+      "cidade": "rio",
       "tipo": "manual",
       "url": "https://www.internations.org/rio-de-janeiro-expats",
       "ativo": false,
@@ -342,6 +374,7 @@
     {
       "id": "agendacultural:shows",
       "nome": "Agenda Cultural RJ — Shows",
+      "cidade": "rio",
       "tipo": "jsonld",
       "url": "https://agendaculturalriodejaneiro.com/shows-rio-de-janeiro-musica-concertos/",
       "ativo": true,
@@ -351,6 +384,7 @@
     {
       "id": "agendacultural:gratuitos",
       "nome": "Agenda Cultural RJ — Grátis",
+      "cidade": "rio",
       "tipo": "jsonld",
       "url": "https://agendaculturalriodejaneiro.com/eventos-gratuitos-rio-de-janeiro/",
       "ativo": true,
@@ -360,6 +394,7 @@
     {
       "id": "agendacultural:fim-de-semana",
       "nome": "Agenda Cultural RJ — Fim de semana",
+      "cidade": "rio",
       "tipo": "jsonld",
       "url": "https://agendaculturalriodejaneiro.com/final-de-semana-no-rio-de-janeiro/",
       "ativo": true,
@@ -369,6 +404,7 @@
     {
       "id": "agendacultural:marina-da-gloria",
       "nome": "Agenda Cultural RJ — Marina da Glória",
+      "cidade": "rio",
       "tipo": "jsonld",
       "url": "https://agendaculturalriodejaneiro.com/agenda-marina-da-gloria-rj/",
       "ativo": true,
@@ -378,6 +414,7 @@
     {
       "id": "agendacultural:circo-voador",
       "nome": "Agenda Cultural RJ — Circo Voador",
+      "cidade": "rio",
       "tipo": "jsonld",
       "url": "https://agendaculturalriodejaneiro.com/agenda-circo-voador-rj/",
       "ativo": true,
@@ -387,6 +424,7 @@
     {
       "id": "agendacultural:qualistage",
       "nome": "Agenda Cultural RJ — Qualistage",
+      "cidade": "rio",
       "tipo": "jsonld",
       "url": "https://agendaculturalriodejaneiro.com/agenda-qualistage-2/",
       "ativo": true,

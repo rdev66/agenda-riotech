@@ -999,8 +999,8 @@ class TestCorreio(unittest.TestCase):
         self.assertIn("gh workflow run pages.yml --ref main", texto)
         self.assertNotIn("delete-branch: true", texto)
         self.assertNotIn("importador/correio-${{ steps.data.outputs.dia }}", texto)
-        self.assertIn("data/events.json", texto)
-        self.assertIn("data/roles.json", texto)
+        self.assertIn("data/*/events.json", texto)
+        self.assertIn("data/*/roles.json", texto)
         for nome in ("GMAIL_EVENTOS_APP_PASSWORD", "GMAIL_ROLES_APP_PASSWORD", "ANTHROPIC_API_KEY"):
             self.assertIn(nome, texto)
 
