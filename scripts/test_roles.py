@@ -487,3 +487,230 @@ class TestAgendaCulturalRegras(unittest.TestCase):
         self.assertEqual(guardados[0]["format"], "presencial")
         online = dict(futuro, format="online", url="https://agendaculturalriodejaneiro.com/events/online")
         self.assertEqual(importar.merge([], online, hoje, set(), agenda="roles"), "online")
+
+
+class TestTranslatePressEUrlAgendaCultural(unittest.TestCase):
+    """Tira tags HTML antes do unescape e normaliza /en/ e /es/ na Agenda Cultural."""
+
+    SLUG_ARENA = "arena-samba-pretinho-da-serrinha-e-convidados-na-brava-arena-jockey"
+    URL_PT = f"https://agendaculturalriodejaneiro.com/events/{SLUG_ARENA}"
+    URL_EN = f"https://agendaculturalriodejaneiro.com/en/events/{SLUG_ARENA}"
+    URL_ES = f"https://agendaculturalriodejaneiro.com/es/events/{SLUG_ARENA}"
+    TITULO_LIMPO = "Arena Samba: Pretinho da Serrinha e convidados na Brava Arena Jockey"
+    TITULO_TRP = (
+        "<trp-post-container data-trp-post-id='53844'>"
+        "Arena Samba: Pretinho da Serrinha e convidados na Brava Arena Jockey"
+        "</trp-post-container>"
+    )
+    VENUE_LIMPO = "Brava Arena Jockey, Praça Santos Dumont, 31, Lagoa, Rio de Janeiro - RJ, 22470-060"
+    VENUE_TRP = (
+        "<trp-post-container data-trp-post-id='53844'>"
+        "Brava Arena Jockey, Praça Santos Dumont, 31, Lagoa, Rio de Janeiro - RJ, 22470-060"
+        "</trp-post-container>"
+    )
+
+    def test_arena_samba_53844_titulo_venue_url_e_id_limpos(self):
+        ld = {
+            "@type": "Event",
+            "name": self.TITULO_TRP,
+            "startDate": "2026-12-03T19:00:00-03:00",
+            "endDate": "2026-12-03T20:00:00-03:00",
+            "url": self.URL_EN,
+            "location": {
+                "@type": "Place",
+                "name": self.VENUE_TRP,
+                "address": {"addressLocality": "Rio de Janeiro"},
+            },
+        }
+        ev = importar.from_jsonld(
+            ld,
+            "https://agendaculturalriodejaneiro.com/shows-rio-de-janeiro-musica-concertos/",
+            {},
+            agenda="roles",
+        )
+        self.assertEqual(ev["title"], self.TITULO_LIMPO)
+        self.assertEqual(ev["venue"], self.VENUE_LIMPO)
+        self.assertEqual(ev["url"], self.URL_PT)
+        self.assertNotIn("trp-post-container", ev["title"])
+        self.assertNotIn("trp-post-container", ev["venue"])
+
+        hoje = dt.date(2026, 11, 29)
+        lista = []
+        ev["fonte"] = "agendacultural:shows"
+        ev["via"] = "feed"
+        self.assertEqual(importar.merge(lista, ev, hoje, set(), agenda="roles"), "novo")
+        self.assertEqual(len(lista), 1)
+        self.assertEqual(
+            lista[0]["id"],
+            "2026-12-03-arena-samba-pretinho-da-serrinha-e-convidados-na",
+        )
+        self.assertNotIn("trp-post-container", lista[0]["id"])
+        self.assertEqual(lista[0]["url"], self.URL_PT)
+
+    def test_tira_tags_html_antes_do_unescape_no_titulo_e_venue(self):
+        bruto = (
+            "<trp-post-container data-trp-post-id='53844'>"
+            "Arena Samba &lt;Ao Vivo&gt; &amp; Convidados %26#8220;Rio%26#8221;"
+            "</trp-post-container>"
+        )
+        self.assertEqual(
+            importar._texto_limpo(bruto),
+            "Arena Samba <Ao Vivo> & Convidados “Rio”",
+        )
+        ld = {
+            "@type": "Event",
+            "name": bruto,
+            "startDate": "2026-12-03T19:00:00-03:00",
+            "url": self.URL_ES,
+            "location": {
+                "@type": "Place",
+                "name": "<span>Brava &lt;Arena&gt; &amp; Jockey</span>",
+                "address": {"addressLocality": "Rio de Janeiro"},
+            },
+        }
+        ev = importar.from_jsonld(ld, self.URL_ES, {}, agenda="roles")
+        self.assertEqual(ev["title"], "Arena Samba <Ao Vivo> & Convidados “Rio”")
+        self.assertEqual(ev["venue"], "Brava <Arena> & Jockey")
+        self.assertEqual(ev["url"], self.URL_PT)
+
+    def test_normaliza_en_e_es_na_url_em_urls_e_na_deduplicacao(self):
+        self.assertEqual(importar.clean_url(self.URL_EN + "/"), self.URL_PT)
+        self.assertEqual(importar.clean_url(self.URL_ES + "/?utm_source=x"), self.URL_PT)
+        self.assertEqual(
+            importar.clean_url(f"https://agendaculturalriodejaneiro.com/EN/events/{self.SLUG_ARENA}"),
+            self.URL_PT,
+        )
+        self.assertEqual(
+            importar.clean_url("https://agendaculturalriodejaneiro.com/ensaios/samba"),
+            "https://agendaculturalriodejaneiro.com/ensaios/samba",
+        )
+        self.assertEqual(
+            importar.clean_url("https://agendaculturalriodejaneiro.com/especial/samba"),
+            "https://agendaculturalriodejaneiro.com/especial/samba",
+        )
+        self.assertEqual(importar.clean_url("https://rio.websummit.com/en"), "https://rio.websummit.com/en")
+        self.assertEqual(importar.chave_url(self.URL_PT), importar.chave_url(self.URL_EN))
+        self.assertEqual(importar.chave_url(self.URL_PT), importar.chave_url(self.URL_ES))
+
+        hoje = dt.date(2026, 11, 29)
+        base = {
+            "title": self.TITULO_LIMPO,
+            "start": "2026-12-03T19:00:00-03:00",
+            "end": "2026-12-03T20:00:00-03:00",
+            "venue": self.VENUE_LIMPO,
+            "city": "Rio de Janeiro",
+            "format": "presencial",
+            "cost": {"type": "desconhecido", "text": None},
+            "registration": "inscricao",
+            "url": self.URL_EN,
+            "fonte": "agendacultural:shows",
+            "via": "feed",
+            "tags": ["samba-roda"],
+            "categoria": "festas",
+        }
+        lista = []
+        self.assertEqual(importar.merge(lista, dict(base), hoje, set(), agenda="roles"), "novo")
+        self.assertEqual(lista[0]["url"], self.URL_PT)
+        self.assertNotIn("urls", lista[0])
+
+        # Mesmo evento chegando em /es/ e em /en/ não duplica nem polui «urls».
+        self.assertEqual(
+            importar.merge(lista, dict(base, url=self.URL_ES), hoje, set(), agenda="roles"),
+            "igual",
+        )
+        self.assertEqual(
+            importar.merge(lista, dict(base, url=self.URL_EN), hoje, set(), agenda="roles"),
+            "igual",
+        )
+        self.assertEqual(len(lista), 1)
+        self.assertEqual(lista[0]["url"], self.URL_PT)
+        self.assertNotIn("urls", lista[0])
+
+        # Outro slug da mesma apresentação em /es/ e /en/ entra normalizado em «urls».
+        outra_pagina = dict(
+            base,
+            url="https://agendaculturalriodejaneiro.com/es/events/arena-samba-pretinho-extra",
+            urls=[
+                self.URL_EN,
+                "https://agendaculturalriodejaneiro.com/en/events/arena-samba-pretinho-outro",
+                "https://agendaculturalriodejaneiro.com/es/events/arena-samba-pretinho-outro",
+            ],
+        )
+        self.assertEqual(importar.merge(lista, outra_pagina, hoje, set(), agenda="roles"), "completado")
+        self.assertEqual(len(lista), 1)
+        self.assertEqual(lista[0]["url"], self.URL_PT)
+        self.assertEqual(
+            lista[0]["urls"],
+            [
+                "https://agendaculturalriodejaneiro.com/events/arena-samba-pretinho-extra",
+                "https://agendaculturalriodejaneiro.com/events/arena-samba-pretinho-outro",
+            ],
+        )
+
+        # colapsar_agendacultural junta duplicatas que diferem só por /en/ e /es/.
+        dup_en = dict(base, url=self.URL_EN)
+        dup_es = dict(base, url=self.URL_ES, title="Arena Samba Pretinho da Serrinha")
+        colapsados = importar.colapsar_agendacultural([dup_en, dup_es])
+        self.assertEqual(len(colapsados), 1)
+        self.assertEqual(colapsados[0]["url"], self.URL_PT)
+        self.assertNotIn("urls", colapsados[0])
+
+    def test_events_from_page_arena_samba_53844_e_dedup_por_url_normalizada(self):
+        page = (
+            '<html><head><script type="application/ld+json">'
+            + json.dumps({
+                "@context": "https://schema.org",
+                "@type": "Event",
+                "name": self.TITULO_TRP,
+                "startDate": "2026-12-03T19:00:00-03:00",
+                "endDate": "2026-12-03T20:00:00-03:00",
+                "url": self.URL_EN,
+                "location": {
+                    "@type": "Place",
+                    "name": self.VENUE_TRP,
+                    "address": {"addressLocality": "Rio de Janeiro"},
+                },
+            }, ensure_ascii=False)
+            + "</script></head></html>"
+        )
+        evs = importar.events_from_page(
+            page,
+            "https://agendaculturalriodejaneiro.com/shows-rio-de-janeiro-musica-concertos/",
+            "roles",
+        )
+        self.assertEqual(len(evs), 1)
+        ev = evs[0]
+        self.assertEqual(ev["title"], self.TITULO_LIMPO)
+        self.assertEqual(ev["venue"], self.VENUE_LIMPO)
+        self.assertEqual(ev["url"], self.URL_PT)
+
+        # Evento já gravado com /en/ em url e /es/ em urls é normalizado e deduplicado no merge.
+        hoje = dt.date(2026, 11, 29)
+        existentes = [{
+            "id": "2026-12-03-arena-samba-pretinho-da-serrinha-e-convidados-na",
+            "title": "Arena Samba",
+            "start": "2026-12-03T19:00:00-03:00",
+            "venue": "Brava Arena Jockey",
+            "city": "Rio de Janeiro",
+            "format": "presencial",
+            "url": self.URL_EN,
+            "urls": [
+                self.URL_ES,
+                "https://agendaculturalriodejaneiro.com/es/events/arena-samba-extra",
+            ],
+            "fonte": "agendacultural:shows",
+            "via": "feed",
+            "tags": ["samba-roda"],
+            "categoria": "festas",
+            "vistos": [{"fonte": "agendacultural:shows", "via": "feed", "data": "2026-11-28"}],
+        }]
+        chegando = dict(ev, fonte="agendacultural:shows", via="feed", url=self.URL_ES)
+        self.assertEqual(importar.merge(existentes, chegando, hoje, set(), agenda="roles"), "completado")
+        self.assertEqual(len(existentes), 1)
+        self.assertEqual(existentes[0]["url"], self.URL_PT)
+        self.assertEqual(
+            existentes[0]["urls"],
+            ["https://agendaculturalriodejaneiro.com/events/arena-samba-extra"],
+        )
+
+
