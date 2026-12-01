@@ -9388,6 +9388,51 @@
       "capacidade": 10000
     },
     {
+      "title": "System of a Down + Faith No More no Maracanã",
+      "start": "2027-01-15T20:00:00-03:00",
+      "time_known": false,
+      "venue": "Estádio do Maracanã",
+      "address": "Av. Pres. Castelo Branco, Portão 3, Maracanã, Rio de Janeiro - RJ",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://www.musicaviajante.com.br/noticias/agenda/shows-internacionais-no-brasil-em-2027-veja-todos-os-shows-confirmados/",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "System of a Down e Faith No More no Maracanã.",
+        "en": "System of a Down and Faith No More at Maracanã."
+      },
+      "tags": [
+        "shows",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "bairro": "Maracanã",
+      "source": "Curadoria manual",
+      "categoria": "shows",
+      "idioma": "pt",
+      "added": "2026-12-01",
+      "urls": [
+        "https://www.musicaviajante.com.br/noticias/agenda/shows-internacionais-no-brasil-em-2027-veja-todos-os-shows-confirmados/"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-01"
+        }
+      ],
+      "id": "2027-01-15-system-of-a-down-faith-no-more-no-maracana",
+      "capacidade": 78000
+    },
+    {
       "title": "Ensaios técnicos da Série Ouro — Carnaval 2027",
       "start": "2027-01-15T21:00:00-03:00",
       "end": "2027-01-17T23:59:00-03:00",
@@ -9894,6 +9939,51 @@
         "en": "A relaxed, in-person English conversation meetup every Saturday, 10:30 AM to 12:00 PM, at the café of Livraria Travessa in Botafogo. Open to all levels, locals and foreigners, up to 16 people.",
         "es": "Encuentro presencial y relajado para practicar inglés cada sábado, de 10:30 a 12:00, en el café de Livraria Travessa en Botafogo. Abierto a todos los niveles, locales y extranjeros, hasta 16 personas."
       }
+    },
+    {
+      "title": "Rush no Estádio Nilton Santos (Engenhão)",
+      "start": "2027-01-30T20:00:00-03:00",
+      "time_known": false,
+      "venue": "Estádio Nilton Santos (Engenhão)",
+      "address": "R. José dos Reis, 425, Engenho de Dentro, Rio de Janeiro - RJ",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://radiocns.com/agenda-de-shows-2027/",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Rush volta ao Brasil depois de 16 anos; data única no Rio.",
+        "en": "Rush returns to Brazil after 16 years; only Rio date."
+      },
+      "tags": [
+        "shows",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "bairro": "Engenho de Dentro",
+      "source": "Curadoria manual",
+      "categoria": "shows",
+      "idioma": "pt",
+      "added": "2026-12-01",
+      "urls": [
+        "https://radiocns.com/agenda-de-shows-2027/"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-01"
+        }
+      ],
+      "id": "2027-01-30-rush-no-estadio-nilton-santos-engenhao",
+      "capacidade": 45000
     },
     {
       "title": "Buena Vista no CIRCO VOADOR - RJ",
