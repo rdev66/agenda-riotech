@@ -192,8 +192,7 @@
         "pt": "O Museu de Arte Moderna do Rio de Janeiro apresenta Projeto parquinho, instalação da artista e professora Andréa Hygino com curadoria de Phelipe Rezende. Criado para o foyer do museu, o trabalho reúne cinco peças que…"
       },
       "tags": [
-        "exposicoes",
-        "grande"
+        "exposicoes"
       ],
       "status": "confirmado",
       "descricao_completa": "O Museu de Arte Moderna do Rio de Janeiro apresenta Projeto parquinho, instalação da artista e professora Andréa Hygino com curadoria de Phelipe Rezende. Criado para o foyer do museu, o trabalho reúne cinco peças que aproximam objetos de um parque infantil de elementos do mobiliário escolar. A obra investiga relações entre educação, infância e espaço coletivo. A exposição integra a programação do Espaço Petrobras e permanece em cartaz até março de 2027. Data: 17/10/2026 a 14/03/2027 Horário: Quarta a sábado, 10h às 18h; domingo, 11h às 18h (10h-11h reservado à visitação acessível indicada pelo MAM). Último acesso 17h30. Fechado em 11/12 e de 21/12 a 05/01. Local: MAM Rio, Avenida Infante Dom Henrique, 85, Parque do Flamengo, Rio de Janeiro - RJ Ingressos: Gratuito Ingressos e funcionamento: https://mam.rio/visite/ingressos/ Informações e ingressos: https://mam.rio/programacao/andrea-hygino/ Imagem: Fabio Souza / MAM Rio Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
@@ -210,8 +209,7 @@
           "via": "feed",
           "data": "2026-11-28"
         }
-      ],
-      "capacidade": 10000
+      ]
     },
     {
       "title": "Centro Cultural Candido Mendes inaugura exposição da artista Fernanda Leme",
@@ -646,8 +644,7 @@
         "pt": "Meetup de Corrida Rio de Janeiro pessoal correremos todas as terças e quintas as 19:30. corrida tranquila, pois a ideia eh tornar isso um hábito, que posso garantir que eh muito bom. pace entre 5:30 e 6:30, dependendo…"
       },
       "tags": [
-        "corrida",
-        "massivo"
+        "corrida"
       ],
       "status": "confirmado",
       "categoria": "ao-ar-livre",
@@ -669,8 +666,7 @@
         "pt": "Encontro de corrida no Rio de Janeiro, no Maracanã, às terças e quintas às 19:30, com ritmo tranquilo entre 5:30 e 6:30 por km, conforme o grupo que aparecer. A proposta é criar o hábito de correr juntos.",
         "en": "Running meetup in Rio de Janeiro, at Maracanã, every Tuesday and Thursday at 7:30 PM, at a relaxed pace of 5:30 to 6:30 per km depending on who shows up. The goal is to build a running habit together.",
         "es": "Encuentro de running en Río de Janeiro, en el Maracanã, los martes y jueves a las 19:30, con ritmo tranquilo de 5:30 a 6:30 por km según quien llegue. La idea es crear el hábito de correr juntos."
-      },
-      "capacidade": 78000
+      }
     },
     {
       "title": "Primeiro encontro de apresentação ",
@@ -1282,8 +1278,7 @@
         "pt": "Meetup de Corrida Rio de Janeiro pessoal correremos todas as terças e quintas as 19:30. corrida tranquila, pois a ideia eh tornar isso um hábito, que posso garantir que eh muito bom. pace entre 5:30 e 6:30, dependendo…"
       },
       "tags": [
-        "corrida",
-        "massivo"
+        "corrida"
       ],
       "status": "confirmado",
       "categoria": "ao-ar-livre",
@@ -1305,8 +1300,7 @@
         "pt": "Encontro de corrida no Rio de Janeiro, no Maracanã, toda terça e quinta às 19:30, para corridas tranquilas com pace entre 5:30 e 6:30 min/km, conforme o grupo que aparecer. A proposta é criar o hábito de correr juntos.",
         "en": "Running meetup in Rio de Janeiro, at the Maracanã, every Tuesday and Thursday at 19:30, for relaxed runs at a pace between 5:30 and 6:30 min/km, depending on who shows up. The goal is to build a running habit together.",
         "es": "Encuentro de running en Río de Janeiro, en el Maracanã, todos los martes y jueves a las 19:30, para carreras tranquilas con ritmo entre 5:30 y 6:30 min/km, según el grupo que llegue. La idea es crear el hábito de correr juntos."
-      },
-      "capacidade": 78000
+      }
     },
     {
       "title": "Descalços no Parque no Teatro Clara Nunes",
@@ -3269,8 +3263,7 @@
         "pt": "Meetup de Corrida Rio de Janeiro pessoal correremos todas as terças e quintas as 19:30. corrida tranquila, pois a ideia eh tornar isso um hábito, que posso garantir que eh muito bom. pace entre 5:30 e 6:30, dependendo…"
       },
       "tags": [
-        "corrida",
-        "massivo"
+        "corrida"
       ],
       "status": "confirmado",
       "categoria": "ao-ar-livre",
@@ -3292,8 +3285,7 @@
         "pt": "Encontro de corrida no Rio de Janeiro, no Maracanã, toda terça e quinta às 19:30, em ritmo tranquilo (entre 5:30 e 6:30 por km), para criar o hábito de correr em grupo.",
         "en": "Casual running meetup in Rio de Janeiro, at the Maracanã, every Tuesday and Thursday at 19:30, at an easy pace (between 5:30 and 6:30 per km), aimed at building a regular running habit as a group.",
         "es": "Encuentro de running casual en Río de Janeiro, en el Maracanã, todos los martes y jueves a las 19:30, a ritmo tranquilo (entre 5:30 y 6:30 por km), para crear el hábito de correr en grupo."
-      },
-      "capacidade": 78000
+      }
     },
     {
       "title": "Conversação no Instituto Movimento em São Gonçalo",
@@ -3549,8 +3541,7 @@
         "pt": "Meetup de Corrida Rio de Janeiro pessoal correremos todas as terças e quintas as 19:30. corrida tranquila, pois a ideia eh tornar isso um hábito, que posso garantir que eh muito bom. pace entre 5:30 e 6:30, dependendo…"
       },
       "tags": [
-        "corrida",
-        "massivo"
+        "corrida"
       ],
       "status": "confirmado",
       "categoria": "ao-ar-livre",
@@ -3572,8 +3563,7 @@
         "pt": "Encontro de corrida no Maracanã, no Rio de Janeiro, às terças e quintas, às 19:30, com ritmo tranquilo entre 5:30 e 6:30 min/km, conforme o grupo presente. A proposta é criar o hábito de correr e incentivar uns aos outros.",
         "en": "Running meetup at the Maracanã in Rio de Janeiro, every Tuesday and Thursday at 19:30, at an easy pace of 5:30 to 6:30 min/km depending on who shows up. The goal is to build a running habit and motivate each other.",
         "es": "Encuentro de running en el Maracanã, en Río de Janeiro, los martes y jueves a las 19:30, a un ritmo tranquilo de 5:30 a 6:30 min/km según quién llegue. El objetivo es crear el hábito de correr y motivarse entre todos."
-      },
-      "capacidade": 78000
+      }
     },
     {
       "title": "Arena Samba: Pretinho da Serrinha e convidados na Brava Arena Jockey",
@@ -4472,8 +4462,7 @@
       },
       "tags": [
         "eletronica",
-        "festa-popular",
-        "grande"
+        "festa-popular"
       ],
       "status": "confirmado",
       "descricao_completa": "O Cocada Boat abre a temporada de verão 2026/2027 com uma festa em embarcação a partir da Marina da Glória. A proposta é dedicada às vertentes de house e disco, com música ao longo da tarde. A programação anunciada reúne Cocada Music, Leo Janeiro, Bernardo Campos e MOONSHN. A capacidade é limitada e os participantes devem conferir as regras de embarque na bilheteria. Data: 05/12/2026 Horário: 13h às 20h. Local: Axia Marina da Glória, Avenida Infante Dom Henrique, s/n, Glória, Rio de Janeiro - RJ Ingressos: Consulte a bilheteria. Organização: Cocada Music e Bloco Me Gusta. Informações e ingressos: https://shotgun.live/pt-br/events/cocada-boat-05-12-2026 Imagem: Cartaz oficial / Shotgun Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
@@ -4500,8 +4489,7 @@
         "pt": "Festa em embarcação com música house e disco, de 13h às 20h do dia 05/12/2026, saindo da Marina da Glória, no Rio de Janeiro. A programação anunciada tem Cocada Music, Leo Janeiro, Bernardo Campos e MOONSHN; a capacidade é limitada.",
         "en": "Boat party with house and disco music, from 1pm to 8pm on 05/12/2026, departing from Marina da Glória in Rio de Janeiro. Announced lineup: Cocada Music, Leo Janeiro, Bernardo Campos and MOONSHN; capacity is limited.",
         "es": "Fiesta en barco con música house y disco, de 13h a 20h del 05/12/2026, con salida desde la Marina da Glória en Río de Janeiro. Programación anunciada: Cocada Music, Leo Janeiro, Bernardo Campos y MOONSHN; el aforo es limitado."
-      },
-      "capacidade": 10000
+      }
     },
     {
       "title": "Fábio Jr, Roupa Nova e Paulo Ricardo celebram grandes sucessos no Clássicos do Brasil",
@@ -5297,8 +5285,7 @@
         "en": "Cocada boat party with Cuscuz from Marina da Glória. Boarding time on RA."
       },
       "tags": [
-        "eletronica",
-        "grande"
+        "eletronica"
       ],
       "status": "confirmado",
       "bairro": "Glória",
@@ -5318,8 +5305,7 @@
           "data": "2026-12-01"
         }
       ],
-      "id": "2026-12-05-cocada-boat-convida-cuscuz",
-      "capacidade": 10000
+      "id": "2026-12-05-cocada-boat-convida-cuscuz"
     },
     {
       "title": "Frisson recebe DJ Nino Carlo",
@@ -5701,8 +5687,7 @@
         "pt": "Meetup de Corrida Rio de Janeiro pessoal correremos todas as terças e quintas as 19:30. corrida tranquila, pois a ideia eh tornar isso um hábito, que posso garantir que eh muito bom. pace entre 5:30 e 6:30, dependendo…"
       },
       "tags": [
-        "corrida",
-        "massivo"
+        "corrida"
       ],
       "status": "confirmado",
       "categoria": "ao-ar-livre",
@@ -5724,8 +5709,7 @@
         "pt": "Encontro de corrida no Rio de Janeiro, no Maracanã, toda terça e quinta às 19:30. A corrida é tranquila, com pace entre 5:30 e 6:30 min/km conforme quem aparecer, para criar o hábito de correr em grupo.",
         "en": "Casual running meetup in Rio de Janeiro, at the Maracanã, every Tuesday and Thursday at 19:30. Runs are relaxed, at a pace of 5:30 to 6:30 min/km depending on who shows up, to build a regular running habit as a group.",
         "es": "Encuentro de running en Río de Janeiro, en el Maracanã, todos los martes y jueves a las 19:30. Las carreras son tranquilas, con un ritmo de 5:30 a 6:30 min/km según quién llegue, para crear el hábito de correr en grupo."
-      },
-      "capacidade": 78000
+      }
     },
     {
       "title": "Primeiro encontro de apresentação ",
@@ -6025,8 +6009,7 @@
         "pt": "Meetup de Corrida Rio de Janeiro pessoal correremos todas as terças e quintas as 19:30. corrida tranquila, pois a ideia eh tornar isso um hábito, que posso garantir que eh muito bom. pace entre 5:30 e 6:30, dependendo…"
       },
       "tags": [
-        "corrida",
-        "massivo"
+        "corrida"
       ],
       "status": "confirmado",
       "categoria": "ao-ar-livre",
@@ -6048,8 +6031,7 @@
         "pt": "Encontro de corrida no Rio de Janeiro, no Maracanã, toda terça e quinta às 19:30. Corrida tranquila, com ritmo entre 5:30 e 6:30 por km, para criar o hábito e incentivar uns aos outros.",
         "en": "Running meetup in Rio de Janeiro, at the Maracanã, every Tuesday and Thursday at 7:30 PM. Relaxed runs at a pace of 5:30 to 6:30 per km, meant to build a habit and encourage one another.",
         "es": "Encuentro de running en Río de Janeiro, en el Maracanã, todos los martes y jueves a las 19:30. Carreras tranquilas, a un ritmo de 5:30 a 6:30 por km, para crear el hábito y animarse entre sí."
-      },
-      "capacidade": 78000
+      }
     },
     {
       "title": "Rio Speaks English",
@@ -6420,8 +6402,7 @@
         "pt": "A praia de Copacabana recebe uma etapa do circuito Rei e Rainha do Mar, com competições de natação em águas abertas, corrida na areia, biatlo e revezamentos. A programação distribui provas por dois dias e contempla…"
       },
       "tags": [
-        "corrida",
-        "massivo"
+        "corrida"
       ],
       "status": "confirmado",
       "descricao_completa": "A praia de Copacabana recebe uma etapa do circuito Rei e Rainha do Mar, com competições de natação em águas abertas, corrida na areia, biatlo e revezamentos. A programação distribui provas por dois dias e contempla diferentes níveis de experiência. As modalidades infantis também fazem parte do encontro, com distâncias adaptadas às faixas etárias. No sábado, o calendário começa com o Super Challenge de 10 km; no domingo, as provas incluem percursos de natação de 1, 2 e 3,5 km. A edição destaca a relação com o oceano e a vida marinha. Data: 12/12/2026 a 13/12/2026 Horário: 06:20 a 09:30 Local: Praia de Copacabana, Posto 5, Rio de Janeiro - RJ Ingressos: Consulte inscrições por modalidade no site oficial. Primeira largada em 12/12 às 6h20; em 13/12, a partir das 7h, com última largada anunciada às 9h30. Consulte horários e regras de cada prova. A data final do calendário corresponde à última largada, não ao encerramento. Ingressos e informações: https://reierainhadomar.com.br/etapas/copacabana-2026/ Imagem: divulgação / Visit Rio / Rei e Rainha do Mar Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
@@ -6438,8 +6419,7 @@
           "via": "feed",
           "data": "2026-11-28"
         }
-      ],
-      "capacidade": 1000000
+      ]
     },
     {
       "title": "Corrida na Quinta da Boa Vista",
@@ -7504,8 +7484,7 @@
         "pt": "Meetup de Corrida Rio de Janeiro pessoal correremos todas as terças e quintas as 19:30. corrida tranquila, pois a ideia eh tornar isso um hábito, que posso garantir que eh muito bom. pace entre 5:30 e 6:30, dependendo…"
       },
       "tags": [
-        "corrida",
-        "massivo"
+        "corrida"
       ],
       "status": "confirmado",
       "categoria": "ao-ar-livre",
@@ -7530,8 +7509,7 @@
       },
       "urls": [
         "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/317584733"
-      ],
-      "capacidade": 78000
+      ]
     },
     {
       "title": "Mundo Lingo Rio - Botafogo",
@@ -7603,8 +7581,7 @@
         "pt": "Meetup de Corrida Rio de Janeiro pessoal correremos todas as terças e quintas as 19:30. corrida tranquila, pois a ideia eh tornar isso um hábito, que posso garantir que eh muito bom. pace entre 5:30 e 6:30, dependendo…"
       },
       "tags": [
-        "corrida",
-        "massivo"
+        "corrida"
       ],
       "status": "confirmado",
       "categoria": "ao-ar-livre",
@@ -7629,8 +7606,7 @@
       },
       "urls": [
         "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/317610403"
-      ],
-      "capacidade": 78000
+      ]
     },
     {
       "title": "Rio Speaks English",
@@ -8196,8 +8172,7 @@
         "pt": "Meetup de Corrida Rio de Janeiro pessoal correremos todas as terças e quintas as 19:30. corrida tranquila, pois a ideia eh tornar isso um hábito, que posso garantir que eh muito bom. pace entre 5:30 e 6:30, dependendo…"
       },
       "tags": [
-        "corrida",
-        "massivo"
+        "corrida"
       ],
       "status": "confirmado",
       "categoria": "ao-ar-livre",
@@ -8219,8 +8194,7 @@
         "pt": "Encontro de corrida no Rio de Janeiro, no Maracanã, às terças e quintas às 19:30. Corrida tranquila, em grupo, com ritmo entre 5:30 e 6:30 por km, para criar o hábito de correr.",
         "en": "Group running meetup in Rio de Janeiro, at the Maracanã, on Tuesdays and Thursdays at 19:30. A relaxed run aimed at building a regular habit, at a pace between 5:30 and 6:30 per km.",
         "es": "Encuentro de running en Río de Janeiro, en el Maracanã, los martes y jueves a las 19:30. Carrera tranquila en grupo, con ritmo entre 5:30 y 6:30 por km, para crear el hábito de correr."
-      },
-      "capacidade": 78000
+      }
     },
     {
       "title": "Mundo Lingo Rio - Botafogo",

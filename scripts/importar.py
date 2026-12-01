@@ -2643,33 +2643,59 @@ def _hay_recinto(texto: str | None) -> str:
     return f" {limpo} " if limpo else ""
 
 
+CATEGORIAS_TAMANHO = ("shows", "festas")
+_RE_PRAIA_COPACABANA = re.compile(r"reveillon|palco rio|natal em copacabana|show")
+_RE_EMBARCADO = re.compile(r"\b(boat|barco|a bordo)\b")
+
+
+def _texto_sem_acento(*partes: object) -> str:
+    return " ".join(_sem_acento(str(p)) for p in partes if isinstance(p, str) and p.strip())
+
+
+def _casa_recinto(recintos: dict, texto: str) -> tuple[int, str] | None:
+    hay = _hay_recinto(texto)
+    if not hay:
+        return None
+    melhor: tuple[int, str] | None = None
+    melhor_len = 0
+    for nome, cap in recintos.items():
+        if not isinstance(cap, int) or isinstance(cap, bool) or cap <= 0:
+            continue
+        chave = re.sub(r"[^a-z0-9]+", " ", _sem_acento(str(nome))).strip()
+        if chave and f" {chave} " in hay and len(chave) > melhor_len:
+            melhor = (cap, chave)
+            melhor_len = len(chave)
+    return melhor
+
+
 def capacidade_do_recinto(ev: dict, cidade: dict | None = None) -> int | None:
-    """Capacidade aproximada se venue/address/title casar com um recinto da cidade."""
+    """Capacidade aproximada do recinto, ou None se o rolê não se aplica.
+
+    Só shows e festas, e não os de Meetup. Procura em venue + address; o título
+    só vale se os dois estão vazios. Praia de Copacabana exige réveillon, Palco
+    Rio, Natal em Copacabana ou show. Boat/barco/a bordo nunca contam.
+    """
     cid = cidade if isinstance(cidade, dict) else validar.CIDADE
     recintos = cid.get("recintos") if isinstance(cid, dict) else None
     if not isinstance(recintos, dict) or not recintos:
         return None
-    hay = _hay_recinto(
-        " ".join(
-            str(p)
-            for p in (ev.get("venue"), ev.get("address"), ev.get("title"))
-            if isinstance(p, str) and p.strip()
-        )
-    )
-    if not hay:
+    if ev.get("categoria") not in CATEGORIAS_TAMANHO:
         return None
-    melhor_cap: int | None = None
-    melhor_len = 0
-    for nome, cap in recintos.items():
-        if not isinstance(cap, int) or cap <= 0:
-            continue
-        chave = re.sub(r"[^a-z0-9]+", " ", _sem_acento(str(nome))).strip()
-        if not chave:
-            continue
-        if f" {chave} " in hay and len(chave) > melhor_len:
-            melhor_cap = cap
-            melhor_len = len(chave)
-    return melhor_cap
+    if str(ev.get("fonte") or "").startswith("meetup:"):
+        return None
+    local = _texto_sem_acento(ev.get("venue"), ev.get("address"))
+    if not local.strip():
+        local = _texto_sem_acento(ev.get("title"))
+    achou = _casa_recinto(recintos, local)
+    if achou is None:
+        return None
+    cap, chave = achou
+    completo = _texto_sem_acento(ev.get("title"), ev.get("venue"), ev.get("address"))
+    if _RE_EMBARCADO.search(completo):
+        return None
+    if chave == "praia de copacabana" and not _RE_PRAIA_COPACABANA.search(completo):
+        return None
+    return cap
 
 
 def tag_tamanho(capacidade: int | None) -> str | None:
@@ -2684,30 +2710,26 @@ def tag_tamanho(capacidade: int | None) -> str | None:
 
 
 def aplicar_tamanho_recinto(ev: dict, cidade: dict | None = None) -> bool:
-    """Grava capacidade e tag massivo/grande se o local casar. Idempotente.
-
-    Sem match, não remove tags nem capacidade já gravadas à mão.
-    """
+    """Grava capacidade e tag massivo/grande, ou tira os dois se não se aplica. Idempotente."""
     if not isinstance(ev, dict):
         return False
     cap = capacidade_do_recinto(ev, cidade)
-    if cap is None:
-        return False
     mudou = False
+    tags = [t for t in (ev.get("tags") or []) if isinstance(t, str)]
+    sem_tamanho = [t for t in tags if t not in TAGS_TAMANHO]
+    if cap is None:
+        if "capacidade" in ev:
+            del ev["capacidade"]
+            mudou = True
+        if sem_tamanho != tags:
+            ev["tags"] = sem_tamanho
+            mudou = True
+        return mudou
     if ev.get("capacidade") != cap:
         ev["capacidade"] = cap
         mudou = True
     desejada = tag_tamanho(cap)
-    tags = [t for t in (ev.get("tags") or []) if isinstance(t, str)]
-    sem_tamanho = [t for t in tags if t not in TAGS_TAMANHO]
-    if desejada:
-        novas = sem_tamanho + [desejada]
-        if desejada not in novas[:6]:
-            novas = sem_tamanho[:5] + [desejada]
-        else:
-            novas = novas[:6]
-    else:
-        novas = sem_tamanho[:6]
+    novas = sem_tamanho[:5] + [desejada] if desejada and len(sem_tamanho) >= 6 else sem_tamanho + ([desejada] if desejada else [])
     if novas != tags:
         ev["tags"] = novas
         mudou = True
