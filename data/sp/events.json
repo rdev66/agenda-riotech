@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "events": [
     {
       "title": "Cloud Sessions #4 - Gestão de Nuvem e IA [Exclusivo para CTOs]",
@@ -78,7 +78,12 @@
           "via": "feed",
           "data": "2026-11-30"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Meetup presencial e no YouTube, na FIAP Paulista (SP), dia 01/12, das 19h às 20h30. Debate sobre o papel do engenheiro de software na era da IA, do código gerado até sistemas seguros e em produção, com professores e profissionais.",
+        "en": "In-person and YouTube meetup at FIAP Paulista (São Paulo) on 12/01, 7pm to 8:30pm. Discussion on the software engineer's role in the AI era, from generated code to secure, reliable systems in production, with professors and professionals.",
+        "es": "Meetup presencial y por YouTube en FIAP Paulista (São Paulo), el 01/12, de 19:00 a 20:30. Debate sobre el papel del ingeniero de software en la era de la IA, desde el código generado hasta sistemas seguros y en producción."
+      }
     },
     {
       "title": "Construindo IA em Escala: da Engenharia ao Impacto no Cliente",

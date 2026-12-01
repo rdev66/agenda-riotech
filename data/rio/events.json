@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "events": [
     {
       "title": "III Ciclo do programa SandBox.Rio",
@@ -7032,6 +7032,48 @@
         "en": "AWS User Group Rio meetup on December 9 at FIAP in Botafogo, Rio de Janeiro, recapping AWS re:Invent. AWS Hero Filipe Barreto shares what he saw in Las Vegas, upcoming market trends, and how to apply them on AWS.",
         "es": "Encuentro del AWS User Group Rio el 9 de diciembre en FIAP, Botafogo (Río de Janeiro), con un resumen del AWS re:Invent. El AWS Hero Filipe Barreto comparte lo que vio en Las Vegas, las próximas tendencias y cómo aplicarlas en AWS."
       }
+    },
+    {
+      "title": "🎉 Confraternização das Comunidades Tech do Rio — Fechamento 2026",
+      "start": "2026-12-09T19:30:00-03:00",
+      "end": "2026-12-09T23:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/gdgriodejaneiro/events/317658434",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "GDG Rio de Janeiro 🎉 Confraternização das Comunidades Tech do Rio — Fechamento 2026 2026 foi um ano e tanto. Teve meetup, workshop, palestra, live, deploy na sexta-feira e muito café. Agora é hora de fechar o ano do…"
+      },
+      "tags": [
+        "web",
+        "cloud",
+        "games",
+        "networking",
+        "meetup"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "GDG Rio de Janeiro\n🎉 Confraternização das Comunidades Tech do Rio — Fechamento 2026\n\n2026 foi um ano e tanto. Teve meetup, workshop, palestra, live, deploy na sexta-feira e muito café. Agora é hora de fechar o ano do jeito certo: todo mundo junto, num bar, celebrando!\n\nO GDG Rio de Janeiro, o CNCF Rio de Janeiro e o Docker Rio de Janeiro chamam a galera de todas as comunidades de tecnologia do Rio de Janeiro para uma noite de confraternização. Não tem palestra, não tem slide, não tem kubectl. Só boa conversa, networking, reencontro com quem fez as comunidades acontecerem este ano e um brinde a 2027.\n\n🏳️‍🌈 Por que o Oscar Selvagem?\nEscolhemos o lugar de propósito. O Oscar Selvagem é uma homenagem ao escritor e poeta Oscar Wilde. É um pub feito para acolher gente feliz, criativa e livre de rótulos, e virou um dos corações da boemia de Botafogo. É também uma casa LGBTQIAPN+, com programação para a comunidade, com destaque para o Love Mistakes Karaoke, que rola toda sexta-feira com drags no comando.\n\nEspaços assim são raros e precisam da gente para continuar de pé. Comunidade de tecnologia também é sobre isso: apoiar quem cria lugares seguros, diversos e acolhedores na nossa cidade.\n\n🍻 Consumação + ajuda para o bar\nAs comunidades vão entrar com R$ 1.000,00 de consumação. Esse valor é a nossa forma de ajudar a manter o Oscar Selvagem de pé. É o total para o grupo, não é por pessoa. Quando ele acabar, cada um paga o seu.\n\nNo dia também vai ter arrecadação de doações para o bar. Quem puder e quiser contribuir, qualquer valor ajuda. E consumir lá já é uma ajuda enorme. 💜\n\n📅 Quando: quarta-feira, 9 de dezembro de 2026🕢 Horário: a partir das 19h30, quando o bar abre📍 Onde: Oscar Selvagem Pub, Rua Paulo Barreto, 121, Botafogo, Rio de Janeiro, RJ\n\nConfirma presença aqui no Meetup para a gente ter uma ideia de quantas pessoas vão. Traz quem você quiser: amigo, colega de trabalho, aquele dev que vive dizendo que \"um dia vai num meetup\".\n\nEste é um espaço de respeito. Todo mundo é bem-vindo, e preconceito fica do lado de fora. 🌈\n\nNos vemos lá! 🐳☁️💙\n\nAgenda\n\n---\n\nHosted By\n\nCamilla Martins, Organizer\n\nLarissa de Oliveira, Community Manager\n\n🔹 My name is Larissa de Oliveira 👩🏻\n\n🔹 I'm degree Systems Analysis and Developer at Descomplica College 👩🏻‍🎓\n\n🔹 Study Programming and Software Development since I was 12 years old and started working in the technology area in 2019 👩🏻‍💻\n\n🔹 Full Stack Web Developer by Digital House Brasil 📚\n\n🔹 I'm Community Manager\n\n🔹 I'm passionate about games, movie and series streams, football and learning new things 💁🏻‍♀️\n\nademario Santana, GDG Organizer\n\nComplete your event RSVP here: https://gdg.community.dev/events/details/google-gdg-rio-de-janeiro-presents-confraternizacao-das-comunidades-tech-do-rio-fechamento-2026/.",
+      "source": "GDG Rio de Janeiro (Meetup)",
+      "fonte": "meetup:gdgriodejaneiro",
+      "via": "feed",
+      "id": "2026-12-09-confraternizacao-das-comunidades-tech-do-rio-fec",
+      "added": "2026-12-01",
+      "vistos": [
+        {
+          "fonte": "meetup:gdgriodejaneiro",
+          "via": "feed",
+          "data": "2026-12-01"
+        }
+      ]
     },
     {
       "title": "Maravalley convida | Masterclass para servidores públicos",
