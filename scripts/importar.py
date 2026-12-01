@@ -231,6 +231,9 @@ CATEGORIA_TAG = {
     "cultura": "palestras",
     "ao-ar-livre": "trilha",
 }
+CAPACIDADE_MASSIVO = 20000
+CAPACIDADE_GRANDE = 5000
+TAGS_TAMANHO = ("massivo", "grande")
 
 
 # ---------------------------------------------------------------- utilidades
@@ -2564,6 +2567,7 @@ def merge(existing: list[dict], new: dict, today: dt.date, descartadas: set[str]
             mudou = aplicar_agendacultural(e) or mudou
             mudou = _herdar_custo_agendacultural(e, new) or mudou
             mudou = _aplicar_origem(e, new, today.isoformat()) or mudou
+            mudou = aplicar_tamanho_recinto(e, cid_obj) or mudou
             return "completado" if mudou else "igual"
         if _mesmo_evento(new, e, historico):
             payload, alongou = _sem_encolher_intervalo(e, new)
@@ -2574,6 +2578,8 @@ def merge(existing: list[dict], new: dict, today: dt.date, descartadas: set[str]
             mudou = aplicar_agendacultural(e) or mudou
             mudou = _herdar_custo_agendacultural(e, payload) or mudou
             mudou = _aplicar_origem(e, payload, today.isoformat()) or mudou
+            if agenda == "roles":
+                mudou = aplicar_tamanho_recinto(e, cid_obj) or mudou
             return "completado" if mudou else "igual"
         if dias_consecutivos(new, e):
             mudou = _fundir_dias(e, new, existing)
@@ -2581,6 +2587,8 @@ def merge(existing: list[dict], new: dict, today: dt.date, descartadas: set[str]
             payload.pop("start", None)
             payload.pop("end", None)
             mudou = _aplicar_origem(e, payload, today.isoformat()) or mudou
+            if agenda == "roles":
+                mudou = aplicar_tamanho_recinto(e, cid_obj) or mudou
             return "completado" if mudou else "igual"
 
     if any(_chave_bate(new, item) for item in (outra or [])):
@@ -2599,6 +2607,8 @@ def merge(existing: list[dict], new: dict, today: dt.date, descartadas: set[str]
     new["source"] = new.get("source") or urllib.parse.urlsplit(new.get("url") or "").netloc.replace("www.", "")
     new["added"] = today.isoformat()
     _aplicar_origem(new, new, new["added"])
+    if agenda == "roles":
+        aplicar_tamanho_recinto(new, cid_obj)
     existing.append(new)
     return "novo"
 
@@ -2625,6 +2635,83 @@ def agenda_e_categoria(corpo: str) -> tuple[str, str | None]:
             categoria = valor
             break
     return agenda, categoria
+
+
+def _hay_recinto(texto: str | None) -> str:
+    """Texto sem acento, só letras/números, com espaços nas bordas."""
+    limpo = re.sub(r"[^a-z0-9]+", " ", _sem_acento(texto or "")).strip()
+    return f" {limpo} " if limpo else ""
+
+
+def capacidade_do_recinto(ev: dict, cidade: dict | None = None) -> int | None:
+    """Capacidade aproximada se venue/address/title casar com um recinto da cidade."""
+    cid = cidade if isinstance(cidade, dict) else validar.CIDADE
+    recintos = cid.get("recintos") if isinstance(cid, dict) else None
+    if not isinstance(recintos, dict) or not recintos:
+        return None
+    hay = _hay_recinto(
+        " ".join(
+            str(p)
+            for p in (ev.get("venue"), ev.get("address"), ev.get("title"))
+            if isinstance(p, str) and p.strip()
+        )
+    )
+    if not hay:
+        return None
+    melhor_cap: int | None = None
+    melhor_len = 0
+    for nome, cap in recintos.items():
+        if not isinstance(cap, int) or cap <= 0:
+            continue
+        chave = re.sub(r"[^a-z0-9]+", " ", _sem_acento(str(nome))).strip()
+        if not chave:
+            continue
+        if f" {chave} " in hay and len(chave) > melhor_len:
+            melhor_cap = cap
+            melhor_len = len(chave)
+    return melhor_cap
+
+
+def tag_tamanho(capacidade: int | None) -> str | None:
+    """massivo (≥20000), grande (≥5000) ou None."""
+    if not isinstance(capacidade, int):
+        return None
+    if capacidade >= CAPACIDADE_MASSIVO:
+        return "massivo"
+    if capacidade >= CAPACIDADE_GRANDE:
+        return "grande"
+    return None
+
+
+def aplicar_tamanho_recinto(ev: dict, cidade: dict | None = None) -> bool:
+    """Grava capacidade e tag massivo/grande se o local casar. Idempotente.
+
+    Sem match, não remove tags nem capacidade já gravadas à mão.
+    """
+    if not isinstance(ev, dict):
+        return False
+    cap = capacidade_do_recinto(ev, cidade)
+    if cap is None:
+        return False
+    mudou = False
+    if ev.get("capacidade") != cap:
+        ev["capacidade"] = cap
+        mudou = True
+    desejada = tag_tamanho(cap)
+    tags = [t for t in (ev.get("tags") or []) if isinstance(t, str)]
+    sem_tamanho = [t for t in tags if t not in TAGS_TAMANHO]
+    if desejada:
+        novas = sem_tamanho + [desejada]
+        if desejada not in novas[:6]:
+            novas = sem_tamanho[:5] + [desejada]
+        else:
+            novas = novas[:6]
+    else:
+        novas = sem_tamanho[:6]
+    if novas != tags:
+        ev["tags"] = novas
+        mudou = True
+    return mudou
 
 
 def aplicar_padrao(ev: dict, fonte: dict | None, categoria_hint: str | None = None) -> bool:

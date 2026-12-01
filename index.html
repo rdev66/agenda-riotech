@@ -140,6 +140,12 @@ button { font: inherit; color: inherit; }
 .agenda-note[hidden] { display: none; }
 .badge.age, .badge.lang { background: var(--chip); color: var(--ink); }
 .badge.cancel { background: var(--chip); color: var(--muted); }
+.badge.massivo {
+  background: var(--ink); color: var(--bg); letter-spacing: .04em;
+}
+.badge.grande {
+  background: var(--chip); color: var(--ink); border: 1px solid var(--line);
+}
 h1 {
   font-family: var(--display); font-weight: 800; font-size: clamp(36px, 7.5vw, 68px); line-height: .96;
   letter-spacing: -.035em; margin: 0; text-wrap: balance;
@@ -768,6 +774,7 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
       metaDesc: "Eventos de tecnologia em {cidade}: software, IA, ciência, biotech, energia, hardware, fintech, economia criativa…",
       metaAlt: "Agenda {sigla} Tech — eventos de tecnologia em {cidade}: software, IA, ciência, biotech…",
       fixo: "Fixo · confira antes", hoje: "Hoje", fds: "Este fim de semana", ingles: "Em inglês/internacional",
+      massivo: "Massivo",
       noteRoles: "Confira sempre a página oficial: horário, preço e classificação etária mudam.", tablist: "Agendas"
     },
     en: {
@@ -803,6 +810,7 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
       metaDesc: "Tech events in {cidade}: software, AI, science, biotech, energy, hardware, fintech, creative economy…",
       metaAlt: "Agenda {sigla} Tech — tech events in {cidade}: software, AI, science, biotech…",
       fixo: "Recurring · check first", hoje: "Today", fds: "This weekend", ingles: "In English / international",
+      massivo: "Massive",
       noteRoles: "Always check the official page: time, price and age limit change.", tablist: "Calendars"
     },
     pn: {
@@ -838,6 +846,7 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
       metaDesc: "Eventos de tecnología en {cidade}: software, IA, ciencia, biotech, energía, hardware, fintech, economía creativa…",
       metaAlt: "Agenda {sigla} Tech — eventos de tecnología en {cidade}: software, IA, ciencia, biotech…",
       fixo: "Fixo · chequeá antes", hoje: "Hoy", fds: "Este finde", ingles: "En inglés / internacional",
+      massivo: "Massivo",
       noteRoles: "Chequeá siempre la página oficial: horário, precio y edad mudan.", tablist: "Agendas"
     }
   };
@@ -887,7 +896,7 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
 
   // weekOn começa ligado: a primeira pintura já é o clique no dia de hoje.
   // Eventos com mais de 7 dias saem da lista do dia antes de qualquer clique.
-  var state = { lang: "pt", agenda: "tech", q: "", intents: {}, free: false, past: false, tag: null, weekStart: null, weekOn: true, hoje: false, fds: false, ingles: false, zonas: {}, countedPath: "" };
+  var state = { lang: "pt", agenda: "tech", q: "", intents: {}, free: false, past: false, tag: null, weekStart: null, weekOn: true, hoje: false, fds: false, ingles: false, massivo: false, zonas: {}, countedPath: "" };
   var filtros = { tech: null, roles: null };
   var bundles = {};
   var DATA = { events: [], updated: null };
@@ -1059,7 +1068,7 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
   }
   function filtersActive() {
     var zona = Object.keys(state.zonas).some(function (k) { return state.zonas[k]; });
-    return !!(state.q || state.free || state.tag || state.hoje || state.fds || state.ingles || zona ||
+    return !!(state.q || state.free || state.tag || state.hoje || state.fds || state.ingles || state.massivo || zona ||
       Object.keys(state.intents).some(function (k) { return state.intents[k]; }));
   }
   function effectiveDark() {
@@ -1127,6 +1136,7 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
         if (!overlapsReal(e, fds[0], fds[1])) return false;
       }
       if (state.ingles && e.idioma !== "en" && e.idioma !== "multi" && (e.tags || []).indexOf("expats") < 0) return false;
+      if (state.massivo && (e.tags || []).indexOf("massivo") < 0) return false;
       var zonasOn = Object.keys(state.zonas).filter(function (k) { return state.zonas[k]; });
       if (zonasOn.length && zonasOn.indexOf(zonaDe(e)) < 0) return false;
     }
@@ -1242,6 +1252,11 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
     else if (e.status && e.status !== "confirmado") title.appendChild(el("span", { class: "badge", text: t("tbc") }));
     if (e.idade_minima) title.appendChild(el("span", { class: "badge age", text: "18+" }));
     if (e.idioma === "en" || e.idioma === "multi") title.appendChild(el("span", { class: "badge lang", text: "EN" }));
+    if ((e.tags || []).indexOf("massivo") >= 0) {
+      title.appendChild(el("span", { class: "badge massivo", text: tagLabel("massivo") }));
+    } else if ((e.tags || []).indexOf("grande") >= 0) {
+      title.appendChild(el("span", { class: "badge grande", text: tagLabel("grande") }));
+    }
     var whereBits = [e.venue, e.address].filter(Boolean);
     if (e.bairro && whereBits.join(" ").toLowerCase().indexOf(String(e.bairro).toLowerCase()) < 0) whereBits.push(e.bairro);
     var where = whereBits.join(" · ");
@@ -1391,7 +1406,7 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
 
   function resetFilters() {
     state.q = ""; state.intents = {}; state.free = false; state.tag = null;
-    state.hoje = state.fds = state.ingles = false; state.zonas = {};
+    state.hoje = state.fds = state.ingles = state.massivo = false; state.zonas = {};
     document.getElementById("q").value = "";
     syncChips(); render();
   }
@@ -1402,6 +1417,7 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
     if (id === "t-hoje") return state.hoje;
     if (id === "t-fds") return state.fds;
     if (id === "t-ingles") return state.ingles;
+    if (id === "t-massivo") return state.massivo;
     if (id.indexOf("z-") === 0) return !!state.zonas[id.slice(2)];
     return false;
   }
@@ -1420,6 +1436,7 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
       items.push({ id: "t-fds", text: t("fds"), flip: function () { state.fds = !state.fds; } });
       items.push({ id: "t-free", text: t("free"), flip: function () { state.free = !state.free; } });
       items.push({ id: "t-ingles", text: t("ingles"), flip: function () { state.ingles = !state.ingles; } });
+      items.push({ id: "t-massivo", text: t("massivo"), flip: function () { state.massivo = !state.massivo; } });
       cityZones().forEach(function (z) {
         items.push({ id: "z-" + z.id, text: (z.label && (z.label[state.lang] || z.label.pt)) || z.id, flip: function () { state.zonas[z.id] = !state.zonas[z.id]; } });
       });
@@ -1904,7 +1921,7 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
     filtros[state.agenda] = JSON.parse(JSON.stringify({
       q: state.q, intents: state.intents, free: state.free,
       past: state.past, tag: state.tag, weekStart: state.weekStart, weekOn: state.weekOn,
-      hoje: state.hoje, fds: state.fds, ingles: state.ingles, zonas: state.zonas
+      hoje: state.hoje, fds: state.fds, ingles: state.ingles, massivo: state.massivo, zonas: state.zonas
     }));
   }
   function restaurarFiltros(agenda) {
@@ -1920,6 +1937,7 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
     state.hoje = s ? s.hoje : false;
     state.fds = s ? s.fds : false;
     state.ingles = s ? s.ingles : false;
+    state.massivo = s ? s.massivo : false;
     state.zonas = s ? s.zonas : {};
     var q = document.getElementById("q");
     if (q) q.value = state.q || "";

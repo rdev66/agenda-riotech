@@ -387,7 +387,8 @@
       "tags": [
         "shows",
         "eletronica",
-        "festival-musica"
+        "festival-musica",
+        "massivo"
       ],
       "status": "confirmado",
       "descricao_completa": "Cara Delevingne no Primavera Sound São Paulo 2026 em Interlagos Cara Delevingne se apresenta no ~Primavera Sound São Paulo 2026, no Autódromo de Interlagos, em São Paulo. O evento integra a programação de grandes encontros musicais no circuito paulistano, com foco em pop, festival e música ao vivo e experiência de público em formato de festival. A apresentação reforça a força do Autódromo de Interlagos como palco de grandes eventos, recebendo artistas nacionais e internacionais em uma agenda voltada para fãs de música ao vivo, pistas eletrônicas e festivais de grande porte na cidade de São Paulo. 📅 Data: 05/12/2026 ⏰ Horário: 15h00 📍 Local: Autódromo de Interlagos, São Paulo 💸 Ingressos: Informação disponível na bilheteria oficial Compra oficial: https://www.bandsintown.com/pt/e/1038974530-cara-delevingne-at-autodromo-interlagos?came_from=253&utm_medium=web&utm_source=venue_page&utm_campaign=event",
@@ -409,7 +410,8 @@
           "via": "feed",
           "data": "2026-11-30"
         }
-      ]
+      ],
+      "capacidade": 100000
     },
     {
       "title": "Maumau Galeria e Outros Organismos Vivos: A Arte Contemporânea no Cotidiano Coletivo",
@@ -484,7 +486,8 @@
       },
       "tags": [
         "festival-musica",
-        "shows"
+        "shows",
+        "massivo"
       ],
       "status": "confirmado",
       "bairro": "Interlagos",
@@ -509,7 +512,8 @@
         "pt": "Festival de dois dias no Interlagos, com Gorillaz, The Strokes, FKA twigs, Lily Allen, Courtney Barnett, Yung Lean, Gaby Amarantos, Duquesa e Ana Frango Elétrico. Horários a confirmar.",
         "en": "Two-day festival at Interlagos featuring Gorillaz, The Strokes, FKA twigs, Lily Allen, Courtney Barnett, Yung Lean, Gaby Amarantos, Duquesa and Ana Frango Elétrico. Times to be confirmed.",
         "es": "Festival de dos días en Interlagos con Gorillaz, The Strokes, FKA twigs, Lily Allen, Courtney Barnett, Yung Lean, Gaby Amarantos, Duquesa y Ana Frango Elétrico. Horarios por confirmar."
-      }
+      },
+      "capacidade": 100000
     },
     {
       "title": "Sarauzin + Sarau Brasilis: a collab dos sonhos! A nossa festa de fim de ano!",

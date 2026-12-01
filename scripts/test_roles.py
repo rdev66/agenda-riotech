@@ -862,3 +862,46 @@ class TestTranslatePressEUrlAgendaCultural(unittest.TestCase):
         self.assertNotIn("urls", colapsados[0])
 
 
+class TestTamanhoRecinto(unittest.TestCase):
+    def setUp(self):
+        self.rio = validar.cidade_por_id("rio")
+        self.assertIsNotNone(self.rio)
+        self.assertIn("recintos", self.rio)
+
+    def test_maracana_massivo(self):
+        ev = {"title": "Show no Maracanã", "venue": "Estádio do Maracanã", "tags": ["shows"]}
+        self.assertTrue(importar.aplicar_tamanho_recinto(ev, self.rio))
+        self.assertEqual(ev["capacidade"], 78000)
+        self.assertIn("massivo", ev["tags"])
+        self.assertNotIn("grande", ev["tags"])
+
+    def test_farmasi_grande(self):
+        ev = {"title": "Festival Farmasi", "venue": "Farmasi Arena", "tags": ["festival-musica"]}
+        self.assertTrue(importar.aplicar_tamanho_recinto(ev, self.rio))
+        self.assertEqual(ev["capacidade"], 15000)
+        self.assertIn("grande", ev["tags"])
+        self.assertNotIn("massivo", ev["tags"])
+
+    def test_circo_voador_sem_tag(self):
+        ev = {"title": "Noite no Circo Voador", "venue": "Circo Voador", "tags": ["shows"]}
+        self.assertTrue(importar.aplicar_tamanho_recinto(ev, self.rio))
+        self.assertEqual(ev["capacidade"], 2500)
+        self.assertNotIn("grande", ev["tags"])
+        self.assertNotIn("massivo", ev["tags"])
+
+    def test_sem_match_nao_mexe(self):
+        ev = {"title": "Roda na Pedra do Sal", "venue": "Pedra do Sal", "tags": ["samba-roda"]}
+        self.assertFalse(importar.aplicar_tamanho_recinto(ev, self.rio))
+        self.assertNotIn("capacidade", ev)
+        self.assertEqual(ev["tags"], ["samba-roda"])
+
+    def test_idempotente(self):
+        ev = {"title": "Show", "venue": "Qualistage", "tags": ["shows", "grande"], "capacidade": 8000}
+        self.assertFalse(importar.aplicar_tamanho_recinto(ev, self.rio))
+
+    def test_vocabulario_tem_massivo_e_grande(self):
+        dados = json.loads((Path(__file__).resolve().parents[1] / "data" / "tags_roles.json").read_text(encoding="utf-8"))
+        self.assertEqual(dados["tags"]["massivo"]["pt"], "Massivo")
+        self.assertEqual(dados["tags"]["grande"]["pt"], "Grande")
+
+
