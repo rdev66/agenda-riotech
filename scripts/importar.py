@@ -156,6 +156,7 @@ TAG_EXCLUSIONS = {
 # Palavras (pt/en, sem acento no texto) → tag e categoria de data/tags_roles.json.
 # O texto é comparado já sem acento, então o padrão também fica sem acento.
 ROLES_KEYWORDS = [
+    (r"\bstand[\s-]?up\b|\bcomedia\b|\bhumor\b", "stand-up", "cultura"),
     (r"\broda de samba\b|\bsamba\b", "samba-roda", "festas"),
     (r"\bpagode\b", "pagode", "festas"),
     (r"\bfunk\b|\bbaile funk\b", "funk", "festas"),
@@ -203,6 +204,14 @@ _RE_CASAS_SHOWS = re.compile(
     r"\btokio marine hall\b|\bsuhai music hall\b|\baudio club\b|\bmorumbis\b|\bnubank parque\b|"
     r"\bmemorial da america latina\b"
 )
+# Teatro só quando não é show: «musical» e «espetáculo» também aparecem em descrição de concerto.
+# «no Teatro Rival» é endereço do show, não gênero; vale só no título.
+# «Musical» sozinho é adjetivo («Manifesto Musical»): só conta como «O Musical»,
+# «Musical X» ou «X: Musical».
+_RE_TEATRO = re.compile(
+    r"(?<!\bno )(?<!\bem )(?<!\bao )(?<!\bpelo )(?<!\bnum )\bteatro\b|\bespetaculo\b|\bpeca\b|"
+    r"(?:^|\bo |\bum )musical\b|\bmusical\s*[:\-–—]"
+)
 # Concerto e show vão para a categoria Música ao vivo, mesmo se outra palavra casou antes.
 _MUSICA_AO_VIVO = re.compile(
     r"\b(?:concertos?|concerts?|gigs?|live music|musica ao vivo|shows?)(?!\s+up)\b"
@@ -233,7 +242,8 @@ CATEGORIA_TAG = {
 }
 CAPACIDADE_MASSIVO = 20000
 CAPACIDADE_GRANDE = 5000
-TAGS_TAMANHO = ("massivo", "grande")
+CAPACIDADE_MEDIO = 1000
+TAGS_TAMANHO = ("massivo", "grande", "medio", "intimo")
 
 
 # ---------------------------------------------------------------- utilidades
@@ -405,15 +415,24 @@ def classificar_roles(text: str, limit: int = 6, titulo: str | None = None) -> t
     for pat, tag, cat in ROLES_KEYWORDS:
         if tag == "jogos-tabuleiro" and digital:
             continue
-        if tag not in tags and re.search(pat, low):
+        alvo = title_low if tag == "stand-up" else low
+        if tag not in tags and re.search(pat, alvo):
             tags.append(tag)
             if categoria is None:
                 categoria = cat
         if len(tags) >= limit:
             break
-    if _RE_CASAS_SHOWS.search(title_low) or _MUSICA_AO_VIVO.search(low):
+    show = bool(_RE_CASAS_SHOWS.search(title_low) or _MUSICA_AO_VIVO.search(low))
+    if "stand-up" in tags:
+        # Comédia manda: «novo show de comédia» é stand-up, não música ao vivo.
+        tags = ["stand-up"] + [t for t in tags if t not in ("stand-up", "shows")]
+        categoria = "cultura"
+    elif show:
         tags = ["shows"] + [t for t in tags if t != "shows"]
         categoria = "shows"
+    elif _RE_TEATRO.search(title_low):
+        tags = ["teatro"] + tags
+        categoria = "cultura"
     if marca_de_graca(low):
         if "de-graca" not in tags:
             tags.append("de-graca")
@@ -2699,18 +2718,20 @@ def capacidade_do_recinto(ev: dict, cidade: dict | None = None) -> int | None:
 
 
 def tag_tamanho(capacidade: int | None) -> str | None:
-    """massivo (≥20000), grande (≥5000) ou None."""
-    if not isinstance(capacidade, int):
+    """massivo (≥20000), grande (≥5000), medio (≥1000), intimo (<1000) ou None."""
+    if not isinstance(capacidade, int) or isinstance(capacidade, bool) or capacidade <= 0:
         return None
     if capacidade >= CAPACIDADE_MASSIVO:
         return "massivo"
     if capacidade >= CAPACIDADE_GRANDE:
         return "grande"
-    return None
+    if capacidade >= CAPACIDADE_MEDIO:
+        return "medio"
+    return "intimo"
 
 
 def aplicar_tamanho_recinto(ev: dict, cidade: dict | None = None) -> bool:
-    """Grava capacidade e tag massivo/grande, ou tira os dois se não se aplica. Idempotente."""
+    """Grava capacidade e a tag de tamanho (4 níveis), ou tira as duas se não se aplica. Idempotente."""
     if not isinstance(ev, dict):
         return False
     cap = capacidade_do_recinto(ev, cidade)
@@ -2734,6 +2755,61 @@ def aplicar_tamanho_recinto(ev: dict, cidade: dict | None = None) -> bool:
         ev["tags"] = novas
         mudou = True
     return mudou
+
+
+def aplicar_tipo_evento(ev: dict) -> bool:
+    """Põe stand-up ou teatro num rolê já gravado quando o título pede. Idempotente.
+
+    Mesma regra de classificar_roles, só pelo título. Stand-up tira «shows»
+    (não é música ao vivo) e a categoria vira cultura.
+    """
+    if not isinstance(ev, dict):
+        return False
+    tags = [t for t in (ev.get("tags") or []) if isinstance(t, str)]
+    if "stand-up" in tags or "teatro" in tags:
+        return False
+    titulo = ev.get("title")
+    if not isinstance(titulo, str) or not titulo.strip():
+        return False
+    achadas, _cat = classificar_roles(titulo, titulo=titulo)
+    alvo = next((t for t in ("stand-up", "teatro") if t in achadas), None)
+    if alvo is None:
+        return False
+    if alvo == "teatro" and ev.get("categoria") in CATEGORIAS_TAMANHO:
+        return False
+    resto = [t for t in tags if not (alvo == "stand-up" and t == "shows")]
+    ev["tags"] = ([alvo] + resto)[:6]
+    ev["categoria"] = "cultura"
+    return True
+
+
+# Tipo visível no card. Mesma regra de tipoDoEvento() em index.html.
+TIPOS_EVENTO = ("show", "festa", "festival", "stand-up", "teatro", "esporte", "feira", "exposicao", "encontro")
+
+
+def tipo_evento(ev: dict) -> str | None:
+    """Subtipo principal do rolê, derivado de tags e categoria. None se não houver."""
+    tags = {t for t in (ev.get("tags") or []) if isinstance(t, str)}
+    categoria = ev.get("categoria")
+    if "stand-up" in tags:
+        return "stand-up"
+    if "teatro" in tags:
+        return "teatro"
+    if tags & {"festival-musica", "festivais"}:
+        return "festival"
+    if tags & {"exposicoes", "arte"}:
+        return "exposicao"
+    if "gastronomia" in tags:
+        return "feira"
+    if categoria == "shows":
+        return "show"
+    if categoria == "festas":
+        return "festa"
+    if categoria == "ao-ar-livre":
+        return "esporte"
+    if categoria in ("comunidades", "cultura"):
+        return "encontro"
+    return None
 
 
 def aplicar_padrao(ev: dict, fonte: dict | None, categoria_hint: str | None = None) -> bool:

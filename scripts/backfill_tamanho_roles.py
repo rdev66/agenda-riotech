@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Aplica capacidade + tags massivo/grande nos rolês já gravados.
+"""Aplica capacidade + tag de tamanho (massivo/grande/medio/intimo) nos rolês já gravados.
 
-Idempotente: roda de novo sem mudar o que já está certo.
+Também põe stand-up/teatro quando o título pede. Idempotente: roda de novo
+sem mudar o que já está certo.
 """
 from __future__ import annotations
 
@@ -13,6 +14,7 @@ import importar
 import validar
 
 ROOT = Path(__file__).resolve().parents[1]
+NIVEIS = importar.TAGS_TAMANHO
 
 
 def _gravar(path: Path, dados: dict) -> None:
@@ -32,35 +34,29 @@ def backfill(root: Path | None = None) -> dict[str, dict[str, int]]:
             continue
         dados = json.loads(path.read_text(encoding="utf-8"))
         n = 0
-        massivo = 0
-        grande = 0
+        por_nivel = {nivel: 0 for nivel in NIVEIS}
         for ev in dados.get("events") or []:
             if not isinstance(ev, dict):
                 continue
+            if importar.aplicar_tipo_evento(ev):
+                n += 1
             if importar.aplicar_tamanho_recinto(ev, cidade):
                 n += 1
-            tags = ev.get("tags") or []
-            if "massivo" in tags:
-                massivo += 1
-            elif "grande" in tags:
-                grande += 1
+            for nivel in NIVEIS:
+                if nivel in (ev.get("tags") or []):
+                    por_nivel[nivel] += 1
+                    break
         if n:
             _gravar(path, dados)
-        contagem[f"{cidade['id']}/roles.json"] = {
-            "alterados": n,
-            "massivo": massivo,
-            "grande": grande,
-        }
+        contagem[f"{cidade['id']}/roles.json"] = {"alterados": n, **por_nivel}
     return contagem
 
 
 def main(argv=None) -> int:
     contagem = backfill()
     for nome, nums in contagem.items():
-        print(
-            f"{nome}: alterados={nums['alterados']} "
-            f"massivo={nums['massivo']} grande={nums['grande']}"
-        )
+        niveis = " ".join(f"{nivel}={nums[nivel]}" for nivel in NIVEIS)
+        print(f"{nome}: alterados={nums['alterados']} {niveis}")
     return 0
 
 

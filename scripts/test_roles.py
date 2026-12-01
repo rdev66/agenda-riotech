@@ -876,8 +876,13 @@ class TestTamanhoRecinto(unittest.TestCase):
 
     def _sem_tamanho(self, ev):
         self.assertNotIn("capacidade", ev)
-        self.assertNotIn("massivo", ev["tags"])
-        self.assertNotIn("grande", ev["tags"])
+        for nivel in importar.TAGS_TAMANHO:
+            self.assertNotIn(nivel, ev["tags"])
+
+    def _nivel(self, ev):
+        achados = [n for n in importar.TAGS_TAMANHO if n in ev["tags"]]
+        self.assertLessEqual(len(achados), 1)
+        return achados[0] if achados else None
 
     def test_maracana_massivo(self):
         ev = self._aplicar(
@@ -894,11 +899,48 @@ class TestTamanhoRecinto(unittest.TestCase):
         self.assertIn("grande", ev["tags"])
         self.assertNotIn("massivo", ev["tags"])
 
-    def test_circo_voador_sem_tag(self):
+    def test_circo_voador_medio(self):
         ev = self._aplicar(title="Noite no Circo Voador", venue="Circo Voador")
         self.assertEqual(ev["capacidade"], 2500)
-        self.assertNotIn("grande", ev["tags"])
-        self.assertNotIn("massivo", ev["tags"])
+        self.assertEqual(self._nivel(ev), "medio")
+
+    def test_teatro_rival_intimo(self):
+        ev = self._aplicar(title="Zé Renato — 50 anos", venue="Teatro Rival Petrobras")
+        self.assertEqual(ev["capacidade"], 400)
+        self.assertEqual(self._nivel(ev), "intimo")
+
+    def test_quatro_niveis_pelos_limites(self):
+        self.assertEqual(importar.tag_tamanho(20000), "massivo")
+        self.assertEqual(importar.tag_tamanho(19999), "grande")
+        self.assertEqual(importar.tag_tamanho(5000), "grande")
+        self.assertEqual(importar.tag_tamanho(4999), "medio")
+        self.assertEqual(importar.tag_tamanho(1000), "medio")
+        self.assertEqual(importar.tag_tamanho(999), "intimo")
+        self.assertIsNone(importar.tag_tamanho(None))
+
+    def test_recintos_novos_rio_e_sp(self):
+        esperado_rio = {
+            "Circo Voador": 2500, "Vivo Rio": 4000, "Fundição Progresso": 5000, "Teatro Rival": 400,
+            "Sacadura 154": 1500, "Blue Note Rio": 300, "Brava Arena Jockey": 7000,
+            "Teatro Municipal": 2200, "Cidade das Artes": 1200, "Audio Rio": 3000, "D-Edge Rio": 1500,
+        }
+        for nome, cap in esperado_rio.items():
+            ev = self._aplicar(title="Show", venue=nome)
+            self.assertEqual(ev.get("capacidade"), cap, nome)
+        sp = validar.cidade_por_id("sp")
+        esperado_sp = {
+            "Cine Joia": 1000, "Audio": 3000, "Tokio Marine Hall": 4000,
+            "Bourbon Street": 400, "Casa de Francisca": 200, "D-Edge SP": 1500,
+        }
+        for nome, cap in esperado_sp.items():
+            ev = {"tags": ["shows"], "categoria": "shows", "fonte": "x", "title": "Show", "venue": nome}
+            importar.aplicar_tamanho_recinto(ev, sp)
+            self.assertEqual(ev.get("capacidade"), cap, nome)
+            self.assertEqual(self._nivel(ev), importar.tag_tamanho(cap), nome)
+
+    def test_troca_de_nivel_quando_a_capacidade_muda(self):
+        ev = self._aplicar(title="Show", venue="Circo Voador", tags=["shows", "grande"])
+        self.assertEqual(ev["tags"], ["shows", "medio"])
 
     def test_natal_em_copacabana_palco_rio_massivo(self):
         ev = self._aplicar(
@@ -969,9 +1011,70 @@ class TestTamanhoRecinto(unittest.TestCase):
         sem = self._aplicar(title="Corrida", venue="Maracanã", categoria="ao-ar-livre")
         self.assertFalse(importar.aplicar_tamanho_recinto(sem, self.rio))
 
-    def test_vocabulario_tem_massivo_e_grande(self):
+    def test_vocabulario_tem_quatro_niveis(self):
         dados = json.loads((Path(__file__).resolve().parents[1] / "data" / "tags_roles.json").read_text(encoding="utf-8"))
         self.assertEqual(dados["tags"]["massivo"]["pt"], "Massivo")
         self.assertEqual(dados["tags"]["grande"]["pt"], "Grande")
+        self.assertEqual(dados["tags"]["medio"]["pt"], "Médio")
+        self.assertEqual(dados["tags"]["intimo"]["pt"], "Íntimo")
+        for tag in ("stand-up", "teatro"):
+            self.assertIn(tag, dados["tags"])
 
 
+
+
+class TestTipoEvento(__import__("unittest").TestCase):
+    def test_comedia_e_stand_up_nao_show(self):
+        import importar
+        titulo = "Renato Albani apresenta novo show de comédia na Farmasi Arena, no Rio"
+        tags, categoria = importar.classificar_roles(titulo, titulo=titulo)
+        self.assertEqual(tags[0], "stand-up")
+        self.assertNotIn("shows", tags)
+        self.assertEqual(categoria, "cultura")
+        self.assertEqual(importar.tipo_evento({"tags": tags, "categoria": categoria}), "stand-up")
+        for texto in ("Noite de Stand-up no Leblon", "Stand up comedy em inglês", "Festival de humor"):
+            self.assertEqual(importar.classificar_roles(texto)[0][0], "stand-up", texto)
+
+    def test_show_continua_show(self):
+        import importar
+        tags, categoria = importar.classificar_roles("Show do Seal no Qualistage")
+        self.assertEqual(importar.tipo_evento({"tags": tags, "categoria": categoria}), "show")
+
+    def test_teatro_quando_nao_e_show(self):
+        import importar
+        tags, categoria = importar.classificar_roles("Mamma Mia! O Musical")
+        self.assertEqual((tags, categoria), (["teatro"], "cultura"))
+        self.assertEqual(importar.classificar_roles("A peça Hamlet em cartaz")[0][0], "teatro")
+        self.assertEqual(importar.classificar_roles("Espetáculo de dança contemporânea")[0][0], "teatro")
+        self.assertNotIn("teatro", importar.classificar_roles("Show de samba no Teatro Rival")[0])
+        self.assertNotIn("teatro", importar.classificar_roles("Banda X no Teatro Rival")[0])
+        self.assertNotIn("teatro", importar.classificar_roles("Manifesto Musical no Maracanã", titulo="Manifesto Musical no Maracanã")[0])
+
+    def test_tipo_a_partir_de_tags_e_categoria(self):
+        import importar
+        casos = [
+            ({"tags": ["festival-musica", "shows"], "categoria": "shows"}, "festival"),
+            ({"tags": ["eletronica"], "categoria": "festas"}, "festa"),
+            ({"tags": ["teatro"], "categoria": "cultura"}, "teatro"),
+            ({"tags": ["corrida"], "categoria": "ao-ar-livre"}, "esporte"),
+            ({"tags": ["gastronomia"], "categoria": "cultura"}, "feira"),
+            ({"tags": ["exposicoes"], "categoria": "cultura"}, "exposicao"),
+            ({"tags": ["idiomas"], "categoria": "comunidades"}, "encontro"),
+            ({"tags": ["mostras"], "categoria": "cinema"}, None),
+        ]
+        for ev, esperado in casos:
+            self.assertEqual(importar.tipo_evento(ev), esperado, ev)
+            if esperado:
+                self.assertIn(esperado, importar.TIPOS_EVENTO)
+
+    def test_index_html_tem_seletor_de_tamanho_e_tipos(self):
+        html = (Path(__file__).resolve().parents[1] / "index.html").read_text(encoding="utf-8")
+        self.assertIn('NIVEIS_TAMANHO = ["massivo", "grande", "medio", "intimo"]', html)
+        self.assertNotIn('id: "t-massivo"', html)
+        for tipo in importar_tipos():
+            self.assertIn(tipo if "-" not in tipo else f'"{tipo}"', html)
+
+
+def importar_tipos():
+    import importar
+    return importar.TIPOS_EVENTO

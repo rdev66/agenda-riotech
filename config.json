@@ -75,7 +75,7 @@
         "Vargem Grande",
         "Vargem Pequena"
       ],
-      "nota_recintos": "Capacidades aproximadas (pessoas). Só para marcar rolês massivo (≥20000) ou grande (≥5000).",
+      "nota_recintos": "Capacidades aproximadas (pessoas). Só para marcar o tamanho do rolê: massivo (≥20000), grande (5000–19999), médio (1000–4999) ou íntimo (<1000).",
       "recintos": {
         "maracana": 78000,
         "estadio do maracana": 78000,
@@ -99,7 +99,14 @@
         "qualistage": 8000,
         "vivo rio": 4000,
         "circo voador": 2500,
-        "fundicao progresso": 5000
+        "fundicao progresso": 5000,
+        "teatro rival": 400,
+        "sacadura 154": 1500,
+        "blue note rio": 300,
+        "teatro municipal": 2200,
+        "cidade das artes": 1200,
+        "audio rio": 3000,
+        "d-edge rio": 1500
       },
       "ativo": true
     },
@@ -135,7 +142,7 @@
         "Anhembi",
         "Ibirapuera"
       ],
-      "nota_recintos": "Capacidades aproximadas (pessoas). Só para marcar rolês massivo (≥20000) ou grande (≥5000).",
+      "nota_recintos": "Capacidades aproximadas (pessoas). Só para marcar o tamanho do rolê: massivo (≥20000), grande (5000–19999), médio (1000–4999) ou íntimo (<1000).",
       "recintos": {
         "morumbis": 66000,
         "morum bis": 66000,
@@ -155,7 +162,11 @@
         "suhai music hall": 4500,
         "tokio marine hall": 4000,
         "audio": 3000,
-        "audio club": 3000
+        "audio club": 3000,
+        "cine joia": 1000,
+        "bourbon street": 400,
+        "casa de francisca": 200,
+        "d-edge sp": 1500
       },
       "ativo": true
     }

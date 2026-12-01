@@ -146,6 +146,15 @@ button { font: inherit; color: inherit; }
 .badge.grande {
   background: var(--chip); color: var(--ink); border: 1px solid var(--line);
 }
+.badge.medio, .badge.intimo, .badge.tipo {
+  background: transparent; color: var(--muted); border: 1px solid var(--line);
+}
+.badge.tipo { color: var(--ink); font-weight: 700; }
+.size-group { display: flex; align-items: center; flex-wrap: nowrap; gap: 6px; }
+.size-group .size-label {
+  font-family: var(--mono); font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--muted);
+}
 h1 {
   font-family: var(--display); font-weight: 800; font-size: clamp(36px, 7.5vw, 68px); line-height: .96;
   letter-spacing: -.035em; margin: 0; text-wrap: balance;
@@ -774,7 +783,8 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
       metaDesc: "Eventos de tecnologia em {cidade}: software, IA, ciência, biotech, energia, hardware, fintech, economia criativa…",
       metaAlt: "Agenda {sigla} Tech — eventos de tecnologia em {cidade}: software, IA, ciência, biotech…",
       fixo: "Fixo · confira antes", hoje: "Hoje", fds: "Este fim de semana", ingles: "Em inglês/internacional",
-      massivo: "Massivo",
+      tamanho: "Tamanho",
+      tipos: { show: "Show", festa: "Festa", festival: "Festival", "stand-up": "Stand-up", teatro: "Teatro", esporte: "Esporte", feira: "Feira", exposicao: "Exposição", encontro: "Encontro" },
       noteRoles: "Confira sempre a página oficial: horário, preço e classificação etária mudam.", tablist: "Agendas"
     },
     en: {
@@ -810,7 +820,8 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
       metaDesc: "Tech events in {cidade}: software, AI, science, biotech, energy, hardware, fintech, creative economy…",
       metaAlt: "Agenda {sigla} Tech — tech events in {cidade}: software, AI, science, biotech…",
       fixo: "Recurring · check first", hoje: "Today", fds: "This weekend", ingles: "In English / international",
-      massivo: "Massive",
+      tamanho: "Size",
+      tipos: { show: "Show", festa: "Party", festival: "Festival", "stand-up": "Stand-up", teatro: "Theatre", esporte: "Sport", feira: "Fair", exposicao: "Exhibition", encontro: "Meetup" },
       noteRoles: "Always check the official page: time, price and age limit change.", tablist: "Calendars"
     },
     pn: {
@@ -846,7 +857,8 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
       metaDesc: "Eventos de tecnología en {cidade}: software, IA, ciencia, biotech, energía, hardware, fintech, economía creativa…",
       metaAlt: "Agenda {sigla} Tech — eventos de tecnología en {cidade}: software, IA, ciencia, biotech…",
       fixo: "Fixo · chequeá antes", hoje: "Hoy", fds: "Este finde", ingles: "En inglés / internacional",
-      massivo: "Massivo",
+      tamanho: "Tamaño",
+      tipos: { show: "Show", festa: "Fiesta", festival: "Festival", "stand-up": "Stand-up", teatro: "Teatro", esporte: "Deporte", feira: "Feria", exposicao: "Exposición", encontro: "Encuentro" },
       noteRoles: "Chequeá siempre la página oficial: horário, precio y edad mudan.", tablist: "Agendas"
     }
   };
@@ -896,7 +908,7 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
 
   // weekOn começa ligado: a primeira pintura já é o clique no dia de hoje.
   // Eventos com mais de 7 dias saem da lista do dia antes de qualquer clique.
-  var state = { lang: "pt", agenda: "tech", q: "", intents: {}, free: false, past: false, tag: null, weekStart: null, weekOn: true, hoje: false, fds: false, ingles: false, massivo: false, zonas: {}, countedPath: "" };
+  var state = { lang: "pt", agenda: "tech", q: "", intents: {}, free: false, past: false, tag: null, weekStart: null, weekOn: true, hoje: false, fds: false, ingles: false, tamanhos: {}, zonas: {}, countedPath: "" };
   var filtros = { tech: null, roles: null };
   var bundles = {};
   var DATA = { events: [], updated: null };
@@ -1066,9 +1078,11 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
     if (anchor < today) anchor = today;
     return mondayOf(anchor);
   }
+  var NIVEIS_TAMANHO = ["massivo", "grande", "medio", "intimo"];
+  function tamanhoAtivo() { return NIVEIS_TAMANHO.some(function (n) { return state.tamanhos[n]; }); }
   function filtersActive() {
     var zona = Object.keys(state.zonas).some(function (k) { return state.zonas[k]; });
-    return !!(state.q || state.free || state.tag || state.hoje || state.fds || state.ingles || state.massivo || zona ||
+    return !!(state.q || state.free || state.tag || state.hoje || state.fds || state.ingles || tamanhoAtivo() || zona ||
       Object.keys(state.intents).some(function (k) { return state.intents[k]; }));
   }
   function effectiveDark() {
@@ -1136,7 +1150,7 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
         if (!overlapsReal(e, fds[0], fds[1])) return false;
       }
       if (state.ingles && e.idioma !== "en" && e.idioma !== "multi" && (e.tags || []).indexOf("expats") < 0) return false;
-      if (state.massivo && (e.tags || []).indexOf("massivo") < 0) return false;
+      if (tamanhoAtivo() && !NIVEIS_TAMANHO.some(function (n) { return state.tamanhos[n] && (e.tags || []).indexOf(n) >= 0; })) return false;
       var zonasOn = Object.keys(state.zonas).filter(function (k) { return state.zonas[k]; });
       if (zonasOn.length && zonasOn.indexOf(zonaDe(e)) < 0) return false;
     }
@@ -1243,6 +1257,43 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
     return el("div", { class: "when" }, kids);
   }
 
+  function nivelDoEvento(e) {
+    var tags = e.tags || [];
+    for (var i = 0; i < NIVEIS_TAMANHO.length; i++) if (tags.indexOf(NIVEIS_TAMANHO[i]) >= 0) return NIVEIS_TAMANHO[i];
+    return null;
+  }
+
+  // Mesma regra de tipo_evento() em scripts/importar.py.
+  function tipoDoEvento(e) {
+    var tags = e.tags || [];
+    var tem = function () { return Array.prototype.some.call(arguments, function (g) { return tags.indexOf(g) >= 0; }); };
+    if (tem("stand-up")) return "stand-up";
+    if (tem("teatro")) return "teatro";
+    if (tem("festival-musica", "festivais")) return "festival";
+    if (tem("exposicoes", "arte")) return "exposicao";
+    if (tem("gastronomia")) return "feira";
+    if (e.categoria === "shows") return "show";
+    if (e.categoria === "festas") return "festa";
+    if (e.categoria === "ao-ar-livre") return "esporte";
+    if (e.categoria === "comunidades" || e.categoria === "cultura") return "encontro";
+    return null;
+  }
+
+  // «~78 mil pessoas», «~2,5 mil pessoas», «~400 pessoas».
+  function capacidadeTexto(n) {
+    var lang = state.lang;
+    var num = function (x) { return String(Math.round(x * 10) / 10).replace(".", lang === "en" ? "." : ","); };
+    var pessoas = lang === "en" ? "people" : lang === "pn" ? "personas" : "pessoas";
+    if (n >= 1000000) {
+      var m = n / 1000000;
+      if (lang === "en") return "~" + num(m) + " million people";
+      if (lang === "pn") return "~" + num(m) + (m >= 2 ? " millones" : " millón") + " de personas";
+      return "~" + num(m) + (m >= 2 ? " milhões" : " milhão") + " de pessoas";
+    }
+    if (n >= 1000) return "~" + num(n / 1000) + (lang === "en" ? "k people" : " mil " + pessoas);
+    return "~" + n + " " + pessoas;
+  }
+
   function card(e) {
     var slug = e.id || (e.title || "evento").toLowerCase().replace(/[^a-z0-9]+/gi, "-").replace(/^-+|-+$/g, "") || "evento";
     var onEvent = function () { track("evento/" + slug, e.title || slug); };
@@ -1252,15 +1303,15 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
     else if (e.status && e.status !== "confirmado") title.appendChild(el("span", { class: "badge", text: t("tbc") }));
     if (e.idade_minima) title.appendChild(el("span", { class: "badge age", text: "18+" }));
     if (e.idioma === "en" || e.idioma === "multi") title.appendChild(el("span", { class: "badge lang", text: "EN" }));
-    if ((e.tags || []).indexOf("massivo") >= 0) {
-      title.appendChild(el("span", { class: "badge massivo", text: tagLabel("massivo") }));
-    } else if ((e.tags || []).indexOf("grande") >= 0) {
-      title.appendChild(el("span", { class: "badge grande", text: tagLabel("grande") }));
-    }
+    var tipo = state.agenda === "roles" ? tipoDoEvento(e) : null;
+    if (tipo) title.appendChild(el("span", { class: "badge tipo", text: (t("tipos") || {})[tipo] || tipo }));
+    var nivel = state.agenda === "roles" ? nivelDoEvento(e) : null;
+    if (nivel) title.appendChild(el("span", { class: "badge " + nivel, text: tagLabel(nivel) }));
     var whereBits = [e.venue, e.address].filter(Boolean);
     if (e.bairro && whereBits.join(" ").toLowerCase().indexOf(String(e.bairro).toLowerCase()) < 0) whereBits.push(e.bairro);
     var where = whereBits.join(" · ");
     var facts = el("ul", { class: "facts" }, [
+      nivel && e.capacidade ? el("li", { class: "cap" }, [el("span", { class: "dot" }), capacidadeTexto(e.capacidade)]) : null,
       el("li", null, [el("span", { class: "dot" }), t("fmt")[e.format] || e.format]),
       el("li", { class: e.cost.type === "gratis" ? "free" : (e.cost.type === "pago" ? "paid" : "") }, [el("span", { class: "dot" }), costText(e)]),
       el("li", null, [el("span", { class: "dot" }), t("reg")[e.registration] || e.registration])
@@ -1406,7 +1457,7 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
 
   function resetFilters() {
     state.q = ""; state.intents = {}; state.free = false; state.tag = null;
-    state.hoje = state.fds = state.ingles = state.massivo = false; state.zonas = {};
+    state.hoje = state.fds = state.ingles = false; state.tamanhos = {}; state.zonas = {};
     document.getElementById("q").value = "";
     syncChips(); render();
   }
@@ -1417,7 +1468,7 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
     if (id === "t-hoje") return state.hoje;
     if (id === "t-fds") return state.fds;
     if (id === "t-ingles") return state.ingles;
-    if (id === "t-massivo") return state.massivo;
+    if (id.indexOf("s-") === 0) return !!state.tamanhos[id.slice(2)];
     if (id.indexOf("z-") === 0) return !!state.zonas[id.slice(2)];
     return false;
   }
@@ -1436,7 +1487,7 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
       items.push({ id: "t-fds", text: t("fds"), flip: function () { state.fds = !state.fds; } });
       items.push({ id: "t-free", text: t("free"), flip: function () { state.free = !state.free; } });
       items.push({ id: "t-ingles", text: t("ingles"), flip: function () { state.ingles = !state.ingles; } });
-      items.push({ id: "t-massivo", text: t("massivo"), flip: function () { state.massivo = !state.massivo; } });
+      items.push({ group: "tamanho", niveis: NIVEIS_TAMANHO });
       cityZones().forEach(function (z) {
         items.push({ id: "z-" + z.id, text: (z.label && (z.label[state.lang] || z.label.pt)) || z.id, flip: function () { state.zonas[z.id] = !state.zonas[z.id]; } });
       });
@@ -1447,6 +1498,17 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
     var filters = document.getElementById("filters");
     if (filters) filters.setAttribute("data-toggles", items.length <= 2 ? "head" : "row");
     items.forEach(function (it) {
+      if (it.group === "tamanho") {
+        var kids = [el("span", { class: "size-label", text: t("tamanho") })];
+        it.niveis.forEach(function (n) {
+          kids.push(el("button", {
+            type: "button", class: "chip ghost", id: "s-" + n, "aria-pressed": "false", text: tagLabel(n),
+            onclick: function () { state.tamanhos[n] = !state.tamanhos[n]; syncChips(); render(); }
+          }));
+        });
+        ul.appendChild(el("li", { class: "size-group", role: "group", "aria-label": t("tamanho") }, kids));
+        return;
+      }
       ul.appendChild(el("li", null, [el("button", {
         type: "button", class: "chip ghost", id: it.id, "aria-pressed": "false", text: it.text,
         onclick: function () { it.flip(); syncChips(); render(); }
@@ -1921,7 +1983,7 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
     filtros[state.agenda] = JSON.parse(JSON.stringify({
       q: state.q, intents: state.intents, free: state.free,
       past: state.past, tag: state.tag, weekStart: state.weekStart, weekOn: state.weekOn,
-      hoje: state.hoje, fds: state.fds, ingles: state.ingles, massivo: state.massivo, zonas: state.zonas
+      hoje: state.hoje, fds: state.fds, ingles: state.ingles, tamanhos: state.tamanhos, zonas: state.zonas
     }));
   }
   function restaurarFiltros(agenda) {
@@ -1937,7 +1999,7 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
     state.hoje = s ? s.hoje : false;
     state.fds = s ? s.fds : false;
     state.ingles = s ? s.ingles : false;
-    state.massivo = s ? s.massivo : false;
+    state.tamanhos = s && s.tamanhos ? s.tamanhos : {};
     state.zonas = s ? s.zonas : {};
     var q = document.getElementById("q");
     if (q) q.value = state.q || "";

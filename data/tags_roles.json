@@ -169,6 +169,26 @@
       "pt": "Grande",
       "en": "Large",
       "pn": "Grande"
+    },
+    "stand-up": {
+      "pt": "Stand-up",
+      "en": "Stand-up",
+      "pn": "Stand-up"
+    },
+    "teatro": {
+      "pt": "Teatro",
+      "en": "Theatre",
+      "pn": "Teatro"
+    },
+    "medio": {
+      "pt": "Médio",
+      "en": "Medium",
+      "pn": "Mediano"
+    },
+    "intimo": {
+      "pt": "Íntimo",
+      "en": "Intimate",
+      "pn": "Íntimo"
     }
   },
   "categories": [
@@ -246,7 +266,9 @@
         "arte",
         "oficinas",
         "gastronomia",
-        "passeios"
+        "passeios",
+        "stand-up",
+        "teatro"
       ]
     },
     {
