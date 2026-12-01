@@ -379,7 +379,8 @@
       "url": "https://agendaculturalriodejaneiro.com/shows-rio-de-janeiro-musica-concertos/",
       "ativo": true,
       "metodo": "jsonld",
-      "nota": "Agregador WordPress (agendaculturalriodejaneiro.com). Meta robots «index, follow»; o rodapé diz «Todos os direitos reservados» e aponta «Direitos autorais e remoção» para o contato, sem proibir leitura automática. As listagens trazem schema.org/Event em JSON-LD (startDate, offers, link da bilheteria oficial na descrição). Sugerida por Jaime em 25/11/2026. Se o robots.txt bloquear, o importador pula sozinho."
+      "categoria_padrao": "shows",
+      "nota": "Agregador WordPress (agendaculturalriodejaneiro.com). Meta robots «index, follow»; o rodapé diz «Todos os direitos reservados» e aponta «Direitos autorais e remoção» para o contato, sem proibir leitura automática. As listagens trazem schema.org/Event em JSON-LD (startDate, offers, link da bilheteria oficial na descrição). Sugerida por Jaime em 25/11/2026. Se o robots.txt bloquear, o importador pula sozinho. Sem regra de classificação, cai em Música ao vivo."
     },
     {
       "id": "agendacultural:gratuitos",
@@ -409,7 +410,8 @@
       "url": "https://agendaculturalriodejaneiro.com/agenda-marina-da-gloria-rj/",
       "ativo": true,
       "metodo": "jsonld",
-      "nota": "Agregador WordPress (agendaculturalriodejaneiro.com). Meta robots «index, follow»; o rodapé diz «Todos os direitos reservados» e aponta «Direitos autorais e remoção» para o contato, sem proibir leitura automática. As listagens trazem schema.org/Event em JSON-LD (startDate, offers, link da bilheteria oficial na descrição). Sugerida por Jaime em 25/11/2026. Se o robots.txt bloquear, o importador pula sozinho."
+      "categoria_padrao": "shows",
+      "nota": "Agregador WordPress (agendaculturalriodejaneiro.com). Meta robots «index, follow»; o rodapé diz «Todos os direitos reservados» e aponta «Direitos autorais e remoção» para o contato, sem proibir leitura automática. As listagens trazem schema.org/Event em JSON-LD (startDate, offers, link da bilheteria oficial na descrição). Sugerida por Jaime em 25/11/2026. Se o robots.txt bloquear, o importador pula sozinho. Sem regra de classificação, cai em Música ao vivo."
     },
     {
       "id": "agendacultural:circo-voador",
@@ -419,7 +421,8 @@
       "url": "https://agendaculturalriodejaneiro.com/agenda-circo-voador-rj/",
       "ativo": true,
       "metodo": "jsonld",
-      "nota": "Agregador WordPress (agendaculturalriodejaneiro.com). Meta robots «index, follow»; o rodapé diz «Todos os direitos reservados» e aponta «Direitos autorais e remoção» para o contato, sem proibir leitura automática. As listagens trazem schema.org/Event em JSON-LD (startDate, offers, link da bilheteria oficial na descrição). Sugerida por Jaime em 25/11/2026. Se o robots.txt bloquear, o importador pula sozinho."
+      "categoria_padrao": "shows",
+      "nota": "Agregador WordPress (agendaculturalriodejaneiro.com). Meta robots «index, follow»; o rodapé diz «Todos os direitos reservados» e aponta «Direitos autorais e remoção» para o contato, sem proibir leitura automática. As listagens trazem schema.org/Event em JSON-LD (startDate, offers, link da bilheteria oficial na descrição). Sugerida por Jaime em 25/11/2026. Se o robots.txt bloquear, o importador pula sozinho. Sem regra de classificação, cai em Música ao vivo."
     },
     {
       "id": "agendacultural:qualistage",
@@ -429,7 +432,52 @@
       "url": "https://agendaculturalriodejaneiro.com/agenda-qualistage-2/",
       "ativo": true,
       "metodo": "jsonld",
-      "nota": "Agregador WordPress (agendaculturalriodejaneiro.com). Meta robots «index, follow»; o rodapé diz «Todos os direitos reservados» e aponta «Direitos autorais e remoção» para o contato, sem proibir leitura automática. As listagens trazem schema.org/Event em JSON-LD (startDate, offers, link da bilheteria oficial na descrição). Sugerida por Jaime em 25/11/2026. Se o robots.txt bloquear, o importador pula sozinho."
+      "categoria_padrao": "shows",
+      "nota": "Agregador WordPress (agendaculturalriodejaneiro.com). Meta robots «index, follow»; o rodapé diz «Todos os direitos reservados» e aponta «Direitos autorais e remoção» para o contato, sem proibir leitura automática. As listagens trazem schema.org/Event em JSON-LD (startDate, offers, link da bilheteria oficial na descrição). Sugerida por Jaime em 25/11/2026. Se o robots.txt bloquear, o importador pula sozinho. Sem regra de classificação, cai em Música ao vivo."
+    },
+    {
+      "id": "agendacultural:farmasi-arena",
+      "nome": "Agenda Cultural RJ — Farmasi Arena",
+      "cidade": "rio",
+      "tipo": "jsonld",
+      "url": "https://agendaculturalriodejaneiro.com/agenda-farmasi-arena/",
+      "ativo": true,
+      "metodo": "jsonld",
+      "categoria_padrao": "shows",
+      "nota": "Página de recinto no agregador WordPress. Sem regra de classificação, cai em Música ao vivo."
+    },
+    {
+      "id": "agendacultural:vivo-rio",
+      "nome": "Agenda Cultural RJ — Vivo Rio",
+      "cidade": "rio",
+      "tipo": "jsonld",
+      "url": "https://agendaculturalriodejaneiro.com/agenda-vivo-rio/",
+      "ativo": true,
+      "metodo": "jsonld",
+      "categoria_padrao": "shows",
+      "nota": "Página de recinto no agregador WordPress. Sem regra de classificação, cai em Música ao vivo."
+    },
+    {
+      "id": "agendacultural:fundicao-progresso",
+      "nome": "Agenda Cultural RJ — Fundição Progresso",
+      "cidade": "rio",
+      "tipo": "jsonld",
+      "url": "https://agendaculturalriodejaneiro.com/agenda-fundicao-progresso/",
+      "ativo": true,
+      "metodo": "jsonld",
+      "categoria_padrao": "shows",
+      "nota": "Página de recinto no agregador WordPress. Sem regra de classificação, cai em Música ao vivo."
+    },
+    {
+      "id": "agendacultural:maracana",
+      "nome": "Agenda Cultural RJ — Estádio do Maracanã",
+      "cidade": "rio",
+      "tipo": "jsonld",
+      "url": "https://agendaculturalriodejaneiro.com/agenda-estadio-do-maracana-rj/",
+      "ativo": true,
+      "metodo": "jsonld",
+      "categoria_padrao": "shows",
+      "nota": "Página de recinto no agregador WordPress. Sem regra de classificação, cai em Música ao vivo."
     },
     {
       "id": "luma:sp",
@@ -459,7 +507,8 @@
       "url": "https://agendaculturalsaopaulo.com/shows-em-sao-paulo-musica/",
       "ativo": true,
       "metodo": "jsonld",
-      "nota": "Agregador WordPress (agendaculturalsaopaulo.com). robots.txt permite as listagens e páginas de evento (só bloqueia /wp-admin/, /?s=, /search/, /feed/ e method=ical). Meta robots «index, follow»; o rodapé não proíbe leitura automática. As listagens trazem schema.org/Event em JSON-LD (startDate, offers, link da bilheteria oficial na descrição). Se o robots.txt bloquear, o importador pula sozinho."
+      "categoria_padrao": "shows",
+      "nota": "Agregador WordPress (agendaculturalsaopaulo.com). robots.txt permite as listagens e páginas de evento (só bloqueia /wp-admin/, /?s=, /search/, /feed/ e method=ical). Meta robots «index, follow»; o rodapé não proíbe leitura automática. As listagens trazem schema.org/Event em JSON-LD (startDate, offers, link da bilheteria oficial na descrição). Se o robots.txt bloquear, o importador pula sozinho. Sem regra de classificação, cai em Música ao vivo."
     },
     {
       "id": "agendacultural:sp-gratuitos",
@@ -480,6 +529,50 @@
       "ativo": true,
       "metodo": "jsonld",
       "nota": "Agregador WordPress (agendaculturalsaopaulo.com). robots.txt permite as listagens e páginas de evento (só bloqueia /wp-admin/, /?s=, /search/, /feed/ e method=ical). Meta robots «index, follow»; o rodapé não proíbe leitura automática. As listagens trazem schema.org/Event em JSON-LD (startDate, offers, link da bilheteria oficial na descrição). Se o robots.txt bloquear, o importador pula sozinho."
+    },
+    {
+      "id": "agendacultural:sp-allianz-parque",
+      "nome": "Agenda Cultural SP — Allianz Parque / Nubank Parque",
+      "cidade": "sp",
+      "tipo": "jsonld",
+      "url": "https://agendaculturalsaopaulo.com/agenda-allianz-parque-sao-paulo/",
+      "ativo": true,
+      "metodo": "jsonld",
+      "categoria_padrao": "shows",
+      "nota": "Página de recinto no agregador WordPress (título NUbank Parque; slug Allianz Parque). Sem regra de classificação, cai em Música ao vivo."
+    },
+    {
+      "id": "agendacultural:sp-espaco-unimed",
+      "nome": "Agenda Cultural SP — Espaço Unimed",
+      "cidade": "sp",
+      "tipo": "jsonld",
+      "url": "https://agendaculturalsaopaulo.com/espaco-unimed/",
+      "ativo": true,
+      "metodo": "jsonld",
+      "categoria_padrao": "shows",
+      "nota": "Página de recinto no agregador WordPress. Sem regra de classificação, cai em Música ao vivo."
+    },
+    {
+      "id": "agendacultural:sp-tokio-marine-hall",
+      "nome": "Agenda Cultural SP — Tokio Marine Hall",
+      "cidade": "sp",
+      "tipo": "jsonld",
+      "url": "https://agendaculturalsaopaulo.com/agenda-tokio-marine-hall/",
+      "ativo": true,
+      "metodo": "jsonld",
+      "categoria_padrao": "shows",
+      "nota": "Página de recinto no agregador WordPress. Sem regra de classificação, cai em Música ao vivo."
+    },
+    {
+      "id": "agendacultural:sp-audio",
+      "nome": "Agenda Cultural SP — Audio Club",
+      "cidade": "sp",
+      "tipo": "jsonld",
+      "url": "https://agendaculturalsaopaulo.com/agenda-audio-club-sp/",
+      "ativo": true,
+      "metodo": "jsonld",
+      "categoria_padrao": "shows",
+      "nota": "Página de recinto no agregador WordPress. Sem regra de classificação, cai em Música ao vivo."
     }
   ]
 }
