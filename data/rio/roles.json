@@ -2,6 +2,50 @@
   "updated": "2026-12-01",
   "events": [
     {
+      "title": "Entrada Oficial para o Estádio do Maracanã",
+      "start": "2024-04-15T14:30:00-03:00",
+      "end": "2029-04-30",
+      "time_known": true,
+      "venue": "Estádio do Maracanã",
+      "address": "Av. Pres. Castelo Branco, Portão 3 - Maracanã, Rio de Janeiro - RJ, 20271-130, Brasil",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/events/ingresso-oficial-para-o-estadio-do-maracana",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2021/12/Ingresso-Oficial-para-o-Estadio-do-Maracana.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Conheça os bastidores do Maracanã e confira de perto o campo sagrado do estádio mais famoso do mundo. Saiba mais sobre a história do futebol brasileiro, visite o vestiário e o túnel dos jogadores, sente-se no banco de…"
+      },
+      "tags": [
+        "shows",
+        "eletronica",
+        "mostras",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Conheça os bastidores do Maracanã e confira de perto o campo sagrado do estádio mais famoso do mundo. Saiba mais sobre a história do futebol brasileiro, visite o vestiário e o túnel dos jogadores, sente-se no banco de reservas e veja a sala de imprensa. Ingressos 🎟 Cancelamento grátis Voucher eletrônico ou impresso Duração 2 horas Confirmação imediata Destaques Visite o Maracanã, um dos estádios mais famosos do mundo Veja de perto o palco de duas Copas do Mundo e dos Jogos Olímpicos Ouça histórias interessantes sobre o futebol brasileiro com um guia experiente Visite o vestiário e caminhe pelo túnel dos jogadores Sente-se no banco de reservas e na sala de imprensa Descrição Reviva os melhores momentos do Estádio do Maracanã em uma visita fascinante de 40 minutos a um dos marcos mais memoráveis do Rio. Explore o estádio e museu de uma das atrações turísticas mais populares do Rio. Admire uma mostra que reúne peças importantes da história do futebol brasileiro. Prepare-se para ocupar seu lugar no vestiário, prepare-se no aquecimento, caminhe pelo túnel e imagine o rugido de quase 80.000 fãs. Visite a sala de coletiva de imprensa e sinta-se como uma estrela do futebol brasileiro após uma grande partida. Explore este estádio histórico construído em 1950 e reformado várias vezes ao longo da história para sediar a Copa do Mundo de 1950 e alguns jogos do campeonato mundial de 2014. Além disso, sediou a Copa das Confederações de 2013, cerimônias de abertura e encerramento dos jogos pan-americanos de 2007 e os Jogos Olímpicos e Paraolímpicos, em 2016. Além das competições esportivas, o Maracanã já foi palco de eventos importantes, como Madonna, Rolling Stones, Paul McCartney, shows de Tina Turner e missa campal, do Papa João Paulo II, em 1980 e 1997. Inclui Tour do estádio Entrada no museu Acesso aos bastidores Ingressos 🎟 Ponto de Encontro Dirija-se para a Avenida Presidente Castelo Branco s/n, Portão A (perto da Rampa da UERJ) - Maracanã, Rio de Janeiro - RJ / 20271-130. Abrir no Google Maps ⟶ Ingresso Oficial para o Estádio do Maracanã",
+      "categoria": "shows",
+      "bairro": "Maracanã",
+      "source": "Agenda Cultural RJ — Estádio do Maracanã",
+      "fonte": "agendacultural:maracana",
+      "via": "feed",
+      "id": "2024-04-15-entrada-oficial-para-o-estadio-do-maracana",
+      "added": "2026-12-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:maracana",
+          "via": "feed",
+          "data": "2026-12-01"
+        }
+      ],
+      "capacidade": 78000
+    },
+    {
       "title": "Maquete de LEGO® do Rio de Janeiro I Exposição Permanente na Cidade das Artes",
       "start": "2024-12-19T10:00:00-03:00",
       "end": "2026-12-31",
@@ -7121,7 +7165,12 @@
           "data": "2026-11-25"
         }
       ],
-      "capacidade": 8000
+      "capacidade": 8000,
+      "resumo": {
+        "pt": "Maurício Manieri apresenta o show \"Classics - Tour Inesquecível\" no Qualistage, no Rio de Janeiro, sábado, 12 de dezembro de 2026, às 21h30. Reúne sucessos como \"Bem Querer\" e \"Pensando em Você\", com classificação indicativa de 18 anos.",
+        "en": "Maurício Manieri performs \"Classics - Tour Inesquecível\" at Qualistage in Rio de Janeiro on Saturday, December 12, 2026, at 9:30 PM. The show features hits like \"Bem Querer\" and \"Pensando em Você\"; rated 18+.",
+        "es": "Maurício Manieri presenta el show \"Classics - Tour Inesquecível\" en el Qualistage de Río de Janeiro, el sábado 12 de diciembre de 2026, a las 21:30. Incluye éxitos como \"Bem Querer\" y \"Pensando em Você\"; clasificación de 18 años."
+      }
     },
     {
       "title": "Ritualwave",
@@ -10276,6 +10325,11 @@
           "fonte": "agendacultural:shows",
           "via": "feed",
           "data": "2026-11-25"
+        },
+        {
+          "fonte": "agendacultural:vivo-rio",
+          "via": "feed",
+          "data": "2026-12-01"
         }
       ],
       "resumo": {
@@ -10323,6 +10377,11 @@
           "fonte": "agendacultural:shows",
           "via": "feed",
           "data": "2026-11-25"
+        },
+        {
+          "fonte": "agendacultural:vivo-rio",
+          "via": "feed",
+          "data": "2026-12-01"
         }
       ],
       "resumo": {
