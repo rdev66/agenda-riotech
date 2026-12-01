@@ -140,7 +140,7 @@ TAGS_ROLES_FRACAS = {"palestras"}
 TAGS_LAZER = {
     "corrida", "trilha", "volei",
     "samba-roda", "pagode", "funk", "forro", "hiphop", "eletronica", "rock",
-    "lgbtqia", "festa-popular", "shows",
+    "lgbtqia", "festa-popular", "shows", "stand-up", "teatro",
     "idiomas", "jogos-tabuleiro", "leitura", "nomades", "expats",
     "exposicoes", "mostras", "cineclubes", "pre-estreias", "festivais",
     "de-graca",

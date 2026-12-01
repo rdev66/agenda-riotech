@@ -1537,7 +1537,8 @@
         "en": "Groundation roots reggae at Circo Voador."
       },
       "tags": [
-        "shows"
+        "shows",
+        "medio"
       ],
       "status": "confirmado",
       "bairro": "Lapa",
@@ -2609,12 +2610,11 @@
         "pt": "Renato Albani apresenta novo show de comédia na Farmasi Arena, no Rio Renato Albani chega à Farmasi Arena com seu novo show, em uma apresentação marcada para sábado, 28 de novembro. Um dos nomes de maior destaque da…"
       },
       "tags": [
-        "shows",
-        "grande"
+        "stand-up"
       ],
       "status": "confirmado",
       "descricao_completa": "Renato Albani apresenta novo show de comédia na Farmasi Arena, no Rio Renato Albani chega à Farmasi Arena com seu novo show, em uma apresentação marcada para sábado, 28 de novembro. Um dos nomes de maior destaque da comédia brasileira contemporânea, o humorista leva ao palco uma noite dedicada ao stand up, com observações sobre comportamento, cotidiano, relações e situações que dialogam diretamente com o público. A apresentação no Rio de Janeiro acontece em formato de grande espetáculo, com abertura dos portões às 19h e início previsto para 21h. A classificação etária indicada pela organização é de 18 anos. Conhecido por lotar teatros e arenas pelo país, Renato Albani consolidou uma linguagem direta, popular e muito próxima da audiência, transformando temas comuns do dia a dia em humor de identificação. Na Farmasi Arena, o novo show reforça a presença do artista entre os principais nomes da agenda de comédia ao vivo no Brasil. 📅 Data: Sábado, 28 de novembro de 2026 ⏰ Horário: 21h00 📍 Local: Farmasi Arena, Rio de Janeiro 💸 Ingressos: Informação disponível na bilheteria oficial Compra oficial: https://ingressodigital.com/evento/20869/renato-albani-novo-show",
-      "categoria": "shows",
+      "categoria": "cultura",
       "bairro": "Barra da Tijuca",
       "source": "Agenda Cultural RJ — Fim de semana",
       "fonte": "agendacultural:fim-de-semana",
@@ -2635,8 +2635,7 @@
         "pt": "Renato Albani apresenta seu novo show de stand up na Farmasi Arena, no Rio de Janeiro, sábado, 28 de novembro de 2026, às 21h (portões às 19h). Indicado para maiores de 18 anos.",
         "en": "Renato Albani performs his new stand-up comedy show at Farmasi Arena in Rio de Janeiro on Saturday, November 28, 2026, at 9 pm (doors at 7 pm). Recommended for ages 18 and over.",
         "es": "Renato Albani presenta su nuevo show de stand-up en la Farmasi Arena, en Río de Janeiro, el sábado 28 de noviembre de 2026, a las 21h (puertas a las 19h). Recomendado para mayores de 18 años."
-      },
-      "capacidade": 15000
+      }
     },
     {
       "title": "Brisa no Theatro Municipal",
@@ -3053,7 +3052,8 @@
       },
       "tags": [
         "rock",
-        "shows"
+        "shows",
+        "medio"
       ],
       "status": "confirmado",
       "bairro": "Lapa",
@@ -3217,7 +3217,8 @@
       },
       "tags": [
         "shows",
-        "palestras"
+        "palestras",
+        "intimo"
       ],
       "status": "confirmado",
       "descricao_completa": "O cantor e compositor português Tiago Nacarato apresenta Segredo dos Deuses no Teatro Rival Petrobras, na Cinelândia, na noite de 30 de novembro. O espetáculo antecipa o lançamento de Manhã, álbum com produção de Marcelo Camelo e previsto para janeiro de 2027. Em formato de voz e violão, a apresentação propõe um contato próximo com o público e reúne composições inéditas do novo trabalho. O show terá participação especial de Cupertino, integrante do trio Os Garotin. A passagem pelo Rio de Janeiro reforça a ligação artística de Nacarato com o Brasil e oferece aos fãs a possibilidade de conhecer parte do repertório antes de sua chegada às plataformas digitais. Entre os temas do novo projeto estão os recomeços, apresentados também no single As Coisas Mais Lindas, composição de Mallu Magalhães com Marcelo Camelo. Data: 30/11/2026 Horário: 19h30; abertura da casa às 18h30 Classificação indicativa: 18 anos. Local: Teatro Rival Petrobras, Rua Álvaro Alvim, 33, Centro, Rio de Janeiro - RJ Ingressos: A partir de R$ 60 Organização: Teatro Rival Petrobras Ingressos e informações: https://bileto.sympla.com.br/event/128464/d/420957 Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
@@ -3234,7 +3235,8 @@
           "via": "feed",
           "data": "2026-11-28"
         }
-      ]
+      ],
+      "capacidade": 400
     },
     {
       "title": "Mundo Lingo Botafogo/Humaitá",
@@ -3718,7 +3720,8 @@
         "pt": "Luan Pureza apresenta SambOyá, um espetáculo que estabelece conexões entre samba, ancestralidade e espiritualidade afro-brasileira. A apresentação ocorre logo após o Dia Nacional do Samba e na véspera da celebração de…"
       },
       "tags": [
-        "samba-roda"
+        "samba-roda",
+        "intimo"
       ],
       "status": "confirmado",
       "descricao_completa": "Luan Pureza apresenta SambOyá, um espetáculo que estabelece conexões entre samba, ancestralidade e espiritualidade afro-brasileira. A apresentação ocorre logo após o Dia Nacional do Samba e na véspera da celebração de Santa Bárbara, associada a Iansã em tradições religiosas brasileiras. A escolha da data reforça o sentido cultural do projeto, que coloca a música no centro de uma homenagem à força, à memória e à resistência. A noite integra a programação de dezembro do Teatro Rival Petrobras, na Cinelândia. Data: 03/12/2026 Horário: 19:30 Local: Teatro Rival Petrobras, Rua Álvaro Alvim, 33/37, Centro, Rio de Janeiro - RJ Ingressos: Consulte os valores na bilheteria oficial. Classificação indicativa: 18 anos. Ingressos e informações: https://bileto.sympla.com.br/event/124933 Imagem: divulgação / Teatro Rival Petrobras Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
@@ -3735,7 +3738,8 @@
           "via": "feed",
           "data": "2026-11-28"
         }
-      ]
+      ],
+      "capacidade": 400
     },
     {
       "title": "Leo Gandelman — lançamento do álbum Cosmos",
@@ -3937,7 +3941,8 @@
         "pt": "AGENDA TEATRO RIVAL PETROBRAS Tributo ao Jazz: Frank Sinatra e Louis Armstrong ao Vivo no Teatro Rival Petrobras Prepare-se para uma noite inesquecível de música clássica e emoções, celebrando dois ícones do jazz e da…"
       },
       "tags": [
-        "shows"
+        "shows",
+        "intimo"
       ],
       "status": "confirmado",
       "descricao_completa": "AGENDA TEATRO RIVAL PETROBRAS Tributo ao Jazz: Frank Sinatra e Louis Armstrong ao Vivo no Teatro Rival Petrobras Prepare-se para uma noite inesquecível de música clássica e emoções, celebrando dois ícones do jazz e da música popular mundial. O espetáculo traz ao palco interpretações emocionantes de grandes sucessos de Sinatra e Armstrong, interpretados por uma banda ao vivo em um ambiente sofisticado e aconchegante. Garanta seu ingresso e viva essa experiência única no Rio de Janeiro! 📅 Data e hora: selecione suas datas/horários diretamente no seletor de ingressos ⏳ Duração: aproximadamente 1 hora 📍 Local: Teatro Rival, Rua Álvaro Alvim, 33 - Cinelândia, Rio de Janeiro - RJ 💸 Ingressos: 👥 Classificação: livre para todas as idades ♿ Acessibilidade: local acessível para cadeirantes   Venha celebrar o legado de Frank Sinatra e Louis Armstrong, interpretando clássicos como “Fly Me to the Moon”, “My Way”, “What a Wonderful World” e muito mais. Uma noite de nostalgia, swing e emoção que promete encantar fãs de jazz e música brasileira. Não perca essa oportunidade de reviver a magia desses dois gigantes da música mundial, em um espaço exclusivo e cheio de charme. O espetáculo é uma homenagem aos 50 anos de carreira de um dos maiores nomes do Brasil, trazendo a essência do jazz e do swing em um tributo emocionante ao vivo. Os músicos, reconhecidos pelo talento e sensibilidade, prometem envolver o público do começo ao fim com interpretações autênticas e cheias de sentimento. ✨ Reserve já seu ingresso e mergulhe nessa viagem musical que celebra o talento e a história de Frank Sinatra e Louis Armstrong! 👉 Compre seus ingressos agora e garanta uma noite inesquecível de música e cultura no Rio de Janeiro! 🔥 Quer mais planos imperdíveis no Rio? 👉 Descubra o que fazer neste fim de semana no Rio — ideias que vão salvar sua agenda! https://agendaculturalriodejaneiro.com/final-de-semana-no-rio-de-janeiro/ 🎭 Vai sair com a família? Veja a programação infantil no Rio que está encantando todo mundo! https://agendaculturalriodejaneiro.com/programacao-infantil-do-rio-de-janeiro/ 🎶 Os melhores shows e concertos no Rio estão aqui — não perca nada! https://agendaculturalriodejaneiro.com/shows-rio-de-janeiro-musica-concertos/ 🎭 As peças de teatro mais comentadas do Rio — escolha a sua próxima experiência cultural! https://agendaculturalriodejaneiro.com/pecas-de-teatro-rio-de-janeiro/ 😂 Precisa rir? Veja os melhores shows de stand-up no Rio agora! https://agendaculturalriodejaneiro.com/shows-de-stand-up-comedy-rio-de-janeiro/ Comprar ingressos.",
@@ -3972,7 +3977,8 @@
           "data": "2026-11-25",
           "aplicado": false
         }
-      ]
+      ],
+      "capacidade": 400
     },
     {
       "title": "Zé Ibarra no Circo Voador apresenta nova fase da carreira solo",
@@ -3996,7 +4002,8 @@
       },
       "tags": [
         "rock",
-        "shows"
+        "shows",
+        "medio"
       ],
       "status": "confirmado",
       "descricao_completa": "Zé Ibarra chega ao Circo Voador em uma apresentação que coloca no palco a carreira solo de um dos artistas mais versáteis de sua geração. Cantor, compositor, arranjador e multi-instrumentista carioca, ele construiu uma trajetória que passa por bandas, projetos coletivos, colaborações com grandes nomes da música brasileira e uma obra autoral marcada pela pesquisa vocal e harmônica. Nascido no Rio de Janeiro em 1996, Zé Ibarra começou a ganhar projeção como integrante da Dônica, grupo que ajudou a apresentar uma nova geração de músicos cariocas interessados em articular canção brasileira, rock, experimentação e arranjos sofisticados. A trajetória ganhou outra dimensão com a Bala Desejo. Ao lado de Dora Morelenbaum, Julia Mestre e Lucas Nunes, Zé Ibarra integrou um dos projetos mais celebrados da música brasileira recente. O álbum \"Sim Sim Sim\" recebeu o Latin Grammy em 2022, ampliando internacionalmente a projeção do quarteto e chamando atenção para uma geração de artistas formada no Rio. Paralelamente aos trabalhos coletivos, Ibarra desenvolveu uma carreira própria. \"Marquês, 256\", lançado em 2023, apresentou uma faceta solo centrada especialmente na voz e na interpretação. Em 2025, \"AFIM\" abriu outra etapa autoral e consolidou a busca por um repertório em que composição, arranjo e performance vocal ocupam lugares igualmente importantes. A voz é um dos principais instrumentos de sua música. Zé Ibarra trabalha com extensão, dinâmica e diferentes registros sem transformar a técnica em finalidade isolada. O virtuosismo aparece a serviço da canção, permitindo mudanças de intensidade e abordagens que transitam entre delicadeza e explosão. Sua trajetória também inclui encontros com artistas fundamentais da música brasileira. Trabalhos e colaborações com nomes como Milton Nascimento, Gal Costa e Ney Matogrosso colocaram o cantor em contato direto com diferentes gerações e repertórios, ampliando a experiência que posteriormente aparece em sua obra autoral. Essa relação entre tradição e presente ajuda a explicar a singularidade de Zé Ibarra. O artista pertence a uma nova geração, mas sua música se conecta com décadas de canção brasileira sem recorrer a uma reprodução nostálgica. O passado surge como linguagem viva, reorganizada através de novas composições e arranjos. No Circo Voador, essa trajetória encontra um palco diretamente ligado à história musical do Rio. A casa recebeu artistas que transformaram rock, MPB e música alternativa ao longo de mais de quatro décadas, e a presença de Ibarra reafirma a continuidade dessa renovação. Para quem procura MPB contemporânea no Rio de Janeiro, novos compositores brasileiros, música autoral e shows na Lapa, Zé Ibarra no Circo Voador reúne uma carreira que já atravessou projetos premiados e colaborações importantes, mas que continua construindo uma identidade própria. 📅 Data: Sexta-feira, 4 de dezembro de 2026 ⏰ Horário: 20h00 📍 Local: Circo Voador -- R. dos Arcos, s/n, Lapa, Rio de Janeiro - RJ 💸 Ingressos: https://www.eventim.com.br/event/ze-ibarra-no-circo-voador-circo-voador-21876437/",
@@ -4188,7 +4195,8 @@
         "en": "Cat Dealers at D-Edge Rio, an electronic music club in a five-storey port-area building with a rooftop."
       },
       "tags": [
-        "eletronica"
+        "eletronica",
+        "medio"
       ],
       "status": "confirmado",
       "bairro": "Saúde",
@@ -4208,7 +4216,8 @@
           "data": "2026-12-01"
         }
       ],
-      "id": "2026-12-04-cat-dealers-apresenta-clubber-festival"
+      "id": "2026-12-04-cat-dealers-apresenta-clubber-festival",
+      "capacidade": 1500
     },
     {
       "title": "Orphans Club convida umru",
@@ -4824,7 +4833,8 @@
         "pt": "Isabella Taviani retorna ao formato de apresentação com banda para divulgar o EP Confissões (de Amor). A cantora e compositora leva ao palco um novo momento de sua produção autoral, marcado pelo diálogo entre…"
       },
       "tags": [
-        "shows"
+        "shows",
+        "intimo"
       ],
       "status": "confirmado",
       "descricao_completa": "Isabella Taviani retorna ao formato de apresentação com banda para divulgar o EP Confissões (de Amor). A cantora e compositora leva ao palco um novo momento de sua produção autoral, marcado pelo diálogo entre experiências pessoais e a linguagem da canção. O show reúne Sérgio Melo na bateria, Tavinho Menezes na guitarra e Marco Britto nos teclados. A configuração instrumental amplia a sonoridade do trabalho depois de um período de apresentações mais intimistas. O encontro acontece no Teatro Rival Petrobras, no Centro do Rio. Data: 05/12/2026 Horário: 19:30 Local: Teatro Rival Petrobras, Rua Álvaro Alvim, 33/37, Centro, Rio de Janeiro - RJ Ingressos: Consulte os valores na bilheteria oficial. Classificação indicativa: 18 anos. Ingressos e informações: https://bileto.sympla.com.br/event/125684 Imagem: divulgação / Teatro Rival Petrobras Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
@@ -4846,7 +4856,8 @@
           "via": "feed",
           "data": "2026-11-28"
         }
-      ]
+      ],
+      "capacidade": 400
     },
     {
       "title": "Capital Inicial — Turnê Música Urbana no Rio de Janeiro",
@@ -4922,7 +4933,8 @@
         "pt": "Kiko Dinucci e Marcelo Cabral se apresentam no Circo Voador em uma noite dedicada à música brasileira contemporânea. Os dois músicos compartilham experiências na cena independente paulista e em projetos que aproximam…"
       },
       "tags": [
-        "shows"
+        "shows",
+        "medio"
       ],
       "status": "confirmado",
       "descricao_completa": "Kiko Dinucci e Marcelo Cabral se apresentam no Circo Voador em uma noite dedicada à música brasileira contemporânea. Os dois músicos compartilham experiências na cena independente paulista e em projetos que aproximam composição, experimentação e diferentes tradições sonoras. O encontro na Lapa integra a programação de dezembro da casa e oferece ao público uma oportunidade de acompanhar ao vivo o diálogo artístico entre dois nomes ligados à renovação da produção musical brasileira. Data: 05/12/2026 Horário: 20h (horário anunciado pela bilheteria; abertura dos portões, quando aplicável). Local: Circo Voador, Rua dos Arcos, s/n, Lapa, Rio de Janeiro - RJ Ingressos: Consulte a bilheteria oficial. Informações e ingressos: https://www.eventim.com.br/event/kiko-dinucci-marcelo-cabral-no-circo-voador-circo-voador-22298035/ Imagem: Eventim / Circo Voador Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
@@ -5240,7 +5252,8 @@
         "en": "Gui Boratto at D-Edge Rio's DOG_MA party."
       },
       "tags": [
-        "eletronica"
+        "eletronica",
+        "medio"
       ],
       "status": "confirmado",
       "bairro": "Saúde",
@@ -5260,7 +5273,8 @@
           "data": "2026-12-01"
         }
       ],
-      "id": "2026-12-05-dog-ma-com-gui-boratto"
+      "id": "2026-12-05-dog-ma-com-gui-boratto",
+      "capacidade": 1500
     },
     {
       "title": "Cocada Boat convida Cuscuz",
@@ -5590,7 +5604,8 @@
         "pt": "Matheus Pessanha leva ao Teatro Rival Petrobras uma roda de samba que aproxima música e memória. O cantor e compositor propõe um passeio pela trajetória do gênero, relacionando as obras aos compositores e às histórias…"
       },
       "tags": [
-        "samba-roda"
+        "samba-roda",
+        "intimo"
       ],
       "status": "confirmado",
       "descricao_completa": "Matheus Pessanha leva ao Teatro Rival Petrobras uma roda de samba que aproxima música e memória. O cantor e compositor propõe um passeio pela trajetória do gênero, relacionando as obras aos compositores e às histórias que ajudaram a consolidar essa tradição. O roteiro inclui Samba Minha Raiz, de Dona Ivone Lara e Délcio Carvalho, Juízo Final, de Nelson Cavaquinho e Élcio Soares, e Canto de Xangô, de Baden Powell e Vinicius de Moraes. As referências convivem com a produção autoral do artista, representada por Matriarcas. A apresentação integra a programação musical de dezembro na Cinelândia e interessa tanto a quem acompanha as rodas de samba quanto a quem deseja conhecer melhor o repertório brasileiro. Data: 06/12/2026 Horário: 19:00 Local: Teatro Rival Petrobras, Rua Álvaro Alvim, 33/37, Centro, Rio de Janeiro - RJ Ingressos: Consulte os valores na bilheteria oficial. Classificação indicativa: 18 anos. Ingressos e informações: https://bileto.sympla.com.br/event/127660 Imagem: divulgação / Teatro Rival Petrobras Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
@@ -5612,7 +5627,8 @@
           "via": "feed",
           "data": "2026-11-28"
         }
-      ]
+      ],
+      "capacidade": 400
     },
     {
       "title": "Mundo Lingo Botafogo/Humaitá",
@@ -5769,7 +5785,8 @@
         "pt": "Ana Bispo comemora duas décadas de carreira com um espetáculo dedicado às diferentes formas de amar. A cantora retorna ao palco do Rival com Te Amos, projeto que reúne sua relação com a música e as experiências…"
       },
       "tags": [
-        "shows"
+        "shows",
+        "intimo"
       ],
       "status": "confirmado",
       "descricao_completa": "Ana Bispo comemora duas décadas de carreira com um espetáculo dedicado às diferentes formas de amar. A cantora retorna ao palco do Rival com Te Amos, projeto que reúne sua relação com a música e as experiências acumuladas durante vinte anos de apresentações. O encontro funciona como uma celebração de trajetória, tendo os afetos como eixo da proposta artística. A apresentação acontece na Cinelândia, em um dos espaços tradicionais da música ao vivo no Centro do Rio, e integra a agenda de shows de dezembro da cidade. Data: 08/12/2026 Horário: 19:30 Local: Teatro Rival Petrobras, Rua Álvaro Alvim, 33/37, Centro, Rio de Janeiro - RJ Ingressos: Consulte os valores na bilheteria oficial. Classificação indicativa: 18 anos. Ingressos e informações: https://bileto.sympla.com.br/event/126515 Imagem: divulgação / Teatro Rival Petrobras Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
@@ -5791,7 +5808,8 @@
         "pt": "Ana Bispo celebra 20 anos de carreira com o espetáculo Te Amos, dedicado às diferentes formas de amar, no Teatro Rival Petrobras, na Cinelândia, Rio de Janeiro, em 08/12/2026 às 19h30. Classificação indicativa de 18 anos.",
         "en": "Singer Ana Bispo celebrates 20 years of career with Te Amos, a show about the different ways of loving, at Teatro Rival Petrobras in Cinelândia, Rio de Janeiro, on 12/08/2026 at 7:30 PM. Age rating: 18+.",
         "es": "La cantante Ana Bispo celebra 20 años de carrera con Te Amos, un espectáculo sobre las distintas formas de amar, en el Teatro Rival Petrobras, en Cinelândia, Río de Janeiro, el 8 de diciembre de 2026 a las 19:30. Clasificación: 18 años."
-      }
+      },
+      "capacidade": 400
     },
     {
       "title": "Maior exposição de Gordon Parks na América Latina chega ao CCBB RJ em dezembro",
@@ -5907,11 +5925,12 @@
         "pt": "O CCBB Rio de Janeiro recebe a Mostra de Teatro Brasil entre 9 e 20 de dezembro. Depois de circular por Portugal e países africanos de língua portuguesa, o projeto realiza sua primeira edição em território brasileiro,…"
       },
       "tags": [
+        "teatro",
         "mostras"
       ],
       "status": "confirmado",
       "descricao_completa": "O CCBB Rio de Janeiro recebe a Mostra de Teatro Brasil entre 9 e 20 de dezembro. Depois de circular por Portugal e países africanos de língua portuguesa, o projeto realiza sua primeira edição em território brasileiro, com uma programação de teatro, dança e reflexão sobre as artes cênicas. Entre as oito montagens anunciadas estão Antes que me contem outras histórias, De qualquer moda dança, Esperando..., Latitudes dos cavalos, Mãe preta, Meu amor é cego, Migraaaantes e Quando a gente ama. Os trabalhos abordam temas como memória, afetos, deslocamentos, identidade e inclusão. A residência Notícias em cena explora a transformação de acontecimentos jornalísticos em material dramatúrgico. Também estão previstas conversas sobre circulação internacional e intercâmbio entre festivais. A fotografia de divulgação corresponde à peça Antes que me contem outras histórias, integrante da mostra. Data: 09 a 20/12/2026 Horário: sessões às 19h nos dias 9, 10, 11, 12, 16, 17, 18, 19 e 20; dia 13 às 18h. Debates nos dias 10 e 17 às 10h Classificação indicativa: varia por espetáculo Local: Centro Cultural Banco do Brasil Rio de Janeiro, Rua Primeiro de Março, 66, Centro, Rio de Janeiro - RJ, 20010-000, Teatro I Ingressos: R$ 30 (inteira) e R$ 15 (meia-entrada) Organização: CCBB Rio de Janeiro / Palavra Z Produções Culturais Ingressos e informações: https://ccbb.com.br/rio-de-janeiro/programacao/pt-br-mostra-de-teatro-brasil/ Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
-      "categoria": "cinema",
+      "categoria": "cultura",
       "bairro": "Centro",
       "source": "Agenda Cultural RJ — Shows",
       "fonte": "agendacultural:shows",
@@ -6189,11 +6208,12 @@
         "pt": "A Caixa Cultural Rio de Janeiro recebe, de 11 a 13 de dezembro de 2026, o espetáculo de dança contemporânea “Dança Boba”, do grupo goiano Ateliê do Gesto, no Teatro Nelson Rodrigues. Criada a partir de jogos de…"
       },
       "tags": [
+        "teatro",
         "trilha"
       ],
       "status": "confirmado",
       "descricao_completa": "A Caixa Cultural Rio de Janeiro recebe, de 11 a 13 de dezembro de 2026, o espetáculo de dança contemporânea “Dança Boba”, do grupo goiano Ateliê do Gesto, no Teatro Nelson Rodrigues. Criada a partir de jogos de improvisação, a obra reúne em cena três intérpretes que desenvolvem uma dança única a cada apresentação, explorando a escuta, a relação e a invenção em tempo real. A direção é do coreógrafo e bailarino Daniel Calvet, que também integra o elenco ao lado de João Paulo Gross, Thaís Kuwae e Isabel Mamede. Os quatro artistas se revezam, com três intérpretes em cena a cada apresentação. “Dança Boba” faz parte do Programa de Ocupação dos Espaços da Caixa Cultural. Este ano, o espetáculo já circulou nas unidades da Caixa Cultural nas cidades de Salvador (maio) e Curitiba (setembro), como parte da programação de incentivo à diversidade artística e ao fortalecimento do cenário cultural brasileiro, com patrocínio da Caixa e do Governo do Brasil. A trilha sonora do espetáculo é eclética e inclui uma versão em japonês de “Mais que nada”; canções doces de Lívia Nestrovski; a clássica “Bridge over troubled water”, na voz de Simon & Garfunkel; entre outras. “A trilha vai modulando os jogos que a gente faz e também funciona como uma espécie de linha condutora: uma canção engata na outra e vai conduzindo a narrativa”, diz o diretor Daniel Calvet. Assim como a música, a iluminação costura a montagem toda por meio de lanternas utilizadas pelos três artistas. “Vamos manipulando as lanternas para criar ambientes onde as cenas acontecem. Como tem uma estrutura de jogo, tem essa brincadeira bem aberta com as lanternas”, conta Calvet. A crônica “Das vantagens de ser bobo”, de Clarice Lispector, é lida em cena pelos artistas, dialogando com a proposta do projeto de levar humor, leveza e ludicidade ao espetáculo. Em um trecho do texto, Clarice escreveu: “Há lugares que facilitam mais as pessoas serem bobas (não confundir bobo com burro, com tolo, com fútil)”. Em outra passagem, a cronista diz: “Os espertos ganham dos outros. Em compensação os bobos ganham a vida”. A temporada carioca de “Dança Boba” presta homenagem à coreógrafa Carlota Portella (1950–2024), mestra do diretor e intérprete Daniel Calvet. A conexão artística traduz o princípio mais importante deixado por ela: a dança como prazer antes da técnica. “Carlota ensinou que, antes da técnica, existe a alegria de dançar. Reconheço muito dessa essência em ‘Dança Boba’, uma obra de experimentação e descoberta de gestos. Estar no Rio é agradecer por tudo o que ela me ensinou”, sintetiza Calvet. Sobre o Ateliê do Gesto É uma plataforma de criação artística dedicada ao corpo e à consciência do movimento fundada em 2015 por Daniel Calvet e João Paulo Gross, em Goiânia (GO). O grupo tem se destacado pelo mundo todo por sua pesquisa em dança e consciência corporal, tornando-se referência em criação e formação artística no Centro-Oeste brasileiro. Desde a sua criação, o Ateliê já criou espetáculos, trabalhos fotográficos e produções audiovisuais que investigam o corpo, o movimento e o gesto como linguagem artística. Ficha Técnica Direção e Concepção: Daniel Calvet Criação e Interpretação: João Paulo Gross, Daniel Calvet, Thaís Kuwae e Isabel Mamede Direção de Produção: Marci Dornelas Montagem e Operação Técnica: Roosevelt Saavedra Realização: Ateliê do Gesto – Plataforma Criativa Redes sociais @caixaculturalrj | @ateliedogesto Serviço Local: Caixa Cultural Rio de Janeiro – Teatro Nelson Rodrigues Endereço: Av. República do Paraguai, 230 – Centro Temporada: De 11 a 13 de dezembro de 2026 Horário: sexta, às 19h | sábado e domingo, às 18h Acessibilidade: a apresentação de sábado, 12 de dezembro, contará com interpretação em Libras. Bate-papo com o elenco: sábado, 12 de dezembro, após a apresentação das 18h, também com interpretação em Libras. Ingressos: Horário de funcionamento da Bilheteria: Quarta a Domingo, das 13h às 19h. Ingressos: Plateia - R$ 30 (inteira) e R$ 15 (meia-entrada) Balcão - R$ 20 (inteira) e R$ 10 (meia-entrada) Vendas online: www.bilheteriadigital.com/caixaculturalrj Duração: 50 min. Classificação indicativa: Livre para todos os públicos, acesso para pessoas com deficiência Patrocínio: Caixa e Governo do Brasil",
-      "categoria": "ao-ar-livre",
+      "categoria": "cultura",
       "bairro": "Centro",
       "source": "Agenda Cultural RJ — Shows",
       "fonte": "agendacultural:shows",
@@ -6312,7 +6332,8 @@
         "en": "Electronic night at D-Edge Rio."
       },
       "tags": [
-        "eletronica"
+        "eletronica",
+        "medio"
       ],
       "status": "confirmado",
       "bairro": "Saúde",
@@ -6332,7 +6353,8 @@
           "data": "2026-12-01"
         }
       ],
-      "id": "2026-12-11-giu-sounds-cool"
+      "id": "2026-12-11-giu-sounds-cool",
+      "capacidade": 1500
     },
     {
       "title": "Candlelight transforma hinos do rock dos anos 80 em concerto no Museu do Amanhã",
@@ -6940,7 +6962,8 @@
         "pt": "Roberta Sá encerra a turnê Tudo Que Cantei Sou no Circo Voador, espetáculo criado para celebrar vinte anos de carreira. Depois de passar por palcos no Brasil e na Europa, a cantora retorna à Lapa para revisitar…"
       },
       "tags": [
-        "shows"
+        "shows",
+        "medio"
       ],
       "status": "confirmado",
       "descricao_completa": "Roberta Sá encerra a turnê Tudo Que Cantei Sou no Circo Voador, espetáculo criado para celebrar vinte anos de carreira. Depois de passar por palcos no Brasil e na Europa, a cantora retorna à Lapa para revisitar momentos de sua discografia. A seleção musical inclui Eu Sambo, Cocada e Pavilhão de Espelhos, além de uma homenagem à produção de compositoras brasileiras de diferentes gerações, como Teresa Cristina, Rosa Passos e Dora Morelenbaum. A noite aproxima a história da intérprete da diversidade da canção brasileira. Data: 12/12/2026 Horário: 20h (horário anunciado pela bilheteria; abertura dos portões, quando aplicável). Local: Circo Voador, Rua dos Arcos, s/n, Lapa, Rio de Janeiro - RJ Ingressos: Lotes anunciados de R$ 80 (meia) a R$ 240 (inteira). Consulte disponibilidade. Informações e ingressos: https://www.eventim.com.br/event/roberta-sa-no-circo-voador-circo-voador-22000915/ Imagem: Eventim / Circo Voador Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
@@ -7289,7 +7312,8 @@
         "en": "Tonaco at Innersounds, D-Edge Rio."
       },
       "tags": [
-        "eletronica"
+        "eletronica",
+        "medio"
       ],
       "status": "confirmado",
       "bairro": "Saúde",
@@ -7309,7 +7333,8 @@
           "data": "2026-12-01"
         }
       ],
-      "id": "2026-12-12-innersounds-com-tonaco"
+      "id": "2026-12-12-innersounds-com-tonaco",
+      "capacidade": 1500
     },
     {
       "title": "Barko Abrindo o Verão leva baile funk e techno à Marina da Glória",
@@ -7387,7 +7412,8 @@
       "tags": [
         "rock",
         "shows",
-        "mostras"
+        "mostras",
+        "medio"
       ],
       "status": "confirmado",
       "descricao_completa": "Testament, Municipal Waste e Immolation dividem o Sacadura 154 em uma das noites mais pesadas da programação internacional do Rio de Janeiro em 2026. O evento reúne três vertentes distintas do metal norte-americano -- thrash metal, crossover thrash e death metal -- e coloca no mesmo palco bandas com trajetórias construídas em diferentes gerações da música extrema. O Testament é uma das formações fundamentais do thrash metal surgido na região da Baía de São Francisco. A história da banda começou em 1983 e se consolidou durante a segunda metade dos anos 1980, quando o grupo passou a integrar a mesma cena que projetou internacionalmente o metal californiano. A combinação de riffs rápidos, solos técnicos e os vocais poderosos de Chuck Billy ajudou a estabelecer uma identidade própria. Desde os primeiros discos, o Testament desenvolveu um equilíbrio entre agressividade e elaboração instrumental que permitiu à banda conquistar público tanto no thrash mais tradicional quanto entre admiradores de heavy metal técnico. Álbuns lançados entre o fim dos anos 1980 e início dos 1990 se tornaram referências do gênero, e a banda conseguiu atravessar mudanças profundas no mercado do metal sem interromper sua produção. Ao contrário de muitos contemporâneos, o Testament manteve uma presença regular em estúdio e em turnês internacionais. A formação atual divulgada pelo site oficial reúne Chuck Billy nos vocais, Eric Peterson e Alex Skolnick nas guitarras, Steve DiGiorgio no baixo e Chris Dovas na bateria. A presença de Peterson, Billy e Skolnick mantém uma forte ligação com períodos históricos da banda, enquanto DiGiorgio acrescenta uma das carreiras mais respeitadas do baixo no metal extremo. Em 2025, o Testament lançou \"Para Bellum\", seu 14º álbum de estúdio segundo a divulgação oficial da turnê brasileira. O disco dá base à atual fase de shows e mostra um grupo que continua produzindo material novo, em vez de depender exclusivamente do repertório clássico. A noite no Rio fica ainda mais intensa com o Municipal Waste. Formado em Richmond, Virgínia, o grupo tornou-se uma das principais referências da retomada do crossover thrash no século XXI, aproximando velocidade do thrash metal, energia do hardcore punk e uma atitude de palco deliberadamente caótica e festiva. O Municipal Waste é conhecido por apresentações aceleradas, rodas de mosh e músicas curtas de grande impacto. Sua presença cria um contraste interessante com a construção mais técnica e clássica do Testament, ampliando a variedade dentro da mesma noite. A terceira atração é o Immolation, uma das bandas mais respeitadas do death metal norte-americano. Formado em Nova York, o grupo desenvolveu uma linguagem marcada por riffs dissonantes, estruturas complexas, atmosfera sombria e uma abordagem que influenciou diferentes gerações da música extrema. Ao reunir Testament, Municipal Waste e Immolation, a turnê cria uma espécie de panorama do metal pesado norte-americano: o thrash da Bay Area, o crossover de Richmond e o death metal nova-iorquino ocupam o mesmo palco em sequência. A apresentação no Sacadura 154 acontece em um domingo e faz parte de uma rota brasileira que passa por diferentes cidades. Para quem procura Testament no Rio de Janeiro, show de Municipal Waste, Immolation ao vivo, thrash metal e death metal, o evento oferece três bandas internacionais completas em uma única noite. 📅 Data: Domingo, 13 de dezembro de 2026 ⏰ Horário: 18h00 📍 Local: Sacadura 154 -- Rua Sacadura Cabral, 154, Centro, Rio de Janeiro - RJ 💸 Ingressos: https://www.clubedoingresso.com/evento/testament-riodejaneiro",
@@ -7414,7 +7440,8 @@
         "pt": "Show no Sacadura 154, no Rio de Janeiro, com Testament, Municipal Waste e Immolation, bandas de thrash, crossover thrash e death metal norte-americanos. Acontece em domingo, 13 de dezembro de 2026, às 18h00, para quem curte metal extremo.",
         "en": "Concert at Sacadura 154 in Rio de Janeiro featuring Testament, Municipal Waste and Immolation, US thrash, crossover thrash and death metal bands. It takes place Sunday, December 13, 2026, at 6:00 PM, for metal fans.",
         "es": "Concierto en el Sacadura 154, en Río de Janeiro, con Testament, Municipal Waste e Immolation, bandas estadounidenses de thrash, crossover thrash y death metal. Será el domingo 13 de diciembre de 2026, a las 18:00, para fanáticos del metal."
-      }
+      },
+      "capacidade": 1500
     },
     {
       "title": "Mundo Lingo Botafogo/Humaitá",
@@ -7673,7 +7700,8 @@
         "en": "Victor Ruiz at In Da Club, D-Edge Rio."
       },
       "tags": [
-        "eletronica"
+        "eletronica",
+        "medio"
       ],
       "status": "confirmado",
       "bairro": "Saúde",
@@ -7693,7 +7721,8 @@
           "data": "2026-12-01"
         }
       ],
-      "id": "2026-12-18-in-da-club-com-victor-ruiz"
+      "id": "2026-12-18-in-da-club-com-victor-ruiz",
+      "capacidade": 1500
     },
     {
       "title": "Clássicos de Natal iluminam o Solar de Botafogo em concerto Candlelight",
@@ -8501,7 +8530,8 @@
         "en": "German DJ Patrice Bäumel at D-Edge Rio."
       },
       "tags": [
-        "eletronica"
+        "eletronica",
+        "medio"
       ],
       "status": "confirmado",
       "bairro": "Saúde",
@@ -8526,7 +8556,8 @@
         "pt": "Apresentação do DJ alemão Patrice Bäumel no D-Edge Rio. É um evento de música eletrônica com show de DJ, sem outros detalhes sobre data, horário ou ingressos.",
         "en": "Performance by German DJ Patrice Bäumel at D-Edge Rio. It is an electronic music event with a DJ set; no other details on date, time or tickets are given.",
         "es": "Presentación del DJ alemán Patrice Bäumel en D-Edge Rio. Es un evento de música electrónica con set de DJ; no se dan otros detalles de fecha, horario ni entradas."
-      }
+      },
+      "capacidade": 1500
     },
     {
       "title": "Rara Alto Verão",
@@ -8975,7 +9006,8 @@
         "en": "Simo and Leo Janeiro at D-Edge Rio on New Year's Day."
       },
       "tags": [
-        "eletronica"
+        "eletronica",
+        "medio"
       ],
       "status": "confirmado",
       "bairro": "Saúde",
@@ -8995,7 +9027,8 @@
           "data": "2026-12-01"
         }
       ],
-      "id": "2027-01-01-d-edge-rio-apresenta-simo-leo"
+      "id": "2027-01-01-d-edge-rio-apresenta-simo-leo",
+      "capacidade": 1500
     },
     {
       "title": "Rio Speaks English",
@@ -9546,7 +9579,8 @@
         "pt": "A cantora e compositora franco-camaronesa Irma apresenta a World Tour 2027 no Circo Voador, em sua estreia no palco da Lapa. Depois de uma passagem pelo Brasil com apresentações esgotadas, a artista retorna com um…"
       },
       "tags": [
-        "shows"
+        "shows",
+        "medio"
       ],
       "status": "confirmado",
       "descricao_completa": "A cantora e compositora franco-camaronesa Irma apresenta a World Tour 2027 no Circo Voador, em sua estreia no palco da Lapa. Depois de uma passagem pelo Brasil com apresentações esgotadas, a artista retorna com um repertório que transita por folk, soul e pop, ampliando a programação musical internacional do Rio de Janeiro. 📅 Data: Quinta-feira, 21 de janeiro de 2027 ⏰ Horário: 20h00 📍 Local: Circo Voador, Rua dos Arcos, s/n, Lapa, Rio de Janeiro - RJ 💸 Ingressos: Meia-entrada entre R$ 100 e R$ 180; inteira entre R$ 200 e R$ 360 -- URL original: https://www.bandsintown.com/pt/e/1039487657-irma-at-circo-voador?came_from=252&utm_medium=web&utm_source=venue_page&utm_campaign=event",
@@ -9734,7 +9768,8 @@
         "hiphop",
         "shows",
         "mostras",
-        "palestras"
+        "palestras",
+        "medio"
       ],
       "status": "confirmado",
       "descricao_completa": "Covinh4 leva seu rap e trap ao Circo Voador em janeiro de 2027, marcando uma apresentação no Rio de Janeiro de um artista diretamente ligado à cena musical de Santarém e do Oeste do Pará. O show acontece na Lapa e coloca em evidência uma trajetória construída a partir da produção periférica, da circulação digital e de uma busca por ampliar a presença do rap paraense no cenário nacional. Covinh4 é o nome artístico de Cleuder Fabrício, rapper de Santarém. Sua relação com a música começou ainda na adolescência, quando passou a receber incentivo de amigos para desenvolver o trabalho artístico, embora tenha mantido os estudos e chegado à faculdade de Direito. A carreira ganhou um novo impulso a partir de 2020, quando o artista passou a se destacar na cena local. A partir daí, Covinh4 ampliou sua atuação no rap e no trap e começou a construir uma rede em torno da produção musical feita nos bairros periféricos. Entre 2021 e 2023, fundou a Two Palace, iniciativa que reuniu e estimulou talentos ligados às periferias. Essa atuação mostra uma dimensão da trajetória que ultrapassa o trabalho individual: Covinh4 também passou a participar da articulação de uma cena e da criação de oportunidades para outros artistas. Um dos momentos importantes de sua projeção aconteceu em 2022 com o lançamento de \"Bolsa da Fendi\". A faixa ampliou o alcance de seu nome e chamou atenção para o rapper fora do circuito local, abrindo uma nova etapa de sua trajetória. A identidade artística está ligada ao rap e ao trap, gêneros que se tornaram ferramentas importantes para novas gerações de músicos da região Norte alcançarem públicos em todo o Brasil. No caso de Covinh4, essa linguagem mantém uma relação direta com Santarém e com a experiência de construir carreira a partir de um centro musical distante dos eixos historicamente dominantes da indústria. Em 2024, o artista passou por uma nova mudança profissional e seguiu desenvolvendo sua carreira com conexão à produção local. Essa movimentação reforça a ideia de um projeto que busca crescimento nacional sem apagar a origem paraense. A apresentação no Circo Voador representa um passo importante nesse percurso. Poucos palcos brasileiros carregam uma relação tão forte com cenas que se formam fora do circuito comercial tradicional. Desde os anos 1980, a casa da Lapa recebe artistas emergentes e movimentos que posteriormente ganham dimensão nacional. Para o público carioca, o show também é uma oportunidade de acompanhar um nome ligado à expansão geográfica do rap brasileiro. A cena contemporânea do gênero já não pode ser compreendida apenas a partir de São Paulo e Rio de Janeiro, e artistas do Pará, do Nordeste, do Centro-Oeste e de outras regiões vêm ampliando repertórios, sotaques e referências. Para quem procura rap no Rio de Janeiro, trap brasileiro, novos artistas da região Norte e shows na Lapa, Covinh4 ao vivo no Circo Voador apresenta uma carreira em desenvolvimento e uma conexão direta com a produção musical de Santarém. 📅 Data: Sábado, 23 de janeiro de 2027 ⏰ Horário: 21h30 📍 Local: Circo Voador -- R. dos Arcos, s/n, Lapa, Rio de Janeiro - RJ 💸 Ingressos: https://www.bandsintown.com/e/1039910960-covinh4-at-circo-voador",
@@ -9881,7 +9916,8 @@
         "pt": "AGENDA CIRCO VOADOR - RJ Buena Vista no CIRCO VOADOR - RJ A pedido de muitos, a Buena Vista Orchestra retorna ao palco do Circo Voador para uma apresentação extra no sábado, 15 de novembro. Composta por integrantes…"
       },
       "tags": [
-        "shows"
+        "shows",
+        "medio"
       ],
       "status": "confirmado",
       "descricao_completa": "AGENDA CIRCO VOADOR - RJ Buena Vista no CIRCO VOADOR - RJ A pedido de muitos, a Buena Vista Orchestra retorna ao palco do Circo Voador para uma apresentação extra no sábado, 15 de novembro. Composta por integrantes originais do lendário Buena Vista Social Club, como Jesus ‘Aguaje’ Ramos (Trombone, Diretor Musical, Maestro), Luis “Betun” Mariano Valiente Marin (Congas, Bongo), Emilio Senon Morales Ruiz (Piano) e Fabían Garcia (Baixo), além de um time de músicos contemporâneos de alto nível, a big band apresenta um show repleto de clássicos do projeto musical cubano mais famoso de todos os tempos. Para tornar tudo ainda mais especial, a banda argentina Onda Vaga inicia a noite com um espetáculo maravilhosamente latino. Garanta já seu ingresso! Não perca essa noite inesquecível de música cubana e latina ao vivo! O que fazer no Rio de Janeiro à noite As requested by many, the Buena Vista Orchestra returns to the stage of Circo Voador for an additional performance on Saturday, November 15th. Composed of original members of the legendary Buena Vista Social Club, such as Jesus ‘Aguaje’ Ramos (Trombone, Musical Director, Conductor), Luis “Betun” Mariano Valiente Marin (Congas, Bongo), Emilio Senon Morales Ruiz (Piano), and Fabían Garcia (Bass), along with a talented group of contemporary musicians, the big band delivers a show filled with classics from the most famous Cuban musical project of all time. To make the night even more special, the Argentine band Onda Vaga opens the evening with a beautifully Latin flavor. Get your tickets now! Don’t miss this unforgettable night of Cuban and Latin music live! O que fazer no Rio de Janeiro este fim de semana 30 jan. 2027 sáb. 20:00 Comprar Ingresso.",
@@ -10309,7 +10345,8 @@
       },
       "tags": [
         "rock",
-        "shows"
+        "shows",
+        "medio"
       ],
       "status": "confirmado",
       "descricao_completa": "God Save the Queen homenageia Freddie Mercury e Queen no Vivo Rio God Save the Queen chega ao Vivo Rio com uma homenagem à obra de Freddie Mercury e Queen. O tributo promete recriar a energia dos grandes shows da banda britânica, reunindo clássicos do rock e uma experiência de forte apelo nostálgico. 📅 Data: quarta-feira, 21 de abril de 2027 ⏰ Horário: 19h00 📍 Local: Vivo Rio -- Av. Infante Dom Henrique, 85, Rio de Janeiro, RJ 💸 Ingressos: Informação disponível na bilheteria oficial 🔗 Compra oficial: https://www.bandsintown.com/pt/e/1039011972-god-save-the-queen-at-vivo-rio?came_from=252&utm_medium=web&utm_source=venue_page&utm_campaign=event",
@@ -10361,7 +10398,8 @@
       },
       "tags": [
         "rock",
-        "shows"
+        "shows",
+        "medio"
       ],
       "status": "confirmado",
       "descricao_completa": "Dynalectric Orchestra apresenta Begin Transmission Tour no Vivo Rio Dynalectric Orchestra apresenta no Vivo Rio a Begin Transmission Tour, com uma sonoridade que combina synth-wave, post-punk e rock progressivo. A proposta é entregar uma experiência de alta fidelidade, clima cinematográfico e energia de banda ao vivo. 📅 Data: terça-feira, 4 de maio de 2027 ⏰ Horário: 20h30 📍 Local: Vivo Rio -- Av. Infante Dom Henrique, 85, Rio de Janeiro, RJ 💸 Ingressos: Informação disponível na bilheteria oficial 🔗 Compra oficial: https://www.bandsintown.com/pt/e/1037890756-dynalectric-orchestra-at-vivo-rio?came_from=252&utm_medium=web&utm_source=venue_page&utm_campaign=event",
