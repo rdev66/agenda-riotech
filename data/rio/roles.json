@@ -4146,6 +4146,49 @@
       "id": "2026-12-04-cat-dealers-apresenta-clubber-festival"
     },
     {
+      "title": "Orphans Club convida umru",
+      "start": "2026-12-04T23:00:00-03:00",
+      "time_known": false,
+      "venue": "Kza Sal",
+      "address": "Rua Sacadura Cabral, 105 — Saúde, Rio de Janeiro - RJ",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://ra.co/events/2590647",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Festa Orphans Club com umru na Kza Sal. Horário a confirmar no RA.",
+        "en": "Orphans Club party with umru at Kza Sal. Time TBC on RA."
+      },
+      "tags": [
+        "eletronica"
+      ],
+      "status": "confirmado",
+      "bairro": "Saúde",
+      "source": "Curadoria manual",
+      "categoria": "festas",
+      "idioma": "pt",
+      "added": "2026-12-01",
+      "urls": [
+        "https://ra.co/events/2590647"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-01"
+        }
+      ],
+      "id": "2026-12-04-orphans-club-convida-umru"
+    },
+    {
       "title": "Armandinho e banda na Fundição Progresso na FUNDIÇÃO PROGRESSO",
       "start": "2026-12-05",
       "end": "2026-12-05",
@@ -5188,6 +5231,135 @@
         }
       ],
       "id": "2026-12-05-dog-ma-com-gui-boratto"
+    },
+    {
+      "title": "Cocada Boat convida Cuscuz",
+      "start": "2026-12-05T23:00:00-03:00",
+      "time_known": false,
+      "venue": "Marina da Glória",
+      "address": "Av. Infante Dom Henrique, s/n — Glória, Rio de Janeiro - RJ",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://ra.co/events/2578452",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Boat party da Cocada com Cuscuz, saindo da Marina da Glória. Horário de embarque no RA.",
+        "en": "Cocada boat party with Cuscuz from Marina da Glória. Boarding time on RA."
+      },
+      "tags": [
+        "eletronica"
+      ],
+      "status": "confirmado",
+      "bairro": "Glória",
+      "source": "Curadoria manual",
+      "categoria": "festas",
+      "idioma": "pt",
+      "added": "2026-12-01",
+      "urls": [
+        "https://ra.co/events/2578452"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-01"
+        }
+      ],
+      "id": "2026-12-05-cocada-boat-convida-cuscuz"
+    },
+    {
+      "title": "Frisson recebe DJ Nino Carlo",
+      "start": "2026-12-05T23:00:00-03:00",
+      "time_known": false,
+      "venue": "Frisson",
+      "address": "R. Dezenove de Fevereiro, 190 — Botafogo, Rio de Janeiro - RJ",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://ra.co/events/2597433",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "DJ Nino Carlo no Frisson, em Botafogo.",
+        "en": "DJ Nino Carlo at Frisson, Botafogo."
+      },
+      "tags": [
+        "eletronica"
+      ],
+      "status": "confirmado",
+      "bairro": "Botafogo",
+      "source": "Curadoria manual",
+      "categoria": "festas",
+      "idioma": "pt",
+      "added": "2026-12-01",
+      "urls": [
+        "https://ra.co/events/2597433"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-01"
+        }
+      ],
+      "id": "2026-12-05-frisson-recebe-dj-nino-carlo"
+    },
+    {
+      "title": "Maracatu",
+      "start": "2026-12-05T23:00:00-03:00",
+      "time_known": false,
+      "venue": "Local a anunciar",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://ra.co/events/2584207",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Festa Maracatu; local a anunciar no RA.",
+        "en": "Maracatu party; venue TBA on RA."
+      },
+      "tags": [
+        "eletronica"
+      ],
+      "status": "confirmado",
+      "bairro": "Rio de Janeiro",
+      "source": "Curadoria manual",
+      "categoria": "festas",
+      "idioma": "pt",
+      "added": "2026-12-01",
+      "urls": [
+        "https://ra.co/events/2584207"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-01"
+        }
+      ],
+      "id": "2026-12-05-maracatu"
     },
     {
       "title": "Céu na Terra — ensaios abertos na Fundição Progresso",
@@ -8687,6 +8859,49 @@
       }
     },
     {
+      "title": "D-Edge Rio apresenta Simo & Leo",
+      "start": "2027-01-01T23:00:00-03:00",
+      "time_known": false,
+      "venue": "D-Edge Rio",
+      "address": "Av. Rodrigues Alves, 293 — Saúde, Rio de Janeiro - RJ",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://ra.co/events/2587756",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Simo e Leo Janeiro no D-Edge Rio, no primeiro dia do ano.",
+        "en": "Simo and Leo Janeiro at D-Edge Rio on New Year's Day."
+      },
+      "tags": [
+        "eletronica"
+      ],
+      "status": "confirmado",
+      "bairro": "Saúde",
+      "source": "Curadoria manual",
+      "categoria": "festas",
+      "idioma": "pt",
+      "added": "2026-12-01",
+      "urls": [
+        "https://ra.co/events/2587756"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-01"
+        }
+      ],
+      "id": "2027-01-01-d-edge-rio-apresenta-simo-leo"
+    },
+    {
       "title": "Rio Speaks English",
       "start": "2027-01-02T10:30:00-03:00",
       "end": "2027-01-02T12:00:00-03:00",
@@ -8731,6 +8946,49 @@
         "en": "Relaxed in-person English conversation meetup every Saturday, 10:30 AM–12:00 PM, at the café in Livraria Travessa, Botafogo. Open to all levels, up to 16 people, paid on site (R$25 or R$30).",
         "es": "Encuentro presencial y relajado para practicar inglés conversando, todos los sábados de 10:30 a 12:00, en la cafetería de Livraria Travessa, en Botafogo. Abierto a todos los niveles, hasta 16 personas, pago en el lugar (R$25 o R$30)."
       }
+    },
+    {
+      "title": "Vetor Club: A Bordo — Boat Party",
+      "start": "2027-01-02T23:00:00-03:00",
+      "time_known": false,
+      "venue": "Quadrado da Urca (embarque)",
+      "address": "Quadrado da Urca, Rio de Janeiro - RJ",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://ra.co/events/2593308",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Boat party da Vetor Club para começar o ano, com seleção de Latin bass liderada por Andy Williams. Escolha do RA.",
+        "en": "Vetor Club boat party to start the year, Latin bass lineup led by Andy Williams. An RA Pick."
+      },
+      "tags": [
+        "eletronica"
+      ],
+      "status": "confirmado",
+      "bairro": "Urca",
+      "source": "Curadoria manual",
+      "categoria": "festas",
+      "idioma": "pt",
+      "added": "2026-12-01",
+      "urls": [
+        "https://ra.co/events/2593308"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-01"
+        }
+      ],
+      "id": "2027-01-02-vetor-club-a-bordo-boat-party"
     },
     {
       "title": "Primeiro encontro de apresentação ",
