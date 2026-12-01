@@ -6509,11 +6509,11 @@
       "descricao_completa": "RioTech\n[ENGLISH below]\n\n**O RioTech Happy Hour é um evento recorrente casual para juntar profissionais, empreendedores, e investidores de tecnologia.**\n\nVem conhecer a gente!\n\n* O evento é recorrente — todo mês.\n* Começa às 18h e dura algumas horas. Vem quando puder.\n* Seja gentil e aproveite!\n\n**RioTech Happy Hour is a casual reoccurring event for tech workers, entrepreneurs, and investors.**\n\nJoin us!\n\n* The happy hour is every month\n* It starts at 6pm and ends at 9pm. Come and go as you please.\n* Be nice, and have fun!\n\nLocalização: **[The Boua](https://www.instagram.com/theboua/)** (R. Nelson Mandela)\nComo chegar de metrô: Sair na estação Botafogo\n\n**Follow us on social media:**\n𝕏: [www.x.com/RioTechBR](http://www.x.com/RioTechBR)\nLinkedIn: [www.linkedin.com/company/riotechbr](http://www.linkedin.com/company/riotechbr)"
     },
     {
-      "title": "Happy Hour Maravalley",
-      "start": "2026-12-03T17:00:00-03:00",
-      "end": "2026-12-03T21:00:00-03:00",
+      "title": "CIRCUITO ESG RIO",
+      "start": "2026-12-03T09:00:00-03:00",
+      "end": "2026-12-03T13:00:00-03:00",
       "time_known": true,
-      "venue": "Av. Prof. Pereira Reis, 76 - Santo Cristo, Rio de Janeiro - RJ, 20220-800, Brasil",
+      "venue": "Instituto 12, Av. Ataulfo de Paiva, 1120 - Leblon, Rio de Janeiro - RJ, 22440-035, Brasil",
       "address": null,
       "city": "Rio de Janeiro",
       "format": "presencial",
@@ -6522,24 +6522,24 @@
         "text": null
       },
       "registration": "inscricao",
-      "url": "https://luma.com/wdjtmtzx",
+      "url": "https://luma.com/n2cb7eyr",
       "image": null,
       "organizer": null,
       "description": {},
       "tags": [
-        "networking"
+        "comunidade"
       ],
       "status": "confirmado",
-      "source": "Maravalley (Luma)",
-      "id": "2026-12-03-happy-hour-maravalley",
-      "added": "2026-11-03",
-      "fonte": "luma:maravalley",
+      "source": "Instituto 12 (Luma)",
+      "fonte": "luma:instituto-12",
       "via": "feed",
+      "id": "2026-12-03-circuito-esg-rio",
+      "added": "2026-11-30",
       "vistos": [
         {
-          "fonte": "luma:maravalley",
+          "fonte": "luma:instituto-12",
           "via": "feed",
-          "data": "2026-11-03"
+          "data": "2026-11-30"
         }
       ]
     },
@@ -6578,6 +6578,62 @@
           "fonte": "luma:maravalley",
           "via": "feed",
           "data": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "title": "Happy Hour Maravalley",
+      "start": "2026-12-03T17:00:00-03:00",
+      "end": "2026-12-03T21:00:00-03:00",
+      "time_known": true,
+      "venue": "Av. Prof. Pereira Reis, 76 - Santo Cristo, Rio de Janeiro - RJ, 20220-800, Brasil",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://luma.com/0512skh3",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "HAPPY HOUR + TALK: A ENGENHARIA DA MARCA DESEJADA Uma visão do marketing sobre por que alguns negócios são desejados e escolhidos Por que, entre dez opções parecidas, o cliente lembra de uma só? E por que alguns…"
+      },
+      "tags": [
+        "networking"
+      ],
+      "status": "confirmado",
+      "source": "Maravalley (Luma)",
+      "id": "2026-12-10-happy-hour-maravalley",
+      "added": "2026-11-03",
+      "fonte": "luma:maravalley",
+      "via": "feed",
+      "vistos": [
+        {
+          "fonte": "luma:maravalley",
+          "via": "feed",
+          "data": "2026-11-03"
+        }
+      ],
+      "descricao_completa": "HAPPY HOUR + TALK: A ENGENHARIA DA MARCA DESEJADA\nUma visão do marketing sobre por que alguns negócios são desejados e escolhidos\nPor que, entre dez opções parecidas, o cliente lembra de uma só? E por que alguns negócios nunca precisam brigar por preço, enquanto outros trabalham muito e continuam invisíveis?\nA resposta quase nunca é sorte, nem orçamento, nem ter o post mais bonito. Existe uma estrutura por trás das marcas que as pessoas lembram, desejam e indicam.\nNo próximo Happy Hour do Maravalley, Beatriz Ziterith, fundadora da agência de marketing Anti, conversa com a gente sobre essa estrutura e compartilha o que tem visto na prática com marcas e negócios de diferentes tamanhos. Entre os temas da conversa:\nO que é marca de verdade, e por que ela vai muito além do logo e das cores.\nPor que estar presente com frequência faz diferença, já que a maior parte do mercado ainda não está pronta para comprar hoje, mas vai lembrar de quem esteve por perto quando estiver.\nComo falar do jeito que o cliente quer ouvir, no canal e na linguagem dele, e não só no que agrada a quem comunica.\nComo sair do óbvio quando todo mundo do setor parece fazer igual.\nUm encontro para trocar ideias, tirar dúvidas e sair com um olhar novo sobre o próprio negócio.\n📅 Data: 10/12\n🕔 Horário: A partir das 17h\n📍 Local: Porto Maravalley – Av. Professor Pereira Reis, 76 – Santo Cristo\nPara quem é: empreendedores, empresários e profissionais que participam de decisões de marca e comunicação, mesmo sem experiência em marketing.\n\nEsperamos você para mais uma noite de boas conversas, novas conexões e muito conteúdo no Maravalley!",
+      "historico": [
+        {
+          "campo": "start",
+          "antes": "2026-12-10T17:00:00-03:00",
+          "depois": "2026-12-03T17:00:00-03:00",
+          "fonte": "luma:maravalley",
+          "data": "2026-11-30",
+          "aplicado": true
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-10T21:00:00-03:00",
+          "depois": "2026-12-03T21:00:00-03:00",
+          "fonte": "luma:maravalley",
+          "data": "2026-11-30",
+          "aplicado": true
         }
       ]
     },
@@ -7029,18 +7085,16 @@
         "text": null
       },
       "registration": "inscricao",
-      "url": "https://luma.com/0512skh3",
+      "url": "https://luma.com/wdjtmtzx",
       "image": null,
       "organizer": null,
-      "description": {
-        "pt": "HAPPY HOUR + TALK: A ENGENHARIA DA MARCA DESEJADA Uma visão do marketing sobre por que alguns negócios são desejados e escolhidos Por que, entre dez opções parecidas, o cliente lembra de uma só? E por que alguns…"
-      },
+      "description": {},
       "tags": [
         "networking"
       ],
       "status": "confirmado",
       "source": "Maravalley (Luma)",
-      "id": "2026-12-10-happy-hour-maravalley",
+      "id": "2026-12-03-happy-hour-maravalley",
       "added": "2026-11-03",
       "fonte": "luma:maravalley",
       "via": "feed",
@@ -7051,7 +7105,24 @@
           "data": "2026-11-03"
         }
       ],
-      "descricao_completa": "HAPPY HOUR + TALK: A ENGENHARIA DA MARCA DESEJADA\nUma visão do marketing sobre por que alguns negócios são desejados e escolhidos\nPor que, entre dez opções parecidas, o cliente lembra de uma só? E por que alguns negócios nunca precisam brigar por preço, enquanto outros trabalham muito e continuam invisíveis?\nA resposta quase nunca é sorte, nem orçamento, nem ter o post mais bonito. Existe uma estrutura por trás das marcas que as pessoas lembram, desejam e indicam.\nNo próximo Happy Hour do Maravalley, Beatriz Ziterith, fundadora da agência de marketing Anti, conversa com a gente sobre essa estrutura e compartilha o que tem visto na prática com marcas e negócios de diferentes tamanhos. Entre os temas da conversa:\nO que é marca de verdade, e por que ela vai muito além do logo e das cores.\nPor que estar presente com frequência faz diferença, já que a maior parte do mercado ainda não está pronta para comprar hoje, mas vai lembrar de quem esteve por perto quando estiver.\nComo falar do jeito que o cliente quer ouvir, no canal e na linguagem dele, e não só no que agrada a quem comunica.\nComo sair do óbvio quando todo mundo do setor parece fazer igual.\nUm encontro para trocar ideias, tirar dúvidas e sair com um olhar novo sobre o próprio negócio.\n📅 Data: 10/12\n🕔 Horário: A partir das 17h\n📍 Local: Porto Maravalley – Av. Professor Pereira Reis, 76 – Santo Cristo\nPara quem é: empreendedores, empresários e profissionais que participam de decisões de marca e comunicação, mesmo sem experiência em marketing.\n\nEsperamos você para mais uma noite de boas conversas, novas conexões e muito conteúdo no Maravalley!"
+      "historico": [
+        {
+          "campo": "start",
+          "antes": "2026-12-03T17:00:00-03:00",
+          "depois": "2026-12-10T17:00:00-03:00",
+          "fonte": "luma:maravalley",
+          "data": "2026-11-30",
+          "aplicado": true
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-03T21:00:00-03:00",
+          "depois": "2026-12-10T21:00:00-03:00",
+          "fonte": "luma:maravalley",
+          "data": "2026-11-30",
+          "aplicado": true
+        }
+      ]
     },
     {
       "id": "2026-12-12-cafe-em-codigo-experience",

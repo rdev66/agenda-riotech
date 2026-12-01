@@ -116,7 +116,12 @@
           "via": "feed",
           "data": "2026-11-30"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Manhã de palestras no Cubo Itaú, com WoMakersCode e IA Delas, sobre como construir IA em escala, com cases reais, painel de liderança e demonstração de produtividade com GitHub Copilot. Destinado exclusivamente a mulheres.",
+        "en": "A morning of talks at Cubo Itaú, with WoMakersCode and IA Delas, on building AI at scale, with real cases, a leadership panel and a productivity demo with GitHub Copilot. Exclusively for women.",
+        "es": "Una mañana de charlas en Cubo Itaú, con WoMakersCode e IA Delas, sobre cómo construir IA a escala, con casos reales, un panel de liderazgo y una demo de productividad con GitHub Copilot. Solo para mujeres."
+      }
     },
     {
       "title": "FIAP Meetup | Cybersecurity + AI: a nova engenharia da defesa",
