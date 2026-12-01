@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "events": [
     {
       "title": "Maquete de LEGO® do Rio de Janeiro I Exposição Permanente na Cidade das Artes",
@@ -4392,7 +4392,10 @@
         "pt": "Founders Running Club no Rio de Janeiro reúne fundadores, investidores, pessoas de tecnologia, criativos e entusiastas de startups para corridas leves semanais seguidas de networking e café. Pets, amigos e família são bem-vindos.",
         "en": "Founders Running Club in Rio de Janeiro brings founders, investors, tech and creative people, and startup enthusiasts together for weekly easy runs followed by networking and coffee. Pets, friends and family are welcome.",
         "es": "Founders Running Club en Río de Janeiro reúne a fundadores, inversores, personas de tecnología, creativos y entusiastas de startups en carreras suaves semanales, seguidas de networking y café. Se admiten mascotas, amigos y familia."
-      }
+      },
+      "urls": [
+        "https://www.meetup.com/founders-running-club-rio-de-janeiro/events/317652396"
+      ]
     },
     {
       "title": "Rio Speaks English",
@@ -5165,7 +5168,12 @@
           "data": "2026-12-01"
         }
       ],
-      "id": "2026-12-05-tangerina-x-thoy-fiesta-latina-rio-mix-brasil"
+      "id": "2026-12-05-tangerina-x-thoy-fiesta-latina-rio-mix-brasil",
+      "resumo": {
+        "pt": "Festa latina com funk num casarão em Copacabana, no Rio, voltada a um público jovem brasileiro e internacional. O título indica a atração \"Tangerina x Thoy\" no evento \"Fiesta Latina Rio Mix Brasil\".",
+        "en": "A Latin party with funk music at a mansion in Copacabana, Rio de Janeiro, aimed at a young Brazilian and international crowd. The title names \"Tangerina x Thoy\" in the \"Fiesta Latina Rio Mix Brasil\" event.",
+        "es": "Una fiesta latina con funk en una casona de Copacabana, Río de Janeiro, dirigida a un público joven brasileño e internacional. El título menciona a \"Tangerina x Thoy\" en el evento \"Fiesta Latina Rio Mix Brasil\"."
+      }
     },
     {
       "title": "DOG_MA com Gui Boratto",
@@ -7863,7 +7871,12 @@
         }
       ],
       "end": "2026-12-20T00:00:00-03:00",
-      "id": "2026-12-19-domply-dive-pool-party-errol-craig-giu"
+      "id": "2026-12-19-domply-dive-pool-party-errol-craig-giu",
+      "resumo": {
+        "pt": "Pool party com vista para Santa Teresa, das 16h à meia-noite, com os DJs Errol (Reino Unido), Craig (França) e Giu. Evento voltado a quem gosta de festa à beira da piscina.",
+        "en": "Pool party with a view of Santa Teresa, from 4 pm to midnight, featuring DJs Errol (UK), Craig (France) and Giu. An event for people who enjoy poolside parties.",
+        "es": "Fiesta en la piscina con vista a Santa Teresa, de 16:00 a medianoche, con los DJ Errol (Reino Unido), Craig (Francia) y Giu. Para quienes disfrutan de fiestas junto a la piscina."
+      }
     },
     {
       "title": "Love Sessions Festival 2026",
@@ -7908,7 +7921,12 @@
         }
       ],
       "end": "2026-12-20T07:00:00-03:00",
-      "id": "2026-12-19-love-sessions-festival-2026"
+      "id": "2026-12-19-love-sessions-festival-2026",
+      "resumo": {
+        "pt": "Love Sessions Festival 2026 é um festival de música eletrônica que vai das 21h às 7h, com apresentações de Dubdogz, Illuzione, Omiki, Vitor Lou, Liu, Pandora, Benan e Ashiba.",
+        "en": "Love Sessions Festival 2026 is an electronic music festival running from 9 pm to 7 am, featuring Dubdogz, Illuzione, Omiki, Vitor Lou, Liu, Pandora, Benan and Ashiba.",
+        "es": "Love Sessions Festival 2026 es un festival de música electrónica de 21:00 a 7:00, con Dubdogz, Illuzione, Omiki, Vitor Lou, Liu, Pandora, Benan y Ashiba."
+      }
     },
     {
       "title": "Rodrigo Teaser - Tributo ao Rei do Pop - Data Extra 2",
@@ -8189,6 +8207,51 @@
       }
     },
     {
+      "title": " corrida no Maracanã ",
+      "start": "2026-12-24T19:00:00-03:00",
+      "end": "2026-12-24T20:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/ptvbbpyjcqbgc",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Meetup de Corrida Rio de Janeiro pessoal correremos todas as terças e quintas as 19:30. corrida tranquila, pois a ideia eh tornar isso um hábito, que posso garantir que eh muito bom. pace entre 5:30 e 6:30, dependendo…"
+      },
+      "tags": [
+        "corrida"
+      ],
+      "status": "confirmado",
+      "categoria": "ao-ar-livre",
+      "bairro": "Maracanã",
+      "descricao_completa": "Meetup de Corrida Rio de Janeiro\npessoal correremos todas as terças e quintas as 19:30. corrida tranquila, pois a ideia eh tornar isso um hábito, que posso garantir que eh muito bom. pace entre 5:30 e 6:30, dependendo do grupo que aparecer para correr no dia, já que a ideia eh um incentivar o outro. Grande abraço.",
+      "source": "Meetup · Corrida Rio de Janeiro",
+      "fonte": "meetup:meetup-de-corrida-rio-de-janeiro",
+      "via": "feed",
+      "id": "2026-12-24-corrida-no-maracana",
+      "added": "2026-12-01",
+      "vistos": [
+        {
+          "fonte": "meetup:meetup-de-corrida-rio-de-janeiro",
+          "via": "feed",
+          "data": "2026-12-01"
+        }
+      ],
+      "resumo": {
+        "pt": "Encontro de corrida no Maracanã, no Rio de Janeiro, para quem quer criar o hábito de correr. Acontece às terças e quintas, às 19:30, em ritmo tranquilo, entre 5:30 e 6:30 por km.",
+        "en": "Running meetup at the Maracanã in Rio de Janeiro for people who want to build a running habit. It takes place on Tuesdays and Thursdays at 19:30, at an easy pace between 5:30 and 6:30 per km.",
+        "es": "Encuentro de running en el Maracanã, en Río de Janeiro, para quienes quieren crear el hábito de correr. Se realiza los martes y jueves a las 19:30, a un ritmo tranquilo de entre 5:30 y 6:30 por km."
+      }
+    },
+    {
       "title": "Encontro de Natal em Copacabana: Zeca Pagodinho, Alcione e Jorge Aragão",
       "start": "2026-12-26",
       "end": "2026-12-27",
@@ -8409,7 +8472,12 @@
           "data": "2026-12-01"
         }
       ],
-      "id": "2026-12-26-patrice-b-umel"
+      "id": "2026-12-26-patrice-b-umel",
+      "resumo": {
+        "pt": "Apresentação do DJ alemão Patrice Bäumel no D-Edge Rio. É um evento de música eletrônica com show de DJ, sem outros detalhes sobre data, horário ou ingressos.",
+        "en": "Performance by German DJ Patrice Bäumel at D-Edge Rio. It is an electronic music event with a DJ set; no other details on date, time or tickets are given.",
+        "es": "Presentación del DJ alemán Patrice Bäumel en D-Edge Rio. Es un evento de música electrónica con set de DJ; no se dan otros detalles de fecha, horario ni entradas."
+      }
     },
     {
       "title": "Rara Alto Verão",
@@ -8452,7 +8520,12 @@
           "data": "2026-12-01"
         }
       ],
-      "id": "2026-12-27-rara-alto-ver-o"
+      "id": "2026-12-27-rara-alto-ver-o",
+      "resumo": {
+        "pt": "Festa de música eletrônica no alto do Morro da Urca, que vai até o amanhecer. O texto não informa data, preço nem público específico.",
+        "en": "Electronic music party on top of Morro da Urca, lasting until sunrise. The text does not give the date, price or specific audience.",
+        "es": "Fiesta de música electrónica en lo alto del Morro da Urca, que dura hasta el amanecer. El texto no indica fecha, precio ni público específico."
+      }
     },
     {
       "title": "Matuê e Leall — pré-Réveillon",
@@ -8497,7 +8570,12 @@
         }
       ],
       "id": "2026-12-28-matu-e-leall-pr-r-veillon",
-      "capacidade": 10000
+      "capacidade": 10000,
+      "resumo": {
+        "pt": "Show de Matuê, um dos nomes do trap brasileiro, com Leall, no MAM Rio, em evento de pré-Réveillon. Não há detalhes sobre data, horário ou ingressos.",
+        "en": "Concert by Matuê, a leading Brazilian trap artist, with Leall at MAM Rio, as a pre-Réveillon event. No details on date, time or tickets are given.",
+        "es": "Concierto de Matuê, uno de los nombres del trap brasileño, con Leall en el MAM Río, como evento previo al Réveillon. No se dan detalles de fecha, hora ni entradas."
+      }
     },
     {
       "title": "Mundo Lingo Botafogo/Humaitá",
@@ -8589,7 +8667,12 @@
         }
       ],
       "id": "2026-12-29-somewhere-com-artbat-pr-r-veillon",
-      "capacidade": 10000
+      "capacidade": 10000,
+      "resumo": {
+        "pt": "Somewhere com Artbat, uma festa pré-Réveillon com os DJs Artbat (Ucrânia), Carmeen, Departamento, Kevin Brauer e Zac, no MAM Rio, no Parque do Flamengo.",
+        "en": "Somewhere with Artbat, a pre-New Year's Eve event with DJs Artbat (Ukraine), Carmeen, Departamento, Kevin Brauer and Zac, at MAM Rio in Flamengo Park.",
+        "es": "Somewhere con Artbat, un evento previo a Nochevieja con los DJs Artbat (Ucrania), Carmeen, Departamento, Kevin Brauer y Zac, en el MAM Río, en el Parque do Flamengo."
+      }
     },
     {
       "title": "Mundo Lingo Rio - Botafogo",

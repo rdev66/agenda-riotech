@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "events": [
     {
       "title": "Meu Caminho: Paulo Kaetano apresenta show de música e poesia em São Paulo",
@@ -462,6 +462,45 @@
         "en": "Launch of Irma Brown's book on Maumau, an independent, community-run art space in Espinheiro, Recife, active since 2009. Launch events are set for Recife (Dec 3), São Paulo (Dec 5 and 10) and Rio de Janeiro (Dec 13).",
         "es": "Lanzamiento del libro de Irma Brown sobre Maumau, espacio independiente y comunitario de arte en Espinheiro, Recife, activo desde 2009. Los lanzamientos son en Recife (3/12), São Paulo (5 y 10/12) y Río de Janeiro (13/12)."
       }
+    },
+    {
+      "title": "São Paulo | Claude for Healthcare",
+      "start": "2026-12-05T09:00:00-03:00",
+      "end": "2026-12-05T13:00:00-03:00",
+      "time_known": true,
+      "venue": "InovaHC",
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://luma.com/claude-jpm5",
+      "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/api-uploads/dg/a049861e-1bb4-440e-879a-de013ee347c8.png",
+      "organizer": "Claude Community Events",
+      "description": {
+        "pt": "Join a Claude Community Event, organized by local enthusiasts for everyone who loves building with Claude! Uma manhã no InovaHC para médicos, gestores de clínicas e hospitais, healthtechs e profissionais de saúde que…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Join a Claude Community Event, organized by local enthusiasts for everyone who loves building with Claude!\nUma manhã no InovaHC para médicos, gestores de clínicas e hospitais, healthtechs e profissionais de saúde que querem entender, na prática, como o Claude já está sendo usado na medicina e na gestão de clínicas em São Paulo.\nSem teoria demais: casos reais de quem usa no dia a dia, um painel que junta tecnologia, negócio e saúde, demonstrações ao vivo e tempo para conversar com quem está fazendo.\nProgramação\n9h00 · Credenciamento e café\n9h30 · Abertura: o que o Claude já faz na saúde hoje, com Luiz Filipe Couto (Claude Community Ambassador)\n9h50 · IA no consultório e na pesquisa: o que muda para o médico, com Dr. Flávio Iizuka (urologista e professor de IA em saúde)\n10h30 · Claude na operação da clínica: atendimento, agenda, conteúdo e marketing, com Allan Rubinsztejn (especialista em marketing e automação para clínicas)\n11h10 · Intervalo\n11h30 · Painel: tecnologia, negócio e saúde, com Dra. Lilian Arai (diretora médica, InovaHC), Dr. Flávio Iizuka e Allan Rubinsztejn, e perguntas do público\n12h15 · Demonstrações ao vivo: pesquisa científica, documentos e rotinas da clínica com o Claude, sem dados de pacientes\n12h40 · Networking\n13h00 · Encerramento\nPara quem é\nMédicos e residentes, donos e gestores de clínicas, equipes de hospitais e operadoras, fundadores de healthtechs e quem trabalha com tecnologia em saúde. Não precisa saber programar.\nEvento gratuito e presencial, com vagas limitadas e inscrição sujeita a aprovação.",
+      "categoria": "shows",
+      "source": "Luma (SP)",
+      "fonte": "luma:sp",
+      "via": "feed",
+      "id": "2026-12-05-sao-paulo-claude-for-healthcare",
+      "added": "2026-12-01",
+      "vistos": [
+        {
+          "fonte": "luma:sp",
+          "via": "feed",
+          "data": "2026-12-01"
+        }
+      ]
     },
     {
       "title": "Primavera Sound São Paulo 2026",
