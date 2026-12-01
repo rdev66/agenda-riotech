@@ -539,7 +539,7 @@
       "ativo": true,
       "metodo": "jsonld",
       "categoria_padrao": "shows",
-      "nota": "Página de recinto no agregador WordPress (título NUbank Parque; slug Allianz Parque). Sem regra de classificação, cai em Música ao vivo."
+      "nota": "Agregador WordPress (agendaculturalsaopaulo.com). robots.txt permite as listagens e páginas de evento (só bloqueia /wp-admin/, /?s=, /search/, /feed/ e method=ical). Página de recinto (título NUbank Parque; slug Allianz Parque). Sem regra de classificação, cai em Música ao vivo."
     },
     {
       "id": "agendacultural:sp-espaco-unimed",
@@ -550,7 +550,7 @@
       "ativo": true,
       "metodo": "jsonld",
       "categoria_padrao": "shows",
-      "nota": "Página de recinto no agregador WordPress. Sem regra de classificação, cai em Música ao vivo."
+      "nota": "Agregador WordPress (agendaculturalsaopaulo.com). robots.txt permite as listagens e páginas de evento (só bloqueia /wp-admin/, /?s=, /search/, /feed/ e method=ical). Página de recinto. Sem regra de classificação, cai em Música ao vivo."
     },
     {
       "id": "agendacultural:sp-tokio-marine-hall",
@@ -561,7 +561,7 @@
       "ativo": true,
       "metodo": "jsonld",
       "categoria_padrao": "shows",
-      "nota": "Página de recinto no agregador WordPress. Sem regra de classificação, cai em Música ao vivo."
+      "nota": "Agregador WordPress (agendaculturalsaopaulo.com). robots.txt permite as listagens e páginas de evento (só bloqueia /wp-admin/, /?s=, /search/, /feed/ e method=ical). Página de recinto. Sem regra de classificação, cai em Música ao vivo."
     },
     {
       "id": "agendacultural:sp-audio",
@@ -572,7 +572,7 @@
       "ativo": true,
       "metodo": "jsonld",
       "categoria_padrao": "shows",
-      "nota": "Página de recinto no agregador WordPress. Sem regra de classificação, cai em Música ao vivo."
+      "nota": "Agregador WordPress (agendaculturalsaopaulo.com). robots.txt permite as listagens e páginas de evento (só bloqueia /wp-admin/, /?s=, /search/, /feed/ e method=ical). Página de recinto. Sem regra de classificação, cai em Música ao vivo."
     }
   ]
 }
