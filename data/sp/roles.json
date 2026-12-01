@@ -555,6 +555,97 @@
       "capacidade": 100000
     },
     {
+      "title": "Deep Purple no Suhai Music Hall",
+      "start": "2026-12-05T20:00:00-03:00",
+      "time_known": false,
+      "venue": "Suhai Music Hall",
+      "address": "Av. das Nações Unidas, 22540, Jurubatuba, São Paulo - SP",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://tracklist.com.br/agenda-de-shows-internacionais-no-brasil-em-2026-bad-bunny-the-weeknd-my-chemical-romance-e-mais/",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Apresentação única do Deep Purple em São Paulo. Ingressos na Eventim.",
+        "en": "Deep Purple's only show in São Paulo. Tickets on Eventim."
+      },
+      "tags": [
+        "shows",
+        "medio"
+      ],
+      "status": "confirmado",
+      "bairro": "Jurubatuba",
+      "source": "Curadoria manual",
+      "categoria": "shows",
+      "idioma": "pt",
+      "added": "2026-12-01",
+      "urls": [
+        "https://tracklist.com.br/agenda-de-shows-internacionais-no-brasil-em-2026-bad-bunny-the-weeknd-my-chemical-romance-e-mais/"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-01"
+        }
+      ],
+      "id": "2026-12-05-deep-purple-no-suhai-music-hall",
+      "capacidade": 4500
+    },
+    {
+      "title": "Ed Sheeran — Loop Tour (abertura Finneas)",
+      "start": "2026-12-05T21:00:00-03:00",
+      "end": "2026-12-06T23:59:00-03:00",
+      "time_known": true,
+      "venue": "Nubank Parque (Allianz Parque)",
+      "address": "Av. Francisco Matarazzo, 1705, Água Branca, São Paulo - SP",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2026/",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Duas datas no Nubank Parque (5 e 6/12). Portões 16h, Finneas 19h30, Ed Sheeran 21h. Ingressos na Eventim.",
+        "en": "Two nights at Nubank Parque (Dec 5–6). Gates 4pm, Finneas 7:30pm, Ed Sheeran 9pm. Tickets on Eventim."
+      },
+      "tags": [
+        "shows",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "bairro": "Água Branca",
+      "source": "Curadoria manual",
+      "categoria": "shows",
+      "idioma": "pt",
+      "added": "2026-12-01",
+      "urls": [
+        "https://billboard.com.br/agenda-shows-internacionais-brasil-2026/"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-01"
+        }
+      ],
+      "id": "2026-12-05-ed-sheeran-loop-tour-abertura-finneas",
+      "capacidade": 45000
+    },
+    {
       "title": "Sarauzin + Sarau Brasilis: a collab dos sonhos! A nossa festa de fim de ano!",
       "start": "2026-12-06",
       "end": "2026-12-06",
@@ -773,6 +864,51 @@
       ]
     },
     {
+      "title": "Slayer + Kreator no Allianz Parque",
+      "start": "2026-12-17T20:00:00-03:00",
+      "time_known": false,
+      "venue": "Nubank Parque (Allianz Parque)",
+      "address": "Av. Francisco Matarazzo, 1705, Água Branca, São Paulo - SP",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://www.rockonboard.com.br/2025/10/agenda-lotada-um-guia-de-shows.html",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Slayer e Kreator no Allianz Parque.",
+        "en": "Slayer and Kreator at Allianz Parque."
+      },
+      "tags": [
+        "shows",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "bairro": "Água Branca",
+      "source": "Curadoria manual",
+      "categoria": "shows",
+      "idioma": "pt",
+      "added": "2026-12-01",
+      "urls": [
+        "https://www.rockonboard.com.br/2025/10/agenda-lotada-um-guia-de-shows.html"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-01"
+        }
+      ],
+      "id": "2026-12-17-slayer-kreator-no-allianz-parque",
+      "capacidade": 45000
+    },
+    {
       "title": "Candlelight: Clássicos de Natal",
       "start": "2026-12-19",
       "end": "2026-12-19",
@@ -811,6 +947,325 @@
           "data": "2026-11-30"
         }
       ]
+    },
+    {
+      "title": "Lionel Richie no Nubank Parque",
+      "start": "2026-12-19T20:00:00-03:00",
+      "time_known": false,
+      "venue": "Nubank Parque (Allianz Parque)",
+      "address": "Av. Francisco Matarazzo, 1705, Água Branca, São Paulo - SP",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://www.cnnbrasil.com.br/pop/musica/agenda-2026-veja-a-lista-completa-de-shows-internacionais-no-brasil/",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Lionel Richie no Nubank Parque, poucos dias antes do Natal. Ingressos na Eventim.",
+        "en": "Lionel Richie at Nubank Parque, just before Christmas. Tickets on Eventim."
+      },
+      "tags": [
+        "shows",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "bairro": "Água Branca",
+      "source": "Curadoria manual",
+      "categoria": "shows",
+      "idioma": "pt",
+      "added": "2026-12-01",
+      "urls": [
+        "https://www.cnnbrasil.com.br/pop/musica/agenda-2026-veja-a-lista-completa-de-shows-internacionais-no-brasil/"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-01"
+        }
+      ],
+      "id": "2026-12-19-lionel-richie-no-nubank-parque",
+      "capacidade": 45000
+    },
+    {
+      "title": "Lauryn Hill e Wyclef Jean — 30 Years of The Score",
+      "start": "2027-01-16T20:00:00-03:00",
+      "time_known": false,
+      "venue": "Nubank Parque (Allianz Parque)",
+      "address": "Av. Francisco Matarazzo, 1705, Água Branca, São Paulo - SP",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Lauryn Hill e Wyclef Jean celebram os 30 anos de «The Score», dos Fugees.",
+        "en": "Lauryn Hill and Wyclef Jean celebrate 30 years of the Fugees' «The Score»."
+      },
+      "tags": [
+        "shows",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "bairro": "Água Branca",
+      "source": "Curadoria manual",
+      "categoria": "shows",
+      "idioma": "pt",
+      "added": "2026-12-01",
+      "urls": [
+        "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-01"
+        }
+      ],
+      "id": "2027-01-16-lauryn-hill-e-wyclef-jean-30-years-of-the-score",
+      "capacidade": 45000
+    },
+    {
+      "title": "Rush no Allianz Parque (24 e 26/1)",
+      "start": "2027-01-24T20:00:00-03:00",
+      "end": "2027-01-26T23:59:00-03:00",
+      "time_known": false,
+      "venue": "Nubank Parque (Allianz Parque)",
+      "address": "Av. Francisco Matarazzo, 1705, Água Branca, São Paulo - SP",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://alphafm.com.br/noticia/4-shows-internacionais-que-acontecerao-no-brasil-em-2027",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Rush volta ao Brasil depois de 16 anos: duas noites em São Paulo, 24 e 26/1.",
+        "en": "Rush returns to Brazil after 16 years: two nights in São Paulo, Jan 24 and 26."
+      },
+      "tags": [
+        "shows",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "bairro": "Água Branca",
+      "source": "Curadoria manual",
+      "categoria": "shows",
+      "idioma": "pt",
+      "added": "2026-12-01",
+      "urls": [
+        "https://alphafm.com.br/noticia/4-shows-internacionais-que-acontecerao-no-brasil-em-2027"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-01"
+        }
+      ],
+      "id": "2027-01-24-rush-no-allianz-parque-24-e-26-1",
+      "capacidade": 45000
+    },
+    {
+      "title": "Pitbull no Nubank Parque (part. Pedro Sampaio)",
+      "start": "2027-01-31T20:00:00-03:00",
+      "time_known": false,
+      "venue": "Nubank Parque (Allianz Parque)",
+      "address": "Av. Francisco Matarazzo, 1705, Água Branca, São Paulo - SP",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://ingressomais.com.br/shows-internacionais-brasil-ingressos/",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Pitbull no Nubank Parque, com participação especial de Pedro Sampaio.",
+        "en": "Pitbull at Nubank Parque, with special guest Pedro Sampaio."
+      },
+      "tags": [
+        "shows",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "bairro": "Água Branca",
+      "source": "Curadoria manual",
+      "categoria": "shows",
+      "idioma": "pt",
+      "added": "2026-12-01",
+      "urls": [
+        "https://ingressomais.com.br/shows-internacionais-brasil-ingressos/"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-01"
+        }
+      ],
+      "id": "2027-01-31-pitbull-no-nubank-parque-part-pedro-sampaio",
+      "capacidade": 45000
+    },
+    {
+      "title": "Karol G — Tropitour no Pacaembu",
+      "start": "2027-02-12T20:00:00-03:00",
+      "time_known": false,
+      "venue": "Mercado Livre Arena Pacaembu",
+      "address": "Praça Charles Miller, s/n, Pacaembu, São Paulo - SP",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://diariodorn.com.br/de-u2-a-foo-fighters-veja-a-agenda-de-shows-internacionais-confirmados-no-brasil-em-2027/",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Karol G com a turnê «Viajando Por El Mundo – Tropitour», show único no país.",
+        "en": "Karol G's «Viajando Por El Mundo – Tropitour», her only show in Brazil."
+      },
+      "tags": [
+        "shows",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "bairro": "Pacaembu",
+      "source": "Curadoria manual",
+      "categoria": "shows",
+      "idioma": "pt",
+      "added": "2026-12-01",
+      "urls": [
+        "https://diariodorn.com.br/de-u2-a-foo-fighters-veja-a-agenda-de-shows-internacionais-confirmados-no-brasil-em-2027/"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-01"
+        }
+      ],
+      "id": "2027-02-12-karol-g-tropitour-no-pacaembu",
+      "capacidade": 26000
+    },
+    {
+      "title": "U2 — The Greatest Show On Earth (10, 12, 14 e 16/3)",
+      "start": "2027-03-10T20:00:00-03:00",
+      "end": "2027-03-16T23:59:00-03:00",
+      "time_known": false,
+      "venue": "Estádio MorumBIS",
+      "address": "Praça Roberto Gomes Pedrosa, 1, Morumbi, São Paulo - SP",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://portalpopline.com.br/agenda-shows-internacionais-brasil/",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Quatro noites do U2 no MorumBIS (10, 12, 14 e 16/3), abertura de Beck. Ingressos na Ticketmaster.",
+        "en": "Four U2 nights at MorumBIS (Mar 10, 12, 14, 16), Beck opening. Tickets on Ticketmaster."
+      },
+      "tags": [
+        "shows",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "bairro": "Morumbi",
+      "source": "Curadoria manual",
+      "categoria": "shows",
+      "idioma": "pt",
+      "added": "2026-12-01",
+      "urls": [
+        "https://portalpopline.com.br/agenda-shows-internacionais-brasil/"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-01"
+        }
+      ],
+      "id": "2027-03-10-u2-the-greatest-show-on-earth-10-12-14-e-16-3",
+      "capacidade": 66000
+    },
+    {
+      "title": "Lollapalooza Brasil 2027",
+      "start": "2027-03-19T20:00:00-03:00",
+      "end": "2027-03-21T23:59:00-03:00",
+      "time_known": false,
+      "venue": "Autódromo de Interlagos",
+      "address": "Av. Senador Teotônio Vilela, 261, Interlagos, São Paulo - SP",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://melevaproshow.com.br/blog/shows-internacionais-brasil-2027",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Três dias de festival em Interlagos (19, 20 e 21/3).",
+        "en": "Three-day festival at Interlagos (Mar 19–21)."
+      },
+      "tags": [
+        "shows",
+        "festival-musica",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "bairro": "Interlagos",
+      "source": "Curadoria manual",
+      "categoria": "shows",
+      "idioma": "pt",
+      "added": "2026-12-01",
+      "urls": [
+        "https://melevaproshow.com.br/blog/shows-internacionais-brasil-2027"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-01"
+        }
+      ],
+      "id": "2027-03-19-lollapalooza-brasil-2027",
+      "capacidade": 100000
     }
   ]
 }
