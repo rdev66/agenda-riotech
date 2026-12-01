@@ -291,6 +291,61 @@ class TestShows(__import__("unittest").TestCase):
         self.assertEqual(importar.classificar_roles("Festival de cinema do Rio")[1], "cinema")
         self.assertNotIn("shows", importar.classificar_roles("city tour pelo centro")[0])
 
+    def test_titulos_sem_show_e_natal_fica_de_fora(self):
+        import importar
+        self.assertEqual(importar.classificar_roles("Ponto de Equilíbrio no Circo Voador")[1], "shows")
+        self.assertEqual(importar.classificar_roles("Zé Renato — 50 anos no Teatro Rival")[1], "shows")
+        self.assertEqual(importar.classificar_roles("Festa Derretida")[1], "festas")
+        self.assertIn("festa-popular", importar.classificar_roles("Festa Derretida")[0])
+        self.assertEqual(importar.classificar_roles("Baile do Porto")[1], "festas")
+        fonte_shows = {"categoria_padrao": "shows"}
+        for titulo in (
+            "Eek-A-Mouse no Rio de Janeiro",
+            "Arpak & Vici e Caio Ocean no Acervo",
+            "Revoada no Macuna",
+            "SVRVRV leva Bridge BR Tour à Praça XV",
+        ):
+            tags, cat = importar.classificar_roles(titulo)
+            ev = {"title": titulo, "tags": tags, "categoria": cat}
+            self.assertTrue(importar.aplicar_padrao(ev, fonte_shows), titulo)
+            self.assertEqual(ev["categoria"], "shows", titulo)
+            self.assertIn("shows", ev["tags"], titulo)
+        natal = {
+            "title": "Natal Toy Story no Via Parque Shopping",
+            "tags": [],
+            "categoria": None,
+        }
+        self.assertEqual(importar.classificar_roles(natal["title"]), ([], None))
+        self.assertFalse(importar.aplicar_padrao(natal, fonte_shows))
+        self.assertFalse(natal.get("tags"))
+        self.assertTrue(importar.fora_do_tema_roles("Mega bazar de artesanato no centro"))
+        self.assertTrue(importar.fora_do_tema_roles("Passeio de helicóptero na Lagoa"))
+        self.assertTrue(importar.fora_do_tema_roles("Cantata de Natal na igreja"))
+
+    def test_jsonld_com_trp_quebrado_ainda_le_evento(self):
+        """TranslatePress cola aspas no atributo e quebra o JSON-LD bruto."""
+        import importar
+        page = """
+        <script type="application/ld+json">
+        {
+          "@context": "http://schema.org",
+          "@type": "Event",
+          "startDate": "2030-12-20T19:00:00-03:00",
+          "endDate": "2030-12-20T21:00:00-03:00",
+          "name": "<trp-post-container data-trp-post-id="52045">Rodrigo Teaser no Qualistage</trp-post-container>",
+          "url": "https://agendaculturalriodejaneiro.com/events/rodrigo-teaser-no-qualistage/",
+          "location": {"@type": "Place", "name": "Qualistage",
+            "address": {"addressLocality": "Rio de Janeiro"}}
+        }
+        </script>
+        """
+        evs = importar.events_from_page(
+            page, "https://agendaculturalriodejaneiro.com/agenda-qualistage-2/", "roles"
+        )
+        self.assertEqual(len(evs), 1)
+        self.assertEqual(evs[0]["title"], "Rodrigo Teaser no Qualistage")
+        self.assertEqual(evs[0]["categoria"], "shows")
+
 
 class TestAgendaCultural(__import__("unittest").TestCase):
     def test_preco_zero_e_titulo(self):

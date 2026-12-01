@@ -162,10 +162,11 @@ ROLES_KEYWORDS = [
     (r"\bforro\b", "forro", "festas"),
     (r"\bhip[\s-]?hop\b|\brap\b|\btrap\b", "hiphop", "festas"),
     (r"\btechno\b|\bhouse\b|\beletron", "eletronica", "festas"),
-    (r"\brave\b|\bdj set\b", "eletronica", "festas"),
+    (r"\brave\b|\bdj set\b|\bpool party\b|\bboat party\b", "eletronica", "festas"),
     (r"\brock\b|\bmetal\b|\bpunk\b", "rock", "festas"),
     (r"\blgbtq?\b|\blgbtqia\b|\bqueer\b|\bdrag\b", "lgbtqia", "festas"),
     (r"\bfesta junina\b|\bcarnaval\b|\bbloco\b|\breveillon\b|\bfesta popular\b", "festa-popular", "festas"),
+    (r"\bfesta\b|\bbaile\b", "festa-popular", "festas"),
     (r"\bcineclube\b|\bcineclub\b", "cineclubes", "cinema"),
     (r"\bpre-estreia\b|\bpre estreia\b|\bavant-premiere\b", "pre-estreias", "cinema"),
     (r"\bmostra de cinema\b|\bfestival de cinema\b|\bfilm festival\b", "festivais", "cinema"),
@@ -187,6 +188,21 @@ ROLES_KEYWORDS = [
     (r"\bvolei\b|\bvolleyball\b", "volei", "ao-ar-livre"),
     (r"\bshows?\b(?! up)|\bconcert\b|\bao vivo\b|\bsinfon|\borchestra\b|\borquestra\b", "shows", "shows"),
 ]
+
+# Continua de fora mesmo com categoria_padrao da fonte (Natal em shopping, bazar, tour turístico…).
+_RE_FORA_TEMA_ROLES = re.compile(
+    r"\bbazar|"
+    r"\bhelicoptero\b|\bpasseio de helicoptero\b|"
+    r"\bcantatas?\b|"
+    r"\bcity tour\b|\btour pelo\b|\btour pela\b|\btour turistic"
+)
+# Casas conhecidas no título (não na descrição: um passeio pode citar o Allianz como ponto turístico).
+_RE_CASAS_SHOWS = re.compile(
+    r"\bcirco voador\b|\bqualistage\b|\bvivo rio\b|\bfarmasi arena\b|\bfundicao progresso\b|"
+    r"\bteatro rival\b|\bsacadura 154\b|\ballianz parque\b|\bespaco unimed\b|\bvibra sao paulo\b|"
+    r"\btokio marine hall\b|\bsuhai music hall\b|\baudio club\b|\bmorumbis\b|\bnubank parque\b|"
+    r"\bmemorial da america latina\b"
+)
 # Concerto e show vão para a categoria Música ao vivo, mesmo se outra palavra casou antes.
 _MUSICA_AO_VIVO = re.compile(
     r"\b(?:concertos?|concerts?|gigs?|live music|musica ao vivo|shows?)(?!\s+up)\b"
@@ -354,13 +370,27 @@ def marca_de_graca(texto: str, gratis: bool = False) -> bool:
     return bool(gratis or _GRATIS_TEXTO.search(low))
 
 
-def classificar_roles(text: str, limit: int = 6) -> tuple[list[str], str | None]:
+def fora_do_tema_roles(texto: str) -> bool:
+    """Natal em shopping, bazar, tour turístico, helicóptero ou cantata religiosa."""
+    low = _sem_acento(texto or "")
+    if not low:
+        return False
+    if re.search(r"\bnatal\b", low) and re.search(r"\bshopping\b", low):
+        return True
+    return bool(_RE_FORA_TEMA_ROLES.search(low))
+
+
+def classificar_roles(text: str, limit: int = 6, titulo: str | None = None) -> tuple[list[str], str | None]:
     """Devolve tags e a categoria da primeira palavra que casar.
 
-    Concerto e show ficam em Música ao vivo. Grátis na rua ou na praia
-    também leva a tag De graça.
+    Concerto e show ficam em Música ao vivo. Casas conhecidas só no título.
+    Grátis na rua ou na praia também leva a tag De graça. Natal em shopping,
+    bazar, tour turístico, helicóptero e cantata ficam de fora.
     """
     low = _sem_acento(text or "")
+    if fora_do_tema_roles(low):
+        return [], None
+    title_low = _sem_acento(titulo if titulo is not None else text or "")
     tags: list[str] = []
     categoria = None
     digital = re.search(
@@ -378,7 +408,7 @@ def classificar_roles(text: str, limit: int = 6) -> tuple[list[str], str | None]
                 categoria = cat
         if len(tags) >= limit:
             break
-    if _MUSICA_AO_VIVO.search(low):
+    if _RE_CASAS_SHOWS.search(title_low) or _MUSICA_AO_VIVO.search(low):
         tags = ["shows"] + [t for t in tags if t != "shows"]
         categoria = "shows"
     if marca_de_graca(low):
@@ -1009,6 +1039,11 @@ def _e_evento(item: dict) -> bool:
     return any(isinstance(tipo, str) and tipo.endswith("Event") for tipo in tipos)
 
 
+def _sanitizar_jsonld(texto: str) -> str:
+    """Tira wrappers do TranslatePress que quebram o JSON com aspas no atributo."""
+    return re.sub(r"</?trp-post-container[^>]*>", "", texto or "", flags=re.I)
+
+
 def jsonld_events(page: str) -> list[dict]:
     """Eventos schema.org, inclusive os aninhados num ItemList."""
     out: list[dict] = []
@@ -1033,7 +1068,7 @@ def jsonld_events(page: str) -> list[dict]:
 
     for m in re.finditer(r'<script[^>]+type=["\']application/ld\+json["\'][^>]*>(.*?)</script>', page, re.S | re.I):
         try:
-            data = json.loads(html.unescape(m.group(1).strip()))
+            data = json.loads(_sanitizar_jsonld(html.unescape(m.group(1).strip())))
         except json.JSONDecodeError:
             continue
         walk(data)
@@ -1162,7 +1197,7 @@ def from_jsonld(ld: dict, url: str, meta: dict, agenda: str = "tech", cidade: di
     if cheia:
         evento["descricao_completa"] = cheia
     if agenda == "roles":
-        tags, categoria = classificar_roles(blob)
+        tags, categoria = classificar_roles(blob, titulo=title)
         evento["tags"] = tags
         if categoria:
             evento["categoria"] = categoria
@@ -1743,7 +1778,7 @@ def ics_events(text: str, agenda: str = "tech", cidade: dict | None = None) -> l
             "status": _status_publicado(val("STATUS"), start),
         }
         if agenda == "roles":
-            tags, categoria = classificar_roles(blob)
+            tags, categoria = classificar_roles(blob, titulo=summary)
             evento["tags"] = tags
             if categoria:
                 evento["categoria"] = categoria
@@ -2593,12 +2628,18 @@ def agenda_e_categoria(corpo: str) -> tuple[str, str | None]:
 
 
 def aplicar_padrao(ev: dict, fonte: dict | None, categoria_hint: str | None = None) -> bool:
-    """Completa categoria/tags da fonte ou da issue. False se o rolê não tem tag."""
+    """Completa categoria/tags da fonte ou da issue. False se o rolê não tem tag.
+
+    «categoria_padrao» da fonte só entra se nenhuma regra casou. Natal em
+    shopping, bazar, tour turístico, helicóptero e cantata continuam de fora.
+    """
     fonte = fonte or {}
+    if fora_do_tema_roles(_texto_do_evento(ev)):
+        return False
     if not ev.get("tags") and fonte.get("tags"):
         ev["tags"] = list(fonte["tags"])[:6]
     if not ev.get("categoria"):
-        ev["categoria"] = fonte.get("categoria") or categoria_hint
+        ev["categoria"] = fonte.get("categoria") or fonte.get("categoria_padrao") or categoria_hint
     if ev.get("categoria") and not ev.get("tags"):
         tag = CATEGORIA_TAG.get(ev["categoria"])
         if tag:
