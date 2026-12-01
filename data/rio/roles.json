@@ -896,6 +896,22 @@
           "fonte": "agendacultural:fim-de-semana",
           "data": "2026-11-29",
           "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-01T16:00:00-03:00",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-11-30",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-01",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-11-30",
+          "aplicado": false
         }
       ],
       "resumo": {
@@ -4414,6 +4430,9 @@
           "via": "feed",
           "data": "2026-11-30"
         }
+      ],
+      "urls": [
+        "https://agendaculturalriodejaneiro.com/events/fabio-jr-roupa-nova-e-paulo-ricardo-celebram-grandes-sucessos-no-classicos-do-brasil"
       ]
     },
     {
@@ -6237,7 +6256,12 @@
           "via": "feed",
           "data": "2026-11-30"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Henrique & Juliano, dupla sertaneja, encerram a turnê Manifesto Musical no Estádio do Maracanã, Rio de Janeiro, em 12/12/2026. O show reúne músicas de diferentes fases da carreira; os ingressos estão anunciados como esgotados.",
+        "en": "Sertanejo duo Henrique & Juliano close their Manifesto Musical tour at the Maracanã Stadium in Rio de Janeiro on 12/12/2026. The show brings together music from different stages of their career; tickets are listed as sold out.",
+        "es": "El dúo sertanejo Henrique & Juliano cierra su gira Manifesto Musical en el Estadio do Maracanã, Río de Janeiro, el 12/12/2026. El show reúne música de distintas etapas de su carrera; las entradas figuran como agotadas."
+      }
     },
     {
       "title": "Cidade do Encanto — Palco Praya CCBB",
@@ -6282,6 +6306,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-11-29"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-11-30"
         }
       ]
     },
@@ -6538,7 +6567,12 @@
           "via": "feed",
           "data": "2026-11-29"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Roberta Sá encerra a turnê \"Tudo Que Cantei Sou\" no Circo Voador, na Lapa, Rio de Janeiro, em 12/12/2026 às 20h. O show celebra vinte anos de carreira com músicas como \"Eu Sambo\" e \"Cocada\" e uma homenagem a compositoras brasileiras.",
+        "en": "Roberta Sá closes her \"Tudo Que Cantei Sou\" tour at Circo Voador in Lapa, Rio de Janeiro, on 12/12/2026 at 8 pm. The show marks twenty years of career with songs such as \"Eu Sambo\" and \"Cocada\" and a tribute to Brazilian women songwriters.",
+        "es": "Roberta Sá cierra su gira \"Tudo Que Cantei Sou\" en el Circo Voador, en Lapa, Río de Janeiro, el 12/12/2026 a las 20h. El show celebra veinte años de carrera con canciones como \"Eu Sambo\" y \"Cocada\" y un homenaje a compositoras brasileñas."
+      }
     },
     {
       "title": "Candlelight: Queen & The Beatles",
@@ -8439,6 +8473,46 @@
       }
     },
     {
+      "title": "Ensaios técnicos da Série Ouro — Carnaval 2027",
+      "start": "2027-01-15T21:00:00-03:00",
+      "end": "2027-01-17T23:59:00-03:00",
+      "time_known": true,
+      "venue": "Sambódromo da Marquês de Sapucaí, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/events/ensaios-tecnicos-da-serie-ouro-carnaval-2027",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/novas-datas-ensaios-tecnicos-carnaval-2022-rio-carnaval-3.jpeg",
+      "organizer": "",
+      "description": {
+        "pt": "Os ensaios técnicos da Série Ouro abrem a programação de janeiro na Marquês de Sapucaí, com acesso gratuito. As agremiações fazem os últimos ajustes de canto, bateria, evolução e organização antes dos desfiles…"
+      },
+      "tags": [
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Os ensaios técnicos da Série Ouro abrem a programação de janeiro na Marquês de Sapucaí, com acesso gratuito. As agremiações fazem os últimos ajustes de canto, bateria, evolução e organização antes dos desfiles oficiais. A programação ocorre em três noites: dia 15, às 21h, com São Clemente, Inocentes de Belford Roxo, Arranco, Vigário Geral e Estácio de Sá; dia 16, às 18h, com Santa Cruz, Jacarezinho, Em Cima da Hora, Botafogo, Porto da Pedra, Império Serrano e União do Parque Acari; dia 17, às 18h, com Unidos da Ponte, Unidos de Bangu, Acadêmicos de Niterói, União da Ilha e Unidos de Padre Miguel. Não há programação contínua entre as sessões. Data: 15/01/2027 a 17/01/2027 Horário: 21:00 (horário de Brasília; consulte a programação) Local: Sambódromo da Marquês de Sapucaí, Rio de Janeiro - RJ Ingressos: Entrada gratuita Organização: Liga RJ Informações e ingressos: https://riotur.rio/evento-calendario/ensaios-tecnicos-serie-ouro-sapucai-2027/ Imagem: Foto de arquivo de ensaio técnico de 2022: Alexandre Macieira/Riotur, via Bookers Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Santa Cruz",
+      "source": "Agenda Cultural RJ — Grátis",
+      "fonte": "agendacultural:gratuitos",
+      "via": "feed",
+      "id": "2027-01-15-ensaios-tecnicos-da-serie-ouro-carnaval-2027",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ]
+    },
+    {
       "title": "Rio Speaks English",
       "start": "2027-01-16T10:30:00-03:00",
       "end": "2027-01-16T12:00:00-03:00",
@@ -8707,6 +8781,47 @@
         "en": "Event by Arte Viva Atelier combining music, dance and poetry with flavors and knowledge from Arte Viva Gourmet. It aims to play, get to know oneself and have fun, with multimedia content that stimulates creativity.",
         "es": "Evento de Arte Viva Atelier con música, danza y poesía, junto a sabores y saberes de Arte Viva Gourmet. Busca jugar, conocerse y divertirse, con contenidos multimedia que estimulan la creatividad."
       }
+    },
+    {
+      "title": "Ensaios técnicos do Grupo Especial e escolas mirins — Carnaval 2027",
+      "start": "2027-01-23T17:30:00-03:00",
+      "end": "2027-01-31T23:59:00-03:00",
+      "time_known": true,
+      "venue": "Sambódromo da Marquês de Sapucaí, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/events/ensaios-tecnicos-do-grupo-especial-e-escolas-mirins-carnaval-2027",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/novas-datas-ensaios-tecnicos-carnaval-2022-rio-carnaval-1.jpeg",
+      "organizer": "",
+      "description": {
+        "pt": "A Sapucaí recebe quatro dias de ensaios técnicos gratuitos do Grupo Especial em janeiro. A programação também incorpora desfiles de escolas mirins. Dia 23: escolas mirins às 17h30 e União de Maricá, Beija-Flor e…"
+      },
+      "tags": [
+        "samba-roda",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Sapucaí recebe quatro dias de ensaios técnicos gratuitos do Grupo Especial em janeiro. A programação também incorpora desfiles de escolas mirins. Dia 23: escolas mirins às 17h30 e União de Maricá, Beija-Flor e Paraíso do Tuiuti às 20h. Dia 24: mirins às 17h, Vila Isabel, Mocidade e Unidos da Tijuca às 19h. Dia 30: mirins às 17h30, Salgueiro, Imperatriz e Portela às 20h. Dia 31: Lavagem da Sapucaí às 17h e ensaios de Viradouro, Grande Rio e Mangueira às 19h. As apresentações antecipam a atmosfera dos desfiles e permitem acompanhar a preparação das escolas de samba. Data: 23/01/2027 a 31/01/2027 Horário: 17:30 (horário de Brasília; consulte a programação) Local: Sambódromo da Marquês de Sapucaí, Rio de Janeiro - RJ Ingressos: Entrada gratuita Organização: Riotur e LIESA Informações e ingressos: https://carnaval.rio/calendario-dos-ensaios-tecnicos-e-desfiles-das-escolas-mirins-do-carnaval-2027-e-divulgado/ Imagem: Foto de arquivo de ensaio técnico de 2022: Alexandre Macieira/Riotur, via Bookers Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Vila Isabel",
+      "source": "Agenda Cultural RJ — Grátis",
+      "fonte": "agendacultural:gratuitos",
+      "via": "feed",
+      "id": "2027-01-23-ensaios-tecnicos-do-grupo-especial-e-escolas-mir",
+      "added": "2026-11-30",
+      "vistos": [
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-11-30"
+        }
+      ]
     },
     {
       "title": "Covinh4 ao vivo no Circo Voador em janeiro de 2027",

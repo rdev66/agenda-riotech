@@ -44,6 +44,40 @@
           "via": "feed",
           "data": "2026-11-30"
         }
+      ],
+      "historico": [
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-01",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-11-30",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-01",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-11-30",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-01",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-11-30",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-01",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-11-30",
+          "aplicado": false
+        }
       ]
     },
     {
@@ -82,6 +116,24 @@
           "fonte": "agendacultural:sp-fim-de-semana",
           "via": "feed",
           "data": "2026-11-30"
+        }
+      ],
+      "historico": [
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-01",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-11-30",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-01",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-11-30",
+          "aplicado": false
         }
       ]
     },
@@ -452,7 +504,12 @@
           "via": "manual",
           "data": "2026-11-30"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Festival de dois dias no Interlagos, com Gorillaz, The Strokes, FKA twigs, Lily Allen, Courtney Barnett, Yung Lean, Gaby Amarantos, Duquesa e Ana Frango Elétrico. Horários a confirmar.",
+        "en": "Two-day festival at Interlagos featuring Gorillaz, The Strokes, FKA twigs, Lily Allen, Courtney Barnett, Yung Lean, Gaby Amarantos, Duquesa and Ana Frango Elétrico. Times to be confirmed.",
+        "es": "Festival de dos días en Interlagos con Gorillaz, The Strokes, FKA twigs, Lily Allen, Courtney Barnett, Yung Lean, Gaby Amarantos, Duquesa y Ana Frango Elétrico. Horarios por confirmar."
+      }
     },
     {
       "title": "Sarauzin + Sarau Brasilis: a collab dos sonhos! A nossa festa de fim de ano!",
@@ -504,7 +561,7 @@
       "start": "2026-12-09T19:00:00-03:00",
       "end": "2026-12-09T23:00:00-03:00",
       "time_known": true,
-      "venue": "UP Frei Caneca",
+      "venue": "São Paulo, SP",
       "address": null,
       "city": "São Paulo",
       "format": "presencial",
@@ -541,7 +598,17 @@
         "pt": "Happy hour para mulheres lésbicas, bissexuais, trans e queer, para fechar o ano com troca de experiências, novas conexões e um brinde ao que foi construído em 2026. Pode ser encaminhado a quem quiser.",
         "en": "A happy hour for lesbian, bisexual, trans and queer women to close the year with experience sharing, new connections and a toast to what they built together in 2026. Attendees are welcome to forward the invitation.",
         "es": "Un happy hour para mujeres lesbianas, bisexuales, trans y queer para cerrar el año compartiendo experiencias, creando nuevas conexiones y brindando por lo logrado juntas en 2026. Se puede reenviar a quien se quiera."
-      }
+      },
+      "historico": [
+        {
+          "campo": "venue",
+          "antes": "UP Frei Caneca",
+          "depois": "São Paulo, SP",
+          "fonte": "luma:sp",
+          "data": "2026-11-30",
+          "aplicado": true
+        }
+      ]
     },
     {
       "title": "Ingrid Silva estreia primeira coreografia no Brasil com espetáculo gratuito em São Paulo",
