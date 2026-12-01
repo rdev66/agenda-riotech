@@ -75,6 +75,32 @@
         "Vargem Grande",
         "Vargem Pequena"
       ],
+      "nota_recintos": "Capacidades aproximadas (pessoas). Só para marcar rolês massivo (≥20000) ou grande (≥5000).",
+      "recintos": {
+        "maracana": 78000,
+        "estadio do maracana": 78000,
+        "estadio maracana": 78000,
+        "nilton santos": 45000,
+        "engenhao": 45000,
+        "estadio olimpico nilton santos": 45000,
+        "sambodromo": 70000,
+        "sambodromo da marques de sapucai": 70000,
+        "praia de copacabana": 1000000,
+        "reveillon de copacabana": 1000000,
+        "reveillon copacabana": 1000000,
+        "farmasi arena": 15000,
+        "farmasi": 15000,
+        "marina da gloria": 10000,
+        "mam rio": 10000,
+        "museu de arte moderna": 10000,
+        "jockey": 7000,
+        "brava arena": 7000,
+        "brava arena jockey": 7000,
+        "qualistage": 8000,
+        "vivo rio": 4000,
+        "circo voador": 2500,
+        "fundicao progresso": 5000
+      },
       "ativo": true
     },
     {
@@ -109,6 +135,28 @@
         "Anhembi",
         "Ibirapuera"
       ],
+      "nota_recintos": "Capacidades aproximadas (pessoas). Só para marcar rolês massivo (≥20000) ou grande (≥5000).",
+      "recintos": {
+        "morumbis": 66000,
+        "morum bis": 66000,
+        "allianz parque": 45000,
+        "nubank parque": 45000,
+        "neo quimica arena": 47000,
+        "arena corinthians": 47000,
+        "interlagos": 100000,
+        "autodromo de interlagos": 100000,
+        "autodromo interlagos": 100000,
+        "anhembi": 30000,
+        "memorial da america latina": 20000,
+        "espaco unimed": 8000,
+        "vibra sp": 7000,
+        "vibra sao paulo": 7000,
+        "suhai": 4500,
+        "suhai music hall": 4500,
+        "tokio marine hall": 4000,
+        "audio": 3000,
+        "audio club": 3000
+      },
       "ativo": true
     }
   ]

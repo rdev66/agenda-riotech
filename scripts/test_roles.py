@@ -862,3 +862,116 @@ class TestTranslatePressEUrlAgendaCultural(unittest.TestCase):
         self.assertNotIn("urls", colapsados[0])
 
 
+class TestTamanhoRecinto(unittest.TestCase):
+    def setUp(self):
+        self.rio = validar.cidade_por_id("rio")
+        self.assertIsNotNone(self.rio)
+        self.assertIn("recintos", self.rio)
+
+    def _aplicar(self, **campos):
+        ev = {"tags": ["shows"], "categoria": "shows", "fonte": "agendacultural:shows"}
+        ev.update(campos)
+        importar.aplicar_tamanho_recinto(ev, self.rio)
+        return ev
+
+    def _sem_tamanho(self, ev):
+        self.assertNotIn("capacidade", ev)
+        self.assertNotIn("massivo", ev["tags"])
+        self.assertNotIn("grande", ev["tags"])
+
+    def test_maracana_massivo(self):
+        ev = self._aplicar(
+            title="Henrique & Juliano — Manifesto Musical no Maracanã",
+            venue="Estádio do Maracanã, Rio de Janeiro - RJ",
+        )
+        self.assertEqual(ev["capacidade"], 78000)
+        self.assertIn("massivo", ev["tags"])
+        self.assertNotIn("grande", ev["tags"])
+
+    def test_farmasi_grande(self):
+        ev = self._aplicar(title="A Culpa é dos Amigos na Farmasi Arena", venue="Farmasi Arena")
+        self.assertEqual(ev["capacidade"], 15000)
+        self.assertIn("grande", ev["tags"])
+        self.assertNotIn("massivo", ev["tags"])
+
+    def test_circo_voador_sem_tag(self):
+        ev = self._aplicar(title="Noite no Circo Voador", venue="Circo Voador")
+        self.assertEqual(ev["capacidade"], 2500)
+        self.assertNotIn("grande", ev["tags"])
+        self.assertNotIn("massivo", ev["tags"])
+
+    def test_natal_em_copacabana_palco_rio_massivo(self):
+        ev = self._aplicar(
+            title="Encontro de Natal em Copacabana: Zeca Pagodinho, Alcione e Jorge Aragão",
+            venue="Palco Rio - Praia de Copacabana, Rio de Janeiro, RJ",
+        )
+        self.assertEqual(ev["capacidade"], 1000000)
+        self.assertIn("massivo", ev["tags"])
+
+    def test_corrida_no_maracana_nao_marca(self):
+        ev = self._aplicar(
+            title=" corrida no Maracanã ", venue=None,
+            tags=["corrida", "massivo"], capacidade=78000,
+            categoria="ao-ar-livre", fonte="meetup:corrida-rio",
+        )
+        self._sem_tamanho(ev)
+        self.assertEqual(ev["tags"], ["corrida"])
+
+    def test_rei_e_rainha_do_mar_nao_marca(self):
+        ev = self._aplicar(
+            title="Rei e Rainha do Mar — Copacabana 2026",
+            venue="Praia de Copacabana, Posto 5, Rio de Janeiro - RJ",
+            tags=["festa-popular", "massivo"], capacidade=1000000, categoria="ao-ar-livre",
+        )
+        self._sem_tamanho(ev)
+
+    def test_cocada_boat_nao_marca(self):
+        for titulo, venue in (
+            ("Cocada Boat convida Cuscuz", "Marina da Glória"),
+            ("Cocada Boat — abertura da temporada de verão", "Axia Marina da Glória, Avenida Infante Dom Henrique, s/n"),
+        ):
+            ev = self._aplicar(
+                title=titulo, venue=venue, categoria="festas",
+                tags=["eletronica", "grande"], capacidade=10000,
+            )
+            self._sem_tamanho(ev)
+
+    def test_mam_rio_cultura_nao_marca(self):
+        ev = self._aplicar(
+            title="Andréa Hygino — Projeto parquinho no MAM Rio",
+            venue="MAM Rio, Avenida Infante Dom Henrique, 85, Parque do Flamengo, Rio de Janeiro - RJ",
+            categoria="cultura", tags=["exposicoes", "grande"], capacidade=10000,
+        )
+        self._sem_tamanho(ev)
+
+    def test_titulo_so_vale_sem_venue_e_address(self):
+        ev = self._aplicar(title="Show no Maracanã", venue="Casa X", address="")
+        self._sem_tamanho(ev)
+        ev = self._aplicar(title="Show no Maracanã", venue=None, address=None)
+        self.assertIn("massivo", ev["tags"])
+
+    def test_praia_de_copacabana_exige_palavra_chave(self):
+        ev = self._aplicar(title="Yoga na areia", venue="Praia de Copacabana", categoria="festas")
+        self._sem_tamanho(ev)
+        ev = self._aplicar(title="Réveillon de Copacabana 2027", venue="Praia de Copacabana", categoria="festas")
+        self.assertIn("massivo", ev["tags"])
+
+    def test_sem_match_nao_mexe(self):
+        ev = self._aplicar(title="Roda na Pedra do Sal", venue="Pedra do Sal", tags=["samba-roda"])
+        self.assertNotIn("capacidade", ev)
+        self.assertEqual(ev["tags"], ["samba-roda"])
+
+    def test_idempotente(self):
+        ev = self._aplicar(title="Show", venue="Qualistage")
+        copia = json.loads(json.dumps(ev))
+        self.assertFalse(importar.aplicar_tamanho_recinto(ev, self.rio))
+        self.assertEqual(ev, copia)
+        sem = self._aplicar(title="Corrida", venue="Maracanã", categoria="ao-ar-livre")
+        self.assertFalse(importar.aplicar_tamanho_recinto(sem, self.rio))
+
+    def test_vocabulario_tem_massivo_e_grande(self):
+        dados = json.loads((Path(__file__).resolve().parents[1] / "data" / "tags_roles.json").read_text(encoding="utf-8"))
+        self.assertEqual(dados["tags"]["massivo"]["pt"], "Massivo")
+        self.assertEqual(dados["tags"]["grande"]["pt"], "Grande")
+
+

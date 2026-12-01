@@ -153,7 +153,7 @@ def _normalizar_cidade(item: dict, *, legado: bool = False) -> tuple[dict | None
         return None, errs
     aliases_limpos = [str(a).strip() for a in aliases]
     bairros_limpos = [str(b).strip() for b in bairros]
-    return {
+    norm = {
         "id": cid,
         "nome": nome,
         "sigla": sigla,
@@ -167,7 +167,28 @@ def _normalizar_cidade(item: dict, *, legado: bool = False) -> tuple[dict | None
         # Compatibilidade com código/testes que liam o formato antigo.
         "fuso": timezone,
         "variantes": aliases_limpos,
-    }, []
+    }
+    recintos = item.get("recintos")
+    if isinstance(recintos, dict):
+        mapa: dict[str, int] = {}
+        for chave, valor in recintos.items():
+            if not isinstance(chave, str) or not chave.strip():
+                errs.append(f"{onde}: «recintos» tem chave inválida")
+                continue
+            if isinstance(valor, bool) or not isinstance(valor, int) or valor <= 0:
+                errs.append(f"{onde}: «recintos.{chave}» precisa ser inteiro positivo")
+                continue
+            mapa[chave.strip()] = valor
+        if mapa:
+            norm["recintos"] = mapa
+    elif recintos is not None:
+        errs.append(f"{onde}: «recintos» precisa ser um objeto")
+    nota = item.get("nota_recintos")
+    if isinstance(nota, str) and nota.strip():
+        norm["nota_recintos"] = nota.strip()
+    if errs:
+        return None, errs
+    return norm, []
 
 
 def erros_config(dados: object) -> list[str]:

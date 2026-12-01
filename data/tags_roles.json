@@ -159,6 +159,16 @@
       "pt": "De graça",
       "en": "Free",
       "pn": "De graça"
+    },
+    "massivo": {
+      "pt": "Massivo",
+      "en": "Massive",
+      "pn": "Massivo"
+    },
+    "grande": {
+      "pt": "Grande",
+      "en": "Large",
+      "pn": "Grande"
     }
   },
   "categories": [
