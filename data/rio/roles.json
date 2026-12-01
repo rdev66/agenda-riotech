@@ -4103,6 +4103,49 @@
       }
     },
     {
+      "title": "Cat Dealers apresenta Clubber Festival",
+      "start": "2026-12-04T23:00:00-03:00",
+      "time_known": false,
+      "venue": "D-Edge Rio",
+      "address": "Av. Rodrigues Alves, 293 — Saúde, Rio de Janeiro - RJ",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://cart.ingresse.com/8a6132f4-2c67-46e3-9c41-afe15eff1bb5/tickets",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Cat Dealers no D-Edge Rio, clube de música eletrônica num prédio de cinco andares na zona portuária, com rooftop.",
+        "en": "Cat Dealers at D-Edge Rio, an electronic music club in a five-storey port-area building with a rooftop."
+      },
+      "tags": [
+        "eletronica"
+      ],
+      "status": "confirmado",
+      "bairro": "Saúde",
+      "source": "Curadoria manual",
+      "categoria": "festas",
+      "idioma": "pt",
+      "added": "2026-12-01",
+      "urls": [
+        "https://cart.ingresse.com/8a6132f4-2c67-46e3-9c41-afe15eff1bb5/tickets"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-01"
+        }
+      ],
+      "id": "2026-12-04-cat-dealers-apresenta-clubber-festival"
+    },
+    {
       "title": "Armandinho e banda na Fundição Progresso na FUNDIÇÃO PROGRESSO",
       "start": "2026-12-05",
       "end": "2026-12-05",
@@ -5060,6 +5103,93 @@
       ]
     },
     {
+      "title": "Tangerina x Thoy — Fiesta Latina Rio Mix Brasil",
+      "start": "2026-12-05T23:00:00-03:00",
+      "time_known": false,
+      "venue": "Pura Vida",
+      "address": "Rua Saint Roman, 20 — Copacabana, Rio de Janeiro - RJ",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://shotgun.live/events/rio-mix-brasil",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Festa latina com funk num casarão em Copacabana; público jovem brasileiro e internacional.",
+        "en": "Latin party with funk in a Copacabana mansion; young Brazilian and international crowd."
+      },
+      "tags": [
+        "eletronica",
+        "funk"
+      ],
+      "status": "confirmado",
+      "bairro": "Copacabana",
+      "source": "Curadoria manual",
+      "categoria": "festas",
+      "idioma": "pt",
+      "added": "2026-12-01",
+      "urls": [
+        "https://shotgun.live/events/rio-mix-brasil"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-01"
+        }
+      ],
+      "id": "2026-12-05-tangerina-x-thoy-fiesta-latina-rio-mix-brasil"
+    },
+    {
+      "title": "DOG_MA com Gui Boratto",
+      "start": "2026-12-05T23:00:00-03:00",
+      "time_known": false,
+      "venue": "D-Edge Rio",
+      "address": "Av. Rodrigues Alves, 293 — Saúde, Rio de Janeiro - RJ",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://cart.ingresse.com/e8db8ac5-cd1b-41b8-8c21-e773ee13f405/tickets",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Gui Boratto na festa DOG_MA do D-Edge Rio.",
+        "en": "Gui Boratto at D-Edge Rio's DOG_MA party."
+      },
+      "tags": [
+        "eletronica"
+      ],
+      "status": "confirmado",
+      "bairro": "Saúde",
+      "source": "Curadoria manual",
+      "categoria": "festas",
+      "idioma": "pt",
+      "added": "2026-12-01",
+      "urls": [
+        "https://cart.ingresse.com/e8db8ac5-cd1b-41b8-8c21-e773ee13f405/tickets"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-01"
+        }
+      ],
+      "id": "2026-12-05-dog-ma-com-gui-boratto"
+    },
+    {
       "title": "Céu na Terra — ensaios abertos na Fundição Progresso",
       "start": "2026-12-06T11:00:00-03:00",
       "end": "2026-12-13T15:30:00-03:00",
@@ -5952,6 +6082,49 @@
           "data": "2026-11-29"
         }
       ]
+    },
+    {
+      "title": "Giu Sounds Cool",
+      "start": "2026-12-11T23:00:00-03:00",
+      "time_known": false,
+      "venue": "D-Edge Rio",
+      "address": "Av. Rodrigues Alves, 293 — Saúde, Rio de Janeiro - RJ",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://cart.ingresse.com/ed1d1b3c-80fb-40c4-ad95-0d40306f7636/tickets",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Noite de eletrônica no D-Edge Rio.",
+        "en": "Electronic night at D-Edge Rio."
+      },
+      "tags": [
+        "eletronica"
+      ],
+      "status": "confirmado",
+      "bairro": "Saúde",
+      "source": "Curadoria manual",
+      "categoria": "festas",
+      "idioma": "pt",
+      "added": "2026-12-01",
+      "urls": [
+        "https://cart.ingresse.com/ed1d1b3c-80fb-40c4-ad95-0d40306f7636/tickets"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-01"
+        }
+      ],
+      "id": "2026-12-11-giu-sounds-cool"
     },
     {
       "title": "Candlelight transforma hinos do rock dos anos 80 em concerto no Museu do Amanhã",
@@ -6872,6 +7045,49 @@
       }
     },
     {
+      "title": "Innersounds com Tonaco",
+      "start": "2026-12-12T23:00:00-03:00",
+      "time_known": false,
+      "venue": "D-Edge Rio",
+      "address": "Av. Rodrigues Alves, 293 — Saúde, Rio de Janeiro - RJ",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://cart.ingresse.com/b4dac1e6-d104-4332-b9c3-3ea9de80abe6/tickets",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Tonaco na Innersounds, no D-Edge Rio.",
+        "en": "Tonaco at Innersounds, D-Edge Rio."
+      },
+      "tags": [
+        "eletronica"
+      ],
+      "status": "confirmado",
+      "bairro": "Saúde",
+      "source": "Curadoria manual",
+      "categoria": "festas",
+      "idioma": "pt",
+      "added": "2026-12-01",
+      "urls": [
+        "https://cart.ingresse.com/b4dac1e6-d104-4332-b9c3-3ea9de80abe6/tickets"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-01"
+        }
+      ],
+      "id": "2026-12-12-innersounds-com-tonaco"
+    },
+    {
       "title": "Barko Abrindo o Verão leva baile funk e techno à Marina da Glória",
       "start": "2026-12-13T14:00:00-03:00",
       "end": "2026-12-13T19:00:00-03:00",
@@ -7211,6 +7427,49 @@
       ]
     },
     {
+      "title": "In Da Club com Victor Ruiz",
+      "start": "2026-12-18T23:00:00-03:00",
+      "time_known": false,
+      "venue": "D-Edge Rio",
+      "address": "Av. Rodrigues Alves, 293 — Saúde, Rio de Janeiro - RJ",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://cart.ingresse.com/a19ba1dd-ef19-4f7a-afd0-14152dfc1a33/tickets",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Victor Ruiz na In Da Club, no D-Edge Rio.",
+        "en": "Victor Ruiz at In Da Club, D-Edge Rio."
+      },
+      "tags": [
+        "eletronica"
+      ],
+      "status": "confirmado",
+      "bairro": "Saúde",
+      "source": "Curadoria manual",
+      "categoria": "festas",
+      "idioma": "pt",
+      "added": "2026-12-01",
+      "urls": [
+        "https://cart.ingresse.com/a19ba1dd-ef19-4f7a-afd0-14152dfc1a33/tickets"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-01"
+        }
+      ],
+      "id": "2026-12-18-in-da-club-com-victor-ruiz"
+    },
+    {
       "title": "Clássicos de Natal iluminam o Solar de Botafogo em concerto Candlelight",
       "start": "2026-12-19",
       "end": "2026-12-20",
@@ -7392,6 +7651,95 @@
         "en": "Relaxed in-person English conversation meetup every Saturday, 10:30 AM–12:00 PM, at the Livraria Travessa café in Botafogo. Open to all levels, up to 16 people, paid on site (R$25 or R$30).",
         "es": "Encuentro presencial y relajado para practicar inglés conversando, todos los sábados de 10:30 a 12:00 en el café de la Livraria Travessa, en Botafogo. Abierto a todos los niveles, hasta 16 personas, pago en el lugar (R$25 o R$30)."
       }
+    },
+    {
+      "title": "Domply Dive Pool Party (Errol, Craig, Giu)",
+      "start": "2026-12-19T16:00:00-03:00",
+      "time_known": true,
+      "venue": "Villa Alexandrino",
+      "address": "Santa Teresa, Rio de Janeiro - RJ",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://shotgun.live/events/domplymergulho26-errol",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Pool party com vista em Santa Teresa, das 16h à meia-noite, com DJs Errol (Reino Unido), Craig (França) e Giu.",
+        "en": "Pool party with a view in Santa Teresa, 4 pm to midnight, with DJs Errol (UK), Craig (France) and Giu."
+      },
+      "tags": [
+        "eletronica"
+      ],
+      "status": "confirmado",
+      "bairro": "Santa Teresa",
+      "source": "Curadoria manual",
+      "categoria": "festas",
+      "idioma": "pt",
+      "added": "2026-12-01",
+      "urls": [
+        "https://shotgun.live/events/domplymergulho26-errol"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-01"
+        }
+      ],
+      "end": "2026-12-20T00:00:00-03:00",
+      "id": "2026-12-19-domply-dive-pool-party-errol-craig-giu"
+    },
+    {
+      "title": "Love Sessions Festival 2026",
+      "start": "2026-12-19T21:00:00-03:00",
+      "time_known": true,
+      "venue": "Cidade do Amor",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://www.sympla.com.br/love-sessions-festivawl-2026__3455081",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Festival de eletrônica das 21h às 7h: Dubdogz, Illuzione, Omiki, Vitor Lou, Liu, Pandora, Benan e Ashiba.",
+        "en": "Electronic festival 9 pm–7 am: Dubdogz, Illuzione, Omiki, Vitor Lou, Liu, Pandora, Benan and Ashiba."
+      },
+      "tags": [
+        "eletronica",
+        "festival-musica"
+      ],
+      "status": "confirmado",
+      "bairro": "Rio de Janeiro",
+      "source": "Curadoria manual",
+      "categoria": "festas",
+      "idioma": "pt",
+      "added": "2026-12-01",
+      "urls": [
+        "https://www.sympla.com.br/love-sessions-festivawl-2026__3455081"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-01"
+        }
+      ],
+      "end": "2026-12-20T07:00:00-03:00",
+      "id": "2026-12-19-love-sessions-festival-2026"
     },
     {
       "title": "Rodrigo Teaser - Tributo ao Rei do Pop - Data Extra 2",
@@ -7848,6 +8196,135 @@
       }
     },
     {
+      "title": "Patrice Bäumel",
+      "start": "2026-12-26T23:00:00-03:00",
+      "time_known": false,
+      "venue": "D-Edge Rio",
+      "address": "Av. Rodrigues Alves, 293 — Saúde, Rio de Janeiro - RJ",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://cart.ingresse.com/e49ffabd-a464-4b1b-92e6-0ad67b904bf0/tickets",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "O DJ alemão Patrice Bäumel no D-Edge Rio.",
+        "en": "German DJ Patrice Bäumel at D-Edge Rio."
+      },
+      "tags": [
+        "eletronica"
+      ],
+      "status": "confirmado",
+      "bairro": "Saúde",
+      "source": "Curadoria manual",
+      "categoria": "festas",
+      "idioma": "pt",
+      "added": "2026-12-01",
+      "urls": [
+        "https://cart.ingresse.com/e49ffabd-a464-4b1b-92e6-0ad67b904bf0/tickets"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-01"
+        }
+      ],
+      "id": "2026-12-26-patrice-b-umel"
+    },
+    {
+      "title": "Rara Alto Verão",
+      "start": "2026-12-27T23:00:00-03:00",
+      "time_known": false,
+      "venue": "Morro da Urca — Parque Bondinho Pão de Açúcar",
+      "address": "Av. Pasteur, 520 — Urca, Rio de Janeiro - RJ",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://www.ticketmaster.com.br/event/rara-alto-verao",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Festa de eletrônica no alto do Morro da Urca, até o amanhecer.",
+        "en": "Electronic party on top of Morro da Urca, until sunrise."
+      },
+      "tags": [
+        "eletronica"
+      ],
+      "status": "confirmado",
+      "bairro": "Urca",
+      "source": "Curadoria manual",
+      "categoria": "festas",
+      "idioma": "pt",
+      "added": "2026-12-01",
+      "urls": [
+        "https://www.ticketmaster.com.br/event/rara-alto-verao"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-01"
+        }
+      ],
+      "id": "2026-12-27-rara-alto-ver-o"
+    },
+    {
+      "title": "Matuê e Leall — pré-Réveillon",
+      "start": "2026-12-28T23:00:00-03:00",
+      "time_known": false,
+      "venue": "MAM Rio — Parque do Flamengo",
+      "address": "Av. Infante Dom Henrique, 85 — Flamengo, Rio de Janeiro - RJ",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://www.sympla.com.br/matue--leall--rio-de-janeiro-mam-prereveillon__3663684",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Matuê, um dos nomes do trap brasileiro, com Leall no MAM Rio.",
+        "en": "Matuê, a leading Brazilian trap artist, with Leall at MAM Rio."
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "bairro": "Flamengo",
+      "source": "Curadoria manual",
+      "categoria": "shows",
+      "idioma": "pt",
+      "added": "2026-12-01",
+      "urls": [
+        "https://www.sympla.com.br/matue--leall--rio-de-janeiro-mam-prereveillon__3663684"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-01"
+        }
+      ],
+      "id": "2026-12-28-matu-e-leall-pr-r-veillon"
+    },
+    {
       "title": "Mundo Lingo Botafogo/Humaitá",
       "start": "2026-12-29T19:00:00-03:00",
       "end": "2026-12-30T13:00:00-03:00",
@@ -7892,6 +8369,50 @@
         "en": "Weekly meetup in Rio de Janeiro (Botafogo/Humaitá) where people of all ages and levels, locals and foreigners, socialise and practise languages. Free; reception 7–10pm, with drink specials.",
         "es": "Encuentro semanal en Río de Janeiro (Botafogo/Humaitá) para socializar y practicar idiomas, abierto a personas de todas las edades y niveles, locales y extranjeras. Gratis; recepción de 19 a 22 h, con ofertas en bebidas."
       }
+    },
+    {
+      "title": "Somewhere com Artbat — pré-Réveillon",
+      "start": "2026-12-29T23:00:00-03:00",
+      "time_known": false,
+      "venue": "MAM Rio — Parque do Flamengo",
+      "address": "Av. Infante Dom Henrique, 85 — Flamengo, Rio de Janeiro - RJ",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://www.sympla.com.br/some-w-artbat-pre-reveillon__3545588",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Artbat (Ucrânia), Carmeen, Departamento, Kevin Brauer e Zac no MAM Rio, no Parque do Flamengo.",
+        "en": "Artbat (Ukraine), Carmeen, Departamento, Kevin Brauer and Zac at MAM Rio, Flamengo Park."
+      },
+      "tags": [
+        "eletronica",
+        "festival-musica"
+      ],
+      "status": "confirmado",
+      "bairro": "Flamengo",
+      "source": "Curadoria manual",
+      "categoria": "festas",
+      "idioma": "pt",
+      "added": "2026-12-01",
+      "urls": [
+        "https://www.sympla.com.br/some-w-artbat-pre-reveillon__3545588"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-01"
+        }
+      ],
+      "id": "2026-12-29-somewhere-com-artbat-pr-r-veillon"
     },
     {
       "title": "Réveillon de Copacabana 2027: Djavan, Simone Mendes, Pedro Sampaio e shows gratuitos",
