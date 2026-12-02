@@ -1,5 +1,5 @@
 {
-  "_leia": "Fontes da agenda Rolês. O importador só lê iCal ou schema.org/Event em JSON-LD. «ativo»: false fica de fora. Sem HTML solto, Instagram, Facebook ou WhatsApp de terceiros.",
+  "_leia": "Fontes da agenda Rolês. O importador lê iCal ou schema.org/Event em JSON-LD. Única exceção de HTML: «artigo_agenda», artigo de agenda de turnês internacionais lido só para fatos (artista, datas, cidade, recinto), uma vez por semana (segunda-feira; «frequencia»: «semanal»). «ativo»: false fica de fora. Sem Instagram, Facebook ou WhatsApp de terceiros.",
   "fontes": [
     {
       "id": "ra",
@@ -390,7 +390,14 @@
       "url": "https://agendaculturalriodejaneiro.com/eventos-gratuitos-rio-de-janeiro/",
       "ativo": true,
       "metodo": "jsonld",
-      "nota": "Agregador WordPress (agendaculturalriodejaneiro.com). Meta robots «index, follow»; o rodapé diz «Todos os direitos reservados» e aponta «Direitos autorais e remoção» para o contato, sem proibir leitura automática. As listagens trazem schema.org/Event em JSON-LD (startDate, offers, link da bilheteria oficial na descrição). Sugerida por Jaime em 25/11/2026. Se o robots.txt bloquear, o importador pula sozinho."
+      "nota": "Agregador WordPress (agendaculturalriodejaneiro.com). Meta robots «index, follow»; o rodapé diz «Todos os direitos reservados» e aponta «Direitos autorais e remoção» para o contato, sem proibir leitura automática. As listagens trazem schema.org/Event em JSON-LD (startDate, offers, link da bilheteria oficial na descrição). Sugerida por Jaime em 25/11/2026. Se o robots.txt bloquear, o importador pula sozinho. «regras_titulo»: título com show, concerto, ao vivo, tour, jazz, samba, orquestra ou oratório vira categoria shows. Natal em shopping continua de fora; concerto ou oratório de Natal fora de shopping entra.",
+      "regras_titulo": [
+        {
+          "padrao": "\\b(?:shows?(?! up)|concertos?|ao vivo|tours?|jazz|sambas?|orquestras?|oratorio)\\b",
+          "categoria": "shows",
+          "tag": "shows"
+        }
+      ]
     },
     {
       "id": "agendacultural:fim-de-semana",
@@ -518,7 +525,14 @@
       "url": "https://agendaculturalsaopaulo.com/eventos-gratuitos-em-sao-paulo/",
       "ativo": true,
       "metodo": "jsonld",
-      "nota": "Agregador WordPress (agendaculturalsaopaulo.com). robots.txt permite as listagens e páginas de evento (só bloqueia /wp-admin/, /?s=, /search/, /feed/ e method=ical). Meta robots «index, follow»; o rodapé não proíbe leitura automática. As listagens trazem schema.org/Event em JSON-LD (startDate, offers, link da bilheteria oficial na descrição). Se o robots.txt bloquear, o importador pula sozinho."
+      "nota": "Agregador WordPress (agendaculturalsaopaulo.com). robots.txt permite as listagens e páginas de evento (só bloqueia /wp-admin/, /?s=, /search/, /feed/ e method=ical). Meta robots «index, follow»; o rodapé não proíbe leitura automática. As listagens trazem schema.org/Event em JSON-LD (startDate, offers, link da bilheteria oficial na descrição). Se o robots.txt bloquear, o importador pula sozinho. «regras_titulo»: título com show, concerto, ao vivo, tour, jazz, samba, orquestra ou oratório vira categoria shows. Natal em shopping continua de fora; concerto ou oratório de Natal fora de shopping entra.",
+      "regras_titulo": [
+        {
+          "padrao": "\\b(?:shows?(?! up)|concertos?|ao vivo|tours?|jazz|sambas?|orquestras?|oratorio)\\b",
+          "categoria": "shows",
+          "tag": "shows"
+        }
+      ]
     },
     {
       "id": "agendacultural:sp-fim-de-semana",
@@ -573,6 +587,66 @@
       "metodo": "jsonld",
       "categoria_padrao": "shows",
       "nota": "Agregador WordPress (agendaculturalsaopaulo.com). robots.txt permite as listagens e páginas de evento (só bloqueia /wp-admin/, /?s=, /search/, /feed/ e method=ical). Página de recinto. Sem regra de classificação, cai em Música ao vivo."
+    },
+    {
+      "id": "artigo:billboard-2027-rio",
+      "nome": "Billboard Brasil — shows internacionais 2027 (Rio)",
+      "cidade": "rio",
+      "tipo": "artigo_agenda",
+      "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/",
+      "ativo": true,
+      "frequencia": "semanal",
+      "metodo": "html-artigo",
+      "categoria_padrao": "shows",
+      "nota": "Artigo da Billboard Brasil com a agenda de turnês internacionais. robots.txt não bloqueia o artigo. Os Termos de Uso (billboard.com.br/termos-de-uso) permitem o uso pessoal e não comercial e proíbem copiar ou reproduzir o conteúdo: o importador guarda só fatos (artista, datas, cidade, recinto, horário, link de ingresso), com descrição própria e link para o artigo, e lê o artigo uma vez por semana. Revisar se os termos mudarem."
+    },
+    {
+      "id": "artigo:billboard-2027-sp",
+      "nome": "Billboard Brasil — shows internacionais 2027 (São Paulo)",
+      "cidade": "sp",
+      "tipo": "artigo_agenda",
+      "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/",
+      "ativo": true,
+      "frequencia": "semanal",
+      "metodo": "html-artigo",
+      "categoria_padrao": "shows",
+      "nota": "Artigo da Billboard Brasil com a agenda de turnês internacionais. robots.txt não bloqueia o artigo. Os Termos de Uso (billboard.com.br/termos-de-uso) permitem o uso pessoal e não comercial e proíbem copiar ou reproduzir o conteúdo: o importador guarda só fatos (artista, datas, cidade, recinto, horário, link de ingresso), com descrição própria e link para o artigo, e lê o artigo uma vez por semana. Revisar se os termos mudarem."
+    },
+    {
+      "id": "artigo:billboard-2026-rio",
+      "nome": "Billboard Brasil — shows internacionais 2026 (Rio)",
+      "cidade": "rio",
+      "tipo": "artigo_agenda",
+      "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2026/",
+      "ativo": true,
+      "frequencia": "semanal",
+      "metodo": "html-artigo",
+      "categoria_padrao": "shows",
+      "nota": "Artigo da Billboard Brasil com a agenda de turnês internacionais. robots.txt não bloqueia o artigo. Os Termos de Uso (billboard.com.br/termos-de-uso) permitem o uso pessoal e não comercial e proíbem copiar ou reproduzir o conteúdo: o importador guarda só fatos (artista, datas, cidade, recinto, horário, link de ingresso), com descrição própria e link para o artigo, e lê o artigo uma vez por semana. Revisar se os termos mudarem."
+    },
+    {
+      "id": "artigo:billboard-2026-sp",
+      "nome": "Billboard Brasil — shows internacionais 2026 (São Paulo)",
+      "cidade": "sp",
+      "tipo": "artigo_agenda",
+      "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2026/",
+      "ativo": true,
+      "frequencia": "semanal",
+      "metodo": "html-artigo",
+      "categoria_padrao": "shows",
+      "nota": "Artigo da Billboard Brasil com a agenda de turnês internacionais. robots.txt não bloqueia o artigo. Os Termos de Uso (billboard.com.br/termos-de-uso) permitem o uso pessoal e não comercial e proíbem copiar ou reproduzir o conteúdo: o importador guarda só fatos (artista, datas, cidade, recinto, horário, link de ingresso), com descrição própria e link para o artigo, e lê o artigo uma vez por semana. Revisar se os termos mudarem."
+    },
+    {
+      "id": "artigo:popline",
+      "nome": "Portal Popline — agenda de shows internacionais",
+      "cidade": "sp",
+      "tipo": "artigo_agenda",
+      "url": "https://portalpopline.com.br/agenda-shows-internacionais-brasil/",
+      "ativo": false,
+      "frequencia": "semanal",
+      "metodo": "html-artigo",
+      "categoria_padrao": "shows",
+      "nota": "Omitida. O robots.txt não bloqueia o artigo, mas os termos de uso do Portal Popline proíbem copiar, baixar ou usar o conteúdo sem autorização por escrito. Não ativar sem essa autorização."
     }
   ]
 }
