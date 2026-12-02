@@ -4811,7 +4811,12 @@
           "via": "feed",
           "data": "2026-11-28"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Corrida infantil com corrida, caminhada e caça ao tesouro em Campo Grande (RJ), em 05/12/2026 às 8h, com baterias por idade e percursos adaptados. Há arrecadação de alimentos para projetos sociais, e os concluintes recebem medalhas.",
+        "en": "Children's race combining running, walking and a treasure hunt in Campo Grande (RJ) on 12/05/2026 at 8:00 am, with heats by age and adapted routes. Food donations go to social projects, and finishers receive medals.",
+        "es": "Carrera infantil con correr, caminar y búsqueda del tesoro en Campo Grande (RJ), el 05/12/2026 a las 8:00, con tandas por edad y recorridos adaptados. Se recaudan alimentos para proyectos sociales y los finalistas reciben medallas."
+      }
     },
     {
       "title": "Corrida na Quinta da Boa Vista",
@@ -5724,7 +5729,12 @@
           "via": "feed",
           "data": "2026-12-01"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "A Bridge BR Tour de SVRVRV chega ao Rio de Janeiro em 5 de dezembro de 2026, das 22h às 00h, com encontro na Praça XV de Novembro, Centro. Há pré-inscrição pelo Shotgun; os ingressos ainda não foram liberados.",
+        "en": "SVRVRV's Bridge BR Tour comes to Rio de Janeiro on December 5, 2026, from 10 PM to midnight, meeting at Praça XV de Novembro, downtown. Pre-registration is open on Shotgun; tickets have not been released yet.",
+        "es": "La Bridge BR Tour de SVRVRV llega a Río de Janeiro el 5 de diciembre de 2026, de 22:00 a 00:00, con encuentro en la Praça XV de Novembro, centro. Hay preinscripción en Shotgun; las entradas aún no están a la venta."
+      }
     },
     {
       "title": "Tangerina x Thoy — Fiesta Latina Rio Mix Brasil",
@@ -9967,7 +9977,12 @@
           "data": "2026-12-01"
         }
       ],
-      "id": "2027-01-02-vetor-club-a-bordo-boat-party"
+      "id": "2027-01-02-vetor-club-a-bordo-boat-party",
+      "resumo": {
+        "pt": "Boat party da Vetor Club para começar o ano, com seleção de Latin bass liderada por Andy Williams. É uma escolha do RA, para quem curte festas de música eletrônica.",
+        "en": "Vetor Club boat party to start the year, featuring a Latin bass lineup led by Andy Williams. It is an RA Pick.",
+        "es": "Fiesta en barco de Vetor Club para comenzar el año, con una selección de Latin bass encabezada por Andy Williams. Es una selección de RA."
+      }
     },
     {
       "title": "Primeiro encontro de apresentação ",

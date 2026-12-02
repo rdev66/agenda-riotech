@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "events": [
     {
       "title": "III Ciclo do programa SandBox.Rio",
@@ -7532,6 +7532,11 @@
           "fonte": "websummit",
           "via": "feed",
           "data": "2026-11-24"
+        },
+        {
+          "fonte": "correio:websummit",
+          "via": "correio",
+          "data": "2026-12-02"
         }
       ],
       "image": "https://rio.websummit.com/wp-media/2023/08/WSRIO-speaker-social-card-aspect-ratio-16-9.png",

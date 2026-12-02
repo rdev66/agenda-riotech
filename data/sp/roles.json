@@ -275,6 +275,58 @@
       }
     },
     {
+      "title": "ABC África",
+      "start": "2026-12-02T19:30:00-03:00",
+      "end": null,
+      "venue": "Cinema do IMS Paulista",
+      "address": "Av Paulista, 2424",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://ims.com.br/mostra/abbas-kiarostami-em-retrospectiva",
+      "description": {
+        "pt": "Sessão de ABC África (2001), de Abbas Kiarostami, na mostra Abbas Kiarostami em retrospectiva, no Cinema do IMS Paulista. Sessão gratuita, com retirada de ingressos uma hora antes."
+      },
+      "tags": [
+        "mostras"
+      ],
+      "status": "confirmado",
+      "time_known": true,
+      "source": "ims.com.br",
+      "fonte": "correio:ims",
+      "via": "correio",
+      "vistos": [
+        {
+          "fonte": "correio:ims",
+          "via": "correio",
+          "data": "2026-12-02"
+        }
+      ],
+      "categoria": "cultura",
+      "bairro": "Paulista",
+      "id": "2026-12-02-abc-africa",
+      "added": "2026-12-02",
+      "historico": [
+        {
+          "campo": "start",
+          "antes": "2026-12-02T19:30:00-03:00",
+          "depois": "2026-12-06T17:50:00-03:00",
+          "fonte": "correio:ims",
+          "data": "2026-12-02",
+          "aplicado": false
+        }
+      ],
+      "resumo": {
+        "pt": "Sessão gratuita do filme ABC África (2001), de Abbas Kiarostami, na mostra Abbas Kiarostami em retrospectiva, no Cinema do IMS Paulista. Ingressos são retirados uma hora antes.",
+        "en": "Free screening of ABC Africa (2001), by Abbas Kiarostami, part of the Abbas Kiarostami retrospective at the Cinema do IMS Paulista. Tickets are picked up one hour before the show.",
+        "es": "Función gratuita de ABC África (2001), de Abbas Kiarostami, dentro de la retrospectiva Abbas Kiarostami en el Cinema do IMS Paulista. Las entradas se retiran una hora antes."
+      }
+    },
+    {
       "title": "Parque Trianon recebe exposição gratuita com games gigantes e arte digital interativa em São Paulo",
       "start": "2026-12-03",
       "end": "2026-12-15",
@@ -549,7 +601,12 @@
           "via": "feed",
           "data": "2026-12-01"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Ateliê Aberto 358, no antigo Liceu Siqueira Campos, no Cambuci (São Paulo), com ateliês de 14 artistas abertos ao público e programação musical de 7 bandas e DJs. Sábado, 5 de dezembro de 2026, das 10h às 20h, com entrada gratuita.",
+        "en": "Ateliê Aberto 358 at the former Liceu Siqueira Campos school in Cambuci, São Paulo, with 14 artists opening their studios and 7 bands and DJs playing all day. Saturday, December 5, 2026, 10am to 8pm, free entry.",
+        "es": "Ateliê Aberto 358 en la antigua escuela Liceu Siqueira Campos, en Cambuci (São Paulo), con 14 artistas que abren sus talleres al público y 7 bandas y DJs tocando todo el día. Sábado 5 de diciembre de 2026, de 10 a 20 h, entrada gratuita."
+      }
     },
     {
       "title": "Festa Derretida",
@@ -690,6 +747,85 @@
         "es": "Festival de dos días en Interlagos con Gorillaz, The Strokes, FKA twigs, Lily Allen, Courtney Barnett, Yung Lean, Gaby Amarantos, Duquesa y Ana Frango Elétrico. Horarios por confirmar."
       },
       "capacidade": 100000
+    },
+    {
+      "title": "Desenhar a invisibilidade, oficina com Bruno Vital",
+      "start": "2026-12-05T15:00:00-03:00",
+      "end": "2026-12-05T17:30:00-03:00",
+      "venue": "IMS Paulista",
+      "address": "Av Paulista, 2424",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://ims.com.br/eventos/desenhar-a-invisibilidade-ims-paulista",
+      "description": {
+        "pt": "Oficina de desenho com lápis de cor branco sobre papel branco, conduzida pelo artista e educador Bruno Vital, com interpretação em Libras. Entrada gratuita com senhas distribuídas uma hora antes."
+      },
+      "tags": [
+        "palestras"
+      ],
+      "status": "confirmado",
+      "time_known": true,
+      "source": "ims.com.br",
+      "fonte": "correio:ims",
+      "via": "correio",
+      "vistos": [
+        {
+          "fonte": "correio:ims",
+          "via": "correio",
+          "data": "2026-12-02"
+        }
+      ],
+      "categoria": "cultura",
+      "bairro": "Paulista",
+      "id": "2026-12-05-desenhar-a-invisibilidade-oficina-com-bruno-vita",
+      "added": "2026-12-02",
+      "resumo": {
+        "pt": "Oficina de desenho com lápis de cor branco sobre papel branco, conduzida pelo artista e educador Bruno Vital, com interpretação em Libras. Entrada gratuita, com senhas distribuídas uma hora antes.",
+        "en": "Drawing workshop using white colored pencils on white paper, led by artist and educator Bruno Vital, with Libras (Brazilian Sign Language) interpretation. Free entry, with tickets handed out one hour before.",
+        "es": "Taller de dibujo con lápices de colores blancos sobre papel blanco, dirigido por el artista y educador Bruno Vital, con interpretación en Libras (lengua de señas brasileña). Entrada gratuita, con fichas repartidas una hora antes."
+      }
+    },
+    {
+      "title": "Blecaute Podcast ao vivo no Cinema do IMS Paulista",
+      "start": "2026-12-05T16:30:00-03:00",
+      "end": null,
+      "venue": "Cinema do IMS Paulista",
+      "address": "Av Paulista, 2424",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://ims.com.br/eventos/blecaute-ao-vivo-no-cinema-do-ims-paulista",
+      "description": {
+        "pt": "Edição ao vivo do Blecaute Podcast com André Félix, Gabriel Martins, Grace Passô e Heitor Augusto, sobre cultura, sociedade e cinema, com balanço do cinema negro brasileiro em 2026. Entrada gratuita com senhas distribuídas uma hora antes. Depois, exibição dos filmes Nosso…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "time_known": true,
+      "source": "ims.com.br",
+      "fonte": "correio:ims",
+      "via": "correio",
+      "vistos": [
+        {
+          "fonte": "correio:ims",
+          "via": "correio",
+          "data": "2026-12-02"
+        }
+      ],
+      "categoria": "cultura",
+      "bairro": "Paulista",
+      "id": "2026-12-05-blecaute-podcast-ao-vivo-no-cinema-do-ims-paulis",
+      "added": "2026-12-02"
     },
     {
       "title": "Deep Purple no Suhai Music Hall",
