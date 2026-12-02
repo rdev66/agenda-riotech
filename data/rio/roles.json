@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "events": [
     {
       "title": "Entrada Oficial para o Estádio do Maracanã",
@@ -949,7 +949,7 @@
       "end": "2026-11-25",
       "time_known": true,
       "venue": "Monumento Nacional aos Mortos da Segunda Guerra Mundial, Avenida Infante Dom Henrique, 75 - Glória, Rio de Janeiro - RJ, 20021-140, Brasil",
-      "address": "",
+      "address": "Av. Infante Dom Henrique, S/N - Glória, Rio de Janeiro - RJ, 20021-140, Brasil",
       "city": "Rio de Janeiro",
       "format": "presencial",
       "cost": {
@@ -980,6 +980,31 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-11-25"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-02"
+        },
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-12-02"
+        },
+        {
+          "fonte": "agendacultural:marina-da-gloria",
+          "via": "feed",
+          "data": "2026-12-02"
+        },
+        {
+          "fonte": "agendacultural:circo-voador",
+          "via": "feed",
+          "data": "2026-12-02"
+        },
+        {
+          "fonte": "agendacultural:vivo-rio",
+          "via": "feed",
+          "data": "2026-12-02"
         }
       ],
       "historico": [
@@ -1077,6 +1102,86 @@
           "depois": "2026-12-02",
           "fonte": "agendacultural:fim-de-semana",
           "data": "2026-12-01",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-02T16:00:00-03:00",
+          "fonte": "agendacultural:shows",
+          "data": "2026-12-02",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-02",
+          "fonte": "agendacultural:shows",
+          "data": "2026-12-02",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-02T16:00:00-03:00",
+          "fonte": "agendacultural:gratuitos",
+          "data": "2026-12-02",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-02",
+          "fonte": "agendacultural:gratuitos",
+          "data": "2026-12-02",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-02T16:00:00-03:00",
+          "fonte": "agendacultural:marina-da-gloria",
+          "data": "2026-12-02",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-02",
+          "fonte": "agendacultural:marina-da-gloria",
+          "data": "2026-12-02",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-02T16:00:00-03:00",
+          "fonte": "agendacultural:circo-voador",
+          "data": "2026-12-02",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-02",
+          "fonte": "agendacultural:circo-voador",
+          "data": "2026-12-02",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-02T16:00:00-03:00",
+          "fonte": "agendacultural:vivo-rio",
+          "data": "2026-12-02",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-02",
+          "fonte": "agendacultural:vivo-rio",
+          "data": "2026-12-02",
           "aplicado": false
         }
       ],
@@ -2379,7 +2484,25 @@
         "pt": "Concerto Candlelight no Museu do Amanhã, Rio de Janeiro, com versões instrumentais de sucessos de Coldplay e Imagine Dragons por um quarteto de cordas, com duração prevista de 60 minutos. Sessões entre 21 de junho e 13 de dezembro de 2026.",
         "en": "Candlelight concert at Museu do Amanhã in Rio de Janeiro, featuring instrumental versions of Coldplay and Imagine Dragons hits played by a string quartet, lasting about 60 minutes. Sessions run from June 21 to December 13, 2026.",
         "es": "Concierto Candlelight en el Museo do Amanhã, Río de Janeiro, con versiones instrumentales de éxitos de Coldplay e Imagine Dragons por un cuarteto de cuerdas, de unos 60 minutos. Sesiones del 21 de junio al 13 de diciembre de 2026."
-      }
+      },
+      "historico": [
+        {
+          "campo": "start",
+          "antes": "2026-11-28T18:00:00-03:00",
+          "depois": "2026-12-13T18:00:00-03:00",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-02",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-28",
+          "depois": "2026-12-13",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-02",
+          "aplicado": false
+        }
+      ]
     },
     {
       "title": "Rádio & Vinil – Show Beneficente: Pop, Rock e Solidariedade",
@@ -3682,6 +3805,46 @@
         "en": "Language exchange meetup at a beachfront bar on Leme Beach, Copacabana, to practice English and Portuguese with native speakers, followed by a happy hour watching the sunset. Cancelled on rainy or very windy days.",
         "es": "Encuentro de intercambio de idiomas en un bar frente a la playa del Leme, en Copacabana, para practicar inglés y portugués con hablantes nativos, seguido de un happy hour con la puesta de sol. Se cancela en días de lluvia o viento fuerte."
       }
+    },
+    {
+      "title": "Ballet of Lights: A Bela Adormecida em um espetáculo cintilante",
+      "start": "2026-12-03T15:30:00-03:00",
+      "end": "2026-12-03",
+      "time_known": true,
+      "venue": "Teatro dos 4",
+      "address": "Rua Marquês de São Vicente , 52 - Loja 265, Rio de Janeiro - Rio de Janeiro",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 80,00"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/ballet-of-lights-a-bela-adormecida-em-um-espetaculo-cintilante",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/08/8e61e714-8c21-11f1-92c9-961de4cb6e34.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Ballet of Lights apresenta uma releitura de A Bela Adormecida no Teatro dos Quatro, combinando dança e tecnologia em um espetáculo de aproximadamente 60 minutos. A produção utiliza figurinos iluminados para transformar…"
+      },
+      "tags": [
+        "teatro"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Ballet of Lights apresenta uma releitura de A Bela Adormecida no Teatro dos Quatro, combinando dança e tecnologia em um espetáculo de aproximadamente 60 minutos. A produção utiliza figurinos iluminados para transformar movimentos e coreografias em desenhos de luz, criando uma versão visualmente contemporânea do clássico universo do balé. Em cena, seis bailarinos locais conduzem a narrativa por meio da dança enquanto os trajes luminosos acompanham os movimentos e mudam a percepção do palco. A proposta não é reproduzir uma montagem tradicional da obra, mas recriar a atmosfera de A Bela Adormecida a partir de uma linguagem cênica na qual luz, tecnologia e corpo funcionam em conjunto. A criação é associada a María Farelo e Cristian Pérez, da Luma Artistas. O espetáculo acontece no Teatro dos Quatro, no Shopping da Gávea, espaço conhecido pela programação teatral e cultural da Zona Sul carioca. A classificação indicada é a partir de 5 anos, com menores de 16 acompanhados por adulto, o que amplia o interesse para públicos de diferentes idades. As portas abrem 30 minutos antes e não há entrada após o início. Para quem procura dança e experiências visuais no Rio de Janeiro, Ballet of Lights oferece uma abordagem diferente de um clássico conhecido. 📅 Data: 5 de novembro e 3 de dezembro de 2026 ⏰ Horário: 18h30 e 20h30 📍 Local: Teatro dos Quatro, R. Marquês de São Vicente, 52 - 2º piso - Gávea, Rio de Janeiro - RJ, 22451-040, Brasil 💸 Ingressos: A partir de R$ 80,00 -- Bilheteria: https://fever.pxf.io/vDm34j",
+      "categoria": "cultura",
+      "bairro": "Gávea",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-03-ballet-of-lights-a-bela-adormecida-em-um-espetac",
+      "added": "2026-12-02",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-02"
+        }
+      ]
     },
     {
       "title": "Mundo Lingo Rio - Botafogo",
@@ -5655,7 +5818,12 @@
         }
       ],
       "id": "2026-12-05-dog-ma-com-gui-boratto",
-      "capacidade": 1500
+      "capacidade": 1500,
+      "resumo": {
+        "pt": "DOG_MA com Gui Boratto é uma festa no D-Edge Rio com apresentação do DJ e produtor Gui Boratto. A descrição não traz data, horário, preço nem outros detalhes.",
+        "en": "DOG_MA with Gui Boratto is a party at D-Edge Rio featuring DJ and producer Gui Boratto. The description gives no date, time, price or other details.",
+        "es": "DOG_MA con Gui Boratto es una fiesta en D-Edge Rio con el DJ y productor Gui Boratto. La descripción no incluye fecha, hora, precio ni otros detalles."
+      }
     },
     {
       "title": "Cocada Boat convida Cuscuz",
@@ -6650,7 +6818,12 @@
           "data": "2026-12-01"
         }
       ],
-      "capacidade": 400
+      "capacidade": 400,
+      "resumo": {
+        "pt": "Zé Renato celebra 50 anos de carreira em apresentação solo no Teatro Rival Petrobras, no Rio de Janeiro, no dia 10/12/2026, às 19h30, com participação especial de João Moschkovich. Classificação indicativa de 18 anos.",
+        "en": "Zé Renato celebrates 50 years of career in a solo show at Teatro Rival Petrobras in Rio de Janeiro on 12/10/2026 at 7:30 PM, with a special guest, João Moschkovich. Rated 18+.",
+        "es": "Zé Renato celebra 50 años de carrera en un espectáculo en solitario en el Teatro Rival Petrobras de Río de Janeiro, el 10/12/2026 a las 19:30, con la participación especial de João Moschkovich. Clasificación de 18 años."
+      }
     },
     {
       "title": "Baile Charme Essência Black 11/12",
@@ -6997,7 +7170,12 @@
           "via": "feed",
           "data": "2026-12-01"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "A Burburinho volta ao Edifício Touring, na Saúde (Rio de Janeiro), com nova edição em 11 de dezembro de 2026, das 23h às 01h. A programação completa ainda não foi divulgada, e os ingressos estão em pré-inscrição.",
+        "en": "Burburinho returns to Edifício Touring in Saúde, Rio de Janeiro, with a new edition on December 11, 2026, from 11 PM to 1 AM. The full lineup has not been announced yet, and tickets are at pre-registration stage.",
+        "es": "Burburinho regresa al Edifício Touring, en Saúde (Río de Janeiro), con una nueva edición el 11 de diciembre de 2026, de 23h a 01h. La programación completa aún no se ha anunciado y las entradas están en fase de preinscripción."
+      }
     },
     {
       "title": "Candlelight transforma hinos do rock dos anos 80 em concerto no Museu do Amanhã",
@@ -10102,7 +10280,12 @@
         }
       ],
       "id": "2027-01-15-system-of-a-down-faith-no-more-no-maracana",
-      "capacidade": 78000
+      "capacidade": 78000,
+      "resumo": {
+        "pt": "Show do System of a Down com o Faith No More no Maracanã. O texto não informa data, horário nem preço.",
+        "en": "Concert by System of a Down with Faith No More at the Maracanã. The text gives no date, time or price.",
+        "es": "Concierto de System of a Down con Faith No More en el Maracanã. El texto no indica fecha, hora ni precio."
+      }
     },
     {
       "title": "Ensaios técnicos da Série Ouro — Carnaval 2027",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "events": [
     {
       "title": "Meu Caminho: Paulo Kaetano apresenta show de música e poesia em São Paulo",
@@ -593,7 +593,12 @@
           "via": "feed",
           "data": "2026-12-01"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Festa Derretida, que celebra o nordeste, a cultura preta e a música brasileira, com drinks autorais, comidinhas e DJs. Acontece em 5 de dezembro, das 14h às 22h, na Casa Farofa, Rua Treze de Maio, 240, no Bixiga.",
+        "en": "Derretida Party, celebrating Northeast Brazil, Black culture and Brazilian music, with signature drinks, snacks and DJs. Held December 5, 2pm to 10pm, at Casa Farofa, Rua Treze de Maio, 240, in Bixiga.",
+        "es": "Fiesta Derretida, que celebra el nordeste de Brasil, la cultura negra y la música brasileña, con tragos de autor, bocadillos y DJs. Será el 5 de diciembre, de 14 h a 22 h, en Casa Farofa, Rua Treze de Maio, 240, en Bixiga."
+      }
     },
     {
       "title": "São Paulo | Claude for Healthcare",
@@ -780,7 +785,12 @@
         }
       ],
       "id": "2026-12-05-ed-sheeran-loop-tour-abertura-finneas",
-      "capacidade": 45000
+      "capacidade": 45000,
+      "resumo": {
+        "pt": "Ed Sheeran faz duas apresentações da Loop Tour no Nubank Parque, nos dias 5 e 6 de dezembro, com abertura de Finneas às 19h30. Os portões abrem às 16h, e os ingressos são vendidos pela Eventim.",
+        "en": "Ed Sheeran performs two Loop Tour nights at Nubank Parque on December 5 and 6, with Finneas opening at 7:30pm. Gates open at 4pm, and tickets are sold through Eventim.",
+        "es": "Ed Sheeran ofrece dos noches de su Loop Tour en el Nubank Parque los días 5 y 6 de diciembre, con Finneas como telonero a las 19:30. Las puertas abren a las 16:00 y las entradas se venden en Eventim."
+      }
     },
     {
       "title": "Sarauzin + Sarau Brasilis: a collab dos sonhos! A nossa festa de fim de ano!",
@@ -1315,7 +1325,12 @@
         }
       ],
       "id": "2027-01-31-pitbull-no-nubank-parque-part-pedro-sampaio",
-      "capacidade": 45000
+      "capacidade": 45000,
+      "resumo": {
+        "pt": "Show do Pitbull no Nubank Parque, com participação especial de Pedro Sampaio. A descrição não informa data, horário nem preço.",
+        "en": "Pitbull concert at Nubank Parque, with a special appearance by Pedro Sampaio. The description gives no date, time or price.",
+        "es": "Concierto de Pitbull en el Nubank Parque, con la participación especial de Pedro Sampaio. La descripción no indica fecha, horario ni precio."
+      }
     },
     {
       "title": "Karol G — Tropitour no Pacaembu",
