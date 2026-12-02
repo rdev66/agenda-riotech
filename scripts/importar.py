@@ -8,8 +8,9 @@ Fontes:
   --fontes fontes.json calendários iCal e páginas listadas no repositório
 
 Na agenda Rolês cada fonte precisa passar em robots.txt e, se for página, no ToS.
-Só entra iCal ou schema.org/Event em JSON-LD. Sem HTML solto, Instagram, Facebook
-ou WhatsApp de terceiros.
+Entra iCal ou schema.org/Event em JSON-LD. A única exceção de HTML é «artigo_agenda»:
+artigo de agenda de turnês internacionais, lido uma vez por semana (segunda-feira,
+«frequencia»: «semanal») só para fatos. Sem Instagram, Facebook ou WhatsApp de terceiros.
 
 Regras:
   - Nunca sobrescreve um campo já preenchido à mão: só completa campos vazios.
@@ -2588,6 +2589,12 @@ def merge(existing: list[dict], new: dict, today: dt.date, descartadas: set[str]
             mudou = _aplicar_origem(e, new, today.isoformat()) or mudou
             mudou = aplicar_tamanho_recinto(e, cid_obj) or mudou
             return "completado" if mudou else "igual"
+        if agenda == "roles" and mesmo_show_internacional(new, e):
+            mudou = _juntar_urls(e, new)
+            mudou = _completar_campos(e, new) or mudou
+            mudou = _aplicar_origem(e, new, today.isoformat()) or mudou
+            mudou = aplicar_tamanho_recinto(e, cid_obj) or mudou
+            return "completado" if mudou else "igual"
         if _mesmo_evento(new, e, historico):
             payload, alongou = _sem_encolher_intervalo(e, new)
             mudou = normalizar_urls_evento(e) or alongou
@@ -2812,6 +2819,31 @@ def tipo_evento(ev: dict) -> str | None:
     return None
 
 
+def _aplicar_regras_titulo(ev: dict, fonte: dict) -> bool:
+    """«regras_titulo» da fonte: palavra no título manda a categoria (e a tag).
+
+    Vale também quando a classificação geral não achou nada. Stand-up e teatro
+    ficam como estão: «show de comédia» não é música ao vivo.
+    """
+    titulo = _sem_acento(str(ev.get("title") or ""))
+    tags = [t for t in (ev.get("tags") or []) if isinstance(t, str)]
+    if not titulo or "stand-up" in tags or "teatro" in tags:
+        return False
+    for regra in fonte.get("regras_titulo") or []:
+        if not isinstance(regra, dict) or not regra.get("categoria") or not regra.get("padrao"):
+            continue
+        if not re.search(_sem_acento(str(regra["padrao"])), titulo):
+            continue
+        mudou = ev.get("categoria") != regra["categoria"]
+        ev["categoria"] = regra["categoria"]
+        tag = regra.get("tag")
+        if tag and tag not in tags:
+            ev["tags"] = ([tag] + tags)[:6]
+            mudou = True
+        return mudou
+    return False
+
+
 def aplicar_padrao(ev: dict, fonte: dict | None, categoria_hint: str | None = None) -> bool:
     """Completa categoria/tags da fonte ou da issue. False se o rolê não tem tag.
 
@@ -2821,6 +2853,7 @@ def aplicar_padrao(ev: dict, fonte: dict | None, categoria_hint: str | None = No
     fonte = fonte or {}
     if fora_do_tema_roles(_texto_do_evento(ev)):
         return False
+    _aplicar_regras_titulo(ev, fonte)
     if not ev.get("tags") and fonte.get("tags"):
         ev["tags"] = list(fonte["tags"])[:6]
     if not ev.get("categoria"):
@@ -2865,6 +2898,563 @@ def ler_permitido(url: str) -> tuple[str | None, str | None]:
         return None, f"erro ao abrir: {exc.__class__.__name__}"
     except Exception as exc:  # noqa: BLE001
         return None, f"erro ao abrir: {exc.__class__.__name__}"
+
+
+# ------------------------------------------------------------ artigo_agenda
+# Lista editorial de turnês: «artista: datas» (ou «datas: artista») e um
+# parágrafo com cidade e recinto. Só entra fonte com tipo «artigo_agenda»,
+# depois de conferir robots.txt e termos ao cadastrar. Só se guardam fatos
+# (artista, datas, recinto, cidade, link de ingresso); o texto do artigo não.
+
+FREQUENCIA_SEMANAL_DIA = 0  # segunda-feira (date.weekday())
+
+_MESES_PT = {
+    "janeiro": 1, "fevereiro": 2, "marco": 3, "abril": 4, "maio": 5, "junho": 6,
+    "julho": 7, "agosto": 8, "setembro": 9, "outubro": 10, "novembro": 11, "dezembro": 12,
+}
+_RE_MESES = "|".join(_MESES_PT)
+_RE_LISTA_DATAS = re.compile(r"\d{1,2}(?:/\d{1,2})?(?:\s*(?:,|\be\b|\ba\b)\s*\d{1,2}(?:/\d{1,2})?)*")
+_RE_CIDADE_RIO = re.compile(
+    r"(?<![a-z])(?<!in )rio(?: de janeiro)?(?![a-z])"
+    r"(?! (?:grande|branco|preto|claro|das ostras|verde|negro|bonito))"
+)
+_RE_CIDADE_SP = re.compile(r"(?<![a-z])(?<!de )(?<!sala )sao paulo(?![a-z])")
+_CIDADES_FORA = (
+    "curitiba", "belo horizonte", "brasilia", "porto alegre", "florianopolis", "salvador",
+    "recife", "fortaleza", "goiania", "campinas", "ribeirao preto", "manaus", "belem",
+    "limeira", "valinhos", "itu", "vila velha", "balneario camboriu", "cariacica",
+    "niteroi", "barueri", "jundiai", "sorocaba", "maceio", "joao pessoa",
+    "campo grande", "cuiaba", "uberlandia", "londrina", "joinville", "teresina",
+    "sao luis", "aracaju", "olinda", "foz do iguacu",
+)
+_RE_CIDADES_FORA = re.compile(r"(?<![a-z])(" + "|".join(sorted(_CIDADES_FORA, key=len, reverse=True)) + r")(?![a-z])")
+_RE_NOME_PROPRIO = re.compile(
+    r"[A-ZÀ-Ú0-9][^\s,;:().]*(?:\s+(?:(?:de|da|do|dos|das|e|n’|n')\s+)?[A-ZÀ-Ú0-9][^\s,;:().]*)*"
+)
+_ARTIGOS_INICIAIS = {"O", "A", "Os", "As", "No", "Na", "Em", "Para", "Pelo", "Pela", "Ao", "Um", "Uma"}
+_NAO_E_RECINTO = (
+    "ticketmaster", "eventim", "ingresse", "sympla", "ticket", "livepass", "uhuu", "fever",
+    "brasil", "billboard", "turne", "tour", "abertura", "rio de janeiro", "sao paulo",
+    "portoes", "ingressos", "vendas", "realizacao", "fastix", "bilheteria", "blueticket",
+    "ticketsforfun", "ticket360", "plataforma", "site", "producao", "organizacao",
+)
+_HOSTS_INGRESSO = (
+    "ticketmaster.com.br", "eventim.com.br", "ingresse.com", "sympla.com.br", "ticketsforfun.com.br",
+    "ticket360.com.br", "uhuu.com", "bilheteriadigital.com", "ingressorapido.com.br",
+    "fastix.com.br", "blueticket.com.br", "clubedoingresso.com", "livepass.com.br",
+    "ingressomais.com.br", "ingressos.ticketbolt.com.br", "passline.com",
+)
+_RE_FESTIVAL_ARTIGO = re.compile(
+    r"\b(?:festival|lollapalooza|the town|primavera sound|tomorrowland|rock in rio|"
+    r"best of blues|laroc|knotfest|so track boa)\b"
+)
+
+
+def _norm_alinhado(texto: str) -> str:
+    """Minúsculas e sem acento, com o mesmo tamanho do texto (posições batem)."""
+    saida = []
+    for c in texto:
+        n = _sem_acento(c)
+        saida.append(n if len(n) == 1 else " ")
+    return "".join(saida)
+
+
+def _texto_e_links(fragmento: str) -> tuple[str, list[dict]]:
+    """HTML de um bloco em texto plano e os links com a posição no texto."""
+    partes: list[str] = []
+    links: list[dict] = []
+    pos = 0
+    aberto: tuple[str, int] | None = None
+    for tok in re.split(r"(<[^>]+>)", fragmento):
+        if not tok:
+            continue
+        if tok.startswith("<"):
+            achou = re.match(r"<a\b[^>]*?\bhref\s*=\s*[\"']([^\"']+)[\"']", tok, re.I)
+            if achou:
+                aberto = (html.unescape(achou.group(1)), pos)
+            elif re.match(r"</a\s*>", tok, re.I) and aberto:
+                links.append({"href": aberto[0], "ini": aberto[1], "fim": pos})
+                aberto = None
+            elif re.match(r"<br\b", tok, re.I):
+                partes.append(" ")
+                pos += 1
+            continue
+        texto = re.sub(r"\s+", " ", html.unescape(tok).replace("\xa0", " "))
+        partes.append(texto)
+        pos += len(texto)
+    return "".join(partes), links
+
+
+def _mes_da_secao(texto: str) -> int | None:
+    chave = re.sub(r"[^a-z]+", " ", _sem_acento(texto)).strip()
+    return _MESES_PT.get(chave)
+
+
+def _data_em(ano: int, mes: int, dia: int, depois_de: dt.date | None) -> dt.date | None:
+    """Data válida. Se cairia antes da anterior da lista, é do ano seguinte (dez → jan)."""
+    base = depois_de.year if depois_de else ano
+    try:
+        d = dt.date(base, mes, dia)
+        if depois_de and d < depois_de:
+            d = dt.date(base + 1, mes, dia)
+    except ValueError:
+        return None
+    return d
+
+
+def _datas_do_titulo(texto: str, mes_padrao: int | None, ano: int) -> list[dt.date]:
+    """«3, 6 e 9/1», «1 a 8/11», «30/4, 1 e 2/5». Mês sem barra vem do próximo com barra."""
+    itens: list[dict] = []
+    for tok in re.findall(r"\d{1,2}(?:/\d{1,2})?|,|\be\b|\ba\b", texto):
+        if tok[0].isdigit():
+            dia, _, mes = tok.partition("/")
+            itens.append({"dia": int(dia), "mes": int(mes) if mes else None, "ate": False})
+        elif tok == "a" and itens:
+            itens[-1]["ate"] = True
+    seguinte = None
+    for item in reversed(itens):
+        item["mes"] = item["mes"] or seguinte or mes_padrao
+        seguinte = item["mes"]
+    if not itens or any(not i["mes"] or not 1 <= i["mes"] <= 12 for i in itens):
+        return []
+    datas: list[dt.date] = []
+    i = 0
+    while i < len(itens):
+        atual = itens[i]
+        ini = _data_em(ano, atual["mes"], atual["dia"], datas[-1] if datas else None)
+        if ini is None:
+            return []
+        if atual["ate"] and i + 1 < len(itens):
+            fim = _data_em(ano, itens[i + 1]["mes"], itens[i + 1]["dia"], ini)
+            if fim is None or (fim - ini).days > 60:
+                return []
+            datas.extend(ini + dt.timedelta(days=n) for n in range((fim - ini).days + 1))
+            i += 2
+        else:
+            datas.append(ini)
+            i += 1
+    return sorted(set(datas))
+
+
+def _separar_titulo(texto: str, mes_padrao: int | None, ano: int) -> tuple[str, list[dt.date]] | None:
+    """«Artista: datas» ou «datas: Artista». None se o h3 não é um item da lista."""
+    texto = " ".join(texto.split())
+    if ": " not in texto:
+        return None
+    esq, dir_ = texto.split(": ", 1)
+    ini, fim = texto.rsplit(": ", 1)
+    for artista, datas_txt in ((dir_, esq), (ini, fim)):
+        datas_txt = datas_txt.strip()
+        if artista.strip() and _RE_LISTA_DATAS.fullmatch(datas_txt):
+            datas = _datas_do_titulo(datas_txt, mes_padrao, ano)
+            if datas:
+                return artista.strip(), datas
+    return None
+
+
+def _ano_do_artigo(corpo: str, url: str, hoje: dt.date) -> int:
+    achou = re.search(r"(20\d{2})/?(?:[?#].*)?$", urllib.parse.urlsplit(url).path)
+    if achou:
+        return int(achou.group(1))
+    h1 = re.search(r"<h1\b[^>]*>(.*?)</h1>", corpo, re.S | re.I)
+    achou = re.search(r"\b(20\d{2})\b", _texto_e_links(h1.group(1))[0]) if h1 else None
+    return int(achou.group(1)) if achou else hoje.year
+
+
+def _itens_do_artigo(corpo: str, ano: int) -> list[dict]:
+    """Cada h3 «artista: datas» e os parágrafos até o próximo título."""
+    itens: list[dict] = []
+    atual: dict | None = None
+    mes: int | None = None
+    for m in re.finditer(r"<(h[1-6]|p)\b([^>]*)>(.*?)</\1>", corpo, re.S | re.I):
+        tag = m.group(1).lower()
+        texto, links = _texto_e_links(m.group(3))
+        texto_norm = _sem_acento(texto)
+        if tag == "p":
+            limpo = texto.strip()
+            if atual is None or "caption" in m.group(2).lower() or not limpo or limpo[0] in "+[":
+                continue
+            atual["pars"].append((limpo, links))
+            continue
+        if (tag == "h6" and texto_norm.startswith("compartilhar")) or (
+            tag == "h2" and "ultimas noticias" in texto_norm
+        ):
+            break
+        atual = None
+        if tag == "h2":
+            mes = _mes_da_secao(texto) or mes
+        elif tag == "h3":
+            achou = _separar_titulo(texto, mes, ano)
+            if achou:
+                atual = {"artista": achou[0], "datas": achou[1], "pars": []}
+                itens.append(atual)
+    return itens
+
+
+def _juntar_paragrafos(pars: list[tuple[str, list[dict]]]) -> tuple[str, list[dict]]:
+    """Junta os parágrafos com « ; » (que também separa as frases na atribuição)."""
+    partes: list[str] = []
+    links: list[dict] = []
+    deslocamento = 0
+    for texto, ls in pars:
+        for link in ls:
+            links.append({**link, "ini": link["ini"] + deslocamento, "fim": link["fim"] + deslocamento})
+        partes.append(texto)
+        deslocamento += len(texto) + 3
+    return " ; ".join(partes), links
+
+
+def _achar_recintos(recintos: dict, norm: str) -> list[tuple[int, int, str]]:
+    """Recintos de config.json citados no texto: (ini, fim, chave). O mais longo ganha."""
+    achados: list[tuple[int, int, str]] = []
+    for nome in recintos:
+        chave = re.sub(r"[^a-z0-9]+", " ", _sem_acento(str(nome))).strip()
+        if not chave:
+            continue
+        padrao = r"(?<![a-z0-9])" + r"[^a-z0-9]+".join(re.escape(p) for p in chave.split()) + r"(?![a-z0-9])"
+        achados.extend((m.start(), m.end(), chave) for m in re.finditer(padrao, norm))
+    achados.sort(key=lambda a: (a[0], -(a[1] - a[0])))
+    saida: list[tuple[int, int, str]] = []
+    for a in achados:
+        if saida and a[0] < saida[-1][1]:
+            continue
+        saida.append(a)
+    return saida
+
+
+def _mencoes_cidades(norm: str, cidades: dict[str, dict]) -> list[tuple[int, int, str]]:
+    """Cidades citadas, em ordem: «rio», «sp» ou «x:nome» (outra cidade).
+
+    Sem nenhuma cidade no texto, o recinto de config.json decide Rio ou SP.
+    """
+    achadas = [(m.start(), m.end(), "rio") for m in _RE_CIDADE_RIO.finditer(norm)]
+    achadas += [(m.start(), m.end(), "sp") for m in _RE_CIDADE_SP.finditer(norm)]
+    achadas += [(m.start(), m.end(), "x:" + m.group(1)) for m in _RE_CIDADES_FORA.finditer(norm)]
+    if not achadas:
+        for cid in ("rio", "sp"):
+            recintos = (cidades.get(cid) or {}).get("recintos") or {}
+            achadas += [(i, j, cid) for i, j, _ in _achar_recintos(recintos, norm)]
+    achadas.sort()
+    return achadas
+
+
+def _mencoes_datas(norm: str) -> list[tuple[int, int, int, int | None]]:
+    """Datas citadas no parágrafo: (ini, fim, dia, mês ou None)."""
+    achadas: list[tuple[int, int, int, int | None]] = []
+    for m in re.finditer(
+        rf"(?<![\d/])(\d{{1,2}}(?:\s*(?:,|\be\b)\s*\d{{1,2}})*)\s+de\s+({_RE_MESES})\b", norm
+    ):
+        mes = _MESES_PT[m.group(2)]
+        for n in re.finditer(r"\d{1,2}", m.group(1)):
+            achadas.append((m.start(1) + n.start(), m.start(1) + n.end(), int(n.group()), mes))
+    for m in re.finditer(r"(?<![\d/])(\d{1,2})/(\d{1,2})(?![\d/])", norm):
+        achadas.append((m.start(), m.end(), int(m.group(1)), int(m.group(2))))
+    for m in re.finditer(r"\bdia\s+(\d{1,2})\b(?!\s*(?:de\b|/))", norm):
+        achadas.append((m.start(1), m.end(1), int(m.group(1)), None))
+    return achadas
+
+
+def _atribuir_cidades(
+    texto: str, norm: str, datas: list[dt.date], mencoes: list[tuple[int, int, str]]
+) -> dict[str, list[dt.date]]:
+    """Datas por cidade (só «rio» e «sp»). Vazio quando o texto não deixa claro."""
+    ordem: list[str] = []
+    for _, _, chave in mencoes:
+        if chave not in ordem:
+            ordem.append(chave)
+    if not ordem:
+        return {}
+    if len(ordem) == 1:
+        return {ordem[0]: list(datas)} if ordem[0] in ("rio", "sp") else {}
+    barreiras = [
+        m.start()
+        for m in re.finditer(r";|(?<=[a-zà-ú0-9)]{3})\.\s+(?=[A-ZÀ-Ú“\"])", texto)
+    ]
+    citadas = _mencoes_datas(norm)
+    por_data: dict[dt.date, str] = {}
+    for d in datas:
+        melhor: tuple[int, str] | None = None
+        for di, dj, dia, mes in citadas:
+            if dia != d.day or (mes is not None and mes != d.month):
+                continue
+            for ci, cj, chave in mencoes:
+                if ci >= dj:
+                    ini, fim = dj, ci
+                elif cj <= di:
+                    ini, fim = cj, di
+                else:
+                    continue
+                if fim - ini > 45 or any(ini <= b < fim for b in barreiras):
+                    continue
+                if melhor is None or fim - ini < melhor[0]:
+                    melhor = (fim - ini, chave)
+        if melhor:
+            por_data[d] = melhor[1]
+    if por_data:
+        saida: dict[str, list[dt.date]] = {}
+        for d, chave in por_data.items():
+            if chave in ("rio", "sp"):
+                saida.setdefault(chave, []).append(d)
+        return saida
+    # Sem datas no texto, a ordem das cidades é a das datas. Só vale para turnê curta
+    # (cada cidade uma vez); em turnê longa uma cidade pode ter várias noites.
+    curta = len(datas) <= 4 and (max(datas) - min(datas)).days <= 7
+    if not citadas and curta and len(ordem) == len(datas):
+        return {c: [d] for c, d in zip(ordem, sorted(datas)) if c in ("rio", "sp")}
+    return {}
+
+
+def _expandir_nome(texto: str, ini: int, fim: int) -> str:
+    """Nome do recinto como está no texto («Estádio do MorumBIS», «Nubank Parque»)."""
+    for m in _RE_NOME_PROPRIO.finditer(texto):
+        if m.start() <= ini and fim <= m.end():
+            palavras = m.group().split()
+            while len(palavras) > 1 and palavras[0] in _ARTIGOS_INICIAIS:
+                palavras.pop(0)
+            return " ".join(palavras).strip(" .")
+    return texto[ini:fim].strip(" .")
+
+
+def _recinto_do_artigo(
+    texto: str, norm: str, mencoes: list[tuple[int, int, str]], chave: str, cidade: dict
+) -> str | None:
+    """Recinto perto da cidade: um de config.json ou «no/na Nome Próprio»."""
+    barreiras = [m.start() for m in re.finditer(r";|(?<=[a-zà-ú0-9)]{3})\.\s+(?=[A-ZÀ-Ú“\"])", texto)]
+    so_uma_cidade = len({k for _, _, k in mencoes}) == 1
+    janelas: list[tuple[int, int, int, int]] = []
+    for idx, (ci, cj, k) in enumerate(mencoes):
+        if k != chave:
+            continue
+        if so_uma_cidade:
+            janelas.append((0, len(norm), ci, cj))
+            continue
+        ant = max([m[1] for m in mencoes[:idx]] + [b + 1 for b in barreiras if b < ci] + [0])
+        prox = min([m[0] for m in mencoes[idx + 1:]] + [b for b in barreiras if b >= cj] + [len(norm)])
+        janelas.append((ant, prox, ci, cj))
+    achados = _achar_recintos(cidade.get("recintos") or {}, norm)
+    candidatos = []
+    for ant, prox, ci, cj in janelas:
+        for i, j, _ in achados:
+            if ant <= i and j <= prox:
+                candidatos.append((min(abs(i - cj), abs(ci - j)), i, j))
+    if candidatos:
+        _, i, j = min(candidatos)
+        return _expandir_nome(texto, i, j) or None
+    for ant, prox, ci, cj in janelas:
+        entre_parenteses = re.match(r"\s*\(\s*(?:no|na)?\s*(" + _RE_NOME_PROPRIO.pattern + ")", texto[cj:prox])
+        if entre_parenteses:
+            nome = _expandir_nome(texto, cj + entre_parenteses.start(1), cj + entre_parenteses.end(1))
+            if (
+                len(nome) > 3
+                and not nome[0].isdigit()
+                and "/" not in nome
+                and not any(p in _sem_acento(nome) for p in _NAO_E_RECINTO)
+            ):
+                return nome
+    candidatos = []
+    for ant, prox, ci, cj in janelas:
+        for m in re.finditer(r"(?<![\wÀ-ú])(?:no|na|nos|nas|do|da)\s+(" + _RE_NOME_PROPRIO.pattern + ")", texto):
+            i, j = m.start(1), m.end(1)
+            if not (ant <= i and j <= prox):
+                continue
+            nome = _expandir_nome(texto, i, j)
+            chave_nome = _sem_acento(nome)
+            if (
+                not nome
+                or any(p in chave_nome for p in _NAO_E_RECINTO)
+                or _RE_CIDADES_FORA.fullmatch(chave_nome)
+            ):
+                continue
+            candidatos.append((min(abs(i - cj), abs(ci - j)), nome))
+    return min(candidatos)[1] if candidatos else None
+
+
+def _horario_do_artigo(norm: str, artista: str) -> tuple[int, int] | None:
+    """Hora do show quando o texto dá uma só. Portões e abertura não contam."""
+    def _hm(m) -> tuple[int, int] | None:
+        h, mi = int(m.group(1)), int(m.group(2) or 0)
+        return (h, mi) if h < 24 and mi < 60 else None
+
+    for padrao in (
+        r"\bshow\s+(?:comeca\s+)?as\s+(\d{1,2})h(\d{2})?\b",
+        re.escape(_sem_acento(artista)) + r"\s+as\s+(\d{1,2})h(\d{2})?\b",
+    ):
+        achou = re.search(padrao, norm)
+        if achou:
+            return _hm(achou)
+    todas = list(re.finditer(r"\bas\s+(\d{1,2})h(\d{2})?\b", norm))
+    if len(todas) == 1 and "portoes" not in norm and "abertura" not in norm:
+        return _hm(todas[0])
+    return None
+
+
+def _link_de_ingresso(
+    links: list[dict], mencoes: list[tuple[int, int, str]], chave: str, varias_cidades: bool
+) -> str | None:
+    """Página de ingresso do texto (não a home do site). Com várias cidades, o link mais perto."""
+    validos = []
+    for link in links:
+        href = str(link.get("href") or "")
+        partes = urllib.parse.urlsplit(href)
+        host = _host(href)
+        if partes.scheme not in ("http", "https") or not any(host == h or host.endswith("." + h) for h in _HOSTS_INGRESSO):
+            continue
+        if (partes.path or "/").strip("/") == "":
+            continue
+        validos.append((link, urllib.parse.urlunsplit(("https", partes.netloc.lower(), partes.path.rstrip("/"), "", ""))))
+    if not validos:
+        return None
+    if not varias_cidades:
+        return validos[0][1]
+    melhor: tuple[int, str] | None = None
+    for link, limpo in validos:
+        perto = None
+        for ci, cj, k in mencoes:
+            gap = max(ci - link["fim"], link["ini"] - cj, 0)
+            if perto is None or gap < perto[0]:
+                perto = (gap, k)
+        if perto and perto[1] == chave and perto[0] <= 60 and (melhor is None or perto[0] < melhor[0]):
+            melhor = (perto[0], limpo)
+    return melhor[1] if melhor else None
+
+
+def _datas_para_titulo(datas: list[dt.date]) -> str:
+    """«10, 12, 14 e 16/3». Mês só no último dia de cada mês, como a lista do artigo."""
+    itens = []
+    for i, d in enumerate(datas):
+        ultimo_do_mes = i + 1 == len(datas) or datas[i + 1].month != d.month
+        itens.append(f"{d.day}/{d.month}" if ultimo_do_mes else str(d.day))
+    return itens[0] if len(itens) == 1 else ", ".join(itens[:-1]) + " e " + itens[-1]
+
+
+def _dias_seguidos(datas: list[dt.date]) -> bool:
+    return all((b - a).days == 1 for a, b in zip(datas, datas[1:]))
+
+
+def eventos_de_artigo(
+    corpo: str, url: str, cidade: dict, hoje: dt.date | None = None, *, fonte_nome: str = ""
+) -> list[dict]:
+    """Um rolê por artista e cidade (Rio ou São Paulo) que o artigo lista.
+
+    Datas seguidas viram começo e fim. Datas soltas ficam num rolê só, com as
+    datas no título: «U2 (10, 12, 14 e 16/3)». Hora só quando o texto dá uma.
+    «url» é a página de ingresso do texto; sem ela, é o artigo com
+    «#show-artista-cidade», que o validador trata como outra URL. O mesmo
+    link do artigo entra em «urls».
+    """
+    alvo = cidade.get("id")
+    if alvo not in ("rio", "sp"):
+        return []
+    fuso = ZoneInfo(str(cidade["timezone"]))
+    hoje = hoje or dt.datetime.now(fuso).date()
+    cidades = {c["id"]: c for c in _cidades_config()}
+    base = urllib.parse.urldefrag(url)[0]
+    eventos: list[dict] = []
+    chaves_usadas: set[str] = set()
+    for item in _itens_do_artigo(corpo, _ano_do_artigo(corpo, url, hoje)):
+        if not item["pars"]:
+            continue
+        texto, links = _juntar_paragrafos(item["pars"])
+        norm = _norm_alinhado(texto)
+        mencoes = _mencoes_cidades(norm, cidades)
+        datas = _atribuir_cidades(texto, norm, item["datas"], mencoes).get(alvo)
+        if not datas:
+            continue
+        datas = sorted(datas)
+        artista = item["artista"]
+        titulo = artista if _dias_seguidos(datas) else f"{artista} ({_datas_para_titulo(datas)})"
+        distintas = {k for _, _, k in mencoes}
+        hora = _horario_do_artigo(norm, artista) if len(distintas) == 1 else None
+        venue = _recinto_do_artigo(texto, norm, mencoes, alvo, cidade)
+        inicio = dt.datetime(datas[0].year, datas[0].month, datas[0].day, *(hora or (20, 0)), tzinfo=fuso)
+        fim = None
+        if len(datas) > 1:
+            fim = dt.datetime(datas[-1].year, datas[-1].month, datas[-1].day, 23, 59, tzinfo=fuso)
+        ancora = f"{base}#show-{slug(artista)}-{alvo}"
+        n = 2
+        while chave_url(ancora) in chaves_usadas:
+            ancora = f"{base}#show-{slug(artista)}-{alvo}-{n}"
+            n += 1
+        chaves_usadas.add(chave_url(ancora))
+        ingresso = _link_de_ingresso(links, mencoes, alvo, len(distintas) > 1)
+        if ingresso and chave_url(ingresso) in chaves_usadas:
+            ingresso = None
+        if ingresso:
+            chaves_usadas.add(chave_url(ingresso))
+        descricao = f"Show internacional anunciado: {artista}" + (f", {venue}" if venue else "") + f", {cidade['nome']}."
+        if not hora:
+            descricao += " Horário e preço a confirmar."
+        ev = {
+            "title": titulo,
+            "start": inicio.isoformat(),
+            "end": fim.isoformat() if fim else None,
+            "time_known": bool(hora),
+            "venue": venue,
+            "address": None,
+            "city": cidade["nome"],
+            "format": "presencial",
+            "cost": {"type": "desconhecido", "text": None},
+            "registration": "ingresso",
+            "url": ingresso or ancora,
+            "image": None,
+            "organizer": None,
+            "description": {"pt": descricao},
+            "tags": ["festival-musica", "shows"] if _RE_FESTIVAL_ARTIGO.search(_sem_acento(artista)) else ["shows"],
+            "status": "confirmado",
+            "categoria": "shows",
+        }
+        if ingresso:
+            ev["urls"] = [ancora]
+        if not ev["end"]:
+            ev.pop("end")
+        bairro = inferir_bairro(venue, cidade) if venue else None
+        if bairro:
+            ev["bairro"] = bairro
+        aplicar_tamanho_recinto(ev, cidade)
+        eventos.append(ev)
+    return eventos
+
+
+_CACHE_ARTIGOS: dict[str, tuple[str | None, str | None]] = {}
+
+
+def ler_artigo(url: str) -> tuple[str | None, str | None]:
+    """Como ler_permitido, mas baixa o artigo uma vez por rodada (Rio e São Paulo leem o mesmo)."""
+    if url not in _CACHE_ARTIGOS:
+        _CACHE_ARTIGOS[url] = ler_permitido(url)
+    return _CACHE_ARTIGOS[url]
+
+
+def _artista_do_titulo(titulo: str | None) -> str:
+    sem_datas = re.sub(r"\s*\([^)]*\d[^)]*\)\s*$", "", titulo or "")
+    palavras = [p for p in norm_titulo(sem_datas).split() if p not in {"ms", "mr", "mrs", "dr"}]
+    return " ".join(palavras)
+
+
+def mesmo_show_internacional(new: dict, e: dict) -> bool:
+    """Show de artigo (fonte «artigo:…») que já está na agenda: mesmo artista e datas que se cruzam.
+
+    A cidade é a do arquivo. O artista do artigo tem de estar no título que já existe
+    («Lauryn Hill e Wyclef Jean» dentro de «Lauryn Hill e Wyclef Jean — 30 Years of The Score»).
+    """
+    if not str(new.get("fonte") or "").startswith("artigo:"):
+        return False
+    if new.get("categoria") != "shows" or e.get("categoria") != "shows":
+        return False
+    artista = _artista_do_titulo(new.get("title"))
+    if not artista or not _frase_contem(artista, norm_titulo(e.get("title"))):
+        return False
+    ini_a, fim_a, ini_b, fim_b = _dia_inicio(new), _dia_fim(new), _dia_inicio(e), _dia_fim(e)
+    if None in (ini_a, fim_a, ini_b, fim_b):
+        return False
+    return ini_a <= fim_b and ini_b <= fim_a
+
+
+def fonte_na_vez(fonte: dict, hoje: dt.date, todas: bool = False) -> bool:
+    """«frequencia»: «semanal» roda só na segunda-feira, salvo com --todas-frequencias."""
+    if todas or str(fonte.get("frequencia") or "").lower() != "semanal":
+        return True
+    return hoje.weekday() == FREQUENCIA_SEMANAL_DIA
 
 
 # -------------------------------------------------------------------- main
@@ -2956,6 +3546,20 @@ def _importar_para_cidade(
             if parar_luma and _e_luma(f.get("url")):
                 continue
             if agenda == "roles":
+                if f.get("tipo") == "artigo_agenda":
+                    corpo_fonte, motivo = ler_artigo(f["url"])
+                    if motivo:
+                        report.append(f"⚠️ Fonte «{f.get('nome')}»: {motivo}")
+                        continue
+                    lidos = eventos_de_artigo(corpo_fonte or "", f["url"], cidade, today)
+                    if not lidos:
+                        report.append(f"⚠️ Fonte «{f.get('nome')}»: nenhum show do Rio ou de São Paulo no artigo")
+                        continue
+                    for ev in lidos:
+                        _marcar_fonte(ev, f)
+                        aplicar_padrao(ev, f, hint)
+                        candidates.append((ev.get("url") or f["url"], ev, None))
+                    continue
                 corpo_fonte, motivo = ler_permitido(f["url"])
                 if motivo:
                     report.append(f"⚠️ Fonte «{f.get('nome')}»: {motivo}")
@@ -3166,6 +3770,8 @@ def main(argv=None) -> int:
     ap.add_argument("--fontes", type=Path)
     ap.add_argument("--corpo", help="corpo da issue, para achar Agenda e Categoria")
     ap.add_argument("--dry-run", action="store_true", help="não grava o JSON")
+    ap.add_argument("--todas-frequencias", action="store_true",
+                    help="roda também as fontes «frequencia»: «semanal» fora do dia da semana")
     ap.add_argument("--relatorio", type=Path, help="grava um resumo em Markdown (corpo do PR)")
     args = ap.parse_args(argv)
 
@@ -3207,9 +3813,12 @@ def main(argv=None) -> int:
 
     fontes_por_cidade: dict[str, list[dict]] = {}
     ordem_cidades: list[str] = []
+    hoje_fontes = dt.datetime.now(RIO).date()
     if args.fontes:
         for f in json.loads(args.fontes.read_text(encoding="utf-8")).get("fontes", []):
             if f.get("ativo") is False or f.get("tipo") == "manual":
+                continue
+            if not fonte_na_vez(f, hoje_fontes, args.todas_frequencias):
                 continue
             cid = str(f.get("cidade") or cidade_padrao["id"]).strip().lower()
             if args.cidade and cid != cidade_padrao["id"]:

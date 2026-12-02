@@ -295,10 +295,16 @@ FIXOS = dir_cidade(CIDADE["id"]) / "roles_fixos.json"
 TAGS_ROLES = ROOT / "data" / "tags_roles.json"
 
 
+_FRAGMENTO_SHOW = re.compile(r"show-[a-z0-9]+(?:-[a-z0-9]+)*")
+
+
 def url_chave(url: str) -> str:
     """Chave de comparação: sem query, sem barra final, em minúsculas.
 
     Sem esquema, assume https://. Tira www. e trata lu.ma como luma.com.
+    O fragmento só entra quando é «#show-…»: é o que separa os shows de um
+    mesmo artigo (um artigo lista vários shows na mesma URL). Os outros
+    fragmentos (#ingressos, #topo) continuam fora da chave.
     """
     raw = (url or "").strip()
     if not raw:
@@ -312,7 +318,9 @@ def url_chave(url: str) -> str:
     if host == "lu.ma":
         host = "luma.com"
     path = partes.path.rstrip("/").lower()
-    return f"{host}{path}"
+    fragmento = partes.fragment.lower()
+    sufixo = f"#{fragmento}" if _FRAGMENTO_SHOW.fullmatch(fragmento) else ""
+    return f"{host}{path}{sufixo}"
 
 
 def ler_descartados(path: Path | None = None) -> dict | str:
