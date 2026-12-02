@@ -77,6 +77,38 @@
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-11-30",
           "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-02",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-01",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-02",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-01",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-02",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-01",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-02",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-01",
+          "aplicado": false
         }
       ]
     },
@@ -133,6 +165,22 @@
           "depois": "2026-12-01",
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-11-30",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-02",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-01",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-02",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-01",
           "aplicado": false
         }
       ]
@@ -464,6 +512,90 @@
       }
     },
     {
+      "title": "Ateliê Aberto 358",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "time_known": false,
+      "venue": "Cambuci",
+      "address": "São Paulo",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalsaopaulo.com/eventos/atelie-aberto-358",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/11/Flyer-evento.jpeg",
+      "organizer": "",
+      "description": {
+        "pt": "Localizado no Cambuci, em São Paulo, o antigo colégio Liceu Siqueira Campos é ocupado hoje por arte. Se transformou em um espaço de criação independente, reunindo artistas de diferentes linguagens, com forte presença…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Localizado no Cambuci, em São Paulo, o antigo colégio Liceu Siqueira Campos é ocupado hoje por arte. Se transformou em um espaço de criação independente, reunindo artistas de diferentes linguagens, com forte presença do graffiti, além de gravura, pintura, escultura, fotografia, música e outras expressões artísticas. As antigas salas de aula viraram ateliês. Um lugar que respira arte pelas paredes, corredores e cantos. No dia 5 de dezembro, o Coletivo 358 realiza mais uma edição do Ateliê Aberto, convidando o público a circular pelos espaços, conhecer os artistas, descobrir seus processos criativos e adquirir obras diretamente de quem as produz. A programação reúne arte e música em um encontro aberto à cidade, aproximando o público da produção artística independente e da vida cultural do bairro. Além dos 14 artistas com seus ateliês abertos, teremos uma programação musical com 7 convidados entre bandas e Djs que tocarão pelo dia todo. SERVIÇO Ateliê Aberto 358 | Sábado, 5 de dezembro de 2026, das 10h às 20h Rua Justo Azambuja, 358 — Cambuci/Liberdade, São Paulo Entrada gratuita",
+      "bairro": "Liberdade",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "categoria": "shows",
+      "id": "2026-12-05-atelie-aberto-358",
+      "added": "2026-12-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "title": "Festa Derretida",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "time_known": false,
+      "venue": "Casa Farofa",
+      "address": "Rua Treze de maio, 240",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/festa-derretida",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/11/extra_anuncio_v2.1-scaled.png",
+      "organizer": "",
+      "description": {
+        "pt": "A festa Derretida nasce celebrando o nordeste, a cultura preta e a música brasileira, tudo isso no coração do Bixiga. Teremos drinks autorais, comidinhas e uma programação com Djs do início da tarde até o fim do dia.…"
+      },
+      "tags": [
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A festa Derretida nasce celebrando o nordeste, a cultura preta e a música brasileira, tudo isso no coração do Bixiga. Teremos drinks autorais, comidinhas e uma programação com Djs do início da tarde até o fim do dia. Nosso evento será no dia 05 de dezembro, das 14h às 22h na Casa Farofa. Rua Treze de Maio, 240.",
+      "categoria": "festas",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-05-festa-derretida",
+      "added": "2026-12-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-01"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-01"
+        }
+      ]
+    },
+    {
       "title": "São Paulo | Claude for Healthcare",
       "start": "2026-12-05T09:00:00-03:00",
       "end": "2026-12-05T13:00:00-03:00",
@@ -597,7 +729,12 @@
         }
       ],
       "id": "2026-12-05-deep-purple-no-suhai-music-hall",
-      "capacidade": 4500
+      "capacidade": 4500,
+      "resumo": {
+        "pt": "Show único da banda Deep Purple no Suhai Music Hall, em São Paulo. Os ingressos são vendidos pela Eventim.",
+        "en": "Single concert by Deep Purple at Suhai Music Hall in São Paulo. Tickets are sold through Eventim.",
+        "es": "Concierto único de Deep Purple en el Suhai Music Hall de São Paulo. Las entradas se venden a través de Eventim."
+      }
     },
     {
       "title": "Ed Sheeran — Loop Tour (abertura Finneas)",
@@ -823,6 +960,52 @@
           "data": "2026-11-30"
         }
       ]
+    },
+    {
+      "title": "São Paulo Super Match 2026 – Duelo Histórico de Tênis no Allianz Parque",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "time_known": false,
+      "venue": "Nubank Parque",
+      "address": "Av. Francisco Matarazzo, 1705 - Água Branca, 05001200 São Paulo",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/sao-paulo-super-match-2026-duelo-historico-de-tenis-no-allianz-parque",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/03/Sao-Paulo-Super-Match-2026-–-Duelo-Historico-de-Tenis-no-Allianz-Parque.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "🎾 São Paulo Super Match 2026 – Duelo Histórico de Tênis no Allianz Parque O São Paulo Super Match é um evento de tênis de exibição inédito no Brasil, que vai transformar o Allianz Parque em uma quadra de tênis…"
+      },
+      "tags": [
+        "shows",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "🎾 São Paulo Super Match 2026 – Duelo Histórico de Tênis no Allianz Parque O São Paulo Super Match é um evento de tênis de exibição inédito no Brasil, que vai transformar o Allianz Parque em uma quadra de tênis diretamente no gramado em 12 de dezembro de 2026. 📅 Data: 12 de dezembro de 2026 – sábado⏰ Horário: 17h (sábado)📍 Local: Allianz Parque – Av. Francisco Matarazzo, 1705, Água Branca, São Paulo – SP, 05001‑200 💰 Ingressos: pré‑venda Itaú a partir de 23/12 às 10h no site e bilheteria; venda geral a partir de 24/12 às 11h no site e bilheteria oficial. 👥 Classificação etária: entrada permitida para todas as idades (crianças até 15 anos acompanhadas dos responsáveis). Este espetáculo esportivo traz um confronto de alto nível do tênis mundial: o espanhol Carlos Alcaraz, número um do mundo no ranking da ATP, enfrenta o brasileiro João Fonseca, um dos principais nomes da nova geração. O duelo faz parte do torneio‑exibição que promete entrar para a história, especialmente por ser a primeira vez que o Allianz Parque recebe uma partida de tênis em formato oficial de exibição. Alcaraz e Fonseca já se enfrentaram no exterior, em um jogo disputado em Miami, e agora se reencontram em São Paulo, com expectativa de público e atmosfera internacional dentro do estádio. 🎟️ Não perca esse encontro espetacular de grandes nomes do tênis em São Paulo — garanta seus ingressos e viva uma experiência esportiva única!",
+      "categoria": "shows",
+      "source": "Agenda Cultural SP — Fim de semana",
+      "fonte": "agendacultural:sp-fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-12-sao-paulo-super-match-2026-duelo-historico-de-te",
+      "added": "2026-12-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-01"
+        },
+        {
+          "fonte": "agendacultural:sp-allianz-parque",
+          "via": "feed",
+          "data": "2026-12-01"
+        }
+      ],
+      "capacidade": 45000
     },
     {
       "title": "Legião Urbana Tributo",
@@ -1082,7 +1265,12 @@
         }
       ],
       "id": "2027-01-24-rush-no-allianz-parque-24-e-26-1",
-      "capacidade": 45000
+      "capacidade": 45000,
+      "resumo": {
+        "pt": "Show da banda Rush no Allianz Parque, em São Paulo, nos dias 24 e 26 de janeiro. É a volta do grupo ao Brasil após 16 anos.",
+        "en": "Rush concert at Allianz Parque in São Paulo on January 24 and 26. It marks the band's return to Brazil after 16 years.",
+        "es": "Concierto de Rush en el Allianz Parque de São Paulo los días 24 y 26 de enero. Marca el regreso de la banda a Brasil después de 16 años."
+      }
     },
     {
       "title": "Pitbull no Nubank Parque (part. Pedro Sampaio)",
@@ -1172,7 +1360,12 @@
         }
       ],
       "id": "2027-02-12-karol-g-tropitour-no-pacaembu",
-      "capacidade": 26000
+      "capacidade": 26000,
+      "resumo": {
+        "pt": "Show da cantora Karol G com a turnê «Viajando Por El Mundo – Tropitour», no Pacaembu. É o único show dela no Brasil.",
+        "en": "Karol G performs her «Viajando Por El Mundo – Tropitour» tour at the Pacaembu, in Brazil. It is her only show in the country.",
+        "es": "Karol G presenta su gira «Viajando Por El Mundo – Tropitour» en el Pacaembu, en Brasil. Es su único show en el país."
+      }
     },
     {
       "title": "U2 — The Greatest Show On Earth (10, 12, 14 e 16/3)",
@@ -1218,7 +1411,12 @@
         }
       ],
       "id": "2027-03-10-u2-the-greatest-show-on-earth-10-12-14-e-16-3",
-      "capacidade": 66000
+      "capacidade": 66000,
+      "resumo": {
+        "pt": "Quatro shows da banda U2 no MorumBIS nos dias 10, 12, 14 e 16 de março, com abertura de Beck. Os ingressos são vendidos pela Ticketmaster.",
+        "en": "Four U2 concerts at MorumBIS on March 10, 12, 14 and 16, with Beck opening. Tickets are sold through Ticketmaster.",
+        "es": "Cuatro conciertos de U2 en el MorumBIS los días 10, 12, 14 y 16 de marzo, con Beck como telonero. Las entradas se venden a través de Ticketmaster."
+      }
     },
     {
       "title": "Lollapalooza Brasil 2027",
@@ -1265,7 +1463,12 @@
         }
       ],
       "id": "2027-03-19-lollapalooza-brasil-2027",
-      "capacidade": 100000
+      "capacidade": 100000,
+      "resumo": {
+        "pt": "Festival Lollapalooza Brasil 2027, de três dias, em Interlagos, nos dias 19, 20 e 21 de março. A descrição não informa atrações, preços nem público-alvo.",
+        "en": "Lollapalooza Brasil 2027, a three-day festival at Interlagos on March 19–21. The description gives no lineup, prices or target audience.",
+        "es": "Festival Lollapalooza Brasil 2027, de tres días, en Interlagos, los días 19 a 21 de marzo. La descripción no indica el cartel, los precios ni el público objetivo."
+      }
     }
   ]
 }

@@ -43,7 +43,25 @@
           "data": "2026-12-01"
         }
       ],
-      "capacidade": 78000
+      "capacidade": 78000,
+      "historico": [
+        {
+          "campo": "start",
+          "antes": "2024-04-15T14:30:00-03:00",
+          "depois": "2025-01-26T14:30:00-03:00",
+          "fonte": "agendacultural:maracana",
+          "data": "2026-12-01",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2029-04-30",
+          "depois": "2030-02-10",
+          "fonte": "agendacultural:maracana",
+          "data": "2026-12-01",
+          "aplicado": false
+        }
+      ]
     },
     {
       "title": "Maquete de LEGO® do Rio de Janeiro I Exposição Permanente na Cidade das Artes",
@@ -256,6 +274,48 @@
       ]
     },
     {
+      "title": "Passeio de vela ao pôr do sol no Rio de Janeiro",
+      "start": "2026-11-01T15:00:00-03:00",
+      "end": "2027-01-16T18:00:00-03:00",
+      "time_known": true,
+      "venue": "Marina da Glória - Rio de Janeiro, RJ",
+      "address": "Av. Infante Dom Henrique, S/N - Glória, Rio de Janeiro - RJ, 20021-140, Brasil",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 304,36"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/passeio-de-vela-ao-por-do-sol-no-rio-de-janeiro",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/08/GLORIA03-1024x1536.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O passeio de vela ao pôr do sol oferece uma forma diferente de observar o Rio de Janeiro: a partir das águas da Baía de Guanabara. Com saída da Marina da Glória e aproximadamente três horas de duração, a experiência…"
+      },
+      "tags": [
+        "shows",
+        "grande"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O passeio de vela ao pôr do sol oferece uma forma diferente de observar o Rio de Janeiro: a partir das águas da Baía de Guanabara. Com saída da Marina da Glória e aproximadamente três horas de duração, a experiência percorre uma das paisagens mais conhecidas da cidade enquanto o fim de tarde modifica as cores do céu, do mar e das montanhas cariocas. O roteiro anunciado passa por vistas do Pão de Açúcar, do Corcovado e do Cristo Redentor, além da região do Museu de Arte Contemporânea de Niterói e outros pontos da Baía de Guanabara. Bebidas e lanches fazem parte da experiência, permitindo que o público acompanhe o percurso com mais conforto enquanto observa a cidade desde o veleiro. A atividade é oferecida para grupos pequenos e pode ser realizada em português, inglês ou espanhol, de acordo com a opção selecionada. A Marina da Glória, ponto de partida do passeio, está situada junto ao Aterro do Flamengo e foi um dos principais espaços das competições de vela dos Jogos Olímpicos Rio 2016. O local reúne estrutura náutica e uma vista privilegiada para o Pão de Açúcar. Para turistas e moradores que procuram passeios no Rio de Janeiro, esta é uma opção que combina navegação, paisagem e pôr do sol. A realização depende de condições meteorológicas adequadas. 📅 Data: Quartas, sextas, sábados e domingos, com sessões disponíveis até 31 de outubro de 2026 ⏰ Horário: 15h 📍 Local: Marina da Glória, Av. Infante Dom Henrique, S/N - Glória, Rio de Janeiro - RJ, 20021-140, Brasil 💸 Ingressos: A partir de R$ 304,36 -- Bilheteria: https://fever.pxf.io/vDm34j",
+      "bairro": "Flamengo",
+      "source": "Agenda Cultural RJ — Marina da Glória",
+      "fonte": "agendacultural:marina-da-gloria",
+      "via": "feed",
+      "categoria": "shows",
+      "id": "2026-11-01-passeio-de-vela-ao-por-do-sol-no-rio-de-janeiro",
+      "added": "2026-12-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:marina-da-gloria",
+          "via": "feed",
+          "data": "2026-12-01"
+        }
+      ],
+      "capacidade": 10000
+    },
+    {
       "title": "Centro Cultural Candido Mendes inaugura exposição da artista Fernanda Leme",
       "start": "2026-11-05T17:00:00-03:00",
       "end": "2026-11-28T18:00:00-03:00",
@@ -414,6 +474,52 @@
           "data": "2026-11-12"
         }
       ]
+    },
+    {
+      "title": "ESPETÁCULO INÉDITO: MORCEGO DO NORDESTE, A ORIGEM DE SATÃ - ESTREIA 16/11/2026 - FUNDIÇÃO PROGRESSO - TEMPORADA ATÉ DEZ 2026",
+      "start": "2026-11-16T18:00:00-03:00",
+      "end": "2026-12-29T18:00:00-03:00",
+      "time_known": true,
+      "venue": "Fundição Progresso",
+      "address": "R. dos Arcos, 24 - Centro, Rio de Janeiro - RJ, 20230-060, Brasil",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 40,00"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/espetaculo-inedito-morcego-do-nordeste-a-origem-de-sata-estreia-16-11-2026-fundicao-progresso-temporada-ate-dez-2026",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/foto5_morcego-do-nordeste-a-origem-de-sata_-fundicao-progresso-nov-dez-2026-–-credito-matheus-monteiro.jpeg",
+      "organizer": "",
+      "description": {
+        "pt": "Montagem apresenta uma narrativa sobre a trajetória de Madame Satã, partindo de sua origem nordestina, entrelaçando a trajetória de Satã com os conflitos reais dos negros, nordestinos e gays na contemporaneidade O…"
+      },
+      "tags": [
+        "shows",
+        "forro",
+        "festa-popular",
+        "mostras",
+        "trilha",
+        "grande"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Montagem apresenta uma narrativa sobre a trajetória de Madame Satã, partindo de sua origem nordestina, entrelaçando a trajetória de Satã com os conflitos reais dos negros, nordestinos e gays na contemporaneidade O espetáculo inédito “Morcego Do Nordeste, A Origem de Satã” do Grupo Nós Destinos de Teatro, estreia no dia 16 de novembro, às 18h, na Fundição Progresso, Lapa, centro do Rio de Janeiro e fica em cartaz em curta temporada, até o dia 29/12/2026. O monólogo traz o ator Sidcley Batista, que além de atuar, é o idealizador e responsável pelo texto, que conta a trajetória de resistência e sobrevivências na vida e na arte de João Francisco dos Santos, Madame Satã. A montagem mostra a história de Madame Satã e como ela se entrelaça com a do ator da peça e de outros nordestinos, negros, gays, artistas que habitam o Rio de Janeiro. O espetáculo começa em itinerância, apresentando o menino João em sua jornada migratória até chegar ao Rio, convidando o público para um passeio com o ator/narrador pela sacada da Fundição Progresso, com vista para os Arcos da Lapa, cenário real onde habitava a personagem. Na sequência, o público é conduzido ao mezanino, ambientalizado como de um cabaré, onde ao entrar será inserido no cenário enquanto o ator/narrador dará continuidade a trajetória de Madame Satã destacando fatos marcantes de sua vida e relacionando-os a fatos e temas que atravessam o momento atual de nossa sociedade Sidcley conta um pouco sobre o processo criativo do espetáculo e como o mesmo traz à tona assuntos atuais e que atingem a muitas pessoas (inclusive ele), seja pessoalmente ou na convivência com alguém que vive essas questões: “A ideia de escrever sobre “Madame Satã” surgiu da pesquisa do Grupo Nós Destinos de Teatro para trazer figuras nordestinas para o palco. Embora a personagem Madame Satã tenha surgido no Rio de Janeiro, ele, João, era pernambucano e migrou para o Rio, como eu. Então, para além de mostrar as histórias já conhecidas sobre Madame Satã, busquei a sua origem, a sua essência, fazendo uma viagem no tempo para mostrar, além da lenda, os dramas e conflitos raciais, de sexualidade e regionais que ainda hoje vivemos em nossa sociedade.” – explica Sidcley. A proposta da direção é de ser um olhar contemporâneo dos conceitos e visões que se tem de Madame Satã, atualizados com música, artes plásticas, uma iluminação potente, e principalmente, com o trabalho de ator. Sidcley tem o grande desafio de além de representar Satã, ser o narrador do entrelaçamento de sua vida e das de muitas outras pessoas presentes nas várias outras personagens que compõem todo o jogo de cena, convidando o público para segui-lo durante a apresentação. Luiz Monteiro, diretor do espetáculo, nos revela um pouco da dinâmica do mesmo: “O desafio foi distribuir o espetáculo na Fundação Progresso como uma grande procissão no princípio, no modelo das estações da paixão de Cristo, onde cada estação representa uma etapa ou um momento de transformação da vida do Satã. É o transformista, o negro, o nordestino, o malandro, ali representados. Unimos as características da personagem em cena a situações contemporâneas que muitas pessoas vivenciam atualmente, como o racismo, injustiça social, LGBTfobias, violência policial, entre outras. Trazemos uma gama de discussões para potencializar e visibilizar tudo isso. E também para divertir, já que temos momentos engraçados, momentos líricos, muita emoção, porque isso foi a vida de Satã” – conclui o diretor. Wanderley Gomes, que assina o Figurino e Cenário, que conta com obras de arte de Rona Neves, explica sobre a construção e a garimpagem das peças (Figurino e Cenário) por eles: “O Figurino é todo baseado na linguagem do Cabaré. Onde tudo é colocado de una forma lúdica, em uma arara com as roupas, que vão sendo trocadas e compondo as cenas, sem esquecer que contamos com uma época. Isso nos dá uma liberdade pra contar essa história que atravessa várias décadas. Já o cenário, é aproveitar o espaço e colocar a serviço da História. Jogar luz nisso tudo e utilizar todos os cantos. A proposta é aberta para ressignificar os ambientes.” – falou Wanderley Gomes. Um outro ponto importante a ressaltar, é que o espetáculo tem uma trilha sonora selecionada para dar suporte a toda a construção da cena, usando elementos que remetam a cada trecho dessa história, como nos conta Dani Ramalho, responsável sobre a trilha sonora e Olúwa Ujútùú como músico. “A Direção Musical tem o Nordeste como foco da musicalidade, retratando a origem de Madame Satã. Desde o Forró, o Frevo e o Piseiro. Até desembarcar no Rio de Janeiro, e mergulhar na Música Urbana, no universo dos anos 20, 30... Essa viagem, ainda encontra outros artistas negros, e também pessoas LGBTQIAPN+, dando foco assim nas conquistas de Satã.\" – explicou Dani Ramalho SINOPSE A peça mostra a história de João Francisco dos Santos. Um pernambucano, que após ser trocado por uma égua, foge pro Rio de Janeiro onde aprende as malandragens da Lapa pra se virar, mas que sonha em ser um artista do teatro de Revista. Um jovem negro, homossexual, nordestino, que constrói uma trajetória de luta e resistência pela sobrevivência e através do carnaval ganha os holofotes com a sua fantasia “Morcego do Nordeste,” sem saber que naquele momento também nascia Madame Satã. Eu existo porque você existe. Ubuntu! SOBRE O GRUPO NÓS DESTINOS DE TEATRO O Grupo Nós Destinos de Teatro foi fundado em 2015 por nordestinos residentes no Rio de Janeiro, a partir da necessidade de falar de si e dos seus através das grandes personalidades, da Cultura e do Povo Nordestino, partindo de uma ótica regional para atingir o universal e fugindo da ótica caricatural comumente abordada no sudeste do país. Iniciaram com o solo “Um Certo Lampião”, uma homenagem ao “Rei do Cangaço”. Com texto e direção De Gilvan Balbino e atuação de Sidcley Batista. Em seguida, o Infanto Juvenil “A Cumadre Fulôzinha”, Texto e direção Sidcley Batista, trazendo esta figura folclórica da Cultura Indígena Nordestina. Em 2022, outro solo, “Jão Queixote, semente e fruto”, texto, encenação e atuação de Sidcley Batista. O espetáculo vem desde estão circulando pelos quintais, levando teatro aos subúrbios e comunidades através do Projeto Teatro No Quintal. Agora, o Grupo apresenta “Morcego do Nordeste, A Origem de Satã”, outro personagem nordestino que escreveu seu nome no cenário urbano carioca do século XIX. E através desta personagem, aborda temas dos conflitos humanos da sociedade atual, como xenofobia, racismo, transfobia e outras formas de violência com pessoas socialmente excluídas e tidas como minorias. FICHA TÉCNICA Idealização: Grupo Nós Destinos de Teatro Texto e Atuação: Sidcley Batista Direção: Luiz Monteiro Produção: SBProduções Produção Executiva: Betho Pacheco Assistente de Produção: Cacierly Tiengo e Marcos Carolino Figurinos e Cenário: Wanderley Gomes Artes do Cenário: Rona Neves Direção de Movimento: Betho Pacheco Preparação Vocal e Trilha Sonora: Dani Ramalho Músico: Olúwa Ujútùú Iluminação: Hebert Said e Ademir Lamego Fotografia e vídeos: Matheus Monteiro Redes Sociais: Christiane Almeida Assessoria de Imprensa: Christine Keller SERVIÇO: Espetáculo “Morcego do Nordeste, A Origem de Satã” Com: Sidcley Batista (Texto e Atuação) Direção: Luiz Monteiro Estreia: Dia 16 de novembro, às 18h Temporada: De 16/11 a 29 de dezembro - Segundas e terças-feiras, às 18h Local: Fundição Progresso (Mezanino) Endereço: Rua dos Arcos, nº 24 – Próximo aos Arcos da Lapa – Centro – Rio de Janeiro – RJ Ingresso: R$ 40,00 (No Local ou pelo Sympla) – Meia entrada nos casos permitidos por lei Duração: 80 min Classificação indicativa: 18 anos (venda de cerveja no local) Instagram do Grupo Nós Destinos de Teatro: @grupo_nos_destinos; Da Fundição Progresso: @fundicaoprogresso",
+      "categoria": "shows",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Fundição Progresso",
+      "fonte": "agendacultural:fundicao-progresso",
+      "via": "feed",
+      "id": "2026-11-16-espetaculo-inedito-morcego-do-nordeste-a-origem-",
+      "added": "2026-12-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fundicao-progresso",
+          "via": "feed",
+          "data": "2026-12-01"
+        }
+      ],
+      "capacidade": 5000
     },
     {
       "title": "Mundo Lingo Botafogo/Humaitá",
@@ -955,6 +1061,22 @@
           "depois": "2026-12-01",
           "fonte": "agendacultural:fim-de-semana",
           "data": "2026-11-30",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-02T16:00:00-03:00",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-01",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-02",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-01",
           "aplicado": false
         }
       ],
@@ -3334,6 +3456,51 @@
       }
     },
     {
+      "title": "Art Mundi 2026 — Feira Mundial de Artesanato",
+      "start": "2026-12-02T00:00:00-03:00",
+      "end": "2026-12-06T23:59:00-03:00",
+      "time_known": true,
+      "venue": "ExpoRio Cidade Nova, Rio de Janeiro - RJ",
+      "address": "Rua Marquês de São Vicente , 52 - Loja 265, Rio de Janeiro - Rio de Janeiro",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/art-mundi-2026-feira-mundial-de-artesanato",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/2026.590-Artmundi-2026.png",
+      "organizer": "",
+      "description": {
+        "pt": "A Art Mundi reúne no ExpoRio Cidade Nova artesãos, artistas, designers e empreendedores que trabalham com produção autoral. A feira apresenta produtos de diferentes regiões do Brasil e de outros países, colocando o…"
+      },
+      "tags": [
+        "teatro"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Art Mundi reúne no ExpoRio Cidade Nova artesãos, artistas, designers e empreendedores que trabalham com produção autoral. A feira apresenta produtos de diferentes regiões do Brasil e de outros países, colocando o artesanato e a economia criativa no centro da programação. Durante cinco dias, o público poderá conhecer diferentes expressões do trabalho artesanal e entrar em contato com seus criadores. A feira integra o calendário de dezembro no Rio e oferece uma alternativa para quem procura conhecer técnicas, objetos e propostas de design. Data: 02/12/2026 a 06/12/2026 Horário: A confirmar. Consulte a organização antes da visita. O horário no calendário é apenas técnico. Local: ExpoRio Cidade Nova, Rio de Janeiro - RJ Informações e ingressos: https://visitrio.com.br/evento/art-mundi-2026/ Imagem: Visit Rio / divulgação do evento Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "bairro": "Cidade Nova",
+      "categoria": "cultura",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-02-art-mundi-2026-feira-mundial-de-artesanato",
+      "added": "2026-12-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-01"
+        },
+        {
+          "fonte": "agendacultural:marina-da-gloria",
+          "via": "feed",
+          "data": "2026-12-01"
+        }
+      ]
+    },
+    {
       "title": "Conversação no Instituto Movimento em São Gonçalo",
       "start": "2026-12-02T19:00:00-03:00",
       "end": "2026-12-02T21:00:00-03:00",
@@ -3700,6 +3867,46 @@
       ]
     },
     {
+      "title": "Vozerê — Que Tal o Impossível? no Sesc Ramos",
+      "start": "2026-12-03T19:00:00-03:00",
+      "end": "2026-12-03T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Ramos, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/events/vozere-que-tal-o-impossivel-no-sesc-ramos",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/VOZERE-DIVULGACAO-PUC-horizontal-1-Producao-VOZERE-scaled.jpeg",
+      "organizer": "",
+      "description": {
+        "pt": "Vozerê apresenta Que Tal o Impossível?, trabalho que articula música e cena em uma experiência de criação coletiva. A proposta, associada a Ricardo Góes e Esther Weitzman, explora o potencial expressivo das vozes e do…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Vozerê apresenta Que Tal o Impossível?, trabalho que articula música e cena em uma experiência de criação coletiva. A proposta, associada a Ricardo Góes e Esther Weitzman, explora o potencial expressivo das vozes e do encontro entre diferentes linguagens artísticas. A apresentação chega ao Sesc Ramos como parte da programação de dezembro, ampliando a oferta de atividades culturais na Zona Norte do Rio. A duração anunciada é de 60 minutos. Data: 03/12/2026 Horário: 19h00 a 20h00 Local: Sesc Ramos, Rio de Janeiro - RJ Ingressos: Gratuito Informações e ingressos: https://cultura.sescrio.org.br/programacao/vozere Imagem: Sesc RJ / divulgação Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "bairro": "Ramos",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "categoria": "shows",
+      "id": "2026-12-03-vozere-que-tal-o-impossivel-no-sesc-ramos",
+      "added": "2026-12-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-01"
+        }
+      ]
+    },
+    {
       "title": "Luan Pureza — SambOyá: homenagem a Iansã no Teatro Rival Petrobras",
       "start": "2026-12-03T19:30:00-03:00",
       "end": "2026-12-03T20:00:00-03:00",
@@ -3830,6 +4037,46 @@
       ]
     },
     {
+      "title": "Pro Tour STU Rio 2026 — skate na Praça Duó",
+      "start": "2026-12-04T12:00:00-03:00",
+      "end": "2026-12-06T12:00:00-03:00",
+      "time_known": true,
+      "venue": "Praça Duó, Barra da Tijuca, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/pro-tour-stu-rio-2026-skate-na-praca-duo",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/2026.844-STU-2026-.png",
+      "organizer": "",
+      "description": {
+        "pt": "A etapa carioca do STU Pro Tour reúne atletas brasileiros e internacionais em três dias de competições de skate. A programação contempla as modalidades Street e Park, além de provas de paraskate e atividades vinculadas…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A etapa carioca do STU Pro Tour reúne atletas brasileiros e internacionais em três dias de competições de skate. A programação contempla as modalidades Street e Park, além de provas de paraskate e atividades vinculadas à cultura urbana. As eliminatórias estão previstas para sexta-feira, com semifinais e finais ao longo do fim de semana. A Praça Duó, na Barra da Tijuca, recebe a estrutura do evento. As disputas podem ter horários alterados por condições climáticas. Data: 04/12/2026 a 06/12/2026 Horário: A partir das 12h; consulte a programação de cada dia. Local: Praça Duó, Barra da Tijuca, Rio de Janeiro - RJ Informações e ingressos: https://riotur.rio/evento-calendario/pro-tour-stu/ Imagem: Visit Rio / divulgação do evento Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "bairro": "Barra da Tijuca",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "categoria": "shows",
+      "id": "2026-12-04-pro-tour-stu-rio-2026-skate-na-praca-duo",
+      "added": "2026-12-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-01"
+        }
+      ]
+    },
+    {
       "title": "6ª Mostra de Cinema Árabe Feminino no CCBB Rio",
       "start": "2026-12-04T16:00:00-03:00",
       "end": "2026-12-07T19:31:00-03:00",
@@ -3917,6 +4164,46 @@
           "fonte": "meetup:clubepoliglotarj",
           "via": "feed",
           "data": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "title": "Duas Vezes Ponto de Partida — Fernando Brant e Tudo Que a Gente Sonhou",
+      "start": "2026-12-04T19:00:00-03:00",
+      "end": "2026-12-07T20:35:00-03:00",
+      "time_known": true,
+      "venue": "Centro Cultural Banco do Brasil Rio de Janeiro, Rua Primeiro de Março, 66, Centro, Rio de Janeiro - RJ, 20010-000, Teatro I",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 30 (inteira) e R$ 15 (meia-entrada) Organização: CCBB Rio de Janeiro Ingressos e informações:"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/duas-vezes-ponto-de-partida-fernando-brant-e-tudo-que-a-gente-sonhou",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/Ponto-de-Partida_Julia-Marcier11-scaled.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A companhia mineira Ponto de Partida leva ao CCBB Rio de Janeiro um espetáculo musical dedicado à obra do compositor Fernando Brant, com temporada de dezembro. A montagem celebra o universo poético do artista,…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A companhia mineira Ponto de Partida leva ao CCBB Rio de Janeiro um espetáculo musical dedicado à obra do compositor Fernando Brant, com temporada de dezembro. A montagem celebra o universo poético do artista, conhecido pela parceria com Milton Nascimento e pela contribuição à música popular brasileira. Em vez de organizar a apresentação como uma biografia convencional, o grupo constrói um percurso cênico que aproxima música e dramaturgia. A seleção inclui canções como Travessia, Encontros e Despedidas e Nos Bailes da Vida, além de peças compostas para o repertório da companhia. Regina Bertola assina a direção e a dramaturgia; Pablo Bertola e Pitágoras Silveira respondem pela direção musical. Criado em Barbacena, o Ponto de Partida desenvolve uma pesquisa de longo prazo em torno da cultura brasileira. Data: 04 a 07/12/2026 Horário: sexta e segunda às 19h; sábado e domingo às 18h Duração: 95 minutos Classificação indicativa: 12 anos Local: Centro Cultural Banco do Brasil Rio de Janeiro, Rua Primeiro de Março, 66, Centro, Rio de Janeiro - RJ, 20010-000, Teatro I Ingressos: R$ 30 (inteira) e R$ 15 (meia-entrada) Organização: CCBB Rio de Janeiro Ingressos e informações: https://ingressosccbb.com.br/teatro-duas-vezes-ponto-de-partida-fernando-brant-e-tudo-o-que-a-gente-sonhou__4243 Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "categoria": "shows",
+      "id": "2026-12-04-duas-vezes-ponto-de-partida-fernando-brant-e-tud",
+      "added": "2026-12-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-01"
         }
       ]
     },
@@ -4306,6 +4593,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-11-25"
+        },
+        {
+          "fonte": "agendacultural:fundicao-progresso",
+          "via": "feed",
+          "data": "2026-12-01"
         }
       ],
       "resumo": {
@@ -4649,6 +4941,50 @@
         "pt": "Concerto gratuito do Coro da Associação de Canto Coral, sob regência de Jésus Figueiredo, com as três primeiras cantatas do Oratório de Natal de Bach, em 5/12/2026, às 18h, na Igreja Batista Itacuruçá, Tijuca, Rio de Janeiro.",
         "en": "Free concert by the Associação de Canto Coral choir, conducted by Jésus Figueiredo, performing the first three cantatas of Bach's Christmas Oratorio on 5 Dec 2026 at 6 pm, at Igreja Batista Itacuruçá in Tijuca, Rio de Janeiro.",
         "es": "Concierto gratuito del coro de la Associação de Canto Coral, dirigido por Jésus Figueiredo, con las tres primeras cantatas del Oratorio de Navidad de Bach el 5/12/2026 a las 18h, en la Igreja Batista Itacuruçá, Tijuca, Río de Janeiro."
+      }
+    },
+    {
+      "title": "Jazz Proibidão anuncia edição gratuita em dezembro no Rio",
+      "start": "2026-12-05T18:00:00-03:00",
+      "end": "2026-12-05T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Locação secreta em Rio de Janeiro - RJ, Brasil",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/events/prohibited-jazz-announces-free-edition-in-december-in-rio",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/09/Logo_Frente_test2_pfgrbc.png",
+      "organizer": "",
+      "description": {
+        "pt": "O Jazz Proibidão prepara uma nova edição especial em dezembro no Rio de Janeiro. A organização informa que todos os ingressos desta edição serão gratuitos e em quantidade limitada, com reservas a serem abertas…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Jazz Proibidão prepara uma nova edição especial em dezembro no Rio de Janeiro. A organização informa que todos os ingressos desta edição serão gratuitos e em quantidade limitada, com reservas a serem abertas posteriormente. 📅 Data: 5 de dezembro de 2026 ⏰ Horário: 18h00 às 20h00 📍 Local: Locação secreta em Rio de Janeiro - RJ, Brasil 🎟 Bilheteria: Gratuito; reservas ainda não liberadas -- https://shotgun.live/pt-br/events/jazz-proibidao-edicao-10",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "categoria": "shows",
+      "id": "2026-12-05-jazz-proibidao-anuncia-edicao-gratuita-em-dezemb",
+      "added": "2026-12-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-01"
+        }
+      ],
+      "resumo": {
+        "pt": "Jazz Proibidão terá uma edição especial gratuita e de quantidade limitada no Rio de Janeiro, em 5 de dezembro de 2026, das 18h às 20h. O local é secreto e as reservas ainda não foram liberadas.",
+        "en": "Jazz Proibidão holds a special free edition in Rio de Janeiro on December 5, 2026, from 6pm to 8pm. Tickets are free but limited, the venue is secret, and reservations have not yet opened.",
+        "es": "Jazz Proibidão realiza una edición especial gratuita en Río de Janeiro el 5 de diciembre de 2026, de 18h a 20h. Las entradas son gratuitas y limitadas, el lugar es secreto y las reservas aún no están abiertas."
       }
     },
     {
@@ -5107,7 +5443,12 @@
           "data": "2026-11-28"
         }
       ],
-      "capacidade": 8000
+      "capacidade": 8000,
+      "resumo": {
+        "pt": "Ferrugem apresenta no Qualistage, na Barra da Tijuca (RJ), em 5 de dezembro de 2026, uma gravação audiovisual inspirada no álbum Sentimento, com show ao vivo e uma música inédita. Para fãs do pagode; abertura às 19h30 e show às 21h30.",
+        "en": "Ferrugem performs at Qualistage in Barra da Tijuca (RJ) on December 5, 2026, for an audiovisual recording inspired by the album Sentimento, including a live show and an unreleased song. Doors open 7:30 PM, show starts 9:30 PM; 18+.",
+        "es": "Ferrugem se presenta en el Qualistage, en Barra da Tijuca (RJ), el 5 de diciembre de 2026, para una grabación audiovisual inspirada en el álbum Sentimento, con show en vivo y una canción inédita. Apertura 19:30, show 21:30; 18 años."
+      }
     },
     {
       "title": "Baile do 2A mistura funk e pagode em festa secreta no Rio",
@@ -5179,6 +5520,46 @@
           "fonte": "agendacultural:fim-de-semana",
           "data": "2026-11-25",
           "aplicado": false
+        }
+      ]
+    },
+    {
+      "title": "SVRVRV leva Bridge BR Tour à Praça XV em dezembro",
+      "start": "2026-12-05T22:00:00-03:00",
+      "end": "2026-12-06T00:00:00-03:00",
+      "time_known": true,
+      "venue": "Praça XV de Novembro, Centro, Rio de Janeiro - RJ, Brasil",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/svrvrv-takes-bridge-br-tour-to-praca-xv-in-december",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/09/WhatsApp_Image_2026-09-07_at_06.14.38_1_eydel4.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A Bridge BR Tour de SVRVRV chega ao Rio de Janeiro no dia 5 de dezembro, com encontro marcado na região da Praça XV. A página oficial está em fase de pré-inscrição e ainda não divulga horário de encerramento. 📅 Data: 5…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Bridge BR Tour de SVRVRV chega ao Rio de Janeiro no dia 5 de dezembro, com encontro marcado na região da Praça XV. A página oficial está em fase de pré-inscrição e ainda não divulga horário de encerramento. 📅 Data: 5 de dezembro de 2026 ⏰ Horário: 22h00 às 00h00 do dia seguinte 📍 Local: Praça XV de Novembro, Centro, Rio de Janeiro - RJ, Brasil 🎟 Bilheteria: Pré-inscrição; ingressos ainda não liberados -- https://shotgun.live/pt-br/events/svrvrv-bridge-rj",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "categoria": "shows",
+      "id": "2026-12-05-svrvrv-leva-bridge-br-tour-a-praca-xv-em-dezembr",
+      "added": "2026-12-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-01"
         }
       ]
     },
@@ -5584,6 +5965,54 @@
       "capacidade": 10000
     },
     {
+      "title": "Caetano Veloso, Paralamas do Sucesso e Pepeu Gomes encerram o Clássicos do Brasil no Rio",
+      "start": "2026-12-06T15:00:00-03:00",
+      "end": "2026-12-06T17:00:00-03:00",
+      "time_known": true,
+      "venue": "Marina da Glória - Rio de Janeiro, RJ",
+      "address": "Av. Infante Dom Henrique, S/N - Glória, Rio de Janeiro - RJ, 20021-140, Brasil",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 120,00"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/caetano-veloso-paralamas-do-sucesso-and-pepeu-gomes-close-the-brazilian-classics-in-rio",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/06/logo-classicos-do-brasil.png",
+      "organizer": "",
+      "description": {
+        "pt": "O encerramento da edição carioca do Clássicos do Brasil reúne Caetano Veloso, Os Paralamas do Sucesso e Pepeu Gomes na Marina da Glória. A programação destaca nomes fundamentais da música brasileira, passando pela MPB,…"
+      },
+      "tags": [
+        "rock",
+        "festival-musica",
+        "grande"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O encerramento da edição carioca do Clássicos do Brasil reúne Caetano Veloso, Os Paralamas do Sucesso e Pepeu Gomes na Marina da Glória. A programação destaca nomes fundamentais da música brasileira, passando pela MPB, pelo rock nacional e por repertórios que influenciaram gerações de artistas e ouvintes. Em formato de festival, o evento propõe uma celebração de clássicos atemporais no Rio de Janeiro, com estrutura de grande porte, setores Arena e Lounge, pavilhão de experiências, áreas de alimentação, bares e espaço frontal ao palco. 📅 Data: Domingo, 6 de dezembro de 2026 ⏰ Horário: 15h00 📍 Local: Marina da Glória, Rio de Janeiro 💸 Ingressos: A partir de R$ 120,00 🎟️ Compra oficial: https://www.bilheteriadigital.com/classicos-do-brasil-pepeu-gomes-paralamas-caetano-veloso-06-de-dezembro",
+      "categoria": "festas",
+      "bairro": "Glória",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-06-caetano-veloso-paralamas-do-sucesso-e-pepeu-gome",
+      "added": "2026-12-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-01"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-01"
+        }
+      ],
+      "capacidade": 10000
+    },
+    {
       "title": "Matheus Pessanha — Entrelaçando Sambas e Histórias no Teatro Rival Petrobras",
       "start": "2026-12-06T19:00:00-03:00",
       "end": "2026-12-06T20:00:00-03:00",
@@ -5956,6 +6385,51 @@
       }
     },
     {
+      "title": "Conversação no Instituto Movimento em São Gonçalo",
+      "start": "2026-12-09T19:00:00-03:00",
+      "end": "2026-12-09T21:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/clubepoliglotarj/events/hdptxtyjcqbmb",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Clube Poliglota Rio de Janeiro O Clube Poliglota Rio de Janeiro agora vai organizar seus encontros de conversação com lugar fixo em São Gonçalo. Venha praticar idiomas com a gente!"
+      },
+      "tags": [
+        "idiomas"
+      ],
+      "status": "confirmado",
+      "categoria": "comunidades",
+      "idioma": "multi",
+      "descricao_completa": "Clube Poliglota Rio de Janeiro\nO Clube Poliglota Rio de Janeiro agora vai organizar seus encontros de conversação com lugar fixo em São Gonçalo. Venha praticar idiomas com a gente!",
+      "source": "Meetup · Clube Poliglota RJ",
+      "fonte": "meetup:clubepoliglotarj",
+      "via": "feed",
+      "id": "2026-12-09-conversacao-no-instituto-movimento-em-sao-goncal",
+      "added": "2026-12-01",
+      "vistos": [
+        {
+          "fonte": "meetup:clubepoliglotarj",
+          "via": "feed",
+          "data": "2026-12-01"
+        }
+      ],
+      "resumo": {
+        "pt": "O Clube Poliglota Rio de Janeiro passa a realizar encontros de conversação em idiomas em um local fixo em São Gonçalo. O texto convida para praticar idiomas com o grupo, sem detalhar data, horário ou programa.",
+        "en": "The Clube Poliglota Rio de Janeiro will now hold language conversation meetups at a fixed venue in São Gonçalo. The text invites people to practice languages with the group, without details on date, time or program.",
+        "es": "El Clube Poliglota Rio de Janeiro organizará encuentros de conversación en idiomas en un lugar fijo de São Gonçalo. El texto invita a practicar idiomas con el grupo, sin detallar fecha, horario ni programa."
+      }
+    },
+    {
       "title": "Mundo Lingo Rio - Botafogo",
       "start": "2026-12-10T19:00:00-03:00",
       "end": "2026-12-11T05:00:00-03:00",
@@ -6090,6 +6564,93 @@
           "data": "2026-11-30"
         }
       ]
+    },
+    {
+      "title": "Revoada no Macuna — primeira edição no Rio",
+      "start": "2026-12-10T19:00:00-03:00",
+      "end": "2026-12-11T02:00:00-03:00",
+      "time_known": true,
+      "venue": "Macuna, Rua Fernandes Guimarães, 66, Botafogo, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/revoada-no-macuna-primeira-edicao-no-rio",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/RevoadaRJ_Horizontal_afqbw4.png",
+      "organizer": "",
+      "description": {
+        "pt": "A Revoada, festa com origem na cidade do Porto, em Portugal, realiza sua primeira edição no Rio de Janeiro. O Macuna recebe uma programação que conecta diferentes vertentes da música de pista e da produção urbana. O…"
+      },
+      "tags": [
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Revoada, festa com origem na cidade do Porto, em Portugal, realiza sua primeira edição no Rio de Janeiro. O Macuna recebe uma programação que conecta diferentes vertentes da música de pista e da produção urbana. O elenco anunciado inclui Swag do Complexo, Crazy Jeff, Petrolati e Nefasto Mouchoque, em um encontro entre artistas e públicos de diferentes cenas. Data: 10/12/2026 a 11/12/2026 Horário: 19h às 2h. Local: Macuna, Rua Fernandes Guimarães, 66, Botafogo, Rio de Janeiro - RJ Informações e ingressos: https://shotgun.live/pt-br/events/revoada-no-macuna-pela-1-vez-no-rj Imagem: Cartaz oficial / Shotgun Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Botafogo",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-10-revoada-no-macuna-primeira-edicao-no-rio",
+      "added": "2026-12-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-01"
+        }
+      ],
+      "resumo": {
+        "pt": "Revoada, festa originária do Porto (Portugal), faz sua primeira edição no Rio de Janeiro, no Macuna (Botafogo), em 10 e 11/12/2026, das 19h às 2h. Line-up anunciado: Swag do Complexo, Crazy Jeff, Petrolati e Nefasto Mouchoque.",
+        "en": "Revoada, a party originally from Porto, Portugal, holds its first edition in Rio de Janeiro at Macuna (Botafogo) on December 10–11, 2026, from 7 pm to 2 am. Announced lineup: Swag do Complexo, Crazy Jeff, Petrolati and Nefasto Mouchoque.",
+        "es": "Revoada, fiesta originaria de Oporto (Portugal), realiza su primera edición en Río de Janeiro, en Macuna (Botafogo), los días 10 y 11/12/2026, de 19 h a 2 h. Line-up anunciado: Swag do Complexo, Crazy Jeff, Petrolati y Nefasto Mouchoque."
+      }
+    },
+    {
+      "title": "Zé Renato — Celebração, 50 anos de carreira no Teatro Rival Petrobras",
+      "start": "2026-12-10T19:30:00-03:00",
+      "end": "2026-12-10T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Teatro Rival Petrobras, Rua Álvaro Alvim, 33/37, Centro, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/ze-renato-celebracao-50-anos-de-carreira-no-teatro-rival-petrobras",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/12-10-26-Ze-Renato-ROUANET-feed-720x720.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Zé Renato celebra meio século de carreira em uma apresentação solo no Teatro Rival Petrobras. O cantor e compositor, que já esteve no espaço em projetos com o Boca Livre e Claudio Nucci, retorna para uma noite dedicada…"
+      },
+      "tags": [
+        "shows",
+        "intimo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Zé Renato celebra meio século de carreira em uma apresentação solo no Teatro Rival Petrobras. O cantor e compositor, que já esteve no espaço em projetos com o Boca Livre e Claudio Nucci, retorna para uma noite dedicada à sua trajetória. O encontro oferece a oportunidade de revisitar a contribuição do artista à música popular brasileira, desta vez com o foco em sua identidade como intérprete e compositor. O cartaz anuncia a participação especial de João Moschkovich. A celebração integra a programação de dezembro do teatro na Cinelândia. Data: 10/12/2026 Horário: 19:30 Local: Teatro Rival Petrobras, Rua Álvaro Alvim, 33/37, Centro, Rio de Janeiro - RJ Ingressos: Consulte os valores na bilheteria oficial. Classificação indicativa: 18 anos. Ingressos e informações: https://bileto.sympla.com.br/event/128521 Imagem: divulgação / Teatro Rival Petrobras Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Cinelândia",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-10-ze-renato-celebracao-50-anos-de-carreira-no-teat",
+      "added": "2026-12-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-01"
+        }
+      ],
+      "capacidade": 400
     },
     {
       "title": "Baile Charme Essência Black 11/12",
@@ -6312,6 +6873,48 @@
       "capacidade": 7000
     },
     {
+      "title": "Ponto de Equilíbrio no Circo Voador",
+      "start": "2026-12-11T20:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Circo Voador, Rua dos Arcos, s/n, Lapa, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/ponto-de-equilibrio-no-circo-voador",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/PONTODEEQUILIBRIO-CIRCOVOADOR-EVENTIM-PROFILE-V2.png",
+      "organizer": "",
+      "description": {
+        "pt": "A banda carioca Ponto de Equilíbrio retorna ao palco do Circo Voador com sua mistura de reggae e referências da cultura brasileira. Originário de Vila Isabel, o grupo construiu sua trajetória com canções que abordam…"
+      },
+      "tags": [
+        "shows",
+        "medio"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A banda carioca Ponto de Equilíbrio retorna ao palco do Circo Voador com sua mistura de reggae e referências da cultura brasileira. Originário de Vila Isabel, o grupo construiu sua trajetória com canções que abordam temas sociais e espiritualidade. A apresentação acontece na Lapa durante a programação de fim de ano da casa. A bilheteria prevê modalidade de ingresso solidário mediante entrega de um quilo de alimento não perecível, com as condições descritas na página do evento. Data: 11/12/2026 Horário: 20h (horário anunciado pela bilheteria; abertura dos portões, quando aplicável). Local: Circo Voador, Rua dos Arcos, s/n, Lapa, Rio de Janeiro - RJ Ingressos: Consulte a bilheteria oficial. Informações e ingressos: https://www.eventim.com.br/event/ponto-de-equilibrio-no-circo-voador-circo-voador-22044324/ Imagem: Eventim / Circo Voador Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Vila Isabel",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-11-ponto-de-equilibrio-no-circo-voador",
+      "added": "2026-12-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-01"
+        }
+      ],
+      "capacidade": 2500
+    },
+    {
       "title": "Giu Sounds Cool",
       "start": "2026-12-11T23:00:00-03:00",
       "time_known": false,
@@ -6355,6 +6958,46 @@
       ],
       "id": "2026-12-11-giu-sounds-cool",
       "capacidade": 1500
+    },
+    {
+      "title": "Burburinho volta ao Edifício Touring com nova edição em dezembro",
+      "start": "2026-12-11T23:00:00-03:00",
+      "end": "2026-12-12T01:00:00-03:00",
+      "time_known": true,
+      "venue": "Edifício Touring, Saúde, Rio de Janeiro - RJ, Brasil",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/burburinho-volta-ao-edificio-touring-com-nova-edicao-em-dezembro",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/09/2c7227bde56653bb5927b0c972031825_qibuxk.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A Burburinho prepara uma nova edição no Edifício Touring, na Saúde, em dezembro. A página oficial está em fase de pré-inscrição e ainda não detalha a programação completa nem o horário de encerramento. 📅 Data: 11 de…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Burburinho prepara uma nova edição no Edifício Touring, na Saúde, em dezembro. A página oficial está em fase de pré-inscrição e ainda não detalha a programação completa nem o horário de encerramento. 📅 Data: 11 de dezembro de 2026 ⏰ Horário: 23h00 às 01h00 do dia seguinte 📍 Local: Edifício Touring, Saúde, Rio de Janeiro - RJ, Brasil 🎟 Bilheteria: Pré-inscrição; ingressos ainda não liberados -- https://shotgun.live/pt-br/events/burburinhooooooooooo",
+      "bairro": "Saúde",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "categoria": "shows",
+      "id": "2026-12-11-burburinho-volta-ao-edificio-touring-com-nova-ed",
+      "added": "2026-12-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-01"
+        }
+      ]
     },
     {
       "title": "Candlelight transforma hinos do rock dos anos 80 em concerto no Museu do Amanhã",
@@ -6851,6 +7494,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-11-29"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-01"
         }
       ],
       "resumo": {
@@ -8844,6 +9492,11 @@
           "fonte": "manual",
           "via": "manual",
           "data": "2026-11-25"
+        },
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-12-01"
         }
       ],
       "resumo": {
@@ -8851,7 +9504,26 @@
         "en": "New Year's Eve on Copacabana beach with Djavan, Simone Mendes, Xande de Pilares with Grupo Revelação, Pedro Sampaio, DJ JP and Viradouro on the Palco Rio stage, 13 stages citywide and 12 minutes of fireworks. Times to be confirmed.",
         "es": "Fin de año en la playa de Copacabana con Djavan, Simone Mendes, Xande de Pilares con Grupo Revelação, Pedro Sampaio, DJ JP y Viradouro en el Palco Rio, 13 escenarios por la ciudad y 12 minutos de fuegos artificiales. Horarios por confirmar."
       },
-      "capacidade": 1000000
+      "capacidade": 1000000,
+      "descricao_completa": "Copacabana volta a ser o centro das comemorações de Ano-Novo no Rio de Janeiro, com shows gratuitos na noite de 31 de dezembro de 2026. A programação do Palco Rio começa às 18h e reúne Djavan, Simone Mendes, Xande de Pilares com o grupo Revelação, Pedro Sampaio, DJ JP e a Unidos do Viradouro. A seleção de atrações aproxima diferentes vertentes da música brasileira, da MPB ao sertanejo, passando pelo samba e pelo pagode. No Palco Amstel Brasilidades, também em Copacabana, estão previstos Gilsons, BK, Yan, Beija-Flor e o encontro do Monobloco com a Orquestra Petrobras Sinfônica. O palco do Leme terá programação gospel, com atrações a confirmar. À meia-noite, a celebração prevê doze minutos de fogos de artifício. A programação anunciada inclui ainda uma apresentação de drones. Ao todo, a festa municipal se estende por 13 palcos em diferentes regiões da cidade. Quem pretende acompanhar a virada na praia deve consultar as orientações oficiais de transporte e circulação, divulgadas perto do evento. 📅 Data e horário: 31 de dezembro de 2026, a partir das 18h no Palco Rio 📍 Local: Praia de Copacabana, Avenida Atlântica, Copacabana, Rio de Janeiro, RJ 💸 Ingressos: Entrada gratuita Informações oficiais: https://riotur.rio/evento-calendario/rio-reveillon-2027-palco-rio/ Organização: Prefeitura do Rio / Riotur Crédito da imagem: Marco Terranova/Riotur Confira mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/shows-rio-de-janeiro-musica-concertos/ https://agendaculturalriodejaneiro.com/o-que-fazer-no-rio-de-janeiro-a-noite/ https://agendaculturalriodejaneiro.com/",
+      "historico": [
+        {
+          "campo": "start",
+          "antes": "2026-12-31T20:00:00-03:00",
+          "depois": "2026-12-31T18:00:00-03:00",
+          "fonte": "agendacultural:gratuitos",
+          "data": "2026-12-01",
+          "aplicado": false
+        },
+        {
+          "campo": "venue",
+          "antes": "Praia de Copacabana — Palco Rio",
+          "depois": "Praia de Copacabana, Avenida Atlântica, Copacabana, Rio de Janeiro, RJ",
+          "fonte": "agendacultural:gratuitos",
+          "data": "2026-12-01",
+          "aplicado": false
+        }
+      ]
     },
     {
       "title": "White Rooftop Réveillon 2027 anuncia virada intimista em Santa Teresa",
@@ -9983,7 +10655,12 @@
         }
       ],
       "id": "2027-01-30-rush-no-estadio-nilton-santos-engenhao",
-      "capacidade": 45000
+      "capacidade": 45000,
+      "resumo": {
+        "pt": "A banda Rush volta ao Brasil depois de 16 anos, com data única no Rio de Janeiro, no Estádio Nilton Santos (Engenhão). Não há mais detalhes sobre horário ou ingressos.",
+        "en": "The band Rush returns to Brazil after 16 years, with a single date in Rio de Janeiro at the Estádio Nilton Santos (Engenhão). No further details on time or tickets are given.",
+        "es": "La banda Rush regresa a Brasil después de 16 años, con una única fecha en Río de Janeiro, en el Estádio Nilton Santos (Engenhão). No se dan más detalles sobre horario ni entradas."
+      }
     },
     {
       "title": "Buena Vista no CIRCO VOADOR - RJ",
