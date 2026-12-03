@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "events": [
     {
       "title": "III Ciclo do programa SandBox.Rio",
@@ -7691,6 +7691,46 @@
           "fonte": "meetup:rio-tech",
           "via": "feed",
           "data": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "title": "RioTech Happy Hour",
+      "start": "2027-10-06T18:00:00-03:00",
+      "end": "2027-10-06T21:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/rio-tech/events/gvqfcvykcnbjb",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "RioTech [ENGLISH below] **O RioTech Happy Hour é um evento recorrente casual para juntar profissionais, empreendedores, e investidores de tecnologia.** Vem conhecer a gente! * O evento é recorrente — todo mês. * Começa…"
+      },
+      "tags": [
+        "investimento",
+        "empreendedorismo",
+        "networking"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "RioTech\n[ENGLISH below]\n\n**O RioTech Happy Hour é um evento recorrente casual para juntar profissionais, empreendedores, e investidores de tecnologia.**\n\nVem conhecer a gente!\n\n* O evento é recorrente — todo mês.\n* Começa às 18h e dura algumas horas. Vem quando puder.\n* Seja gentil e aproveite!\n\n**RioTech Happy Hour is a casual reoccurring event for tech workers, entrepreneurs, and investors.**\n\nJoin us!\n\n* The happy hour is every month\n* It starts at 6pm and ends at 9pm. Come and go as you please.\n* Be nice, and have fun!\n\n**Localização:** **[The Boua](https://www.instagram.com/theboua/)** (R. Nelson Mandela)\nComo chegar de metrô: Sair na estação Botafogo\n\n**Learn more and follow us on social media:**\n\n* [Site](https://rio.tech)\n* [𝕏](www.x.com/RioTechBR)\n* [LinkedIn](www.linkedin.com/company/riotechbr)",
+      "source": "RioTech (Meetup)",
+      "fonte": "meetup:rio-tech",
+      "via": "feed",
+      "id": "2027-10-06-riotech-happy-hour",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "meetup:rio-tech",
+          "via": "feed",
+          "data": "2026-12-03"
         }
       ]
     }

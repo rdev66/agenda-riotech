@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "events": [
     {
       "title": "Cloud Sessions #4 - Gestão de Nuvem e IA [Exclusivo para CTOs]",
@@ -205,6 +205,47 @@
           "fonte": "luma:sp",
           "via": "feed",
           "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title": "FIAP MBA | Future vision",
+      "start": "2026-12-05T08:30:00-03:00",
+      "end": "2026-12-05T12:30:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/fiapmeetups/events/317672488",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "FIAP VOCÊ NÃO PRECISA DE MAIS UMA REUNIÃO. PRECISA DE NOVAS IDEIAS. Que tal dedicar uma manhã para explorar novas ideias e ampliar sua visão sobre os desafios do mercado? No Open Day Business, você participa de uma…"
+      },
+      "tags": [
+        "ia",
+        "dados",
+        "design",
+        "carreira"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "FIAP\nVOCÊ NÃO PRECISA\nDE MAIS UMA REUNIÃO.\nPRECISA DE NOVAS IDEIAS.\n\nQue tal dedicar uma manhã para explorar\nnovas ideias e ampliar sua visão sobre os desafios do mercado?\n\nNo Open Day Business, você participa de uma experiência presencial com coordenadores dos MBAs FIAP e especialistas do mercado, em encontros que conectam conhecimento, prática e diferentes perspectivas profissionais.\n\n**CONHEÇA OS TEMAS DOS ENCONTROS:**\n\n**DA LIDERANÇA ANALÍTICA À IA**\nComo transformar dados em decisões estratégicas e repensar a liderança na era da inteligência artificial.\n\n**CONSTRUÇÃO DE EQUIPES DE ALTO DESEMPENHO**\nExplore o papel da liderança, da colaboração e da confiança na construção de equipes de alta performance.\n\n**UX NA VIDA REAL:**\nPESSOAS, EXPERIÊNCIAS E NEGÓCIOS\nDescubra como experiências conectam pessoas, tecnologia e estratégia para gerar valor aos negócios\n\n**Quando:** 05/12/2026\n**Horário:** das 08h30 às 12h30\n**Formato:** Presencial\n**Local:** FIAP Paulista - Av. Paulista, 1106 - 3º andar\n\n**Link de isncrição:** https://fiap.me/futurevision\nEsperamos por você.\nAs vagas são limitadas",
+      "source": "FIAP (Meetup)",
+      "fonte": "meetup:fiapmeetups",
+      "via": "feed",
+      "id": "2026-12-05-fiap-mba-future-vision",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "meetup:fiapmeetups",
+          "via": "feed",
+          "data": "2026-12-03"
         }
       ]
     },
