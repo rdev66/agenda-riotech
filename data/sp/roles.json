@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "events": [
     {
       "title": "Meu Caminho: Paulo Kaetano apresenta show de música e poesia em São Paulo",
@@ -109,6 +109,38 @@
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-01",
           "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-03",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-03",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-03",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-03",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-03",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-03",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-03",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-03",
+          "aplicado": false
         }
       ]
     },
@@ -181,6 +213,22 @@
           "depois": "2026-12-02",
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-01",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-03",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-03",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-03",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-03",
           "aplicado": false
         }
       ]
@@ -369,6 +417,53 @@
       ]
     },
     {
+      "title": "São Paulo terá cinema de K-pop gratuito a céu aberto com TWICE, ATEEZ e outros artistas",
+      "start": "2026-12-03",
+      "end": "2026-12-03",
+      "time_known": false,
+      "venue": "Centro Cultural São Paulo, Rua Vergueiro, 1000, Liberdade, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalsaopaulo.com/eventos/sao-paulo-tera-cinema-de-k-pop-gratuito-a-ceu-aberto-com-twice-ateez-e-outros-artistas",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2022/09/AGENDA-CULTURAL-SAO-PAULO.png",
+      "organizer": "",
+      "description": {
+        "pt": "O Jardim Suspenso do Centro Cultural São Paulo recebe uma mostra de cinema dedicada à música sul-coreana, com sessões gratuitas em seis noites de dezembro. O K-Pop Open Air aproxima os fãs de registros de turnês,…"
+      },
+      "tags": [
+        "rock",
+        "festivais",
+        "mostras"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Jardim Suspenso do Centro Cultural São Paulo recebe uma mostra de cinema dedicada à música sul-coreana, com sessões gratuitas em seis noites de dezembro. O K-Pop Open Air aproxima os fãs de registros de turnês, documentários e produções que exploram a relação dos artistas com o público. A seleção passa por grupos de diferentes gerações do K-pop e também pelo indie rock sul-coreano. Programação: dias 3 e 10, ENHYPEN às 19h e ATEEZ às 20h; dias 4 e 11, G-Dragon às 19h e TWICE às 21h; dias 5 e 12, DAY6 às 19h e The Rose às 20h30. A programação da segunda semana repete os títulos da primeira. A entrada é livre, sujeita à capacidade do espaço. A organização informa recursos de acessibilidade como Libras, audiodescrição e legendas. Não se trata de apresentações presenciais dos artistas, mas de exibições audiovisuais. SERVIÇO Local: Centro Cultural São Paulo, Rua Vergueiro, 1000, Liberdade, São Paulo, SP, Brasil Ingressos: Gratuito Informações: https://prefeitura.sp.gov.br/web/cultura/w/k-pop-open-air-centro-cultural-s%C3%A3o-paulo-recebe-programa%C3%A7%C3%A3o-gratuita-dedicada-a-cultura-coreana-em-dezembro Imagem: Divulgação / Prefeitura de São Paulo Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "festas",
+      "bairro": "Liberdade",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-03-sao-paulo-tera-cinema-de-k-pop-gratuito-a-ceu-ab",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        },
+        {
+          "fonte": "agendacultural:sp-gratuitos",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
       "title": "São Paulo Escola de Dança realiza “Seminário Internacional de Dança: Conexões em Movimento”, com oficinas, mesas de discussão e palestras",
       "start": "2026-12-04",
       "end": "2026-12-06",
@@ -410,6 +505,90 @@
           "fonte": "agendacultural:sp-fim-de-semana",
           "via": "feed",
           "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title": "Renan Barbosa e Mário Martinez celebram 30 anos de parceria com show acústico em Pinheiros",
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "time_known": false,
+      "venue": "Ilê Galpão, Rua Fradique Coutinho, 1784, Pinheiros, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 50"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/renan-barbosa-e-mario-martinez-celebram-30-anos-de-parceria-com-show-acustico-em-pinheiros",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/NBE-Crop-2880x1920-Horizontal-10.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Três décadas de amizade e criação musical ganham um novo capítulo no Ilê Galpão, em Pinheiros. Os cantores e compositores Renan Barbosa e Mário Martinez apresentam Trinta em dois, espetáculo acústico que percorre a…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Três décadas de amizade e criação musical ganham um novo capítulo no Ilê Galpão, em Pinheiros. Os cantores e compositores Renan Barbosa e Mário Martinez apresentam Trinta em dois, espetáculo acústico que percorre a produção autoral de ambos e as canções compostas em parceria. O encontro também abre espaço para releituras da música popular brasileira, tendo o violão de Martinez como elo entre os momentos solo e os duetos. A colaboração começou em Ribeirão Preto, em 1996, e passou por projetos coletivos, saraus e gravações. Entre essas experiências está o Coletivo Cabeu, que reuniu música e literatura e deu origem a composições posteriormente registradas em disco. A apresentação de dezembro propõe revisitar essa história por meio das canções e de relatos sobre a convivência artística. O espetáculo tem duração de 90 minutos e classificação livre. SERVIÇO Local: Ilê Galpão, Rua Fradique Coutinho, 1784, Pinheiros, São Paulo, SP, Brasil Ingressos: A partir de R$ 50; consultar condições de ingresso solidário Informações: https://www.sympla.com.br/evento/show-renan-barbosa-e-mario-martinez/3658576 Imagem: Caio Franzoi / Divulgação Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Pinheiros",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-04-renan-barbosa-e-mario-martinez-celebram-30-anos-",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "title": "Estéreo MIS: Metade de Mim apresenta show em São Paulo",
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "time_known": false,
+      "venue": "Museu da Imagem e do Som (MIS), Av. Europa, 158, Jardim Europa, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 50 inteira e R$ 25 meia Informações:"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/estereo-mis-metade-de-mim-apresenta-show-em-sao-paulo",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/Foto-29-03-2026-17-34-55-scaled.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A banda Metade de Mim é a atração de dezembro do Estéreo MIS. O grupo combina referências de emo, hardcore e indie e apresenta seu trabalho autoral, incluindo o álbum Acidentes, lançado em 2026. Local: Museu da Imagem…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A banda Metade de Mim é a atração de dezembro do Estéreo MIS. O grupo combina referências de emo, hardcore e indie e apresenta seu trabalho autoral, incluindo o álbum Acidentes, lançado em 2026. Local: Museu da Imagem e do Som (MIS), Av. Europa, 158, Jardim Europa, São Paulo - SP, Brasil Ingressos: R$ 50 inteira e R$ 25 meia Informações: https://mis-sp.org.br/evento/estereo-mis-vitao-2/ Imagem: Divulgação MIS Descubra mais eventos em https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-04-estereo-mis-metade-de-mim-apresenta-show-em-sao-",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-03"
         }
       ]
     },
@@ -656,6 +835,240 @@
         "en": "Derretida Party, celebrating Northeast Brazil, Black culture and Brazilian music, with signature drinks, snacks and DJs. Held December 5, 2pm to 10pm, at Casa Farofa, Rua Treze de Maio, 240, in Bixiga.",
         "es": "Fiesta Derretida, que celebra el nordeste de Brasil, la cultura negra y la música brasileña, con tragos de autor, bocadillos y DJs. Será el 5 de diciembre, de 14 h a 22 h, en Casa Farofa, Rua Treze de Maio, 240, en Bixiga."
       }
+    },
+    {
+      "title": "Orquestras da USP celebram 100 anos de Tom Jobim com concerto gratuito e solidário",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "time_known": false,
+      "venue": "Auditório do CDI-USP, Avenida Prof. Lúcio Martins Rodrigues, 310, Butantã, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalsaopaulo.com/eventos/orquestras-da-usp-celebram-100-anos-de-tom-jobim-com-concerto-gratuito-e-solidario",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/20261015_ocam.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A música de Antônio Carlos Jobim será celebrada no sábado, 5 de dezembro, em um encontro entre a Orquestra Sinfônica da USP e a Orquestra de Câmara da ECA-USP. O concerto Natal Solidário antecipa as comemorações do…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A música de Antônio Carlos Jobim será celebrada no sábado, 5 de dezembro, em um encontro entre a Orquestra Sinfônica da USP e a Orquestra de Câmara da ECA-USP. O concerto Natal Solidário antecipa as comemorações do centenário de nascimento do compositor, em janeiro de 2027, aproximando a linguagem orquestral do repertório popular brasileiro. Sob regência de Ricardo Bologna, a apresentação contará com a cantora Livia Nestrovski e o guitarrista Fred Ferreira. O programa inclui Águas de março e Eu te amo, em arranjos de Tiago Costa e Ruriá Duprat, respectivamente, além de peças de Camargo Guarnieri e Clarice Assad. O encontro acontece às 16h no auditório do Centro de Difusão Internacional, na Cidade Universitária. Os ingressos são gratuitos, com reserva pela AppTicket até 15h50 do dia do concerto. A organização solicita a doação de um quilo de alimento não perecível ou um brinquedo em bom estado. SERVIÇO Local: Auditório do CDI-USP, Avenida Prof. Lúcio Martins Rodrigues, 310, Butantã, São Paulo, SP, Brasil Ingressos: Gratuito solidário: 1 kg de alimento ou brinquedo novo ou em bom estado Informações: https://jornal.usp.br/cadernodecultura/orquestras-sinfonica-e-de-camara-da-usp-realizam-concerto-em-homenagem-a-tom-jobim/ Imagem: ECA-USP / Jornal da USP Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Butantã",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-05-orquestras-da-usp-celebram-100-anos-de-tom-jobim",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        },
+        {
+          "fonte": "agendacultural:sp-gratuitos",
+          "via": "feed",
+          "data": "2026-12-03"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "title": "Senzala Hi-Tech: show gratuito de música e afrofuturismo no IMS Paulista",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "time_known": false,
+      "venue": "IMS Paulista, Avenida Paulista, 2424, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalsaopaulo.com/eventos/senzala-hi-tech-show-gratuito-de-musica-e-afrofuturismo-no-ims-paulista",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/Senzala-Hi-Tech_Foto-Jose-de-Holanda_1200x675.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A série Tardes Sonoras recebe o grupo Senzala Hi-Tech para uma apresentação musical e conversa que aproxima arte, música e afrofuturismo. Local: IMS Paulista, Avenida Paulista, 2424, São Paulo - SP, Brasil Ingressos:…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A série Tardes Sonoras recebe o grupo Senzala Hi-Tech para uma apresentação musical e conversa que aproxima arte, música e afrofuturismo. Local: IMS Paulista, Avenida Paulista, 2424, São Paulo - SP, Brasil Ingressos: Gratuito, vagas limitadas Informações: https://ims.com.br/evento/senzala-hi-tech-musica-arte-e-afrofuturismo/ Imagem: Foto: José de Holanda / Divulgação IMS Descubra mais eventos em https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Paulista",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-05-senzala-hi-tech-show-gratuito-de-musica-e-afrofu",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        },
+        {
+          "fonte": "agendacultural:sp-gratuitos",
+          "via": "feed",
+          "data": "2026-12-03"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ],
+      "resumo": {
+        "pt": "Apresentação musical gratuita do grupo Senzala Hi-Tech na série Tardes Sonoras, no IMS Paulista (Avenida Paulista, 2424, São Paulo), com conversa sobre arte, música e afrofuturismo. Vagas limitadas.",
+        "en": "Free musical performance by the group Senzala Hi-Tech as part of the Tardes Sonoras series at IMS Paulista (Avenida Paulista, 2424, São Paulo), including a talk on art, music and Afrofuturism. Limited seats.",
+        "es": "Actuación musical gratuita del grupo Senzala Hi-Tech en la serie Tardes Sonoras, en el IMS Paulista (Avenida Paulista, 2424, São Paulo), con una charla sobre arte, música y afrofuturismo. Cupos limitados."
+      }
+    },
+    {
+      "title": "Cinema na Avenida Paulista exibe O Expresso Polar e outros clássicos de Natal de graça",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "time_known": false,
+      "venue": "Cine Marquise, Avenida Paulista, 2073, Conjunto Nacional, Cerqueira César, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalsaopaulo.com/eventos/cinema-na-avenida-paulista-exibe-o-expresso-polar-e-outros-classicos-de-natal-de-graca",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/NBE-Crop-2880x1920-Horizontal-47-1024x683.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Uma programação especial de cinema transforma as manhãs de fim de semana no Conjunto Nacional em oportunidade de rever histórias natalinas na tela grande. O Cine Marquise, em parceria com a Brasil Cacau, apresenta…"
+      },
+      "tags": [
+        "mostras"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Uma programação especial de cinema transforma as manhãs de fim de semana no Conjunto Nacional em oportunidade de rever histórias natalinas na tela grande. O Cine Marquise, em parceria com a Brasil Cacau, apresenta sessões gratuitas de filmes de classificação livre, sempre às 11h. Nos dias 5 e 6 de dezembro será exibido O Expresso Polar, animação sobre uma viagem de trem rumo ao Polo Norte. Nos dias 12 e 13, a mostra termina com O Estranho Mundo de Jack, que aproxima o imaginário do Halloween e do Natal em uma aventura musical. As sessões são legendadas. Para participar, é preciso retirar o ingresso presencialmente na bilheteria do cinema, conforme a capacidade disponível. A distribuição para O Expresso Polar começou em 30 de novembro e para O Estranho Mundo de Jack começa em 7 de dezembro. O cinema fica próximo à estação Consolação do metrô. SERVIÇO Local: Cine Marquise, Avenida Paulista, 2073, Conjunto Nacional, Cerqueira César, São Paulo, SP, Brasil Ingressos: Gratuito Informações: https://saopaulosecreto.com/filmes-de-natal-cine-marquise-brasil-cacau-cinema-de-graca-sao-paulo/ Imagem: Divulgação via São Paulo Secreto Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "cinema",
+      "bairro": "Consolação",
+      "source": "Agenda Cultural SP — Grátis",
+      "fonte": "agendacultural:sp-gratuitos",
+      "via": "feed",
+      "id": "2026-12-05-cinema-na-avenida-paulista-exibe-o-expresso-pola",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-gratuitos",
+          "via": "feed",
+          "data": "2026-12-03"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "title": "Feira gastronômica na Unibes Cultural reúne pequenos produtores e presentes de Natal",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "time_known": false,
+      "venue": "Unibes Cultural, Rua Oscar Freire, 2500, Sumaré, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalsaopaulo.com/eventos/feira-gastronomica-na-unibes-cultural-reune-pequenos-produtores-e-presentes-de-natal",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/CAPA-SITE-18.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A oitava edição da feira Rega-Bofe da Gosto.Sa ocupa a Unibes Cultural no primeiro fim de semana de dezembro. A programação aproxima o público de pequenos produtores e empreendedores que trabalham com alimentos…"
+      },
+      "tags": [
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A oitava edição da feira Rega-Bofe da Gosto.Sa ocupa a Unibes Cultural no primeiro fim de semana de dezembro. A programação aproxima o público de pequenos produtores e empreendedores que trabalham com alimentos autorais, além de reunir opções para quem procura presentes de fim de ano. Em vez de uma experiência centrada apenas nas compras, a feira oferece a oportunidade de conhecer quem está por trás dos produtos e explorar diferentes propostas da gastronomia independente. A entrada é livre e não exige inscrição. A visita pode ser combinada com outros passeios pela região de Sumaré. SERVIÇO Data e horário: 5/12, 11h às 19h; 6/12, 11h às 18h (horários do cartaz) Local: Unibes Cultural, Rua Oscar Freire, 2500, Sumaré, São Paulo, SP, Brasil Ingressos: Gratuito, sem inscrição Informações oficiais: https://unibescultural.org.br/programacao/rega-bofe-da-gosto-sa-8a-edicao-da-feira-gastronomica/ Observação: O bloco de horários da página diverge do cartaz; adotados os horários do cartaz oficial. Imagem: Divulgação / Unibes Cultural Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "festas",
+      "source": "Agenda Cultural SP — Grátis",
+      "fonte": "agendacultural:sp-gratuitos",
+      "via": "feed",
+      "id": "2026-12-05-feira-gastronomica-na-unibes-cultural-reune-pequ",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-gratuitos",
+          "via": "feed",
+          "data": "2026-12-03"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "title": "Blecaute ao vivo: podcast com Grace Passô e Heitor Augusto no IMS",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "time_known": false,
+      "venue": "IMS Paulista, Avenida Paulista, 2424, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/blecaute-ao-vivo-podcast-com-grace-passo-e-heitor-augusto-no-ims",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/blecaute-podcast_profile_1920x1080.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "André Félix e Gabriel Martins recebem Heitor Augusto e Grace Passô para uma edição ao vivo do podcast Blecaute, com debate sobre cinema negro brasileiro, cultura e sociedade. Local: IMS Paulista, Avenida Paulista,…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "André Félix e Gabriel Martins recebem Heitor Augusto e Grace Passô para uma edição ao vivo do podcast Blecaute, com debate sobre cinema negro brasileiro, cultura e sociedade. Local: IMS Paulista, Avenida Paulista, 2424, São Paulo - SP, Brasil Informações: https://ims.com.br/eventos/blecaute-ao-vivo-no-cinema-do-ims-paulista/ Imagem: Divulgação IMS Descubra mais eventos em https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Paulista",
+      "source": "Agenda Cultural SP — Fim de semana",
+      "fonte": "agendacultural:sp-fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-05-blecaute-ao-vivo-podcast-com-grace-passo-e-heito",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
     },
     {
       "title": "São Paulo | Claude for Healthcare",
@@ -974,6 +1387,304 @@
       ]
     },
     {
+      "title": "Final brasileira de karaokê reúne 30 cantores em competição gratuita na Zona Norte de São Paulo",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "time_known": false,
+      "venue": "Centro Cultural da Juventude Ruth Cardoso, Avenida Deputado Emílio Carlos, 3641, Vila Nova Cachoeirinha, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalsaopaulo.com/eventos/final-brasileira-de-karaoke-reune-30-cantores-em-competicao-gratuita-na-zona-norte-de-sao-paulo",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/NBE-Crop-2880x1920-Horizontal-8.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A grande final do KWC Brasil 2026 leva ao Centro Cultural da Juventude Ruth Cardoso uma competição em que intérpretes de diferentes regiões do país disputam a oportunidade de representar o Brasil no campeonato mundial…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A grande final do KWC Brasil 2026 leva ao Centro Cultural da Juventude Ruth Cardoso uma competição em que intérpretes de diferentes regiões do país disputam a oportunidade de representar o Brasil no campeonato mundial de karaokê de 2027. A etapa nacional reúne 30 cantores selecionados ao longo da competição, com repertórios que atravessam diferentes estilos da música brasileira e internacional. Mais do que uma sessão informal de karaokê, o encontro oferece ao público a possibilidade de acompanhar apresentações competitivas e torcer pelos candidatos. A final será realizada no domingo, 6 de dezembro, na Vila Nova Cachoeirinha. A página de reservas informa início às 11h e encerramento às 18h; a divulgação jornalística aponta início da programação às 11h30. A entrada é gratuita mediante reserva antecipada, com lugares não numerados e capacidade limitada. Crianças menores de 14 anos não precisam de cadastro, segundo o organizador. SERVIÇO Local: Centro Cultural da Juventude Ruth Cardoso, Avenida Deputado Emílio Carlos, 3641, Vila Nova Cachoeirinha, São Paulo, SP, Brasil Ingressos: Gratuito com reserva antecipada Informações: https://www.sympla.com.br/evento/final-brasil-2026-campeonato-mundial-de-karaoke/3621543 Imagem: Divulgação KWC via São Paulo Secreto (imagem de arquivo) Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "bairro": "Centro",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "categoria": "shows",
+      "id": "2026-12-06-final-brasileira-de-karaoke-reune-30-cantores-em",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "title": "Coral GURI faz apresentação gratuita em São Paulo com jazz e canções de Natal",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "time_known": false,
+      "venue": "Unibes Cultural, Rua Oscar Freire, 2500, Sumaré, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalsaopaulo.com/eventos/coral-guri-faz-apresentacao-gratuita-em-sao-paulo-com-jazz-e-cancoes-de-natal",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/CAPA-SITE-17.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A Unibes Cultural recebe o Coral GURI de São Paulo em uma apresentação que reúne jovens cantores de 12 a 18 anos sob a regência de Isabela Siscari. O programa aproxima a música coral de diferentes tradições, passando…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Unibes Cultural recebe o Coral GURI de São Paulo em uma apresentação que reúne jovens cantores de 12 a 18 anos sob a regência de Isabela Siscari. O programa aproxima a música coral de diferentes tradições, passando pelo jazz e pelo repertório associado às festas de dezembro. Entre as referências musicais anunciadas estão Miles Davis e Bob Chilcott, além de peças natalinas como Carol of the Bells e Noite Feliz. O encontro coloca em evidência o trabalho coletivo de formação musical e permite ouvir como diferentes estilos ganham novos contornos por meio das vozes dos jovens intérpretes. SERVIÇO Data e horário: 6/12, às 11h Local: Unibes Cultural, Rua Oscar Freire, 2500, Sumaré, São Paulo, SP, Brasil Ingressos: Gratuito, mediante reserva conforme a programação Informações oficiais: https://unibescultural.org.br/programacao/coral-do-guri-de-sao-paulo-na-unibes-cultural/ Imagem: Divulgação / Unibes Cultural Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "categoria": "shows",
+      "id": "2026-12-06-coral-guri-faz-apresentacao-gratuita-em-sao-paul",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        },
+        {
+          "fonte": "agendacultural:sp-gratuitos",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "title": "Bruna Cassou Trio apresenta show gratuito que aproxima samba e jazz no CCSP",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "time_known": false,
+      "venue": "Centro Cultural São Paulo, Rua Vergueiro, 1000, Liberdade, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalsaopaulo.com/eventos/bruna-cassou-trio-apresenta-show-gratuito-que-aproxima-samba-e-jazz-no-ccsp",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/POST-Bruna-Cassou-2.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A Sala Jardel Filho recebe o trio liderado pela baterista Bruna Cassou no projeto Entre Tons. O concerto parte de Entrando na Roda, álbum lançado em junho de 2025, e reúne Ingrid Cavalcanti no contrabaixo acústico e…"
+      },
+      "tags": [
+        "shows",
+        "samba-roda"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Sala Jardel Filho recebe o trio liderado pela baterista Bruna Cassou no projeto Entre Tons. O concerto parte de Entrando na Roda, álbum lançado em junho de 2025, e reúne Ingrid Cavalcanti no contrabaixo acústico e Julia Toledo ao piano. O repertório autoral explora a relação entre a tradição rítmica brasileira e a liberdade de improvisação do jazz. Referências como João Donato, Djavan e Zimbo Trio ajudam a situar a proposta, marcada pelo diálogo entre as três instrumentistas. A apresentação também destaca a participação das mulheres na nova geração da música instrumental paulistana. SERVIÇO Data e horário: 6/12, das 11h às 12h Local: Centro Cultural São Paulo, Rua Vergueiro, 1000, Liberdade, São Paulo, SP, Brasil Ingressos: Gratuito, por ordem de chegada Informações oficiais: https://centrocultural.sp.gov.br/projeto-entre-tons-5/ Imagem: Divulgação / Centro Cultural São Paulo Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Liberdade",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-06-bruna-cassou-trio-apresenta-show-gratuito-que-ap",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        },
+        {
+          "fonte": "agendacultural:sp-gratuitos",
+          "via": "feed",
+          "data": "2026-12-03"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "title": "Enaldinho comanda show de Natal em São Paulo com personagens e diversão para toda a família",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "time_known": false,
+      "venue": "Suhai Music Hall, Avenida das Nações Unidas, 22540, Jurubatuba, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/enaldinho-comanda-show-de-natal-em-sao-paulo-com-personagens-e-diversao-para-toda-a-familia",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/kidzhouse-ENALDINHO-E-ATRACOES-ESPECIAIS-NA-SUHAI-MUSIC-HALL-1920x1080-1.webp",
+      "organizer": "",
+      "description": {
+        "pt": "A programação de Natal da capital paulista ganha uma opção voltada às crianças no dia 6 de dezembro. O Super Show Kidzhouse reúne o criador de conteúdo Enaldinho e atrações temáticas em uma tarde de entretenimento na…"
+      },
+      "tags": [
+        "shows",
+        "medio"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A programação de Natal da capital paulista ganha uma opção voltada às crianças no dia 6 de dezembro. O Super Show Kidzhouse reúne o criador de conteúdo Enaldinho e atrações temáticas em uma tarde de entretenimento na zona sul. A proposta leva ao palco personagens e brincadeiras que aproximam o universo digital da experiência presencial. Além da participação de Enaldinho, o público poderá acompanhar o espetáculo Natal Encantado Planeta Plim, que explora o imaginário natalino, e a apresentação musical do DJ Nauta. A combinação de números de palco e música faz do evento uma alternativa aos passeios tradicionais de dezembro. A casa abre duas horas antes do início do show. Famílias devem consultar as orientações de acesso e a disponibilidade dos setores antes de sair de casa. SERVIÇO 6 de dezembro de 2026. Abertura às 14h, show às 16h; programação até 20h. Classificação livre. Local: Suhai Music Hall, Avenida das Nações Unidas, 22540, Jurubatuba, São Paulo - SP, Brasil Ingressos: Consultar bilheteria; menores de 2 anos não pagam Informações: https://suhaimusichall.com.br/evento/super-show-de-natal-kidzhouse/ Imagem: Divulgação Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Paulista",
+      "source": "Agenda Cultural SP — Fim de semana",
+      "fonte": "agendacultural:sp-fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-06-enaldinho-comanda-show-de-natal-em-sao-paulo-com",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ],
+      "capacidade": 4500
+    },
+    {
+      "title": "Festival gratuito de cinema em São Paulo reúne 24 filmes sobre animais e a relação com os humanos",
+      "start": "2026-12-08",
+      "end": "2026-12-16",
+      "time_known": false,
+      "venue": "Centro Cultural São Paulo, Rua Vergueiro, 1000; Matilha Cultural, Rua Rego Freitas, 542, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalsaopaulo.com/eventos/festival-gratuito-de-cinema-em-sao-paulo-reune-24-filmes-sobre-animais-e-a-relacao-com-os-humanos",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/1796245308821-1ca4a255-animalia-fest-2026.webp",
+      "organizer": "",
+      "description": {
+        "pt": "A primeira edição do Animalia Fest ocupa o Centro Cultural São Paulo e a Matilha Cultural entre 8 e 16 de dezembro. A mostra reúne 24 filmes de 11 países e propõe discutir, por meio do cinema, a convivência entre os…"
+      },
+      "tags": [
+        "festival-musica",
+        "mostras"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A primeira edição do Animalia Fest ocupa o Centro Cultural São Paulo e a Matilha Cultural entre 8 e 16 de dezembro. A mostra reúne 24 filmes de 11 países e propõe discutir, por meio do cinema, a convivência entre os seres humanos e outras espécies. Ficções, documentários e animações abordam temas como conservação, biodiversidade e as responsabilidades humanas diante da vida animal. A abertura acontece no dia 8, às 19h, no CCSP, com Um Dia, Um Gato, clássico tcheco apresentado em versão restaurada. A programação inclui títulos de Werner Herzog e Ken Loach, além de produções brasileiras e sessões voltadas ao público infantojuvenil. Parte das exibições conta com recursos de acessibilidade. A entrada é gratuita. Os horários de cada filme e as condições de acesso devem ser consultados na programação do festival. O calendário reúne a mostra em uma única ficha, sem criar um evento separado para cada sessão. SERVIÇO Local: Centro Cultural São Paulo, Rua Vergueiro, 1000; Matilha Cultural, Rua Rego Freitas, 542, São Paulo, SP, Brasil Ingressos: Gratuito Informações: https://www.animalia.art.br/ Imagem: Cartaz de divulgação / Animalia Fest Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Centro",
+      "source": "Agenda Cultural SP — Grátis",
+      "fonte": "agendacultural:sp-gratuitos",
+      "via": "feed",
+      "id": "2026-12-08-festival-gratuito-de-cinema-em-sao-paulo-reune-2",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-gratuitos",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "title": "São Paulo celebra 175 anos de Ramos de Azevedo com exposição e visitas culturais gratuitas",
+      "start": "2026-12-08",
+      "end": "2026-12-08",
+      "time_known": false,
+      "venue": "Casa das Rosas, Avenida Paulista, 37, Bela Vista, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalsaopaulo.com/eventos/sao-paulo-celebra-175-anos-de-ramos-de-azevedo-com-exposicao-e-visitas-culturais-gratuitas",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/MUSEU-CASA-DAS-ROSAS-48-1024x683.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A trajetória do arquiteto Ramos de Azevedo ganha destaque em uma programação que conecta a Casa das Rosas e o Museu Catavento. A iniciativa revisita a transformação urbana de São Paulo a partir de diferentes escalas da…"
+      },
+      "tags": [
+        "exposicoes"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A trajetória do arquiteto Ramos de Azevedo ganha destaque em uma programação que conecta a Casa das Rosas e o Museu Catavento. A iniciativa revisita a transformação urbana de São Paulo a partir de diferentes escalas da arquitetura, colocando em diálogo a residência e o edifício público. No dia 8, a Casa das Rosas recebe a abertura da exposição e uma visita mediada. A programação prossegue no dia seguinte no Museu Catavento. O percurso oferece uma oportunidade para observar como a arquitetura ajuda a compreender as mudanças da cidade e as formas de ocupação de seus espaços. SERVIÇO Data e horário: 8/12: abertura às 10h e visita às 14h; 9/12: programação no Museu Catavento, consultar horário Local: Casa das Rosas, Avenida Paulista, 37, Bela Vista, São Paulo, SP, Brasil Ingressos: Gratuito; senhas para as visitas 30 minutos antes Informações oficiais: https://casadasrosas.org.br/programacao/evento-especial/175-anos-de-ramos-de-azevedo-entre-a-casa-e-o-palacio-escalas-de-uma-cidade-em-transformacao/ Observação: Museu Catavento: Avenida Mercúrio, s/n, Parque Dom Pedro II. A ficha reúne as atividades nos dois locais. Imagem: Divulgação / Casa das Rosas Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "cultura",
+      "bairro": "Paulista",
+      "source": "Agenda Cultural SP — Grátis",
+      "fonte": "agendacultural:sp-gratuitos",
+      "via": "feed",
+      "id": "2026-12-08-sao-paulo-celebra-175-anos-de-ramos-de-azevedo-c",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-gratuitos",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "title": "ENCTRL SP | Cineclube: O Outro Lado das Redes",
+      "start": "2026-12-09T18:00:00-03:00",
+      "end": "2026-12-09T22:30:00-03:00",
+      "time_known": true,
+      "venue": "Matilha Cultural",
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://luma.com/ldekjlj1",
+      "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/ec/15994976-8a2c-4dcd-a53f-33dcd70eb5dc.png",
+      "organizer": "Ctrl+Z",
+      "description": {
+        "pt": "Para fechar o primeiro ano de (muito) trabalho, a CTRL+Z convida a sua comunidade a sair das telas! O EnCTRL SP é o primeiro encontro de uma semana cheia para juntar pessoas interessadas em discutir e lutar contra big…"
+      },
+      "tags": [
+        "cineclubes",
+        "leitura"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Para fechar o primeiro ano de (muito) trabalho, a CTRL+Z convida a sua comunidade a sair das telas! O EnCTRL SP é o primeiro encontro de uma semana cheia para juntar pessoas interessadas em discutir e lutar contra big techs. Serão dois encontros.\nNo dia 9 de dezembro, vamos assistir juntos ao filme O Outro Lado das Redes (The Social Reckoning, dir. Aaron Sorkin, 2026). Depois, vamos papear sobre ele com Esther Sá, ex-funcionária da Meta, e @OraThiago, com mediação do nosso coordenador Rique Sampaio.\nENCTRL | Cineclube\n📅 Data: 9 de dezembro, quarta-feira\n🕖 Horário:\n18h - Abertura da Casa\n19h - Exibição do filme O Outro lado das Redes.\n21h - Conversa com Thiago Guimarães (@OraThiago), Esther Sá e Rique Sampaio\n📍 Local: Matilha Cultural – R. Rego Freitas, 542, República, São Paulo.\nOBS: E no dia 11/12 o convite é para o Clube do Livro sobre a obra Pessoas Irresponsáveis, de Sarah Wynn-Williams com mais roda de conversa! Inscreva-se em: https://luma.com/vjngracn\n\nSobre a CTRL+Z\nA CTRL+Z é uma organização brasileira que enfrenta o modelo de operação das big techs no país por meio de jornalismo investigativo, litigância estratégica e mobilização social. Nosso trabalho também olha para a forma como as plataformas amplificam desigualdades de raça e gênero.\nNão recebemos dinheiro de big techs e acreditamos que as respostas ao poder dessas empresas precisam ser construídas coletivamente.\nQuer continuar essa conversa? Conheça a Comunidade CTRL+Z, um espaço fora das grandes plataformas, com debates, clube do livro, oficinas e trocas sobre como construir uma relação mais livre com a tecnologia.\nAcesse: comunidade.ctrlz.org.br\nEsperamos você para esse encontro! 💚",
+      "categoria": "cinema",
+      "source": "Luma (SP)",
+      "fonte": "luma:sp",
+      "via": "feed",
+      "id": "2026-12-09-enctrl-sp-cineclube-o-outro-lado-das-redes",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "luma:sp",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
       "title": "✶ Happy Hour ✶ Mulheres LBTQ+",
       "start": "2026-12-09T19:00:00-03:00",
       "end": "2026-12-09T23:00:00-03:00",
@@ -1069,6 +1780,45 @@
       ]
     },
     {
+      "title": "Museu da Imigração abre exposição fotográfica sobre travessias de migrantes no Mediterrâneo",
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "time_known": false,
+      "venue": "Museu da Imigração, Rua Visconde de Parnaíba, 1316, Mooca, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalsaopaulo.com/eventos/museu-da-imigracao-abre-exposicao-fotografica-sobre-travessias-de-migrantes-no-mediterraneo",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/expo-26-11-2026-13-20.png",
+      "organizer": "",
+      "description": {
+        "pt": "O Museu da Imigração inaugura Resiliências, exposição que reúne o trabalho do fotojornalista Fellipe Lopes sobre a migração no Mediterrâneo. As fotografias colocam em foco a experiência humana de quem atravessa…"
+      },
+      "tags": [
+        "exposicoes"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Museu da Imigração inaugura Resiliências, exposição que reúne o trabalho do fotojornalista Fellipe Lopes sobre a migração no Mediterrâneo. As fotografias colocam em foco a experiência humana de quem atravessa fronteiras e os desafios que acompanham esses deslocamentos. Apresentado em um espaço dedicado à memória das migrações, o trabalho propõe uma aproximação entre diferentes realidades históricas e contemporâneas. A abertura permite ao público conhecer o projeto e refletir sobre a maneira como o fotojornalismo registra acontecimentos que ultrapassam fronteiras nacionais. SERVIÇO Data e horário: 10/12, às 11h (abertura) Local: Museu da Imigração, Rua Visconde de Parnaíba, 1316, Mooca, São Paulo, SP, Brasil Ingressos: Abertura gratuita, mediante documento na bilheteria Informações oficiais: https://museudaimigracao.org.br/eventos/presencial/abertura-de-exposicao-resiliencias Observação: Data de encerramento da exposição não informada; a ficha corresponde apenas à abertura. Imagem: Divulgação / Museu da Imigração Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "cultura",
+      "source": "Agenda Cultural SP — Grátis",
+      "fonte": "agendacultural:sp-gratuitos",
+      "via": "feed",
+      "id": "2026-12-10-museu-da-imigracao-abre-exposicao-fotografica-so",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-gratuitos",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
       "title": "Replit Executive Brunch",
       "start": "2026-12-10T08:00:00-03:00",
       "end": "2026-12-10T11:00:00-03:00",
@@ -1104,6 +1854,46 @@
           "fonte": "luma:sp",
           "via": "feed",
           "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title": "Rafael Ávila recebe Jheniffer Militão e Trajano no último Sarau Lá de Casa do ano",
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "time_known": false,
+      "venue": "Unibes Cultural, Rua Oscar Freire, 2500, Sumaré, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 60 inteira; R$ 30 meia Informações oficiais:"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/rafael-avila-recebe-jheniffer-militao-e-trajano-no-ultimo-sarau-la-de-casa-do-ano",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/CAPA-SITE-12.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A última edição do ano do Sarau Lá de Casa reúne Rafael Ávila, Jheniffer Militão e Trajano na Unibes Cultural. O encontro dá continuidade à proposta de aproximar artistas e público em uma programação musical…"
+      },
+      "tags": [
+        "shows",
+        "leitura"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A última edição do ano do Sarau Lá de Casa reúne Rafael Ávila, Jheniffer Militão e Trajano na Unibes Cultural. O encontro dá continuidade à proposta de aproximar artistas e público em uma programação musical compartilhada. A presença de convidados torna a noite uma oportunidade para acompanhar diferentes abordagens da criação artística em um mesmo palco. O formato de sarau valoriza a escuta e a troca entre os participantes, oferecendo uma alternativa aos grandes shows para quem deseja conhecer a produção cultural da cidade em um ambiente de encontro. SERVIÇO Data e horário: 11/12, das 19h30 às 21h30 Local: Unibes Cultural, Rua Oscar Freire, 2500, Sumaré, São Paulo, SP, Brasil Ingressos: R$ 60 inteira; R$ 30 meia Informações oficiais: https://unibescultural.org.br/programacao/sarau-la-de-casa-com-rafael-avila-jheniffer-militao-e-trajano/ Ingressos: https://fever.pxf.io/2ajZzQ Observação: Consulte disponibilidade na página oficial. Imagem: Divulgação / Unibes Cultural Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-11-rafael-avila-recebe-jheniffer-militao-e-trajano-",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
         }
       ]
     },
@@ -1154,6 +1944,263 @@
       "capacidade": 45000
     },
     {
+      "title": "Ziza Fernandes reúne música e reflexão em summit com show na Unibes Cultural",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "time_known": false,
+      "venue": "Unibes Cultural, Rua Oscar Freire, 2500, Sumaré, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 100 inteira ou R$ 50 meia por atividade; ingressos separados Informações oficiais:"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/ziza-fernandes-reune-musica-e-reflexao-em-summit-com-show-na-unibes-cultural",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/CAPA-SITE-20.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A cantora e musicoterapeuta Ziza Fernandes participa do Summit Leveza Feminina, na Unibes Cultural. A programação combina conversas, lançamento de livro e uma apresentação musical, reunindo diferentes dimensões de sua…"
+      },
+      "tags": [
+        "shows",
+        "palestras"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A cantora e musicoterapeuta Ziza Fernandes participa do Summit Leveza Feminina, na Unibes Cultural. A programação combina conversas, lançamento de livro e uma apresentação musical, reunindo diferentes dimensões de sua atuação. O encontro está dividido em dois momentos. Durante a tarde, a programação de conversas propõe uma reflexão em torno do tema da leveza feminina. À noite, a música ocupa o palco em um show com a artista. Cada atividade possui ingresso próprio, por isso o público deve verificar as opções antes de fazer a compra. SERVIÇO Data e horário: 12/12: summit 13h30 às 17h30; show 19h às 20h30 Local: Unibes Cultural, Rua Oscar Freire, 2500, Sumaré, São Paulo, SP, Brasil Ingressos: R$ 100 inteira ou R$ 50 meia por atividade; ingressos separados Informações oficiais: https://unibescultural.org.br/programacao/summit-leveza-feminina-com-ziza-fernandes/ Observação: Há intervalo entre o summit e o show; não se trata de atividade contínua. Imagem: Divulgação / Unibes Cultural Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-12-ziza-fernandes-reune-musica-e-reflexao-em-summit",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "title": "Visita gratuita revela a história compartilhada do Museu da Imigração e do Arsenal da Esperança",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "time_known": false,
+      "venue": "Museu da Imigração, Rua Visconde de Parnaíba, 1316, Mooca, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalsaopaulo.com/eventos/visita-gratuita-revela-a-historia-compartilhada-do-museu-da-imigracao-e-do-arsenal-da-esperanca",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/arsenal-20-11-2026-10-32.png",
+      "organizer": "",
+      "description": {
+        "pt": "Uma visita especial permite conhecer a relação entre o Museu da Imigração e o Arsenal da Esperança, instituições que compartilham espaços ligados à antiga Hospedaria de Imigrantes. O percurso aborda a história do local…"
+      },
+      "tags": [
+        "exposicoes"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Uma visita especial permite conhecer a relação entre o Museu da Imigração e o Arsenal da Esperança, instituições que compartilham espaços ligados à antiga Hospedaria de Imigrantes. O percurso aborda a história do local e diferentes usos que ele recebeu ao longo do tempo. A atividade permite pensar sobre acolhimento, memória e transformações sociais a partir de um patrimônio importante de São Paulo. O roteiro não inclui a exposição de longa duração do museu, sendo dedicado à relação entre as duas instituições. A participação está sujeita à disponibilidade de vagas. SERVIÇO Data e horário: 12/12, às 11h Local: Museu da Imigração, Rua Visconde de Parnaíba, 1316, Mooca, São Paulo, SP, Brasil Ingressos: Gratuito; inscrição 10 minutos antes, vagas limitadas Informações oficiais: https://museudaimigracao.org.br/eventos/presencial/visita-especial-dezembro-museu-da-imigracao-e-arsenal-da-esperanca Imagem: Divulgação / Museu da Imigração Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "cultura",
+      "source": "Agenda Cultural SP — Fim de semana",
+      "fonte": "agendacultural:sp-fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-12-visita-gratuita-revela-a-historia-compartilhada-",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "title": "Sexteto Aurum interpreta Gilberto Gil e Milton Nascimento em concerto gratuito no CCSP",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "time_known": false,
+      "venue": "Centro Cultural São Paulo, Rua Vergueiro, 1000, Liberdade, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalsaopaulo.com/eventos/sexteto-aurum-interpreta-gilberto-gil-e-milton-nascimento-em-concerto-gratuito-no-ccsp",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/POST-Sexteto-Aurum2.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Sexteto Aurum apresenta Mestres do Brasil na Sala Jardel Filho, dentro do projeto Entre Tons. A seleção de obras homenageia compositores que marcaram a trajetória musical do grupo, incluindo Gilberto Gil, Milton…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Sexteto Aurum apresenta Mestres do Brasil na Sala Jardel Filho, dentro do projeto Entre Tons. A seleção de obras homenageia compositores que marcaram a trajetória musical do grupo, incluindo Gilberto Gil, Milton Nascimento e João Donato. A proposta não se limita à reprodução dos repertórios conhecidos: os próprios integrantes desenvolveram arranjos para a formação de seis músicos. O concerto oferece uma maneira de redescobrir a música brasileira a partir da identidade instrumental do sexteto. A apresentação acontece na manhã de domingo e tem acesso gratuito, sujeito à lotação. SERVIÇO Data e horário: 13/12, das 11h às 12h Local: Centro Cultural São Paulo, Rua Vergueiro, 1000, Liberdade, São Paulo, SP, Brasil Ingressos: Gratuito, por ordem de chegada Informações oficiais: https://centrocultural.sp.gov.br/projeto-entre-tons-5/ Imagem: Divulgação / Centro Cultural São Paulo Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Liberdade",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-13-sexteto-aurum-interpreta-gilberto-gil-e-milton-n",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "title": "Show gratuito na Japan House conecta tradições musicais do Brasil e do Japão",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "time_known": false,
+      "venue": "Japan House São Paulo, Avenida Paulista, 52, Bela Vista, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalsaopaulo.com/eventos/show-gratuito-na-japan-house-conecta-tradicoes-musicais-do-brasil-e-do-japao",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/Raizes-do-Japao-Maicou-Yuri-3-scaled.webp",
+      "organizer": "",
+      "description": {
+        "pt": "HARUnami e Raízes do Japão apresentam A Florada de Ipês e Cerejeiras na Japan House São Paulo. O encontro reúne Ísis Akagi, na voz e percussão, Luis Haruna, no violão e trompete, e Tânia Murakami, na flauta e rabeca. A…"
+      },
+      "tags": [
+        "shows",
+        "eletronica"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "HARUnami e Raízes do Japão apresentam A Florada de Ipês e Cerejeiras na Japan House São Paulo. O encontro reúne Ísis Akagi, na voz e percussão, Luis Haruna, no violão e trompete, e Tânia Murakami, na flauta e rabeca. A combinação dos instrumentos permite explorar relações entre repertórios brasileiros e japoneses, valorizando as possibilidades de diálogo entre diferentes tradições musicais. A apresentação integra a programação cultural da instituição na Avenida Paulista e oferece ao público uma forma de descobrir essas referências por meio de um concerto ao vivo. SERVIÇO Data e horário: 13/12, das 15h às 16h Local: Japan House São Paulo, Avenida Paulista, 52, Bela Vista, São Paulo, SP, Brasil Ingressos: Gratuito, sujeito às condições de acesso do espaço Informações oficiais: https://japanhousesp.com.br/evento/ccf-na-jhsp-harunami-raizes-do-japao-a-florada-de-ipes-e-cerejeiras/ Imagem: Divulgação / Japan House São Paulo Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Paulista",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-13-show-gratuito-na-japan-house-conecta-tradicoes-m",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ],
+      "resumo": {
+        "pt": "Show gratuito na Japan House São Paulo (Avenida Paulista), dia 13/12, das 15h às 16h, com Ísis Akagi, Luis Haruna e Tânia Murakami, que exploram repertórios brasileiros e japoneses em concerto ao vivo.",
+        "en": "Free live concert at Japan House São Paulo (Avenida Paulista) on 13/12, 3pm to 4pm, with Ísis Akagi, Luis Haruna and Tânia Murakami, exploring Brazilian and Japanese musical repertoires.",
+        "es": "Concierto en vivo y gratuito en Japan House São Paulo (Avenida Paulista) el 13/12, de 15h a 16h, con Ísis Akagi, Luis Haruna y Tânia Murakami, que exploran repertorios brasileños y japoneses."
+      }
+    },
+    {
+      "title": "Orquestra Laetare celebra Natal e Chanucá em concerto na Unibes Cultural",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "time_known": false,
+      "venue": "Unibes Cultural, Rua Oscar Freire, 2500, Sumaré, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 36 inteira; R$ 18 meia Informações oficiais:"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/orquestra-laetare-celebra-natal-e-chanuca-em-concerto-na-unibes-cultural",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/CAPA-SITE-19.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A Festa das Luzes: Um Olhar sobre as Crianças reúne a Orquestra de Cordas Laetare e Muriel Waldman na Unibes Cultural. O concerto aproxima duas tradições celebradas no fim do ano, o Natal e o Chanucá, a partir de uma…"
+      },
+      "tags": [
+        "shows",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Festa das Luzes: Um Olhar sobre as Crianças reúne a Orquestra de Cordas Laetare e Muriel Waldman na Unibes Cultural. O concerto aproxima duas tradições celebradas no fim do ano, o Natal e o Chanucá, a partir de uma programação musical. A proposta utiliza a música como ponto de encontro entre referências culturais distintas e coloca as crianças no centro da reflexão. O repertório inclui obras de Schumann, Debussy e Bizet, além de trechos de O Quebra-Nozes, de Tchaikovsky, e melodias tradicionais das duas festas. O diálogo entre as celebrações valoriza a convivência entre diferentes tradições. O espetáculo está marcado para o domingo, com ingressos inteiros e de meia-entrada. SERVIÇO Data e horário: 13/12, das 18h às 19h30 Local: Unibes Cultural, Rua Oscar Freire, 2500, Sumaré, São Paulo, SP, Brasil Ingressos: R$ 36 inteira; R$ 18 meia Informações oficiais: https://unibescultural.org.br/programacao/a-festa-das-luzes-um-olhar-sobre-as-criancas-com-orquestra-de-cordas-laetare/ Ingressos: https://fever.pxf.io/2ajZzQ Imagem: Divulgação / Unibes Cultural Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Centro",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-13-orquestra-laetare-celebra-natal-e-chanuca-em-con",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "title": "Rio Negro & Solimões e Fred & Fabrício dividem a programação de festival sertanejo em São Paulo",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "time_known": false,
+      "venue": "Suhai Music Hall, Avenida das Nações Unidas, 22540, Jurubatuba, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/rio-negro-solimoes-e-fred-fabricio-dividem-a-programacao-de-festival-sertanejo-em-sao-paulo",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/RESERVA-SERTANEJA-SUHAI-13-dezembro-sao-paulo-1.webp",
+      "organizer": "",
+      "description": {
+        "pt": "Duas gerações do sertanejo estarão reunidas na Suhai Music Hall no domingo, 13 de dezembro. O Reserva Sertaneja aproxima Rio Negro & Solimões, dupla de longa trajetória na música brasileira, e Fred & Fabrício,…"
+      },
+      "tags": [
+        "festival-musica",
+        "medio"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Duas gerações do sertanejo estarão reunidas na Suhai Music Hall no domingo, 13 de dezembro. O Reserva Sertaneja aproxima Rio Negro & Solimões, dupla de longa trajetória na música brasileira, e Fred & Fabrício, representantes da produção contemporânea do gênero. O encontro permite observar como o sertanejo se renovou sem abandonar a importância das duplas, dos arranjos vocais e das letras sobre relações e experiências cotidianas. A programação coloca artistas de momentos diferentes da história do gênero em um mesmo endereço. O evento disponibiliza setores variados, da pista aos camarotes, com condições específicas de acesso e serviços. A venda ocorre pela Ticketmaster. Consulte a composição de cada ingresso e as regras da casa antes da compra. SERVIÇO 13 de dezembro de 2026, às 20h30; abertura às 19h. Classificação: 18 anos. Local: Suhai Music Hall, Avenida das Nações Unidas, 22540, Jurubatuba, São Paulo - SP, Brasil Ingressos: Consultar bilheteria Informações: https://suhaimusichall.com.br/evento/reserva-sertaneja/ Imagem: Divulgação Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-13-rio-negro-solimoes-e-fred-fabricio-dividem-a-pro",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ],
+      "capacidade": 4500,
+      "resumo": {
+        "pt": "Reserva Sertaneja reúne a dupla Rio Negro & Solimões e Fred & Fabrício no Suhai Music Hall, em São Paulo, no domingo, 13 de dezembro de 2026, com abertura às 19h e show às 20h30. Classificação 18 anos; ingressos pela Ticketmaster.",
+        "en": "Reserva Sertaneja brings together duo Rio Negro & Solimões and Fred & Fabrício at Suhai Music Hall in São Paulo on Sunday, December 13, 2026, doors at 7 pm, show at 8:30 pm. Age rating 18+; tickets via Ticketmaster.",
+        "es": "Reserva Sertaneja reúne al dúo Rio Negro & Solimões y a Fred & Fabrício en el Suhai Music Hall de São Paulo, el domingo 13 de diciembre de 2026, con apertura a las 19 h y show a las 20:30. Clasificación 18 años; entradas en Ticketmaster."
+      }
+    },
+    {
       "title": "Legião Urbana Tributo",
       "start": "2026-12-15",
       "end": "2026-12-15",
@@ -1191,6 +2238,53 @@
           "data": "2026-11-30"
         }
       ]
+    },
+    {
+      "title": "Slayer volta a São Paulo para celebrar os 40 anos de Reign in Blood com show no Nubank Parque",
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "time_known": false,
+      "venue": "Nubank Parque, Avenida Francisco Matarazzo, 1705, Água Branca, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/slayer-volta-a-sao-paulo-para-celebrar-os-40-anos-de-reign-in-blood-com-show-no-nubank-parque",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/slayer_sp_2026.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "São Paulo será palco de uma celebração de um dos discos mais influentes do thrash metal. O Slayer retorna à cidade em dezembro para marcar quatro décadas de Reign in Blood, álbum de 1986 que ajudou a redefinir os…"
+      },
+      "tags": [
+        "shows",
+        "rock",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "São Paulo será palco de uma celebração de um dos discos mais influentes do thrash metal. O Slayer retorna à cidade em dezembro para marcar quatro décadas de Reign in Blood, álbum de 1986 que ajudou a redefinir os limites de velocidade e intensidade do gênero. O concerto prevê a execução integral do trabalho. A programação também reúne o brasileiro Korzus e o alemão Kreator, aproximando três tradições importantes do metal pesado. A presença dos convidados faz da data uma oportunidade de acompanhar diferentes fases e cenas da história do thrash em uma mesma noite. A apresentação acontece no estádio da Água Branca. O público deve observar a programação de abertura, as regras de acesso e as condições dos ingressos na página oficial. SERVIÇO 17 de dezembro de 2026. Portões às 17h; Korzus às 19h; Kreator às 19h50; Slayer às 21h05. Local: Nubank Parque, Avenida Francisco Matarazzo, 1705, Água Branca, São Paulo - SP, Brasil Ingressos: Consultar bilheteria Informações: https://www.livepass.com.br/campaign/slayer Imagem: Divulgação Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-17-slayer-volta-a-sao-paulo-para-celebrar-os-40-ano",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ],
+      "capacidade": 45000,
+      "resumo": {
+        "pt": "Show do Slayer no Nubank Parque, em São Paulo, em 17 de dezembro de 2026, celebrando os 40 anos do álbum Reign in Blood, com execução integral do disco. Também se apresentam Korzus e Kreator; portões às 17h.",
+        "en": "Slayer plays Nubank Parque in São Paulo on December 17, 2026, celebrating 40 years of Reign in Blood with a full performance of the album. Korzus and Kreator also perform; gates open at 5 pm.",
+        "es": "Slayer toca en el Nubank Parque de São Paulo el 17 de diciembre de 2026, celebrando 40 años de Reign in Blood con la ejecución íntegra del álbum. También actúan Korzus y Kreator; las puertas abren a las 17 h."
+      }
     },
     {
       "title": "Slayer + Kreator no Allianz Parque",
@@ -1238,6 +2332,45 @@
       "capacidade": 45000
     },
     {
+      "title": "Roberto Carlos fará show em dezembro no Ginásio do Corinthians, em São Paulo",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "time_known": false,
+      "venue": "Ginásio do Corinthians, Rua São Jorge, 777, Parque São Jorge, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "Setor branco: R$ 190 (meia) e R$ 380 (inteira); consultar outros setores e disponibilidade. Informações:"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/roberto-carlos-fara-show-em-dezembro-no-ginasio-do-corinthians-em-sao-paulo",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/robertocarlos-2025-artista.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Roberto Carlos tem encontro marcado com o público paulistano em dezembro, em uma apresentação no Ginásio do Corinthians, na zona leste. O concerto integra a programação musical de fim de ano da cidade e reúne fãs de…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Roberto Carlos tem encontro marcado com o público paulistano em dezembro, em uma apresentação no Ginásio do Corinthians, na zona leste. O concerto integra a programação musical de fim de ano da cidade e reúne fãs de diferentes gerações em torno de uma das carreiras mais reconhecidas da música brasileira. Da Jovem Guarda à consolidação como intérprete romântico, o cantor construiu uma relação duradoura com o público por meio de canções que atravessam décadas. Sua presença no calendário de dezembro é uma oportunidade de acompanhar ao vivo um artista cuja obra faz parte da memória afetiva de muitas famílias brasileiras. A apresentação será realizada no complexo do Parque São Jorge, com abertura do espaço duas horas antes do horário anunciado para o show. A venda está organizada por setores, com valores e condições de meia-entrada que devem ser conferidos diretamente na bilheteria. O repertório específico da noite não foi antecipado na ficha consultada. SERVIÇO 18 de dezembro de 2026, às 21h. Abertura às 19h. Local: Ginásio do Corinthians, Rua São Jorge, 777, Parque São Jorge, São Paulo - SP, Brasil Ingressos: Setor branco: R$ 190 (meia) e R$ 380 (inteira); consultar outros setores e disponibilidade. Informações: https://www.eventim.com.br/artist/roberto-carlos/roberto-carlos-sp-4265428/?affiliate=GG1 Imagem: Divulgação Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-18-roberto-carlos-fara-show-em-dezembro-no-ginasio-",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
       "title": "Candlelight: Clássicos de Natal",
       "start": "2026-12-19",
       "end": "2026-12-19",
@@ -1276,6 +2409,131 @@
           "data": "2026-11-30"
         }
       ]
+    },
+    {
+      "title": "Luan Santana leva Registro Histórico ao Pacaembu em duas noites de celebração da carreira",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "time_known": false,
+      "venue": "Mercado Livre Arena Pacaembu, Praça Charles Miller, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/luan-santana-leva-registro-historico-ao-pacaembu-em-duas-noites-de-celebracao-da-carreira",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2022/09/AGENDA-CULTURAL-SAO-PAULO.png",
+      "organizer": "",
+      "description": {
+        "pt": "O fim de semana de 19 e 20 de dezembro terá duas apresentações de Luan Santana no Pacaembu. Com o projeto Registro Histórico, o cantor coloca a própria trajetória no centro de uma produção voltada à memória musical de…"
+      },
+      "tags": [
+        "shows",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O fim de semana de 19 e 20 de dezembro terá duas apresentações de Luan Santana no Pacaembu. Com o projeto Registro Histórico, o cantor coloca a própria trajetória no centro de uma produção voltada à memória musical de diferentes gerações de fãs. A segunda data amplia as oportunidades de acompanhar o espetáculo na capital. Desde sua projeção nacional no fim dos anos 2000, Luan se tornou um dos nomes mais reconhecidos do sertanejo pop, aproximando baladas românticas da linguagem dos grandes shows de arena. O novo encontro com o público paulistano parte desse percurso e da relação construída ao longo de sua carreira. As duas datas integram o mesmo projeto. Cada apresentação tem ingresso próprio; confira os setores, horários e condições de acesso de cada dia na página de vendas. SERVIÇO 19 e 20 de dezembro de 2026. Horários a consultar na bilheteria. Local: Mercado Livre Arena Pacaembu, Praça Charles Miller, São Paulo - SP, Brasil Ingressos: Consultar bilheteria Informações: https://q2ingressos.com.br/events/luanregistrohistorico-saopaulo Imagem: Divulgação Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Centro",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-19-luan-santana-leva-registro-historico-ao-pacaembu",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ],
+      "capacidade": 26000
+    },
+    {
+      "title": "Casa das Rosas terá concertos gratuitos de corais de Natal na Avenida Paulista",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time_known": false,
+      "venue": "Casa das Rosas, Avenida Paulista, 37, Bela Vista, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalsaopaulo.com/eventos/casa-das-rosas-tera-concertos-gratuitos-de-corais-de-natal-na-avenida-paulista",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/Noturna-CR-vista-da-Av.-Paulista_1241-1024x683.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A programação de Natal dos museus-casas leva dois concertos corais à Casa das Rosas, na Avenida Paulista. No sábado, o Coral da Vila se apresenta às 16h. No domingo, a programação musical continua com o Coral AMIS…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A programação de Natal dos museus-casas leva dois concertos corais à Casa das Rosas, na Avenida Paulista. No sábado, o Coral da Vila se apresenta às 16h. No domingo, a programação musical continua com o Coral AMIS Morumbi, às 15h. As apresentações oferecem uma opção de passeio cultural gratuito no fim de semana que antecede o Natal. A música coral ganha como cenário uma casa histórica da cidade, permitindo combinar a experiência musical com a visita a um espaço dedicado à cultura e à literatura. Os dois concertos integram uma única ficha para facilitar a consulta das datas. SERVIÇO Data e horário: 19/12, 16h às 17h: Coral da Vila; 20/12, 15h às 16h: Coral AMIS Morumbi Local: Casa das Rosas, Avenida Paulista, 37, Bela Vista, São Paulo, SP, Brasil Ingressos: Gratuito; senhas 30 minutos antes Informações oficiais: https://casadasrosas.org.br/programacao/evento-especial/natal-nos-museus-casas/ Imagem: Divulgação / Casa das Rosas Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Paulista",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-19-casa-das-rosas-tera-concertos-gratuitos-de-corai",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "title": "Jota Quest transforma São Paulo em pista de dança com show dedicado a Tim Maia",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time_known": false,
+      "venue": "Suhai Music Hall, Avenida das Nações Unidas, 22540, Jurubatuba, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/jota-quest-transforma-sao-paulo-em-pista-de-danca-com-show-dedicado-a-tim-maia",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/Banner-Jota-Quest-1920x1080-1.webp",
+      "organizer": "",
+      "description": {
+        "pt": "A soul music brasileira será o fio condutor do show Segue o Baile, do Jota Quest, no dia 19 de dezembro. A banda mineira dedica parte da noite à obra de Tim Maia, retomando influências que estiveram presentes desde…"
+      },
+      "tags": [
+        "shows",
+        "funk",
+        "festa-popular",
+        "medio"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A soul music brasileira será o fio condutor do show Segue o Baile, do Jota Quest, no dia 19 de dezembro. A banda mineira dedica parte da noite à obra de Tim Maia, retomando influências que estiveram presentes desde seus primeiros trabalhos. O repertório anunciado aproxima canções de Tim de músicas da fase inicial do grupo e referências como Cassiano, Hyldon, Jorge Ben e Sandra de Sá. A dimensão internacional do soul e do funk também aparece na proposta, que inclui homenagens a artistas como Chic e Jamiroquai. Convidados e DJs ligados aos bailes black completam a programação. Mais do que uma retrospectiva da carreira do Jota Quest, a noite é uma oportunidade de acompanhar o diálogo entre pop brasileiro e a tradição dançante que moldou o som da banda. SERVIÇO 19 de dezembro de 2026, às 21h. Abertura às 19h. Local: Suhai Music Hall, Avenida das Nações Unidas, 22540, Jurubatuba, São Paulo - SP, Brasil Ingressos: Consultar bilheteria Informações: https://suhaimusichall.com.br/evento/jota-quest/ Imagem: Divulgação Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-19-jota-quest-transforma-sao-paulo-em-pista-de-danc",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ],
+      "capacidade": 4500
     },
     {
       "title": "Lionel Richie no Nubank Parque",
@@ -1321,6 +2579,832 @@
       ],
       "id": "2026-12-19-lionel-richie-no-nubank-parque",
       "capacidade": 45000
+    },
+    {
+      "title": "Victor & Leo encerram a turnê Essência em São Paulo com apresentação especial em dezembro",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "time_known": false,
+      "venue": "Suhai Music Hall, Avenida das Nações Unidas, 22540, Jurubatuba, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/victor-leo-encerram-a-turne-essencia-em-sao-paulo-com-apresentacao-especial-em-dezembro",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/victor-e-leo-suhai-banner-1920x1080-2.webp",
+      "organizer": "",
+      "description": {
+        "pt": "A última apresentação da turnê Essência de Victor & Leo está marcada para São Paulo. No dia 20 de dezembro, os irmãos ocupam o palco da Suhai Music Hall para revisitar uma trajetória que ajudou a aproximar diferentes…"
+      },
+      "tags": [
+        "shows",
+        "medio"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A última apresentação da turnê Essência de Victor & Leo está marcada para São Paulo. No dia 20 de dezembro, os irmãos ocupam o palco da Suhai Music Hall para revisitar uma trajetória que ajudou a aproximar diferentes públicos do sertanejo brasileiro. O espetáculo coloca as composições e as harmonias vocais no centro da experiência. A proposta anunciada é recuperar momentos significativos da discografia da dupla, com atenção às canções que se tornaram parte da memória afetiva de seus ouvintes. O encerramento da turnê dá um caráter particular à apresentação de dezembro, que reúne o repertório desenvolvido ao longo do projeto e a possibilidade de reencontro com os fãs. Os ingressos são comercializados pela Ticket360, com condições e setores disponíveis na página oficial da casa. SERVIÇO 20 de dezembro de 2026, às 20h. Abertura às 18h. Local: Suhai Music Hall, Avenida das Nações Unidas, 22540, Jurubatuba, São Paulo - SP, Brasil Ingressos: Consultar bilheteria Informações: https://suhaimusichall.com.br/evento/victor-leo/ Imagem: Divulgação Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Centro",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-20-victor-leo-encerram-a-turne-essencia-em-sao-paul",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ],
+      "capacidade": 4500
+    },
+    {
+      "title": "Lionel Richie fará show intimista na Sala São Paulo um dia depois de cantar no estádio do Palmeiras",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "time_known": false,
+      "venue": "Sala São Paulo, Praça Júlio Prestes, 16, Campos Elíseos, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 997,50"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/lionel-richie-fara-show-intimista-na-sala-sao-paulo-um-dia-depois-de-cantar-no-estadio-do-palmeiras",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2022/09/AGENDA-CULTURAL-SAO-PAULO.png",
+      "organizer": "",
+      "description": {
+        "pt": "Lionel Richie terá uma apresentação em formato especial na capital paulista em dezembro. Depois do show de estádio anunciado para o dia 19, o cantor norte-americano se apresenta no dia 20 na Sala São Paulo, espaço…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Lionel Richie terá uma apresentação em formato especial na capital paulista em dezembro. Depois do show de estádio anunciado para o dia 19, o cantor norte-americano se apresenta no dia 20 na Sala São Paulo, espaço reconhecido pela acústica e dedicado tradicionalmente à música de concerto. O formato intimista propõe uma escuta diferente de um repertório que atravessa o soul, o R&B e o pop. Da passagem pelo Commodores à carreira solo, Richie acumulou sucessos como Hello, Easy e All Night Long, além de colaborar na composição de We Are the World. A sessão da Sala São Paulo é uma produção distinta da apresentação de estádio, com bilheteria própria e capacidade mais reduzida. Os valores variam de acordo com o setor e a disponibilidade. SERVIÇO 20 de dezembro de 2026, às 20h; portões às 18h. Venda geral a partir de 4 de dezembro, às 12h. Local: Sala São Paulo, Praça Júlio Prestes, 16, Campos Elíseos, São Paulo - SP, Brasil Ingressos: A partir de R$ 997,50 (meia); inteira a partir de R$ 1.995,00 Informações: https://www.eventim.com.br/event/lionel-richie-sala-sao-paulo-22475648/ Imagem: Foto de divulgação reproduzida por Veja São Paulo Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Paulista",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-20-lionel-richie-fara-show-intimista-na-sala-sao-pa",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "title": "Show de Anyma que estreou no Coachella chega a São Paulo com música eletrônica e arte digital",
+      "start": "2026-12-23",
+      "end": "2026-12-24",
+      "time_known": false,
+      "venue": "Nubank Parque, Avenida Francisco Matarazzo, 1705, Água Branca, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 207,50"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/show-de-anyma-que-estreou-no-coachella-chega-a-sao-paulo-com-musica-eletronica-e-arte-digital",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/Anyma-reproducao-Facebook_-1024x538.webp",
+      "organizer": "",
+      "description": {
+        "pt": "A poucos dias do Natal, o Nubank Parque recebe ÆDEN, projeto audiovisual do produtor italiano Matteo Milleri, conhecido como Anyma. A produção apresentada no Coachella em 2026 combina música eletrônica, imagens de…"
+      },
+      "tags": [
+        "shows",
+        "eletronica",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A poucos dias do Natal, o Nubank Parque recebe ÆDEN, projeto audiovisual do produtor italiano Matteo Milleri, conhecido como Anyma. A produção apresentada no Coachella em 2026 combina música eletrônica, imagens de grande escala e referências à escultura e à mitologia. O conceito explora a fronteira entre a figura humana e estruturas tecnológicas, com projeções que fazem parte da narrativa musical. A experiência ultrapassa a configuração habitual de uma apresentação de DJ e leva ao estádio elementos desenvolvidos ao longo da trajetória de Anyma com o Afterlife e seus projetos solo. A passagem pelo Brasil também tem conexão com o produtor paulista Volkoder, parceiro de Anyma na faixa Other Dimension. Os ingressos estão disponíveis nos canais oficiais, sujeitos à disponibilidade. SERVIÇO 23 de dezembro de 2026. Portões às 16h; horário do show ainda não informado. Classificação: 18 anos. Local: Nubank Parque, Avenida Francisco Matarazzo, 1705, Água Branca, São Paulo - SP, Brasil Ingressos: A partir de R$ 207,50 (meia), R$ 415 (inteira) Informações: https://www.nubankparque.com/anyma/ Imagem: Reprodução Facebook / Billboard Brasil Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Paulista",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-23-show-de-anyma-que-estreou-no-coachella-chega-a-s",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ],
+      "capacidade": 45000
+    },
+    {
+      "title": "Camarote na Avenida Paulista terá mirantes de frente para o palco do Réveillon 2027",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "time_known": false,
+      "venue": "Camarote Paulista, Avenida Paulista, 2230, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/camarote-na-avenida-paulista-tera-mirantes-de-frente-para-o-palco-do-reveillon-2027",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/490aa72077abf434e31a7874852b6cc18528941e2d5363f6a478d844616833fa.webp",
+      "organizer": "",
+      "description": {
+        "pt": "Um espaço privativo na Avenida Paulista pretende oferecer outra perspectiva da tradicional virada paulistana. O Camarote Paulista abre às 18h, no número 2230, em frente à estação Consolação. Segundo a bilheteria, o…"
+      },
+      "tags": [
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Um espaço privativo na Avenida Paulista pretende oferecer outra perspectiva da tradicional virada paulistana. O Camarote Paulista abre às 18h, no número 2230, em frente à estação Consolação. Segundo a bilheteria, o endereço contará com dois andares climatizados e mirantes voltados para o palco do evento público. A programação própria inclui DJs, alimentação e bebidas, além de estrutura de apoio com pontos para carregar celulares e espaço de massagem. A proposta é acompanhar a movimentação da avenida com serviços em ambiente reservado. O ingresso é para o camarote, não para o evento público da Paulista, que é uma celebração distinta. A classificação informada é de 18 anos. O encerramento da programação privada não foi confirmado pela fonte principal. SERVIÇO Data: 31 de dezembro de 2026 e 1º de janeiro de 2027 Horário: 18h00 (encerramento não confirmado) Local: Camarote Paulista Endereço: Avenida Paulista, 2230, São Paulo - SP, Brasil Ingressos: Consulte os lotes na Ticket360. Informações e ingressos: https://www.ticket360.com.br/evento/32979/ingressos-para-camarote-paulista-reveillon-2027",
+      "categoria": "festas",
+      "bairro": "Consolação",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-31-camarote-na-avenida-paulista-tera-mirantes-de-fr",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "title": "Virada Estaiada terá música ao vivo e fogos com a Ponte Estaiada como cenário",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "time_known": false,
+      "venue": "Varanda Estaiada, Av. Dr. Chucri Zaidan, 155, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalsaopaulo.com/eventos/virada-estaiada-tera-musica-ao-vivo-e-fogos-com-a-ponte-estaiada-como-cenario",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/b5d83160ce1368bca67272981c18a795eab67a2b2b98976875e50de24e0165d6.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Uma das paisagens mais conhecidas de São Paulo será o cenário da Virada Estaiada, festa marcada para 31 de dezembro no Varanda Estaiada. O evento começa às 19h e anuncia banda, DJs, contagem regressiva e fogos à…"
+      },
+      "tags": [
+        "shows",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Uma das paisagens mais conhecidas de São Paulo será o cenário da Virada Estaiada, festa marcada para 31 de dezembro no Varanda Estaiada. O evento começa às 19h e anuncia banda, DJs, contagem regressiva e fogos à meia-noite, com a Ponte Estaiada como pano de fundo. A experiência inclui alimentação em estações de bufê e bebidas durante a festa, conforme a descrição da organização. A lista completa de artistas ainda não havia sido divulgada, assim como o horário de encerramento. O acesso é destinado a maiores de 18 anos. Trata-se de uma festa privada com ingresso, e não de um evento gratuito na própria ponte. A organização vende entradas por lotes, sujeitos a alteração de valores e disponibilidade. SERVIÇO Data: 31 de dezembro de 2026 e 1º de janeiro de 2027 Horário: 19h00 (encerramento não confirmado) Local: Varanda Estaiada Endereço: Av. Dr. Chucri Zaidan, 155, São Paulo - SP, Brasil Ingressos: Consulte os lotes na Ingresse. Informações e ingressos: https://www.ingresse.com/virada-estaiada/",
+      "categoria": "shows",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-31-virada-estaiada-tera-musica-ao-vivo-e-fogos-com-",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "title": "Réveillon La Nuit 2027 terá Chemical Surf, Dre Guazzelli e nove horas de festa em São Paulo",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "time_known": false,
+      "venue": "Casa Aragon, Praça Professor Rômulo Ribeiro Pieroni, s/n, Butantã, São Paulo - SP",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/reveillon-la-nuit-2027-tera-chemical-surf-dre-guazzelli-e-nove-horas-de-festa-em-sao-paulo",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/chemicalsurf.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A Casa Aragon, no Butantã, recebe a virada de 2026 para 2027 com uma programação que aproxima a música eletrônica de diferentes vertentes da música brasileira. O Réveillon La Nuit começa às 20h de 31 de dezembro e…"
+      },
+      "tags": [
+        "eletronica",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Casa Aragon, no Butantã, recebe a virada de 2026 para 2027 com uma programação que aproxima a música eletrônica de diferentes vertentes da música brasileira. O Réveillon La Nuit começa às 20h de 31 de dezembro e segue até as 5h da manhã de 1º de janeiro. Entre as atrações anunciadas estão Chemical Surf e Dre Guazzelli, além da Banda Arnaldo Jr., que leva ao palco um repertório de brasilidades. A festa ocupa ambientes internos e externos, com duas pistas e espaços de convivência. O evento também prevê fogos silenciosos na passagem para o novo ano. A produção oferece modalidades de ingresso distintas: uma com bebidas incluídas e alimentação vendida separadamente, e outra com jantar servido à mesa. O horário do jantar depende de agendamento com os responsáveis pelo evento. Embora a divulgação mencione um espaço infantil, a bilheteria informa classificação de 18 anos. Famílias devem confirmar diretamente com a organização as condições de acesso antes de comprar. SERVIÇO Data: 31 de dezembro de 2026 a 1º de janeiro de 2027 Horário: 20h00 às 05h00 Local: Casa Aragon Endereço: Praça Professor Rômulo Ribeiro Pieroni, s/n, Butantã, São Paulo - SP Ingressos: Consulte os lotes na Sympla. Informações e ingressos: https://www.sympla.com.br/evento/lgc/3537648",
+      "categoria": "festas",
+      "bairro": "Butantã",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-la-nuit-2027-tera-chemical-surf-dre-gu",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "title": "Réveillon do O’Malley’s terá oito horas de festa e rock ao vivo nos Jardins",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "time_known": false,
+      "venue": "O'Malley's, Alameda Itu, 1529, Jardim Paulista, São Paulo - SP",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/reveillon-do-omalleys-tera-oito-horas-de-festa-e-rock-ao-vivo-nos-jardins",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/capa_shotgun_yjvegm.png",
+      "organizer": "",
+      "description": {
+        "pt": "O pub O'Malley's, no Jardim Paulista, prepara uma noite de Ano Novo que reúne rock ao vivo e gastronomia. A comemoração começa às 20h de 31 de dezembro e segue até as 4h de 1º de janeiro. A banda Sondbroder tem…"
+      },
+      "tags": [
+        "eletronica",
+        "rock",
+        "festa-popular",
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O pub O'Malley's, no Jardim Paulista, prepara uma noite de Ano Novo que reúne rock ao vivo e gastronomia. A comemoração começa às 20h de 31 de dezembro e segue até as 4h de 1º de janeiro. A banda Sondbroder tem apresentação anunciada para as 22h30, assumindo o palco antes da chegada de 2027. A festa combina o ambiente de pub com um cardápio especial de petiscos, sanduíches e pratos quentes. A produção também anuncia uma mesa de frutas e sopa de lentilha à meia-noite, mantendo uma tradição associada à passagem de ano. O ingresso inclui as opções de consumo descritas pela organização, que devem ser consultadas na bilheteria. A programação oferece uma alternativa às festas de música eletrônica para quem prefere comemorar com uma banda de rock. Segundo a casa, a entrada antecipada tem condições específicas até as 23h; depois desse horário, os ingressos antecipados dão acesso a uma fila preferencial. SERVIÇO Data: 31 de dezembro de 2026 a 1º de janeiro de 2027 Horário: 20h00 às 04h00 Local: O'Malley's Endereço: Alameda Itu, 1529, Jardim Paulista, São Paulo - SP Ingressos: Consulte os lotes na Shotgun. Informações e ingressos: https://shotgun.live/pt-br/events/reveillon-0-malley-s-open-bar-open-food",
+      "categoria": "festas",
+      "bairro": "Paulista",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-do-omalleys-tera-oito-horas-de-festa-e",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "title": "Bourbon Street recebe 2027 com clássicos dos anos 70 e 80 e música ao vivo em Moema",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "time_known": false,
+      "venue": "Bourbon Street Music Club, Rua dos Chanés, 127, Moema, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/bourbon-street-recebe-2027-com-classicos-dos-anos-70-e-80-e-musica-ao-vivo-em-moema",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/47e4f0f66e3c1898de5d5e80028faa8de53f6581c07f8cc217a29d2f7eef92ca.webp",
+      "organizer": "",
+      "description": {
+        "pt": "O Bourbon Street Music Club, em Moema, aposta na música ao vivo para marcar a chegada de 2027. A casa abre às 20h e o show começa às 21h. A banda Junkie Box conduz uma viagem pelos sucessos das décadas de 1970 e 1980,…"
+      },
+      "tags": [
+        "shows",
+        "intimo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Bourbon Street Music Club, em Moema, aposta na música ao vivo para marcar a chegada de 2027. A casa abre às 20h e o show começa às 21h. A banda Junkie Box conduz uma viagem pelos sucessos das décadas de 1970 e 1980, enquanto o material de divulgação também anuncia Jackie Carlini Trio, com soul, pop e blues. A celebração combina a programação musical com um jantar em formato de bufê internacional, serviço de bebidas e café da manhã. A proposta é reunir gastronomia e pista de dança no mesmo endereço, inspirado na tradição musical de Nova Orleans. O clube fica próximo à estação Eucaliptos do metrô. A organização informa que há ponto de venda presencial em seu escritório na Rua dos Chanés, 194. O horário de encerramento não foi divulgado. SERVIÇO Data: 31 de dezembro de 2026 e 1º de janeiro de 2027 Horário: 20h00 (encerramento não confirmado) Local: Bourbon Street Music Club Endereço: Rua dos Chanés, 127, Moema, São Paulo - SP, Brasil Ingressos: Consulte a bilheteria. Informações e ingressos: https://bileto.sympla.com.br/event/78408",
+      "categoria": "shows",
+      "bairro": "Moema",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-31-bourbon-street-recebe-2027-com-classicos-dos-ano",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ],
+      "capacidade": 400
+    },
+    {
+      "title": "Réveillon com pé na areia, música ao vivo e área infantil na Praia da Radial",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "time_known": false,
+      "venue": "Praia da Radial, Rua Guaperuvu, 56, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/reveillon-com-pe-na-areia-musica-ao-vivo-e-area-infantil-na-praia-da-radial",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/243c86672b556c531eb7347eb3dc87f012abce599b9cb89f3813d5da053f2d78.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Uma festa de Ano Novo com ambiente de praia dentro da cidade é a proposta da Praia da Radial, que recebe o público das 20h de 31 de dezembro às 4h da manhã seguinte. A programação anuncia música ao vivo, sorteios,…"
+      },
+      "tags": [
+        "shows",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Uma festa de Ano Novo com ambiente de praia dentro da cidade é a proposta da Praia da Radial, que recebe o público das 20h de 31 de dezembro às 4h da manhã seguinte. A programação anuncia música ao vivo, sorteios, alimentação e espaço infantil, além de fogos na passagem para 2027. O evento é voltado a grupos de amigos e famílias que desejam comemorar sem sair de São Paulo. A lista completa de shows ainda estava pendente de divulgação na página do produtor. Diferentemente de outras festas de Réveillon, a organização informa que as bebidas são vendidas separadamente, enquanto o serviço de comida está incluído nas condições anunciadas. É importante conferir as modalidades infantis e o funcionamento da área kids diretamente com o local antes de comprar. SERVIÇO Data: 31 de dezembro de 2026 e 1º de janeiro de 2027 Horário: 20h00 às 04h00 de 1º de janeiro Local: Praia da Radial Endereço: Rua Guaperuvu, 56, São Paulo - SP, Brasil Ingressos: Consulte os lotes na Sympla; bebidas cobradas à parte. Informações e ingressos: https://www.sympla.com.br/evento/reveillon-2027-praia-da-radial/3636002",
+      "categoria": "shows",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-com-pe-na-areia-musica-ao-vivo-e-area-",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "title": "Pagode da Nicole prepara Réveillon no Mirante Esperia com ceia e café da manhã",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "time_known": false,
+      "venue": "Mirante Esperia, Rua Marechal Leitão de Carvalho, 65, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/pagode-da-nicole-prepara-reveillon-no-mirante-esperia-com-ceia-e-cafe-da-manha",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/ee619243d2c83c3d0a03e66a6fd4533b993d0844ed907ef363c1e99fb92c42cf.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Pagode da Nicole ocupa o Mirante Esperia para uma celebração de nove horas na virada de 2026 para 2027. A programação começa às 20h, com recepção gastronômica, e segue até as 5h da manhã de 1º de janeiro. A proposta…"
+      },
+      "tags": [
+        "pagode",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Pagode da Nicole ocupa o Mirante Esperia para uma celebração de nove horas na virada de 2026 para 2027. A programação começa às 20h, com recepção gastronômica, e segue até as 5h da manhã de 1º de janeiro. A proposta reúne o universo do pagode e uma estrutura de alimentação em diferentes etapas. O jantar está previsto entre 22h e 23h30, com opções como moqueca de peixe, fraldinha braseada e massas. Depois da virada, o serviço contempla sobremesas, lanches da madrugada e café da manhã das 4h às 5h. O evento anuncia também bebidas incluídas nas condições do ingresso. Os detalhes de atrações e modalidades devem ser conferidos na bilheteria, que concentra as informações do produtor. SERVIÇO Data: 31 de dezembro de 2026 e 1º de janeiro de 2027 Horário: 20h00 às 05h00 de 1º de janeiro Local: Mirante Esperia Endereço: Rua Marechal Leitão de Carvalho, 65, São Paulo - SP, Brasil Ingressos: Consulte os lotes na Sympla. Informações e ingressos: https://www.sympla.com.br/evento/pagode-da-nicole-reveillon-em-sp/3663867",
+      "categoria": "festas",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-31-pagode-da-nicole-prepara-reveillon-no-mirante-es",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "title": "Réveillon Agrada Gregos 2027 terá nove horas de pop e funk na Audio, em São Paulo",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "time_known": false,
+      "venue": "Audio, Av. Francisco Matarazzo, 694, Água Branca, São Paulo - SP",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/reveillon-agrada-gregos-2027-tera-nove-horas-de-pop-e-funk-na-audio-em-sao-paulo",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/26AG_Agrada_Reveillon_V1_05AGO26_CAPA_qapo32.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A Audio, na Água Branca, será palco do Réveillon Agrada Gregos, festa que ocupa a noite de 31 de dezembro e avança até as 6h do primeiro dia de 2027. A programação combina pop, funk e apresentações de dança, com um…"
+      },
+      "tags": [
+        "shows",
+        "funk",
+        "festa-popular",
+        "medio"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Audio, na Água Branca, será palco do Réveillon Agrada Gregos, festa que ocupa a noite de 31 de dezembro e avança até as 6h do primeiro dia de 2027. A programação combina pop, funk e apresentações de dança, com um show do projeto Agrada Gregos e discotecagem ao longo da madrugada. Entre os nomes divulgados estão Andria, Wagner Geyer, Alvye, Dan e Jay Franchini. O público poderá escolher entre a pista, com consumo cobrado separadamente, e o mezanino, que inclui alimentação e bebidas conforme as condições do ingresso. A organização prevê contagem regressiva para a virada e informa que a programação gastronômica pode sofrer alterações. O evento é destinado a maiores de 18 anos. A produção também divulga modalidades de cortesia para públicos específicos, com regras e prazos próprios, além de uma área reservada a pessoas com deficiência. Os detalhes devem ser conferidos na bilheteria antes da visita. SERVIÇO Data: 31 de dezembro de 2026 a 1º de janeiro de 2027 Horário: 21h00 às 06h00 Local: Audio Endereço: Av. Francisco Matarazzo, 694, Água Branca, São Paulo - SP Ingressos: Valores variam por setor e lote. Informações e ingressos: https://shotgun.live/pt-br/events/reveillon-agrada-gregos-2027",
+      "categoria": "shows",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-agrada-gregos-2027-tera-nove-horas-de-",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ],
+      "capacidade": 3000
+    },
+    {
+      "title": "Bixiga terá Réveillon com axé, brega, piseiro e brasilidades no Mundo Pensante",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "time_known": false,
+      "venue": "Mundo Pensante, Rua Treze de Maio, 830, Bela Vista, São Paulo - SP",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 70"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/bixiga-tera-reveillon-com-axe-brega-piseiro-e-brasilidades-no-mundo-pensante",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/WhatsApp_Image_2026-10-28_at_15.57.50_lrzjao.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Mundo Pensante, no Bixiga, prepara uma passagem de ano dedicada à diversidade da música brasileira e latino-americana. O Reveião Tropicaos começa às 21h de 31 de dezembro e se estende até as 6h de 1º de janeiro, com…"
+      },
+      "tags": [
+        "shows",
+        "eletronica",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Mundo Pensante, no Bixiga, prepara uma passagem de ano dedicada à diversidade da música brasileira e latino-americana. O Reveião Tropicaos começa às 21h de 31 de dezembro e se estende até as 6h de 1º de janeiro, com DJs do coletivo Calefação Tropicaos e convidados. A seleção musical anunciada mistura diferentes gerações de canções brasileiras com remixes, brega, piseiro, axé e sonoridades latinas. O formato de pista privilegia a circulação entre gêneros e oferece uma alternativa às festas centradas exclusivamente em música eletrônica ou em grandes shows. A organização informa que a venda antecipada termina uma hora antes da abertura e que os valores de portaria mudam conforme o horário. Aniversariantes de 30 e 31 de dezembro e de 1º de janeiro têm uma condição especial de entrada até as 23h, sujeita à lotação. A festa é restrita a maiores de 18 anos, com apresentação de documento. SERVIÇO Data: 31 de dezembro de 2026 a 1º de janeiro de 2027 Horário: 21h00 às 06h00 Local: Mundo Pensante Endereço: Rua Treze de Maio, 830, Bela Vista, São Paulo - SP Ingressos: Lotes anunciados a partir de R$ 70, sujeitos à disponibilidade. Informações e ingressos: https://shotgun.live/pt-br/events/31-12-reveiao-tropicaos-no-mundo-pensante-26",
+      "categoria": "shows",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-31-bixiga-tera-reveillon-com-axe-brega-piseiro-e-br",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "title": "Réveillon 2027 terá DJ internacional e três pistas no High Club, em São Paulo",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "time_known": false,
+      "venue": "High Club, Rua João Rudge, 115, Casa Verde, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "Pista R$ 120 + taxa; camarote R$ 330 + taxa (lotes consultados). Informações e ingressos:"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/reveillon-2027-tera-dj-internacional-e-tres-pistas-no-high-club-em-sao-paulo",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/2facf2b1004f329ef1b8b7d33450126259491d6bd31572b0a3bc952da30f0878.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A Casa Verde entra no roteiro das festas de Ano Novo com a edição de Réveillon da High Club, que começa às 21h de 31 de dezembro. A programação eletrônica reúne o DJ israelense Tomer Maizner e nomes como Las Bibas,…"
+      },
+      "tags": [
+        "eletronica",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Casa Verde entra no roteiro das festas de Ano Novo com a edição de Réveillon da High Club, que começa às 21h de 31 de dezembro. A programação eletrônica reúne o DJ israelense Tomer Maizner e nomes como Las Bibas, VMC, Rosane Amaral e Ohanna em apresentação conjunta com Milla Brianezi. A pista ao ar livre terá Leiloca Pantoja, Meyer e Alexandre Bispo, enquanto uma extensão da festa a partir das 8h prevê Jota Netto e Yago Loureço. A produção anuncia fogos à meia-noite. O público poderá optar pelo ingresso de pista ou pelo mezanino VIP, com serviço de bebidas das 22h às 6h e petiscos em horário delimitado. O encerramento geral não foi informado. SERVIÇO Data: 31 de dezembro de 2026 e 1º de janeiro de 2027 Horário: 21h00 (encerramento não confirmado) Local: High Club Endereço: Rua João Rudge, 115, Casa Verde, São Paulo - SP, Brasil Ingressos: Pista R$ 120 + taxa; camarote R$ 330 + taxa (lotes consultados). Informações e ingressos: https://www.ingresse.com/amissa-reveillon-high-2027/",
+      "categoria": "festas",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-2027-tera-dj-internacional-e-tres-pist",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "title": "Sampa Festival prepara Réveillon com pagode, sertanejo e show de fogos no Canindé",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "time_known": false,
+      "venue": "Sonora Garden, Rua Comendador Nestor Pereira, 33, Canindé, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/sampa-festival-prepara-reveillon-com-pagode-sertanejo-e-show-de-fogos-no-caninde",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/a983f2abdb175e3d5cbf21d9b1afe738c37762a2cba173bc7adf873497a36fc1.webp",
+      "organizer": "",
+      "description": {
+        "pt": "O complexo do Canindé receberá o Réveillon Sampa Festival, com programação musical que atravessa diferentes ritmos brasileiros. Nuwance, Matheuzinho e o bloco Vou de Taxi estão entre as atrações anunciadas, ao lado dos…"
+      },
+      "tags": [
+        "shows",
+        "pagode",
+        "eletronica",
+        "festa-popular",
+        "festival-musica"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O complexo do Canindé receberá o Réveillon Sampa Festival, com programação musical que atravessa diferentes ritmos brasileiros. Nuwance, Matheuzinho e o bloco Vou de Taxi estão entre as atrações anunciadas, ao lado dos DJs Gabbo Venutti e Victor Bauer. O repertório passa pelo pagode, sertanejo, sucessos nostálgicos e música eletrônica. A festa acontece no Sonora Garden, espaço com áreas abertas e cobertas, e prevê uma celebração de meia-noite com efeitos visuais e fogos. A proposta gastronômica é de serviço durante toda a noite, em formato de coquetel. A bilheteria exibe abertura às 21h, mas o cartaz indica 20h30 às 5h30. A descrição da venda contém referências à edição anterior; recomenda-se confirmar o horário e o cardápio atual com a produção. SERVIÇO Data: 31 de dezembro de 2026 e 1º de janeiro de 2027 Horário: 21h00 às 05h30 de 1º de janeiro Local: Sonora Garden Endereço: Rua Comendador Nestor Pereira, 33, Canindé, São Paulo - SP, Brasil Ingressos: Consulte os lotes na Ticket360. Informações e ingressos: https://www.ticket360.com.br/evento/32943/ingressos-para-reveillon-sampa-festival-2027",
+      "categoria": "shows",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-31-sampa-festival-prepara-reveillon-com-pagode-sert",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "title": "Mirante Congonhas terá Réveillon com música ao vivo e gastronomia no 11º andar",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "time_known": false,
+      "venue": "Mirante Congonhas, Av. Washington Luís, 6675, Campo Belo, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 750"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/mirante-congonhas-tera-reveillon-com-musica-ao-vivo-e-gastronomia-no-11o-andar",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/e7774badbec340f0d332a64a066e201fd07d36de60a41f00b70462fa378c1e9c.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A festa VIVA ocupará o rooftop do Mirante Congonhas na virada para 2027, com atrações musicais e uma experiência gastronômica assinada pelo chef Filipe Leite, dos restaurantes Vista e Selvagem Ibirapuera. Entre os…"
+      },
+      "tags": [
+        "shows",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A festa VIVA ocupará o rooftop do Mirante Congonhas na virada para 2027, com atrações musicais e uma experiência gastronômica assinada pelo chef Filipe Leite, dos restaurantes Vista e Selvagem Ibirapuera. Entre os destaques estão a banda Supernova, na celebração dos 15 anos do The Sailor, e o DJ Gasparian, ligado ao projeto We Love Flash. O serviço inclui ceia, estações de comida e petiscos ao longo da noite. As mesas altas serão destinadas a apoio, sem a proposta de jantar individual à mesa. O evento se estende das 21h às 6h e prevê serviço de valet. A produção informa entrada gratuita até os nove anos, desconto de 50% entre dez e quinze e valor integral a partir dos dezesseis. Consulte as condições atuais na bilheteria. SERVIÇO Data: 31 de dezembro de 2026 e 1º de janeiro de 2027 Horário: 21h00 às 06h00 de 1º de janeiro Local: Mirante Congonhas Endereço: Av. Washington Luís, 6675, Campo Belo, São Paulo - SP, Brasil Ingressos: Lotes anunciados a partir de R$ 750 + taxa; consulte disponibilidade. Informações e ingressos: https://www.ingresse.com/reveillon-viva-mirante-congonhas-2027/",
+      "categoria": "shows",
+      "bairro": "Ibirapuera",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-31-mirante-congonhas-tera-reveillon-com-musica-ao-v",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "title": "Réveillon com tributo a Bon Jovi e clássicos do rock agita o Itaim Bibi",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "time_known": false,
+      "venue": "Bar Charles Edward, Rua Miriti, s/n, Itaim Bibi, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "2º lote: R$ 280 + R$ 33,60 de taxa (pista). Informações e ingressos:"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/reveillon-com-tributo-a-bon-jovi-e-classicos-do-rock-agita-o-itaim-bibi",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/449a4ac9436bf0f77b991bb69a18374dce1b9f333488f2021bdc6d51df82ba2b.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Bar Charles Edward transforma a virada de 2026 para 2027 em uma noite dedicada ao rock. A programação começa às 21h e reúne duas bandas, além de discotecagem nos intervalos. Às 22h30, These Days apresenta seu tributo…"
+      },
+      "tags": [
+        "eletronica",
+        "rock",
+        "festa-popular",
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Bar Charles Edward transforma a virada de 2026 para 2027 em uma noite dedicada ao rock. A programação começa às 21h e reúne duas bandas, além de discotecagem nos intervalos. Às 22h30, These Days apresenta seu tributo a Bon Jovi, revisitando os sucessos do grupo norte-americano. Depois da meia-noite, às 1h30, a Rolls Rock assume o palco com clássicos do gênero. DJ Branca fica responsável pela música entre as apresentações. A casa anuncia uma bebida de boas-vindas para quem chegar até as 23h. O ingresso de pista é em pé e o acesso é destinado a maiores de 18 anos. O horário final não foi publicado. A programação é uma alternativa para quem busca celebrar o Ano Novo ao som de bandas, em vez de uma festa exclusivamente eletrônica. SERVIÇO Data: 31 de dezembro de 2026 e 1º de janeiro de 2027 Horário: 21h00 (encerramento não confirmado) Local: Bar Charles Edward Endereço: Rua Miriti, s/n, Itaim Bibi, São Paulo - SP, Brasil Ingressos: 2º lote: R$ 280 + R$ 33,60 de taxa (pista). Informações e ingressos: https://www.clubedoingresso.com/evento/reveilloncharlesedward",
+      "categoria": "festas",
+      "bairro": "Itaim Bibi",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-com-tributo-a-bon-jovi-e-classicos-do-",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "title": "High Line anuncia Réveillon com escola de samba, DJs e ceia em Pinheiros",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "time_known": false,
+      "venue": "High Line Bar, Rua Girassol, 144, Pinheiros, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "Lotes consultados de R$ 450 e R$ 550 esgotados; verifique eventual reabertura. Informações e ingressos:"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/high-line-anuncia-reveillon-com-escola-de-samba-djs-e-ceia-em-pinheiros",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/e465148efce0e19af87d0ebbbcf8d97be9777632e20d309a859e00b75305bb96.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O High Line prepara uma virada com música brasileira, gastronomia e atividades para diferentes idades. A programação anunciada inclui uma escola de samba e os DJs Fernando Sommer e Rodrigo Costa. A celebração começa às…"
+      },
+      "tags": [
+        "samba-roda",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O High Line prepara uma virada com música brasileira, gastronomia e atividades para diferentes idades. A programação anunciada inclui uma escola de samba e os DJs Fernando Sommer e Rodrigo Costa. A celebração começa às 21h na Rua Girassol, em Pinheiros. Além da ceia, o evento prevê atividades como árvore dos desejos, espaço de fotografias, massagem, cartomante e recreação infantil. A organização informa meia-entrada para crianças de seis a dez anos e exige documento original com foto. O cardápio divulgado contempla petiscos, entradas e pratos, incluindo algumas opções vegetais. Atenção: na consulta de 2 de dezembro, os lotes exibidos estavam esgotados. Confirme se houve nova liberação antes de planejar a visita. O horário de encerramento não foi confirmado. SERVIÇO Data: 31 de dezembro de 2026 e 1º de janeiro de 2027 Horário: 21h00 (encerramento não confirmado) Local: High Line Bar Endereço: Rua Girassol, 144, Pinheiros, São Paulo - SP, Brasil Ingressos: Lotes consultados de R$ 450 e R$ 550 esgotados; verifique eventual reabertura. Informações e ingressos: https://www.ingresse.com/reveillon-2027/",
+      "categoria": "festas",
+      "bairro": "Pinheiros",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-31-high-line-anuncia-reveillon-com-escola-de-samba-",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "title": "Mahau terá Réveillon com samba, fogos e café da manhã na Vila Nova Conceição",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "time_known": false,
+      "venue": "Mahau Restaurante e Bar, Rua Professor Atílio Innocenti, 160, Vila Nova Conceição, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/mahau-tera-reveillon-com-samba-fogos-e-cafe-da-manha-na-vila-nova-conceicao",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/e9732e69cc83da89affddb32b209084a0558c051c0303761c3dd23671449637c.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Mahau anuncia uma festa que combina apresentações musicais e gastronomia durante oito horas, das 21h de 31 de dezembro às 5h da manhã seguinte. Samba Pocket Show, Bruno Liano e Heddy Henrell aparecem entre as…"
+      },
+      "tags": [
+        "shows",
+        "samba-roda",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Mahau anuncia uma festa que combina apresentações musicais e gastronomia durante oito horas, das 21h de 31 de dezembro às 5h da manhã seguinte. Samba Pocket Show, Bruno Liano e Heddy Henrell aparecem entre as atrações da programação, que também prevê fogos na passagem de ano. A cozinha estará presente em diferentes momentos: petiscos na recepção, pratos principais e saladas a partir das 23h, sobremesas durante a madrugada e café da manhã a partir das 4h. Entre as opções divulgadas estão salmão grelhado, risoto de brie e ravióli de búfala. A proposta permite acompanhar a contagem regressiva e continuar a celebração até o amanhecer, no mesmo endereço. Consulte a bilheteria para verificar preços e condições de acesso. SERVIÇO Data: 31 de dezembro de 2026 e 1º de janeiro de 2027 Horário: 21h00 às 05h00 de 1º de janeiro Local: Mahau Restaurante e Bar Endereço: Rua Professor Atílio Innocenti, 160, Vila Nova Conceição, São Paulo - SP, Brasil Ingressos: Consulte os lotes na Sympla. Informações e ingressos: https://www.sympla.com.br/evento/reveillon-mahau-2027/3610550",
+      "categoria": "shows",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-31-mahau-tera-reveillon-com-samba-fogos-e-cafe-da-m",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "title": "Rooftop City anuncia Réveillon com música ao vivo e DJ na City América",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "time_known": false,
+      "venue": "Rooftop City, Avenida do Anastácio, 1521, City América, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "Faixa consultada de R$ 190 a R$ 350, conforme lote e setor. Informações e ingressos:"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/rooftop-city-anuncia-reveillon-com-musica-ao-vivo-e-dj-na-city-america",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/2f7365c245f358cfd10bad524ad712085863070f82960926807d19a2005550b7.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A City América também terá programação de Ano Novo. O Rooftop City anuncia uma celebração que começa às 21h de 31 de dezembro e se estende, segundo o cartaz, até as 4h de 1º de janeiro. A proposta reúne música ao vivo,…"
+      },
+      "tags": [
+        "shows",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A City América também terá programação de Ano Novo. O Rooftop City anuncia uma celebração que começa às 21h de 31 de dezembro e se estende, segundo o cartaz, até as 4h de 1º de janeiro. A proposta reúne música ao vivo, DJ e serviço de alimentação e bebidas. A festa acontece na Avenida do Anastácio e é destinada ao público adulto, com classificação de 18 anos informada na bilheteria. É uma opção para quem prefere celebrar na região noroeste de São Paulo em vez de se deslocar até o centro. Os valores variam de acordo com o lote e a modalidade escolhida. Os nomes dos artistas não foram confirmados nas informações consultadas; acompanhe os canais do espaço para detalhes da programação. SERVIÇO Data: 31 de dezembro de 2026 e 1º de janeiro de 2027 Horário: 21h00 às 04h00 de 1º de janeiro Local: Rooftop City Endereço: Avenida do Anastácio, 1521, City América, São Paulo - SP, Brasil Ingressos: Faixa consultada de R$ 190 a R$ 350, conforme lote e setor. Informações e ingressos: https://www.clubedoingresso.com/evento/reveillon2027-rooftopcity",
+      "categoria": "shows",
+      "bairro": "Centro",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-31-rooftop-city-anuncia-reveillon-com-musica-ao-viv",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "title": "Fabiana Bombom comanda roda de samba na virada do ano na Vila Madalena",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "time_known": false,
+      "venue": "Coringa Mada, Rua Luís Murat, 370, Vila Madalena, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/fabiana-bombom-comanda-roda-de-samba-na-virada-do-ano-na-vila-madalena",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/28b6802243281dea4e1f70c26f607548f9fc34f15e270cdb235f872c83e4f149.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O projeto Samba do Sol dedica sua festa de Ano Novo ao samba de raiz no Coringa Mada, na Vila Madalena. Fabiana Bombom está anunciada no cartaz da roda de samba, que divide a programação com DJs ao longo da madrugada.…"
+      },
+      "tags": [
+        "samba-roda",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O projeto Samba do Sol dedica sua festa de Ano Novo ao samba de raiz no Coringa Mada, na Vila Madalena. Fabiana Bombom está anunciada no cartaz da roda de samba, que divide a programação com DJs ao longo da madrugada. O encontro integra a trajetória do projeto, que promove apresentações de música popular brasileira em diferentes espaços da capital. A organização prevê ingressos individuais e modalidades com mesas, cuja localização é definida por ordem de chegada. A proposta privilegia a pista, onde o público pode cantar e dançar durante a roda. A bilheteria informa início às 21h e encerramento às 6h, embora o texto do produtor mencione 7h. Confirme o horário final antes do evento. As modalidades e os valores podem mudar conforme o lote. SERVIÇO Data: 31 de dezembro de 2026 e 1º de janeiro de 2027 Horário: 21h00 às 06h00 de 1º de janeiro Local: Coringa Mada Endereço: Rua Luís Murat, 370, Vila Madalena, São Paulo - SP, Brasil Ingressos: Consulte os lotes na Sympla. Informações e ingressos: https://www.sympla.com.br/evento/samba-do-sol-reveillon-2027/3658116",
+      "categoria": "festas",
+      "bairro": "Vila Madalena",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-31-fabiana-bombom-comanda-roda-de-samba-na-virada-d",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
     },
     {
       "title": "Lauryn Hill e Wyclef Jean — 30 Years of The Score",

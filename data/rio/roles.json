@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "events": [
     {
       "title": "Entrada Oficial para o Estádio do Maracanã",
@@ -1182,6 +1182,22 @@
           "depois": "2026-12-02",
           "fonte": "agendacultural:vivo-rio",
           "data": "2026-12-02",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-03T16:00:00-03:00",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-03",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-03",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-03",
           "aplicado": false
         }
       ],
@@ -3761,6 +3777,50 @@
       ]
     },
     {
+      "title": "Cabelo por Zerbini – Ocupação na MMM Galeria",
+      "start": "2026-12-03T10:00:00-03:00",
+      "end": "2027-02-05T18:30:00-03:00",
+      "time_known": true,
+      "venue": "Cidade das Artes",
+      "address": "Av. das Américas, 5300 - Barra da Tijuca, Rio de Janeiro, 5300, Rio de Janeiro - Rio de Janeiro",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/events/cabelo-por-zerbini-ocupacao-na-mmm-galeria",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/Cabelo_2026_xilogravura_credito-MMM-Galeria.jpeg",
+      "organizer": "",
+      "description": {
+        "pt": "Cabelo e Luiz Zerbini, dois expoentes da arte contemporânea brasileira, inauguram um projeto expositivo inédito na Maneco Müller: Multiplo Galeria, no Leblon. Profundos conhecedores e admiradores da obra um do outro, a…"
+      },
+      "tags": [
+        "samba-roda",
+        "funk",
+        "mostras",
+        "medio"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Cabelo e Luiz Zerbini, dois expoentes da arte contemporânea brasileira, inauguram um projeto expositivo inédito na Maneco Müller: Multiplo Galeria, no Leblon. Profundos conhecedores e admiradores da obra um do outro, a dupla apresenta “Ouro, madeira, velhos, flores, criancinhas e cachorros”, uma ocupação com obras de diferentes fases e linguagens de Cabelo selecionadas por Zerbini. A ideia, do próprio Zerbini, é levar o público ao universo poético de um artista multilinguagem, com uma produção de grande relevância que atravessa pintura, desenho, impressão, performance e música. A abertura acontece no dia 3 de dezembro, quinta-feira, às 18h. A ocupação reúne trabalhos de diferentes épocas e linguagens de Cabelo, artista com uma obra singular, que mistura referências da vida carioca — a noite, o samba, o funk — com a espiritualidade. Ousada e provocativa, sua produção une o sagrado e o profano, o real e o fantástico, o prosaico e o alucinante, numa expressão de seu compromisso com a arte e de sua visão crítica da sociedade. Entre os trabalhos inéditos, estão 25 desenhos em pastel oleoso sobre papel japonês, além de grafite, e, também, nanquim sobre tecido, que marcam o retorno recente do artista a essa técnica. A mostra traz, ainda, monotipias de xilogravura, acompanhadas de suas matrizes. Outro destaque é o conjunto importante de esculturas em bronze, ferro e pedra-sabão. “Cabelo é um dos melhores artistas brasileiros. Tenho uma admiração enorme pelo trabalho dele. É pintor, escultor, poeta, músico, um artista completo. O trabalho dele ainda não é reconhecido da maneira como deveria”, afirma Zerbini. Segundo Maneco Müller, sócio da galeria, o texto crítico escrito pelo artista-curador para a ocupação é uma obra à parte. “Zerbini optou pela poesia e criou um texto belíssimo, inspirado, de grande sensibilidade e verdade. É a criação de uma obra para falar de outra obra”, atesta ele. A música, outro elo entre os dois artistas, dá nome à ocupação. O título combina referências a duas canções: “Velhos, Flores, Criancinhas e Cachorros”, de Jorge Ben, e “O ouro e a madeira”, de Ederaldo Gentil. “A ocupação é uma espécie de parceria musical. Vamos espalhando as notas pela galeria”, diz Cabelo, colaborador frequente do Chelpa Ferro, coletivo de arte sonora criado por Zerbini, Barrão e Sergio Mekler. A mostra na MMM Galeria pode ser visitada até o dia 5 de fevereiro, de segunda a sexta-feira, das 10h às 18h30 (sábados, sob agendamento), com entrada franca .",
+      "categoria": "festas",
+      "bairro": "Leblon",
+      "source": "Agenda Cultural RJ — Grátis",
+      "fonte": "agendacultural:gratuitos",
+      "via": "feed",
+      "id": "2026-12-03-cabelo-por-zerbini-ocupacao-na-mmm-galeria",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ],
+      "capacidade": 1200
+    },
+    {
       "title": "Fale INGLÊS e PORTUGUÊS.  NOVO DIA e HORA. MESMO BAR na PRAIA do LEME",
       "start": "2026-12-03T15:15:00-03:00",
       "end": "2026-12-03T17:05:00-03:00",
@@ -4158,6 +4218,47 @@
       }
     },
     {
+      "title": "Leo Gandelman lança álbum Cosmos em show no Teatro AXIA Casa Grande",
+      "start": "2026-12-03T20:30:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Teatro AXIA Casa Grande, Avenida Afrânio de Melo Franco, 290, loja A, Leblon, Rio de Janeiro, RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/leo-gandelman-lanca-album-cosmos-em-show-no-teatro-axia-casa-grande",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/leo-gandelman-eventim-profile.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O saxofonista Leo Gandelman apresenta seu novo álbum de composições próprias, Cosmos, nesta quinta-feira, 3 de dezembro, no Teatro AXIA Casa Grande, no Leblon. A apresentação marca o retorno do músico à criação de um…"
+      },
+      "tags": [
+        "shows",
+        "palestras"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O saxofonista Leo Gandelman apresenta seu novo álbum de composições próprias, Cosmos, nesta quinta-feira, 3 de dezembro, no Teatro AXIA Casa Grande, no Leblon. A apresentação marca o retorno do músico à criação de um disco autoral de inéditas, 14 anos após o lançamento de Vip Vop, de 2012. O projeto explora uma vertente mais contemplativa da música instrumental, com atenção ao diálogo entre os instrumentos e aos espaços que se abrem entre as frases musicais. A parceria com o baixista Frederico Heliodoro está na origem de parte importante do repertório, que inclui as faixas Cosmos, Alienígena e Órbita. Para a apresentação carioca, o saxofonista divide o palco com Eduardo Farias nos teclados, André Vasconcellos no baixo e Vitor Vieira na bateria. A formação ao vivo oferece ao público a possibilidade de conhecer o material recém-lançado em uma configuração diferente da gravação de estúdio. Nascido no Rio de Janeiro, Gandelman construiu uma trajetória que conecta jazz, música instrumental e MPB. Sua formação e suas colaborações com artistas brasileiros ajudaram a consolidar o saxofone como elemento central de sua identidade musical. O lançamento no Leblon representa um novo capítulo dessa trajetória, agora voltado à composição. Serviço Data: 3 de dezembro de 2026, às 20h30. Abertura: 19h30. Classificação: 14 anos; a partir de 10 anos com responsável, conforme regras da bilheteria. Ingressos: consulte os setores e valores disponíveis na Eventim. Site oficial: https://www.teatroaxiacasagrande.com.br/programacao/detalhes/leo-gandelman-cosmos/ Local: Teatro AXIA Casa Grande, Avenida Afrânio de Melo Franco, 290, loja A, Leblon, Rio de Janeiro, RJ Bilheteria oficial: https://www.eventim.com.br/artist/teatro-axia-casa-grande/cosmos-leo-gandelman-4287121/",
+      "categoria": "shows",
+      "bairro": "Leblon",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-03-leo-gandelman-lanca-album-cosmos-em-show-no-teat",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
       "title": "Exposição coloca em diálogo arte, história e justiça",
       "start": "2026-12-04T09:00:00-03:00",
       "end": "2026-12-04T17:00:00-03:00",
@@ -4236,6 +4337,46 @@
           "fonte": "agendacultural:shows",
           "via": "feed",
           "data": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "title": "Rapper, advogada, professora: 48 mulheres lançam seus livros na Academia Brasileira de Letras",
+      "start": "2026-12-04T15:00:00-03:00",
+      "end": "2026-12-04T18:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/events/rapper-advogada-professora-48-mulheres-lancam-seus-livros-na-academia-brasileira-de-letras",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/capa-livro-Ivonete.jpeg",
+      "organizer": "",
+      "description": {
+        "pt": "Projeto Vozes nas Quebradas - Mulheres que Escrevem celebra a produção literária de autoras de diferentes regiões do Rio em tarde de autógrafos Quarenta e oito mulheres, 48 livros e muitas histórias que agora chegam ao…"
+      },
+      "tags": [
+        "palestras"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Projeto Vozes nas Quebradas - Mulheres que Escrevem celebra a produção literária de autoras de diferentes regiões do Rio em tarde de autógrafos Quarenta e oito mulheres, 48 livros e muitas histórias que agora chegam ao público. Esse é o resultado do projeto Vozes nas Quebradas – Mulheres que Escrevem, iniciativa do Instituto Odeon que, ao longo de 2026, ofereceu formação literária gratuita a mulheres de diferentes regiões do Rio de Janeiro, com atenção especial às moradoras das periferias. Os livros serão lançados em uma tarde de autógrafos no dia 4 de dezembro (sexta-feira), das 15h às 18h, na Academia Brasileira de Letras - ABL, no Centro do Rio. O evento celebra a conclusão de um percurso de formação e a chegada destas autoras ao universo editorial. A iniciativa conta com patrocínio da Google, por meio da Lei Federal de Incentivo à Cultura e realizado pelo Instituto Odeon, tem a parceria da Academia Brasileira de Letras. A proposta do projeto parte de uma questão fundamental: embora as mulheres representem a maior parcela da população brasileira e tenham presença expressiva entre os leitores, ainda enfrentam desigualdades no acesso aos espaços de publicação, circulação e reconhecimento literário. Historicamente, suas experiências e narrativas nem sempre encontraram as mesmas oportunidades de chegar aos livros e conquistar visibilidade. O Vozes nas Quebradas nasceu justamente para contribuir com a transformação desse cenário, oferecendo ferramentas para que mulheres possam desenvolver seus projetos de escrita e ocupar o lugar de protagonistas de suas próprias histórias. \"Grande parte dos textos reunidos nesta coleção nasce da escrita de si. São lembranças, experiências, afetos, perdas, violências, encontros, famílias, maternidades, territórios, desejos e reinvenções que chegam à página atravessados pela experiência de cada autora. Mas acredito ser um equívoco compreender essa escrita como um gesto individual\", comenta Drica Moraes, coordenadora do curso. A partir do conceito de escrevivência, criado pela escritora Conceição Evaristo, ela destaca a dimensão coletiva dessa produção: \"Na escrevivência, vida e escrita se atravessam. O sujeito escreve a partir de sua experiência, mas esse 'eu' nunca existe sozinho. Ele traz consigo uma história familiar, um território, uma condição social, uma memória coletiva. Talvez seja por isso que, quando uma mulher escreve 'eu', muitas vezes escutamos e lemos um 'nós'\". Selecionadas por meio de edital, as 48 participantes tiveram acesso a aulas, oficinas, mentorias, encontros semanais na ABL e a um clube de leitura, além de receberem bolsa-auxílio durante o período de formação. Mulheres de diferentes idades, territórios e trajetórias, com experiências e repertórios diversos, compartilharam reflexões e desenvolveram seus próprios projetos literários. Muitas estreiam agora como autoras, com livros de diferentes gêneros literários publicados pela editora Malê, dando um passo importante em suas trajetórias na literatura. Vânia Chavão, participante do curso que aguarda ansiosamente o lançamento de seu primeiro livro, destaca a importância dos exercícios de escrita e leitura coletiva. \"Para nós, mulheres negras e periféricas, é essencial a troca, a escuta e o depoimento de outras mulheres. Isso engrandece muito a nossa escrita. Além disso, a mentoria foi sensacional. Com ela, consegui lapidar minhas obras\", completa. Para Carlos Gradim, diretor-presidente do Instituto Odeon, o projeto representa uma oportunidade de ampliar os espaços de expressão e reconhecimento dessas autoras. \"O Vozes nas Quebradas nasceu do reconhecimento da potência das histórias das mulheres. Não pretendemos 'dar voz' a essas novas escritoras, porque isso elas sempre tiveram. Nossa intenção foi criar condições para que suas vozes encontrassem formação, elaboração, escuta, publicação e circulação. Deslocar mulheres que tantas vezes foram tomadas como objeto de discursos produzidos por outros para o lugar de sujeitos da própria história.\" Ao reunir formação crítica, leitura, reflexão cultural e criação autoral, o projeto chega ao seu encerramento com um resultado concreto: 48 livros que expressam diferentes experiências, memórias e visões de mundo. Mais do que a conclusão de um curso, a publicação marca o início de novas trajetórias literárias e amplia a presença de mulheres na produção e na circulação de livros. O patrocínio ao projeto integra a estratégia contínua de investimento social do Google no Brasil por meio de leis de incentivo. O objetivo é apoiar iniciativas que promovem impacto concreto na base da sociedade, fomentando a educação, a cultura e a equidade. “Para o Google, a cultura e a educação são motores poderosos de transformação social. Apoiar o projeto 'Vozes nas Quebradas', realizado pelo Instituto Odeon, reflete o nosso compromisso de longo prazo em investir no potencial humano e garantir que mulheres de diferentes realidades tenham as ferramentas necessárias para construir seus próprios caminhos”, afirma Ednaldo Silveira, diretor financeiro sênior do Google Brasil ”, afirma Ednaldo Silveira, diretor financeiro sênior do Google Brasil",
+      "categoria": "cultura",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Grátis",
+      "fonte": "agendacultural:gratuitos",
+      "via": "feed",
+      "id": "2026-12-04-rapper-advogada-professora-48-mulheres-lancam-se",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-12-03"
         }
       ]
     },
@@ -5008,6 +5149,49 @@
       }
     },
     {
+      "title": "Feijoada do Thiago Soares leva pagode à Cidade do Samba no Rio",
+      "start": "2026-12-05T13:00:00-03:00",
+      "end": "2026-12-05T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Cidade do Samba, Rua Rivadávia Corrêa, 60, Gamboa, Rio de Janeiro, RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 70"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/feijoada-do-thiago-soares-leva-pagode-a-cidade-do-samba-no-rio",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/71616a.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O cantor Thiago Soares promove sua feijoada no sábado, 5 de dezembro, na Cidade do Samba, na região portuária do Rio de Janeiro. A programação reúne música e gastronomia a partir das 13h e integra o calendário de…"
+      },
+      "tags": [
+        "shows",
+        "samba-roda",
+        "pagode",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O cantor Thiago Soares promove sua feijoada no sábado, 5 de dezembro, na Cidade do Samba, na região portuária do Rio de Janeiro. A programação reúne música e gastronomia a partir das 13h e integra o calendário de encontros dedicados ao samba e ao pagode na cidade. O formato de feijoada musical aproxima duas tradições presentes na cultura carioca: a convivência em torno da mesa e a música ao vivo. A escolha da Cidade do Samba como cenário também reforça a conexão com a cultura popular, em uma região conhecida pela atividade das escolas de samba e pela preparação do Carnaval. O evento tem entrada restrita a maiores de 18 anos. A refeição é comercializada separadamente do ingresso e tem horário próprio de serviço, entre 14h e 16h. Quem pretende participar do almoço deve, portanto, organizar a chegada dentro desse intervalo. A bilheteria anuncia modalidades individuais e camarote para grupos. Há opção de ingresso solidário mediante entrega de um quilo de alimento, além da meia-entrada legal e do ingresso integral. Os preços podem variar com a disponibilidade e estão sujeitos às taxas da plataforma. Serviço Data: 5 de dezembro, a partir das 13h. Feijoada: das 14h às 16h, vendida separadamente. Classificação: 18 anos. Ingressos anunciados: R$ 70 (meia ou solidária), R$ 140 (inteira), camarote para 10 pessoas por R$ 1.500; taxas quando aplicáveis. Local: Cidade do Samba, Rua Rivadávia Corrêa, 60, Gamboa, Rio de Janeiro, RJ Bilheteria oficial: https://www.bilheteriadigital.com/feijoada-do-thiago-soares-05-de-dezembro",
+      "categoria": "shows",
+      "bairro": "Gamboa",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-05-feijoada-do-thiago-soares-leva-pagode-a-cidade-d",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
       "title": "Jazz Proibidão — edição 10 (grátis, local secreto)",
       "start": "2026-12-05T18:00:00-03:00",
       "end": "2026-12-05T20:00:00-03:00",
@@ -5147,13 +5331,21 @@
           "fonte": "agendacultural:shows",
           "via": "feed",
           "data": "2026-12-01"
+        },
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-12-03"
         }
       ],
       "resumo": {
         "pt": "Jazz Proibidão terá uma edição especial gratuita e de quantidade limitada no Rio de Janeiro, em 5 de dezembro de 2026, das 18h às 20h. O local é secreto e as reservas ainda não foram liberadas.",
         "en": "Jazz Proibidão holds a special free edition in Rio de Janeiro on December 5, 2026, from 6pm to 8pm. Tickets are free but limited, the venue is secret, and reservations have not yet opened.",
         "es": "Jazz Proibidão realiza una edición especial gratuita en Río de Janeiro el 5 de diciembre de 2026, de 18h a 20h. Las entradas son gratuitas y limitadas, el lugar es secreto y las reservas aún no están abiertas."
-      }
+      },
+      "urls": [
+        "https://agendaculturalriodejaneiro.com/events/jazz-proibidao-anuncia-edicao-gratuita-em-dezembro-no-rio"
+      ]
     },
     {
       "title": "Clássicos do Brasil: Paulo Ricardo, Fábio Jr. e Roupa Nova",
@@ -5515,6 +5707,47 @@
       ]
     },
     {
+      "title": "Salgueiro recebe a Grande Rio em noite de samba na quadra do Andaraí",
+      "start": "2026-12-05T20:30:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Quadra do Salgueiro, Rua Silva Teles, 104, Andaraí, Rio de Janeiro, RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/salgueiro-recebe-a-grande-rio-em-noite-de-samba-na-quadra-do-andarai",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/18-11-2026_10-42-13.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Acadêmicos do Salgueiro recebe o Acadêmicos do Grande Rio no sábado, 5 de dezembro, em uma edição do projeto Salgueiro Convida. O encontro acontece na quadra da escola, no Andaraí, a partir das 20h30, e reúne duas…"
+      },
+      "tags": [
+        "samba-roda",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Acadêmicos do Salgueiro recebe o Acadêmicos do Grande Rio no sábado, 5 de dezembro, em uma edição do projeto Salgueiro Convida. O encontro acontece na quadra da escola, no Andaraí, a partir das 20h30, e reúne duas agremiações de destaque do Carnaval carioca. A programação coloca em evidência o universo das escolas de samba fora do período dos desfiles. As quadras funcionam como espaços de encontro entre componentes, torcedores e visitantes, onde a música e a convivência fazem parte da preparação cultural para o Carnaval. A presença da Grande Rio na casa do Salgueiro aproxima duas comunidades tradicionais da festa e permite ao público acompanhar esse intercâmbio em um ambiente diferente da Marquês de Sapucaí. Para moradores e visitantes interessados na cultura do samba, o encontro constitui uma oportunidade de frequentar um espaço ligado à vida cotidiana das escolas. Com a aproximação do verão, as agendas das agremiações ganham intensidade. O evento tem venda antecipada pela Guichê Web, onde estão disponíveis as informações sobre os ingressos e as condições de acesso à quadra. Serviço Data: sábado, 5 de dezembro de 2026. Horário: 20h30. Ingressos: consulte os valores e lotes na Guichê Web. Local: Quadra do Salgueiro, Rua Silva Teles, 104, Andaraí, Rio de Janeiro, RJ Bilheteria oficial: https://www.guicheweb.com.br/salgueiro-convida-grande-rio_57027",
+      "categoria": "festas",
+      "bairro": "Andaraí",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-05-salgueiro-recebe-a-grande-rio-em-noite-de-samba-",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
       "title": "Thiaguinho — Bem Black no Espaço Hall",
       "start": "2026-12-05T21:00:00-03:00",
       "end": null,
@@ -5734,7 +5967,10 @@
         "pt": "A Bridge BR Tour de SVRVRV chega ao Rio de Janeiro em 5 de dezembro de 2026, das 22h às 00h, com encontro na Praça XV de Novembro, Centro. Há pré-inscrição pelo Shotgun; os ingressos ainda não foram liberados.",
         "en": "SVRVRV's Bridge BR Tour comes to Rio de Janeiro on December 5, 2026, from 10 PM to midnight, meeting at Praça XV de Novembro, downtown. Pre-registration is open on Shotgun; tickets have not been released yet.",
         "es": "La Bridge BR Tour de SVRVRV llega a Río de Janeiro el 5 de diciembre de 2026, de 22:00 a 00:00, con encuentro en la Praça XV de Novembro, centro. Hay preinscripción en Shotgun; las entradas aún no están a la venta."
-      }
+      },
+      "urls": [
+        "https://agendaculturalriodejaneiro.com/events/svrvrv-leva-bridge-br-tour-a-praca-xv-em-dezembro"
+      ]
     },
     {
       "title": "Tangerina x Thoy — Fiesta Latina Rio Mix Brasil",
@@ -5965,6 +6201,52 @@
       "id": "2026-12-05-maracatu"
     },
     {
+      "title": "INNSPIRE Rio Festival reúne respiração, música e bem-estar em dia gratuito na Lagoa",
+      "start": "2026-12-06T08:00:00-03:00",
+      "end": "2026-12-06T16:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/events/innspire-rio-festival-reune-respiracao-musica-e-bem-estar-em-dia-gratuito-na-lagoa",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/Adriana-Zabeo-2-scaled.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Rio de Janeiro recebe, no domingo, 6 de dezembro, a primeira edição do INNSPIRE Rio Festival. Das 8h às 16h, o Quiosque Vidah Gastro Lounge, na Lagoa Rodrigo de Freitas, será palco de uma programação gratuita que…"
+      },
+      "tags": [
+        "eletronica",
+        "festival-musica"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Rio de Janeiro recebe, no domingo, 6 de dezembro, a primeira edição do INNSPIRE Rio Festival. Das 8h às 16h, o Quiosque Vidah Gastro Lounge, na Lagoa Rodrigo de Freitas, será palco de uma programação gratuita que reúne práticas de respiração, meditação, sound healing, dança, yoga, rodas de debate e apresentações musicais.   A proposta do festival é promover experiências coletivas que estimulem a conexão com o corpo, a presença e as relações humanas. Ao longo do dia, atividades conduzidas por profissionais de diferentes áreas se alternam com momentos de escuta, movimento, troca e convivência.   A programação reúne facilitadores e profissionais ligados ao bem-estar, ao autoconhecimento e à expressão corporal. Adriana Zabeo, fundadora da Zabeo Visual Design e realizadora do festival, conduz a vivência de breathwork. Nanda Capobianco fica à frente da Meditação pela Paz e participa das rodas de debate ao lado de Hugo Lopes, que também conduz as sessões de sound healing e as apresentações musicais. À tarde, Pri Bretas comanda as atividades de Ecstatic Dance e DJ set, enquanto Lívia Lobo conduz a prática de Yoga Regenerativa.   Para participar, é necessário realizar o cadastro pelo site do festival e indicar as atividades de interesse. A organização recomenda levar água, usar roupas confortáveis e proteção solar. Para as práticas de yoga e meditação, os participantes podem levar seus próprios tapetes. A orientação é respeitar os limites individuais e seguir as instruções dos facilitadores durante as atividades.   A programação divulgada é preliminar e está sujeita a alterações. Os horários atualizados e o formulário de inscrição estão disponíveis em innspire.rio/rio.   O INNSPIRE Rio Festival tem patrocínio da Prefeitura da Cidade do Rio de Janeiro, por meio da Secretaria Municipal de Cultura, e da DNV, com recursos da Lei Municipal de Incentivo à Cultura – Lei do ISS. A realização é das agências Trinity e Zabeo Visual Design.   Legenda foto: Adriana Zabeo Crédito: Divulgação Programação 8h15–8h45 | Breathwork | Adriana Zabeo 9h15–10h15 | Meditação pela Paz | Nanda Capobianco 10h15–11h | Sound healing | Hugo Lopes 11h–11h30 | Roda de debate e apresentação musical | Nanda Capobianco e Hugo Lopes 13h–14h | Ecstatic Dance + DJ Pri Bretas | Pri Bretas 14h15–15h15 | Yoga Regenerativa | Lívia Lobo 15h15–16h | Apresentação musical e roda de debate | Hugo Lopes e Nanda Capobianco Recepção e boas-vindas a partir das 8h. Programação sujeita a alterações. Serviço Evento: INNSPIRE Rio Festival, primeira edição Data: domingo, 6 de dezembro Horário: das 8h às 16h Local: Quiosque Vidah Gastro Lounge, Avenida Epitácio Pessoa, Quiosque 6, Lagoa Rodrigo de Freitas, Rio de Janeiro Entrada: gratuita Cadastro e informações: https://innspire.rio/rio Instagram: @innspire.rio",
+      "categoria": "festas",
+      "bairro": "Lagoa",
+      "source": "Agenda Cultural RJ — Grátis",
+      "fonte": "agendacultural:gratuitos",
+      "via": "feed",
+      "id": "2026-12-06-innspire-rio-festival-reune-respiracao-musica-e-",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-12-03"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
       "title": "Céu na Terra — ensaios abertos na Fundição Progresso",
       "start": "2026-12-06T11:00:00-03:00",
       "end": "2026-12-13T15:30:00-03:00",
@@ -6049,6 +6331,48 @@
           "fonte": "meetup:clubepoliglotarj",
           "via": "feed",
           "data": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "title": "Donada recebe Grupo Clareou em tarde de pagode no Shopping Metropolitano",
+      "start": "2026-12-06T14:00:00-03:00",
+      "end": "2026-12-06T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Shopping Metropolitano Barra, Avenida Embaixador Abelardo Bueno, 1300, Barra Olímpica, Rio de Janeiro, RJ, 22775-040",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 25"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/donada-recebe-grupo-clareou-em-tarde-de-pagode-no-shopping-metropolitano",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2021/11/gabriel-rissi-JoJuM-n20zo-unsplash-e1636655168259.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Grupo Clareou é atração da edição de Donada marcada para domingo, 6 de dezembro, no Shopping Metropolitano Barra, na Barra Olímpica. A festa começa às 14h e apresenta uma programação centrada no pagode, com…"
+      },
+      "tags": [
+        "pagode",
+        "festa-popular",
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Grupo Clareou é atração da edição de Donada marcada para domingo, 6 de dezembro, no Shopping Metropolitano Barra, na Barra Olímpica. A festa começa às 14h e apresenta uma programação centrada no pagode, com participação de convidados. O grupo ocupa o centro da proposta musical anunciada para a tarde de domingo. O encontro se insere na tradição dos eventos de pagode que combinam apresentações ao vivo e espaços de convivência, oferecendo uma alternativa de lazer para quem está na Zona Oeste do Rio. A divulgação oficial anuncia mais de três horas de pagode. O evento tem classificação livre, segundo a página de venda. A organização disponibiliza uma modalidade de cortesia condicionada ao ingresso até as 18h30, além de diferentes categorias pagas. É necessário obter o ingresso correspondente e observar as condições de entrada, inclusive o horário limite da cortesia. O público deve consultar a bilheteria antes de sair de casa, pois as condições dependem da disponibilidade dos lotes. A opção gratuita não significa acesso irrestrito em qualquer horário. Serviço Data: 6 de dezembro de 2026. Horário: a partir das 14h. Classificação: livre. Ingressos: cortesia com ingresso e entrada até 18h30, conforme disponibilidade; ingresso pago anunciado a R$ 25 (meia) ou R$ 50 (inteira), além de modalidades VIP e eventuais taxas. Local: Shopping Metropolitano Barra, Avenida Embaixador Abelardo Bueno, 1300, Barra Olímpica, Rio de Janeiro, RJ, 22775-040 Bilheteria oficial: https://www.bilheteriadigital.com/donada-clareou-06-de-dezembro",
+      "categoria": "festas",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-06-donada-recebe-grupo-clareou-em-tarde-de-pagode-n",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-03"
         }
       ]
     },
@@ -6189,6 +6513,47 @@
         }
       ],
       "capacidade": 10000
+    },
+    {
+      "title": "Moacyr Franco recebe Elymar Santos em show no Teatro Città, na Barra da Tijuca",
+      "start": "2026-12-06T18:00:00-03:00",
+      "end": "2026-12-06T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Teatro Città, Avenida das Américas, 700, Barra da Tijuca, Rio de Janeiro, RJ, 22640-100",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/moacyr-franco-recebe-elymar-santos-em-show-no-teatro-citta-na-barra-da-tijuca",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/MOACYRFRANCO-TEATROCITTA-EVENTIM-PROFILE-V2.png",
+      "organizer": "",
+      "description": {
+        "pt": "Moacyr Franco apresenta um espetáculo que revisita sua trajetória artística no domingo, 6 de dezembro, no Teatro Città, na Barra da Tijuca. A noite tem participação especial de Elymar Santos, anunciada na divulgação do…"
+      },
+      "tags": [
+        "shows",
+        "festival-musica"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Moacyr Franco apresenta um espetáculo que revisita sua trajetória artística no domingo, 6 de dezembro, no Teatro Città, na Barra da Tijuca. A noite tem participação especial de Elymar Santos, anunciada na divulgação do evento, e reúne música e histórias de uma carreira que atravessa diferentes linguagens do entretenimento brasileiro. Cantor, compositor, ator e humorista, Moacyr Franco tornou-se conhecido por trabalhos na música popular e por personagens da televisão. Sua atuação também chegou ao cinema: em 2011, recebeu reconhecimento no Festival de Gramado pelo trabalho em O Palhaço. O formato do show aproxima suas experiências artísticas, com um repertório de sucessos e momentos dedicados às histórias acumuladas ao longo dos anos. A presença de Elymar Santos acrescenta ao programa outro intérprete associado à tradição da canção romântica brasileira. A apresentação começa às 18h, com abertura do teatro uma hora antes. A classificação livre permite a presença de diferentes gerações, inclusive famílias interessadas em acompanhar ao vivo artistas que fizeram parte da história da música e da televisão do país. Serviço Data: domingo, 6 de dezembro de 2026. Horário: 18h; abertura às 17h. Classificação indicativa: livre. Ingressos: consulte os setores e valores disponíveis na Eventim. Local: Teatro Città, Avenida das Américas, 700, Barra da Tijuca, Rio de Janeiro, RJ, 22640-100 Bilheteria oficial: https://www.eventim.com.br/artist/teatro-citta/moacyr-franco-4277165/",
+      "categoria": "shows",
+      "bairro": "Barra da Tijuca",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-06-moacyr-franco-recebe-elymar-santos-em-show-no-te",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
     },
     {
       "title": "Matheus Pessanha — Entrelaçando Sambas e Histórias no Teatro Rival Petrobras",
@@ -6608,6 +6973,94 @@
       }
     },
     {
+      "title": "Assucena e Catto se apresentam no Teatro Nelson Rodrigues em dezembro",
+      "start": "2026-12-09T19:00:00-03:00",
+      "end": "2026-12-09T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Teatro Nelson Rodrigues - CAIXA Cultural, Avenida República do Paraguai, 230, Centro, Rio de Janeiro, RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/assucena-e-catto-se-apresentam-no-teatro-nelson-rodrigues-em-dezembro",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/71976a.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Assucena e Catto têm apresentação marcada para quarta-feira, 9 de dezembro, no Teatro Nelson Rodrigues, da CAIXA Cultural Rio de Janeiro. O encontro está anunciado para as 19h na programação oficial de ingressos do…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Assucena e Catto têm apresentação marcada para quarta-feira, 9 de dezembro, no Teatro Nelson Rodrigues, da CAIXA Cultural Rio de Janeiro. O encontro está anunciado para as 19h na programação oficial de ingressos do espaço, no Centro da cidade. As duas artistas têm trajetórias associadas à renovação da música popular brasileira contemporânea. Assucena desenvolveu trabalhos ligados à interpretação e à composição, incluindo sua passagem pelo grupo As Bahias e a Cozinha Mineira. Catto construiu uma carreira marcada pela interpretação vocal e por projetos que dialogam com a tradição da canção brasileira. A presença de ambas na mesma programação oferece ao público uma oportunidade de acompanhar artistas que exploram diferentes possibilidades expressivas da voz e da música. O repertório específico da apresentação ainda não está detalhado de forma confiável na página de venda. O Teatro Nelson Rodrigues integra a programação cultural da CAIXA na região central do Rio. Para informações atualizadas sobre setores, preços e condições de acesso, o público deve consultar a bilheteria oficial. Serviço Data: quarta-feira, 9 de dezembro de 2026. Horário: 19h. Ingressos: consulte os valores na bilheteria oficial. Local: Teatro Nelson Rodrigues - CAIXA Cultural, Avenida República do Paraguai, 230, Centro, Rio de Janeiro, RJ Bilheteria oficial: https://www.bilheteriadigital.com/assucena-e-catto-09-de-dezembro",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "categoria": "shows",
+      "id": "2026-12-09-assucena-e-catto-se-apresentam-no-teatro-nelson-",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ],
+      "resumo": {
+        "pt": "Assucena e Catto se apresentam no Teatro Nelson Rodrigues (CAIXA Cultural Rio de Janeiro, Centro) na quarta-feira, 9 de dezembro de 2026, às 19h. Os ingressos e valores são consultados na bilheteria oficial.",
+        "en": "Assucena and Catto perform at Teatro Nelson Rodrigues (CAIXA Cultural Rio de Janeiro, downtown) on Wednesday, December 9, 2026, at 7pm. Check ticket prices and access conditions at the official box office.",
+        "es": "Assucena y Catto se presentan en el Teatro Nelson Rodrigues (CAIXA Cultural Río de Janeiro, centro) el miércoles 9 de diciembre de 2026, a las 19 h. Consulte precios y condiciones de acceso en la taquilla oficial."
+      }
+    },
+    {
+      "title": "Premiado na Mostra de Cinema de Tiradentes, filme-diário é exibido de graça em Bangu",
+      "start": "2026-12-10T18:30:00-03:00",
+      "end": "2026-12-10",
+      "time_known": true,
+      "venue": "Areninha Carioca Hermeto Pascoal",
+      "address": "Bangu",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/events/premiado-na-mostra-de-cinema-de-tiradentes-filme-diario-e-exibido-de-graca-em-bangu",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/Wesley-Pereira-de-Castro-Credito-Divulgacao-scaled.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Os diários íntimos gravados durante a pandemia se tornam a base para os filmes “O Futuro é um Vazio” (2020) e “Um Minuto É uma Eternidade para quem Está Sofrendo” (2025), ambos de Wesley Pereira de Castro, diretor…"
+      },
+      "tags": [
+        "lgbtqia",
+        "cineclubes",
+        "festivais",
+        "mostras"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Os diários íntimos gravados durante a pandemia se tornam a base para os filmes “O Futuro é um Vazio” (2020) e “Um Minuto É uma Eternidade para quem Está Sofrendo” (2025), ambos de Wesley Pereira de Castro, diretor sergipano. As exibições gratuitas acontecem no dia 10 de dezembro (quinta-feira), às 18h30, na sala de oficinas do Areninha Carioca Hermeto Pascoal, em Bangu, na Zona Oeste do Rio de Janeiro. Variando entre o bom humor e a tristeza inerente à época de isolamento, os filmes são um retrato do cinema experimental queer, enquanto aborda temáticas como sexualidade e enfrentamento do sofrimento. O longa mais recente, inclusive, teve destaque no circuito de festivais brasileiros, vencendo o Troféu Barroco / Prêmio Aurora na 28ª Mostra de Cinema de Tiradentes no ano passado. Esta é a terceira sessão do Cinema de Cima e a segunda com foco em produções do Nordeste. A primeira, em outubro, foi a do filme “Politiktok”, da Bahia; agora, o diretor sergipano traz em seus dois filmes temáticas pesadas, falando sobre depressão, ideação suicida e intimidade durante a pandemia de Covid-19. O primeiro curta, “O Futuro É um Vazio”, é como uma introdução ao longa-metragem lançado em 2025, trazendo um diário em vídeo gravado por meio de um celular. Já em \"Um Minuto É uma Eternidade para quem Está Sofrendo\", Wesley retorna com os vídeos gravados com o celular, mas desta vez acompanhado na direção por Fábio Rogério, que também foi o montador do filme. Com uma narrativa fragmentada e não linear, o longa ganha edição especial no cineclube, com uma cópia praticamente inédita que conta com uma montagem de 70 minutos, 10 minutos a mais do que na Mostra de Cinema de Tiradentes. O cineclube Cinema de Cima é fruto de uma iniciativa do site Cine Set, com base em Manaus (AM), que privilegia a cobertura do cinema amazônico e durante a iniciativa do cineclube exibirão somente filmes do Norte e Nordeste do país. O cineclube é apoiado pela RioFilme, com recursos da Política Nacional Aldir Blanc (PNAB), de Fomento à Cultura. O cineclube Cinema de Cima traz em sua ficha técnica: Marcos Gabriel Faria (produtor e mediador); Caio Pimenta (programador e editor-chefe do Cine Set); Micaella Martins (produtora assistente, responsável pelo Coletivo Espiral); Fernanda Andrade (produção executiva); Anna Brandão (designer e ilustradora) e Rosita Schaefer (social media e fotógrafa). A assessoria de imprensa é realizada pela Orbe Comunicação. Serviço Cineclube “Cinema de Cima” - 3ª edição Data: 10/12/2026 (quinta-feira) Horário: 18h30 Entrada: gratuita Local: Sala de Oficinas - Areninha Carioca Hermeto Pascoal Endereço: Praça Primeiro de Maio, s/nº - Bangu - Rio de Janeiro/RJ Vagas: 20 participantes Classificação: Livre Telefone: (21) 2437-2651 Acompanhe Instagram cineclube: https://www.instagram.com/cinemadecima Instagram Cine Set: https://www.instagram.com/cineset",
+      "categoria": "festas",
+      "bairro": "Bangu",
+      "source": "Agenda Cultural RJ — Grátis",
+      "fonte": "agendacultural:gratuitos",
+      "via": "feed",
+      "id": "2026-12-10-premiado-na-mostra-de-cinema-de-tiradentes-filme",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
       "title": "Mundo Lingo Rio - Botafogo",
       "start": "2026-12-10T19:00:00-03:00",
       "end": "2026-12-11T05:00:00-03:00",
@@ -7010,7 +7463,12 @@
           "via": "feed",
           "data": "2026-11-25"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Show da banda Capim Limão na Audio Rebel, no Rio de Janeiro, para apresentar o disco \"Do outro lado da avenida\", que marca uma nova fase do grupo. Acontece em 11 de dezembro de 2026, das 20h às 23h.",
+        "en": "Capim Limão performs at Audio Rebel in Rio de Janeiro to present the album \"Do outro lado da avenida\", which marks a new phase for the band. It takes place on December 11, 2026, from 8 pm to 11 pm.",
+        "es": "Concierto de la banda Capim Limão en Audio Rebel, en Río de Janeiro, para presentar el disco \"Do outro lado da avenida\", que marca una nueva etapa del grupo. Será el 11 de diciembre de 2026, de 20:00 a 23:00."
+      }
     },
     {
       "title": "Kid Abelha — Eu Tive Um Sonho na Brava Arena Jockey",
@@ -7269,6 +7727,46 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "title": "Stand-up Clássico do Porão da Comédia",
+      "start": "2026-12-12T08:00:00-03:00",
+      "end": "2026-12-12T22:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 30 (individual), R$ 50 (para 2 pessoas) e R$ 60 (para 3 pessoas) pelo Sympla:"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/stand-up-classico-do-porao-da-comedia",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/2-flyer12.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Porão da Comédia chega a Copacabana para uma noite de stand-up no Espaço Muniz Fiaux · Joia Cultural! No sábado, 12 de dezembro, o grupo carioca apresenta seu show de comédia stand-up no subsolo da Avenida Nossa…"
+      },
+      "tags": [
+        "stand-up"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Porão da Comédia chega a Copacabana para uma noite de stand-up no Espaço Muniz Fiaux · Joia Cultural! No sábado, 12 de dezembro, o grupo carioca apresenta seu show de comédia stand-up no subsolo da Avenida Nossa Senhora de Copacabana, 680, com início às 20h34 e término às 22h. Com: Pierre Rosa, Myka, Léo Ramos e Daniel Orlean. E quanto mais gente, melhor: os ingressos para 2 ou 3 pessoas saem mais baratos por pessoa. Chame os amigos e venha rir com a gente! Ingressos: R$ 30 (individual), R$ 50 (para 2 pessoas) e R$ 60 (para 3 pessoas) pelo Sympla: https://www.sympla.com.br/evento/stand-up-classico-do-porao-da-comedia/3671049 Local: Espaço Muniz Fiaux · Joia Cultural — Av. Nossa Senhora de Copacabana, 680 (subsolo), Copacabana, Rio de Janeiro.",
+      "categoria": "cultura",
+      "bairro": "Copacabana",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-12-stand-up-classico-do-porao-da-comedia",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-03"
         }
       ]
     },
@@ -9072,7 +9570,10 @@
         "pt": "Encontro de corrida no Rio de Janeiro, no Maracanã, às terças e quintas às 19:30. Corrida tranquila, em grupo, com ritmo entre 5:30 e 6:30 por km, para criar o hábito de correr.",
         "en": "Group running meetup in Rio de Janeiro, at the Maracanã, on Tuesdays and Thursdays at 19:30. A relaxed run aimed at building a regular habit, at a pace between 5:30 and 6:30 per km.",
         "es": "Encuentro de running en Río de Janeiro, en el Maracanã, los martes y jueves a las 19:30. Carrera tranquila en grupo, con ritmo entre 5:30 y 6:30 por km, para crear el hábito de correr."
-      }
+      },
+      "urls": [
+        "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/317677731"
+      ]
     },
     {
       "title": "Mundo Lingo Rio - Botafogo",
@@ -10026,6 +10527,52 @@
         "pt": "Encontro literário aberto no Rio de Janeiro, com apresentação dos novos inscritos no grupo. Acontece quinzenalmente às terças, e no encontro serão definidos dias e horários para cada estilo literário e oficinas de escrita criativa.",
         "en": "Open literary meeting in Rio de Janeiro where new group members introduce themselves. It takes place every two weeks on Tuesdays, and attendees will set days and times for each literary style and creative writing workshops.",
         "es": "Encuentro literario abierto en Río de Janeiro para que los nuevos integrantes del grupo se presenten. Se realiza cada quince días los martes; allí se definirán días y horarios para cada estilo literario y talleres de escritura creativa."
+      }
+    },
+    {
+      "title": "Mundo Lingo Botafogo/Humaitá",
+      "start": "2027-01-05T19:00:00-03:00",
+      "end": "2027-01-06T13:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://www.meetup.com/mundo-lingo-rio/events/317588669",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Mundo Lingo Rio de Janeiro 100s of people from around the 🌎 meet weekly to socialise, have a drink, and meet foreign/local people of all ages. It's chilled, fun and free. 🟢 The Flags Place flags on your chest from top…"
+      },
+      "tags": [
+        "idiomas"
+      ],
+      "status": "confirmado",
+      "categoria": "comunidades",
+      "idioma": "multi",
+      "bairro": "Botafogo",
+      "descricao_completa": "Mundo Lingo Rio de Janeiro\n100s of people from around the 🌎 meet weekly to socialise, have a drink, and meet foreign/local people of all ages. It's chilled, fun and free.\n\n🟢 The Flags\nPlace flags on your chest from top to bottom according to fluency. We offer flags from 200+ places.\n\n🟢 Stand to mingle, sit to dwindle!\n\n🗣 Talk about anything you like. You don't have to be an advanced speaker - it's open to everyone!\n\n🛎 Reception 7 - 10pm\nNot obligatory, but arrive at this time if you’re new or want those drinks specials.\n\nConnect with us 👉 mundolingo.org",
+      "source": "Meetup · Mundo Lingo Rio",
+      "fonte": "meetup:mundo-lingo-rio",
+      "via": "feed",
+      "id": "2027-01-05-mundo-lingo-botafogo-humaita",
+      "added": "2026-12-03",
+      "vistos": [
+        {
+          "fonte": "meetup:mundo-lingo-rio",
+          "via": "feed",
+          "data": "2026-12-03"
+        }
+      ],
+      "resumo": {
+        "pt": "Encontro semanal no Rio de Janeiro (Botafogo/Humaitá) para conversar em idiomas e socializar, aberto a todos os níveis e idades, com pessoas de vários países. A recepção é das 19h às 22h, com promoções de bebidas, e a entrada é gratuita.",
+        "en": "Weekly meetup in Rio de Janeiro (Botafogo/Humaitá) where people from many countries socialise and chat in languages, open to all levels and ages. Reception runs 7–10pm, with drink specials; it's free.",
+        "es": "Encuentro semanal en Río de Janeiro (Botafogo/Humaitá) para socializar y conversar en idiomas, abierto a todos los niveles y edades, con personas de varios países. La recepción es de 19:00 a 22:00, con ofertas de bebidas, y es gratuito."
       }
     },
     {
