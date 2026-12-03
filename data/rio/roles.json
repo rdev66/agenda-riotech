@@ -5189,7 +5189,12 @@
           "via": "feed",
           "data": "2026-12-03"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Feijoada musical com o cantor Thiago Soares na Cidade do Samba, no Rio de Janeiro, no sábado, 5 de dezembro, a partir das 13h, com música ao vivo e pagode. Para maiores de 18 anos; a feijoada é vendida à parte, das 14h às 16h.",
+        "en": "Musical feijoada with singer Thiago Soares at Cidade do Samba, Rio de Janeiro, on Saturday, December 5, from 1 pm, with live pagode music. For ages 18 and over; the feijoada is sold separately, from 2 pm to 4 pm.",
+        "es": "Feijoada musical con el cantante Thiago Soares en Cidade do Samba, Río de Janeiro, el sábado 5 de diciembre desde las 13 h, con música pagode en vivo. Solo para mayores de 18 años; la feijoada se vende aparte, de 14 h a 16 h."
+      }
     },
     {
       "title": "Jazz Proibidão — edição 10 (grátis, local secreto)",

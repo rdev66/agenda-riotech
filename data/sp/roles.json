@@ -2490,7 +2490,12 @@
           "via": "feed",
           "data": "2026-12-03"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Dois concertos corais gratuitos de Natal na Casa das Rosas, Avenida Paulista, em São Paulo: Coral da Vila em 19/12, às 16h, e Coral AMIS Morumbi em 20/12, às 15h. Senhas são distribuídas 30 minutos antes.",
+        "en": "Two free Christmas choral concerts at Casa das Rosas on Avenida Paulista, São Paulo: Coral da Vila on 12/19 at 4pm and Coral AMIS Morumbi on 12/20 at 3pm. Tickets are issued 30 minutes before each show.",
+        "es": "Dos conciertos corales navideños gratuitos en Casa das Rosas, Avenida Paulista, São Paulo: Coral da Vila el 19/12 a las 16h y Coral AMIS Morumbi el 20/12 a las 15h. Las entradas se entregan 30 minutos antes."
+      }
     },
     {
       "title": "Jota Quest transforma São Paulo em pista de dança com show dedicado a Tim Maia",
@@ -3240,7 +3245,12 @@
           "via": "feed",
           "data": "2026-12-03"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Réveillon com programação de rock no Bar Charles Edward, no Itaim Bibi (São Paulo), com tributo a Bon Jovi às 22h30 e a banda Rolls Rock à 1h30, além de DJ nos intervalos. Destinado a maiores de 18 anos.",
+        "en": "New Year's Eve rock night at Bar Charles Edward in Itaim Bibi, São Paulo, with a Bon Jovi tribute at 10:30 PM and Rolls Rock at 1:30 AM, plus DJ sets in between. For ages 18 and up.",
+        "es": "Noche de rock de Nochevieja en el Bar Charles Edward, en Itaim Bibi (São Paulo), con un tributo a Bon Jovi a las 22:30 y Rolls Rock a la 1:30, además de DJ entre presentaciones. Solo para mayores de 18 años."
+      }
     },
     {
       "title": "High Line anuncia Réveillon com escola de samba, DJs e ceia em Pinheiros",
@@ -3322,7 +3332,12 @@
           "via": "feed",
           "data": "2026-12-03"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Réveillon no Mahau Restaurante e Bar, na Vila Nova Conceição (São Paulo), com shows de samba, Bruno Liano e Heddy Henrell, fogos na virada e gastronomia das 21h às 5h. Ingressos e lotes estão na Sympla.",
+        "en": "New Year's Eve party at Mahau Restaurante e Bar in Vila Nova Conceição, São Paulo, with samba performances by Samba Pocket Show, Bruno Liano and Heddy Henrell, fireworks at midnight and food from 9 pm to 5 am. Tickets are sold on Sympla.",
+        "es": "Fiesta de Nochevieja en Mahau Restaurante e Bar, en Vila Nova Conceição (São Paulo), con samba, Bruno Liano y Heddy Henrell, fuegos artificiales al cambio de año y gastronomía de 21 h a 5 h. Las entradas se venden en Sympla."
+      }
     },
     {
       "title": "Rooftop City anuncia Réveillon com música ao vivo e DJ na City América",
