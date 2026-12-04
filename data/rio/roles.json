@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "events": [
     {
       "title": "Entrada Oficial para o Estádio do Maracanã",
@@ -4381,6 +4381,45 @@
       ]
     },
     {
+      "title": "Maestro Selvagem",
+      "start": "2026-12-04T15:00:00-03:00",
+      "end": "2026-12-04T16:00:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Madureira",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 15 (inteira) · R$ 7,50 (meia)"
+      },
+      "registration": "ingresso",
+      "url": "https://www.sescrio.org.br/programacao/cultura/maestro-selvagem/#show-sesc-madureira-2026-12-04",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/10/Maestro-Selvagem-scaled.webp",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Teatro no Sesc Madureira."
+      },
+      "tags": [
+        "teatro"
+      ],
+      "categoria": "cultura",
+      "status": "confirmado",
+      "bairro": "Madureira",
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-04-maestro-selvagem",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
       "title": "6ª Mostra de Cinema Árabe Feminino no CCBB Rio",
       "start": "2026-12-04T16:00:00-03:00",
       "end": "2026-12-07T19:31:00-03:00",
@@ -4428,6 +4467,45 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "title": "La strada – Os que Vieram Antes de Nós",
+      "start": "2026-12-04T18:00:00-03:00",
+      "end": "2026-12-06",
+      "time_known": true,
+      "venue": "Sesc Tijuca",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://www.sescrio.org.br/programacao/cultura/la-strada-os-que-vieram-antes-de-nos/#show-sesc-tijuca-2026-12-04",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/10/LA-STRADA-creditos-En-La-Barca-Jacuba-Producoes-Artisticas-scaled.jpg",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Teatro no Sesc Tijuca."
+      },
+      "tags": [
+        "teatro"
+      ],
+      "categoria": "cultura",
+      "status": "confirmado",
+      "bairro": "Tijuca",
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-04-la-strada-os-que-vieram-antes-de-nos",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-04"
         }
       ]
     },
@@ -4508,6 +4586,85 @@
           "fonte": "agendacultural:shows",
           "via": "feed",
           "data": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "title": "Pororoca",
+      "start": "2026-12-04T19:00:00-03:00",
+      "end": "2026-12-06T18:30:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Ginástico",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 50 (inteira) · R$ 25 (meia) · R$ 15 (comerciário)"
+      },
+      "registration": "ingresso",
+      "url": "https://www.sescrio.org.br/programacao/cultura/pororoca/#show-sesc-ginastico-2026-12-04",
+      "image": "https://sescrio.org.br/wp-content/uploads/2026/10/Pororoca-scaled.webp",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Teatro no Sesc Ginástico."
+      },
+      "tags": [
+        "teatro"
+      ],
+      "categoria": "cultura",
+      "status": "confirmado",
+      "bairro": "Centro",
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-04-pororoca",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "title": "Espetáculo “À[e]spera”",
+      "start": "2026-12-04T19:00:00-03:00",
+      "end": "2026-12-06T17:50:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Copacabana",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 40 (inteira) · R$ 20 (meia) · R$ 28 (comerciário)"
+      },
+      "registration": "ingresso",
+      "url": "https://www.sescrio.org.br/programacao/cultura/espetaculo-aespera/#show-sesc-copacabana-2026-12-04",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/11/Aespera-scaled.webp",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Teatro no Sesc Copacabana."
+      },
+      "tags": [
+        "teatro"
+      ],
+      "categoria": "cultura",
+      "status": "confirmado",
+      "bairro": "Copacabana",
+      "idade_minima": 18,
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-04-espetaculo-a-e-spera",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-04"
         }
       ]
     },
@@ -4670,6 +4827,84 @@
         "es": "Guilherme Arantes presenta el espectáculo \"50 Anos-Luz\" el 4 de diciembre de 2026, a las 20h, en Brava Arena Jockey, en Río de Janeiro, con apertura de puertas a las 18h. Clasificación indicativa de 16 años; el repertorio no fue anunciado."
       },
       "capacidade": 7000
+    },
+    {
+      "title": "Espetáculo “{FÉ}STA”",
+      "start": "2026-12-04T20:00:00-03:00",
+      "end": "2026-12-06T19:15:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Copacabana",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 40 (inteira) · R$ 20 (meia) · R$ 28 (comerciário)"
+      },
+      "registration": "ingresso",
+      "url": "https://www.sescrio.org.br/programacao/cultura/espetaculo-festa/#show-sesc-copacabana-2026-12-04",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/11/FEsta-scaled.webp",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Teatro no Sesc Copacabana."
+      },
+      "tags": [
+        "teatro"
+      ],
+      "categoria": "cultura",
+      "status": "confirmado",
+      "bairro": "Copacabana",
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-04-espetaculo-fe-sta",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "title": "A Solidão do Feio",
+      "start": "2026-12-04T20:30:00-03:00",
+      "end": "2026-12-06T20:20:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Copacabana",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 40 (inteira) · R$ 20 (meia) · R$ 28 (comerciário)"
+      },
+      "registration": "ingresso",
+      "url": "https://www.sescrio.org.br/programacao/cultura/a-solidao-do-feio/#show-sesc-copacabana-2026-12-04",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/11/A-solidao-do-feio-scaled.webp",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Teatro no Sesc Copacabana."
+      },
+      "tags": [
+        "teatro"
+      ],
+      "categoria": "cultura",
+      "status": "confirmado",
+      "bairro": "Copacabana",
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-04-a-solidao-do-feio",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
     },
     {
       "title": "Geriatricus — A Caminho da Cura no Qualistage",
@@ -5195,6 +5430,84 @@
         "en": "Musical feijoada with singer Thiago Soares at Cidade do Samba, Rio de Janeiro, on Saturday, December 5, from 1 pm, with live pagode music. For ages 18 and over; the feijoada is sold separately, from 2 pm to 4 pm.",
         "es": "Feijoada musical con el cantante Thiago Soares en Cidade do Samba, Río de Janeiro, el sábado 5 de diciembre desde las 13 h, con música pagode en vivo. Solo para mayores de 18 años; la feijoada se vende aparte, de 14 h a 16 h."
       }
+    },
+    {
+      "title": "Apresentação de dança livre e ballet",
+      "start": "2026-12-05T15:00:00-03:00",
+      "end": "2026-12-05T16:00:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Madureira",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://www.sescrio.org.br/programacao/cultura/apresentacao-de-danca-livre-e-ballet/#show-sesc-madureira-2026-12-05",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/02/ballet.jpg",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Espetáculo de dança no Sesc Madureira."
+      },
+      "tags": [
+        "arte"
+      ],
+      "categoria": "cultura",
+      "status": "confirmado",
+      "bairro": "Madureira",
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-05-apresentacao-de-danca-livre-e-ballet",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "title": "Cadê o Sobrevento?",
+      "start": "2026-12-05T16:00:00-03:00",
+      "end": "2026-12-06T17:16:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Tijuca",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 20 (inteira) · R$ 10 (meia)"
+      },
+      "registration": "ingresso",
+      "url": "https://www.sescrio.org.br/programacao/vem-viver/cade-o-sobrevento/#show-sesc-tijuca-2026-12-05",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/10/Cade-o-sobrevento-scaled.webp",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Teatro no Sesc Tijuca."
+      },
+      "tags": [
+        "teatro"
+      ],
+      "categoria": "cultura",
+      "status": "confirmado",
+      "bairro": "Tijuca",
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-05-cade-o-sobrevento",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
     },
     {
       "title": "Jazz Proibidão — edição 10 (grátis, local secreto)",
@@ -6382,6 +6695,46 @@
       ]
     },
     {
+      "title": "Catumbi 27",
+      "start": "2026-12-06T14:00:00-03:00",
+      "end": "2026-12-06T15:00:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Madureira",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 10 (inteira) · R$ 5 (meia)"
+      },
+      "registration": "ingresso",
+      "url": "https://www.sescrio.org.br/programacao/cultura/catumbi-27/#show-sesc-madureira-2026-12-06",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/08/catumbi-27-scaled.jpg",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Show no Sesc Madureira."
+      },
+      "tags": [
+        "shows"
+      ],
+      "categoria": "shows",
+      "status": "confirmado",
+      "bairro": "Madureira",
+      "idade_minima": 18,
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-06-catumbi-27",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
       "title": "Clássicos do Brasil: Pepeu Gomes, Paralamas do Sucesso e Caetano Veloso",
       "start": "2026-12-06T15:00:00-03:00",
       "time_known": true,
@@ -6608,6 +6961,47 @@
       "capacidade": 400
     },
     {
+      "title": "Show: Padre Omar e Convidado",
+      "start": "2026-12-08T17:00:00-03:00",
+      "end": "2026-12-08T18:10:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Ginástico",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://www.sescrio.org.br/programacao/cultura/show-padre-omar-e-convidado/#show-sesc-ginastico-2026-12-08",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/11/Padre-Omar-scaled.webp",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Show no Sesc Ginástico."
+      },
+      "tags": [
+        "shows",
+        "intimo"
+      ],
+      "categoria": "shows",
+      "status": "confirmado",
+      "bairro": "Centro",
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-08-show-padre-omar-e-convidado",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ],
+      "capacidade": 500
+    },
+    {
       "title": "Mundo Lingo Botafogo/Humaitá",
       "start": "2026-12-08T19:00:00-03:00",
       "end": "2026-12-09T13:00:00-03:00",
@@ -6740,6 +7134,46 @@
         }
       ],
       "descricao_completa": "Literatura Rio de Janeiro\nEncontro literário aberto\nApresentação dos novos inscritos no grupo\nQuinzenalmente às terças.\n\nNeste encontro vamos definir dias e horários para cada estilo literário e oficinas de escrita criativa.\n\nFaremos um grupo (Zap e Telegram) para melhorar nosso contato.\n\nAguardamos vocês!"
+    },
+    {
+      "title": "Nama Pariret – Mawaca em cena",
+      "start": "2026-12-08T19:00:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Tijuca",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 15 (inteira) · R$ 7,50 (meia) · R$ 10,50 (comerciário)"
+      },
+      "registration": "ingresso",
+      "url": "https://www.sescrio.org.br/programacao/vem-viver/nama-pariret-mawaca-em-cena/#show-sesc-tijuca-2026-12-08",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/08/Nama-pariret-mawaca-em-cena-scaled.webp",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Show no Sesc Tijuca."
+      },
+      "tags": [
+        "shows",
+        "intimo"
+      ],
+      "categoria": "shows",
+      "status": "confirmado",
+      "bairro": "Tijuca",
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-08-nama-pariret-mawaca-em-cena",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ],
+      "capacidade": 400
     },
     {
       "title": "Ana Bispo canta Te Amos — 20 anos de carreira no Teatro Rival Petrobras",
@@ -7023,6 +7457,44 @@
       }
     },
     {
+      "title": "Espetáculo “Nasce uma FrankStella”",
+      "start": "2026-12-09T19:00:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Tijuca",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://www.sescrio.org.br/programacao/cultura/espetaculo-nasce-uma-frankstella/#show-sesc-tijuca-2026-12-09",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/11/nasce-uma-frankstella-scaled.jpg",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Teatro no Sesc Tijuca."
+      },
+      "tags": [
+        "teatro"
+      ],
+      "categoria": "cultura",
+      "status": "confirmado",
+      "bairro": "Tijuca",
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-09-espetaculo-nasce-uma-frankstella",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
       "title": "Premiado na Mostra de Cinema de Tiradentes, filme-diário é exibido de graça em Bangu",
       "start": "2026-12-10T18:30:00-03:00",
       "end": "2026-12-10",
@@ -7247,6 +7719,46 @@
       }
     },
     {
+      "title": "Espetáculo “À[e]spera”",
+      "start": "2026-12-10T19:00:00-03:00",
+      "end": "2026-12-13T17:50:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Copacabana",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 40 (inteira) · R$ 20 (meia) · R$ 28 (comerciário)"
+      },
+      "registration": "ingresso",
+      "url": "https://www.sescrio.org.br/programacao/cultura/espetaculo-aespera/#show-sesc-copacabana-2026-12-10",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/11/Aespera-scaled.webp",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Teatro no Sesc Copacabana."
+      },
+      "tags": [
+        "teatro"
+      ],
+      "categoria": "cultura",
+      "status": "confirmado",
+      "bairro": "Copacabana",
+      "idade_minima": 18,
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-10-espetaculo-a-e-spera",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
       "title": "Zé Renato — Celebração, 50 anos de carreira no Teatro Rival Petrobras",
       "start": "2026-12-10T19:30:00-03:00",
       "end": "2026-12-10T20:00:00-03:00",
@@ -7344,6 +7856,45 @@
       }
     },
     {
+      "title": "Encontro de Corais",
+      "start": "2026-12-11T17:00:00-03:00",
+      "end": "2026-12-11T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Cocotá – Biblioteca Euclides da Cunha",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://www.sescrio.org.br/programacao/cultura/encontro-de-corais/#show-sesc-cocota-biblioteca-euclides-da-cunha-2026-12-11",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/11/coral-corais-canto-scaled.jpeg",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Show no Sesc Cocotá – Biblioteca Euclides da Cunha."
+      },
+      "tags": [
+        "shows"
+      ],
+      "categoria": "shows",
+      "status": "confirmado",
+      "bairro": "Ilha do Governador",
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-11-encontro-de-corais",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
       "title": "Tom Ribeira lança o EP “Vovóvovô’’ em show no Cosme Velho",
       "start": "2026-12-11T18:00:00-03:00",
       "end": "2026-12-11T23:00:00-03:00",
@@ -7427,6 +7978,44 @@
           "fonte": "agendacultural:shows",
           "via": "feed",
           "data": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "title": "Música Pulsar: Roberto Menescal e a Bossa Nova",
+      "start": "2026-12-11T19:00:00-03:00",
+      "time_known": true,
+      "venue": "Arte Sesc",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://www.sescrio.org.br/programacao/cultura/roberto-menescal-e-a-bossa-nova/#show-arte-sesc-2026-12-11",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/11/Roberto-Menescal-e-a-Bossa-Nova-scaled.webp",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Show no Arte Sesc."
+      },
+      "tags": [
+        "shows"
+      ],
+      "categoria": "shows",
+      "status": "confirmado",
+      "bairro": "Flamengo",
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-11-musica-pulsar-roberto-menescal-e-a-bossa-nova",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-04"
         }
       ]
     },
@@ -8055,6 +8644,45 @@
           "fonte": "agendacultural:shows",
           "via": "feed",
           "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title": "Cadê o Sobrevento?",
+      "start": "2026-12-12T16:00:00-03:00",
+      "end": "2026-12-13T17:16:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Tijuca",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 20 (inteira) · R$ 10 (meia)"
+      },
+      "registration": "ingresso",
+      "url": "https://www.sescrio.org.br/programacao/vem-viver/cade-o-sobrevento/#show-sesc-tijuca-2026-12-12",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/10/Cade-o-sobrevento-scaled.webp",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Teatro no Sesc Tijuca."
+      },
+      "tags": [
+        "teatro"
+      ],
+      "categoria": "cultura",
+      "status": "confirmado",
+      "bairro": "Tijuca",
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-12-cade-o-sobrevento",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-04"
         }
       ]
     },
@@ -8878,6 +9506,84 @@
       },
       "urls": [
         "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/317584733"
+      ]
+    },
+    {
+      "title": "Fausto Fawcett apresenta o show Animakina",
+      "start": "2026-12-15T19:00:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Tijuca",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 15 (inteira) · R$ 7,50 (meia) · R$ 10,50 (comerciário)"
+      },
+      "registration": "ingresso",
+      "url": "https://www.sescrio.org.br/programacao/cultura/sesc-teresopolis-fausto-fawcett/#show-sesc-tijuca-2026-12-15",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/07/Fausto-Fawcett-Em-Animakina-scaled.jpg",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Show no Sesc Tijuca."
+      },
+      "tags": [
+        "shows",
+        "intimo"
+      ],
+      "categoria": "shows",
+      "status": "confirmado",
+      "bairro": "Tijuca",
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-15-fausto-fawcett-apresenta-o-show-animakina",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ],
+      "capacidade": 400
+    },
+    {
+      "title": "Apresentação da Turma de Canto e Coral de 2026",
+      "start": "2026-12-16T11:00:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Botafogo – Biblioteca Machado de Assis",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://www.sescrio.org.br/programacao/cultura/apresentacao-da-turma-de-canto-e-coral-de-2026/#show-sesc-botafogo-biblioteca-machado-de-assis-2026-12-16",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/11/coral-corais-canto-scaled.jpeg",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Show no Sesc Botafogo – Biblioteca Machado de Assis."
+      },
+      "tags": [
+        "shows"
+      ],
+      "categoria": "shows",
+      "status": "confirmado",
+      "bairro": "Botafogo",
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-16-apresentacao-da-turma-de-canto-e-coral-de-2026",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
       ]
     },
     {
@@ -11692,6 +12398,45 @@
         }
       ],
       "id": "2027-02-08-baile-da-syon-carnaval"
+    },
+    {
+      "title": "Conversas com a Terra",
+      "start": "2027-02-14T19:00:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Madureira",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://www.sescrio.org.br/programacao/cultura/conversas-com-a-terra/#show-sesc-madureira-2027-02-14",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/10/Maos-que-Cultivam-Transformacao-scaled.jpeg",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Exposição no Sesc Madureira."
+      },
+      "tags": [
+        "exposicoes"
+      ],
+      "categoria": "cultura",
+      "status": "confirmado",
+      "bairro": "Madureira",
+      "idade_minima": 18,
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2027-02-14-conversas-com-a-terra",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
     },
     {
       "title": "Jack Johnson - SURFILMUSIC Tour",
