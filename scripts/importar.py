@@ -8,9 +8,10 @@ Fontes:
   --fontes fontes.json calendários iCal e páginas listadas no repositório
 
 Na agenda Rolês cada fonte precisa passar em robots.txt e, se for página, no ToS.
-Entra iCal ou schema.org/Event em JSON-LD. A única exceção de HTML é «artigo_agenda»:
-artigo de agenda de turnês internacionais, lido uma vez por semana (segunda-feira,
-«frequencia»: «semanal») só para fatos. Sem Instagram, Facebook ou WhatsApp de terceiros.
+Entra iCal ou schema.org/Event em JSON-LD. Exceções de HTML, só para fatos:
+«artigo_agenda» (turnês internacionais, uma vez por semana, segunda-feira,
+«frequencia»: «semanal») e «sesc» (programação do Sesc RJ pelo ajax que o
+próprio site usa, todo dia). Sem Instagram, Facebook ou WhatsApp de terceiros.
 
 Regras:
   - Nunca sobrescreve um campo já preenchido à mão: só completa campos vazios.
@@ -66,6 +67,7 @@ import urllib.request
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+import sesc
 import validar
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -304,6 +306,18 @@ def clean_url(url: str) -> str:
 def fetch(url: str, timeout: int = 20) -> str:
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "pt-BR,pt;q=0.9,en;q=0.8"})
     with urllib.request.urlopen(req, timeout=timeout) as r:  # noqa: S310 (URLs públicas de eventos)
+        charset = r.headers.get_content_charset() or "utf-8"
+        return r.read().decode(charset, errors="replace")
+
+
+def fetch_form(url: str, campos: dict, timeout: int = 25, referer: str | None = None) -> str:
+    """POST de formulário, o mesmo tipo que a página do Sesc manda ao ajax."""
+    headers = {"User-Agent": UA, "Accept-Language": "pt-BR,pt;q=0.9,en;q=0.8",
+               "Content-Type": "application/x-www-form-urlencoded"}
+    if referer:
+        headers["Referer"] = referer
+    req = urllib.request.Request(url, data=urllib.parse.urlencode(campos).encode(), headers=headers)
+    with urllib.request.urlopen(req, timeout=timeout) as r:  # noqa: S310
         charset = r.headers.get_content_charset() or "utf-8"
         return r.read().decode(charset, errors="replace")
 
@@ -772,6 +786,8 @@ def fonte_aceitavel(fonte: dict, robots: str, corpo: str, termos: str | None = N
         if "BEGIN:VCALENDAR" in (corpo or ""):
             return True, "iCal"
         return False, "a resposta não é um iCal"
+    if tipo == "sesc":
+        return True, "programação do Sesc"
     if jsonld_events(corpo or ""):
         return True, "JSON-LD"
     if re.search(r"text/calendar|\.ics\b|api\.lu\.ma/ics", corpo or "", re.I):
@@ -3450,6 +3466,84 @@ def mesmo_show_internacional(new: dict, e: dict) -> bool:
     return ini_a <= fim_b and ini_b <= fim_a
 
 
+def coletar_sesc(fonte: dict, cidade: dict, hoje: dt.date) -> tuple[list[dict], list[str]]:
+    """Lê a programação do Sesc se o robots.txt deixar o ajax que a página usa."""
+    nome = fonte.get("nome") or fonte.get("id") or "Sesc"
+    url = str(fonte.get("url") or "")
+    if not _host(url).endswith("sescrio.org.br"):
+        return [], [f"⚠️ Fonte «{nome}»: a URL não é do sescrio.org.br"]
+    corpo, motivo = ler_permitido(url)
+    if motivo:
+        return [], [f"⚠️ Fonte «{nome}»: {motivo}"]
+    partes = urllib.parse.urlsplit(url)
+    robots_url = urllib.parse.urlunsplit((partes.scheme or "https", partes.netloc, "/robots.txt", "", ""))
+    try:
+        robots = fetch(robots_url)
+    except Exception as exc:  # noqa: BLE001
+        return [], [f"⚠️ Fonte «{nome}»: robots.txt falhou: {exc.__class__.__name__}"]
+    ok, motivo_ajax = robots_permite(robots, "/wp-admin/admin-ajax.php")
+    if not ok:
+        return [], [f"⚠️ Fonte «{nome}»: {motivo_ajax}"]
+    ajax = urllib.parse.urlunsplit((partes.scheme or "https", partes.netloc, "/wp-admin/admin-ajax.php", "", ""))
+    nonce = sesc.nonce(corpo or "")
+    cartoes: list[dict] = []
+    vistos: set[str] = set()
+    avisos_ajax: list[str] = []
+    for pagina in range(1, sesc.MAX_PAGINAS + 1):
+        if pagina > 1:
+            time.sleep(0.25)
+        try:
+            html_lista = fetch_form(
+                ajax,
+                {"action": "filtro_ajax_programacoes", "paged": str(pagina), "wpnonce": nonce},
+                referer=url,
+            )
+        except Exception as exc:  # noqa: BLE001
+            avisos_ajax = [f"⚠️ Fonte «{nome}»: o ajax da programação parou na página {pagina} ({exc.__class__.__name__})"]
+            break
+        lote = sesc.cartoes(html_lista)
+        if not lote:
+            break
+        novos = 0
+        for cartao in lote:
+            if cartao["url"] in vistos:
+                continue
+            vistos.add(cartao["url"])
+            cartoes.append(cartao)
+            novos += 1
+        if novos == 0:
+            break
+    eventos: list[dict] = []
+    n_fora = n_cat = n_online = 0
+    abertas = 0
+    for cartao in cartoes:
+        if not sesc.alguma_unidade_no_rio(cartao.get("unidades") or []):
+            n_fora += 1
+            continue
+        if abertas >= sesc.MAX_FICHAS:
+            break
+        if abertas:
+            time.sleep(0.4)
+        abertas += 1
+        try:
+            ficha = fetch(cartao["url"])
+        except Exception:  # noqa: BLE001
+            continue
+        lidos, motivos = sesc.eventos_da_pagina(ficha, cartao["url"], hoje, cidade)
+        for item in motivos:
+            if "fora do município" in item:
+                n_fora += 1
+            elif item.endswith("online"):
+                n_online += 1
+            else:
+                n_cat += 1
+        eventos.extend(lidos)
+    return eventos, avisos_ajax + [
+        f"Sesc RJ: {len(eventos)} rolês; {n_fora} fora do município do Rio; "
+        f"{n_cat} fora da categoria; {n_online} online."
+    ]
+
+
 def fonte_na_vez(fonte: dict, hoje: dt.date, todas: bool = False) -> bool:
     """«frequencia»: «semanal» roda só na segunda-feira, salvo com --todas-frequencias."""
     if todas or str(fonte.get("frequencia") or "").lower() != "semanal":
@@ -3546,6 +3640,14 @@ def _importar_para_cidade(
             if parar_luma and _e_luma(f.get("url")):
                 continue
             if agenda == "roles":
+                if f.get("tipo") == "sesc":
+                    lidos, avisos = coletar_sesc(f, cidade, today)
+                    report.extend(avisos)
+                    for ev in lidos:
+                        _marcar_fonte(ev, f)
+                        aplicar_padrao(ev, f, hint)
+                        candidates.append((ev.get("url") or f["url"], ev, None))
+                    continue
                 if f.get("tipo") == "artigo_agenda":
                     corpo_fonte, motivo = ler_artigo(f["url"])
                     if motivo:

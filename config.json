@@ -75,7 +75,7 @@
         "Vargem Grande",
         "Vargem Pequena"
       ],
-      "nota_recintos": "Capacidades aproximadas (pessoas). Só para marcar o tamanho do rolê: massivo (≥20000), grande (5000–19999), médio (1000–4999) ou íntimo (<1000).",
+      "nota_recintos": "Capacidades aproximadas (pessoas), inclusive teatro e arena do Sesc. Só para marcar o tamanho do rolê: massivo (≥20000), grande (5000–19999), médio (1000–4999) ou íntimo (<1000).",
       "recintos": {
         "maracana": 78000,
         "estadio do maracana": 78000,
@@ -107,7 +107,10 @@
         "cidade das artes": 1200,
         "audio rio": 3000,
         "d-edge rio": 1500,
-        "riocentro": 20000
+        "riocentro": 20000,
+        "sesc copacabana": 600,
+        "sesc tijuca": 400,
+        "sesc ginastico": 500
       },
       "ativo": true
     },
