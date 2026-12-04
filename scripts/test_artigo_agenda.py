@@ -280,6 +280,53 @@ class TestGratuitosPorTitulo(unittest.TestCase):
         self.assertFalse(importar.fora_do_tema_roles("Oratório de Natal de Bach — concerto gratuito na Tijuca"))
         self.assertFalse(importar.fora_do_tema_roles("Orquestra toca Natal na Igreja da Candelária"))
 
+    def test_cantata_no_texto_nao_tira_concerto_das_fontes_gratis(self):
+        """A exclusão de cantata olha o texto inteiro. No Grátis, o título de concerto manda."""
+        titulo = "Oratório de Natal de Bach — concerto gratuito na Tijuca"
+        desc = "As três primeiras cantatas do Oratório de Natal de Johann Sebastian Bach."
+        blob = f"{titulo}\n{desc}"
+        for fonte_id in ("agendacultural:gratuitos", "agendacultural:sp-gratuitos"):
+            with self.subTest(fonte=fonte_id):
+                tags, categoria = importar.classificar_roles(blob, titulo=titulo)
+                ev = {
+                    "title": titulo,
+                    "tags": tags,
+                    "categoria": categoria,
+                    "description": {"pt": desc},
+                }
+                entra = importar.aplicar_padrao(ev, self.fontes[fonte_id], None)
+                self.assertTrue(entra)
+                self.assertEqual(ev["categoria"], "shows")
+                self.assertIn("shows", ev["tags"])
+        orquestra = "Orquestra toca Natal na Igreja da Candelária"
+        tags, categoria = importar.classificar_roles(
+            f"{orquestra}\nCantata de Natal com a orquestra.", titulo=orquestra,
+        )
+        ev = {
+            "title": orquestra,
+            "tags": tags,
+            "categoria": categoria,
+            "description": {"pt": "Cantata de Natal com a orquestra."},
+        }
+        entra = importar.aplicar_padrao(ev, self.fontes["agendacultural:sp-gratuitos"], None)
+        self.assertTrue(entra)
+        self.assertEqual(ev["categoria"], "shows")
+        shopping = {
+            "title": "Concerto de Natal no Shopping Leblon",
+            "tags": [],
+            "categoria": None,
+            "description": {"pt": "Cantata de Natal no shopping."},
+            "venue": "Shopping Leblon",
+        }
+        self.assertFalse(importar.aplicar_padrao(shopping, self.fontes["agendacultural:gratuitos"], None))
+        outra = {
+            "title": titulo,
+            "tags": [],
+            "categoria": None,
+            "description": {"pt": desc},
+        }
+        self.assertFalse(importar.aplicar_padrao(outra, self.fontes["agendacultural:fim-de-semana"], None))
+
     def test_stand_up_nao_vira_shows(self):
         entra, ev = self.classificar("agendacultural:gratuitos", "Renato Albani apresenta novo show de comédia")
         self.assertTrue(entra)

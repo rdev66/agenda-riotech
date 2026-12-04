@@ -2844,14 +2844,34 @@ def _aplicar_regras_titulo(ev: dict, fonte: dict) -> bool:
     return False
 
 
+# Só as fontes Grátis. Concerto no título não cai na exclusão de Natal.
+_FONTES_GRATIS_POR_TITULO = frozenset({
+    "agendacultural:gratuitos",
+    "agendacultural:sp-gratuitos",
+})
+_RE_CONCERTO_NO_TITULO = re.compile(r"\b(?:concertos?|orquestras?|oratorio)\b")
+
+
+def _titulo_e_concerto_fora_de_shopping(ev: dict) -> bool:
+    """Concerto, oratório ou orquestra no título, e o rolê não é em shopping."""
+    titulo = _sem_acento(str(ev.get("title") or ""))
+    if not _RE_CONCERTO_NO_TITULO.search(titulo):
+        return False
+    return "shopping" not in _sem_acento(_texto_do_evento(ev))
+
+
 def aplicar_padrao(ev: dict, fonte: dict | None, categoria_hint: str | None = None) -> bool:
     """Completa categoria/tags da fonte ou da issue. False se o rolê não tem tag.
 
     «categoria_padrao» da fonte só entra se nenhuma regra casou. Natal em
     shopping, bazar, tour turístico, helicóptero e cantata continuam de fora.
+    Nas fontes Grátis (Rio e SP), concerto, oratório ou orquestra no título
+    entra mesmo com Natal ou cantata no texto, salvo quando é em shopping.
     """
     fonte = fonte or {}
-    if fora_do_tema_roles(_texto_do_evento(ev)):
+    if fora_do_tema_roles(_texto_do_evento(ev)) and not (
+        fonte.get("id") in _FONTES_GRATIS_POR_TITULO and _titulo_e_concerto_fora_de_shopping(ev)
+    ):
         return False
     _aplicar_regras_titulo(ev, fonte)
     if not ev.get("tags") and fonte.get("tags"):

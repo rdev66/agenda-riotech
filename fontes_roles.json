@@ -390,7 +390,7 @@
       "url": "https://agendaculturalriodejaneiro.com/eventos-gratuitos-rio-de-janeiro/",
       "ativo": true,
       "metodo": "jsonld",
-      "nota": "Agregador WordPress (agendaculturalriodejaneiro.com). Meta robots «index, follow»; o rodapé diz «Todos os direitos reservados» e aponta «Direitos autorais e remoção» para o contato, sem proibir leitura automática. As listagens trazem schema.org/Event em JSON-LD (startDate, offers, link da bilheteria oficial na descrição). Sugerida por Jaime em 25/11/2026. Se o robots.txt bloquear, o importador pula sozinho. «regras_titulo»: título com show, concerto, ao vivo, tour, jazz, samba, orquestra ou oratório vira categoria shows. Natal em shopping continua de fora; concerto ou oratório de Natal fora de shopping entra.",
+      "nota": "Agregador WordPress (agendaculturalriodejaneiro.com). Meta robots «index, follow»; o rodapé diz «Todos os direitos reservados» e aponta «Direitos autorais e remoção» para o contato, sem proibir leitura automática. As listagens trazem schema.org/Event em JSON-LD (startDate, offers, link da bilheteria oficial na descrição). Sugerida por Jaime em 25/11/2026. Se o robots.txt bloquear, o importador pula sozinho. «regras_titulo»: título com show, concerto, ao vivo, tour, jazz, samba, orquestra ou oratório vira categoria shows. Natal em shopping continua de fora. Concerto, oratório ou orquestra no título entra mesmo se o texto citar Natal ou cantata, salvo quando é em shopping.",
       "regras_titulo": [
         {
           "padrao": "\\b(?:shows?(?! up)|concertos?|ao vivo|tours?|jazz|sambas?|orquestras?|oratorio)\\b",
@@ -525,7 +525,7 @@
       "url": "https://agendaculturalsaopaulo.com/eventos-gratuitos-em-sao-paulo/",
       "ativo": true,
       "metodo": "jsonld",
-      "nota": "Agregador WordPress (agendaculturalsaopaulo.com). robots.txt permite as listagens e páginas de evento (só bloqueia /wp-admin/, /?s=, /search/, /feed/ e method=ical). Meta robots «index, follow»; o rodapé não proíbe leitura automática. As listagens trazem schema.org/Event em JSON-LD (startDate, offers, link da bilheteria oficial na descrição). Se o robots.txt bloquear, o importador pula sozinho. «regras_titulo»: título com show, concerto, ao vivo, tour, jazz, samba, orquestra ou oratório vira categoria shows. Natal em shopping continua de fora; concerto ou oratório de Natal fora de shopping entra.",
+      "nota": "Agregador WordPress (agendaculturalsaopaulo.com). robots.txt permite as listagens e páginas de evento (só bloqueia /wp-admin/, /?s=, /search/, /feed/ e method=ical). Meta robots «index, follow»; o rodapé não proíbe leitura automática. As listagens trazem schema.org/Event em JSON-LD (startDate, offers, link da bilheteria oficial na descrição). Se o robots.txt bloquear, o importador pula sozinho. «regras_titulo»: título com show, concerto, ao vivo, tour, jazz, samba, orquestra ou oratório vira categoria shows. Natal em shopping continua de fora. Concerto, oratório ou orquestra no título entra mesmo se o texto citar Natal ou cantata, salvo quando é em shopping.",
       "regras_titulo": [
         {
           "padrao": "\\b(?:shows?(?! up)|concertos?|ao vivo|tours?|jazz|sambas?|orquestras?|oratorio)\\b",
