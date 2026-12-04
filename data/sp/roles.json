@@ -644,55 +644,6 @@
       ]
     },
     {
-      "title": "Cara Delevingne no Primavera Sound São Paulo 2026 em Interlagos",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "time_known": false,
-      "venue": "Autódromo de Interlagos, São Paulo",
-      "address": "",
-      "city": "São Paulo",
-      "format": "presencial",
-      "cost": {
-        "type": "desconhecido",
-        "text": null
-      },
-      "registration": "inscricao",
-      "url": "https://agendaculturalsaopaulo.com/eventos/cara-delevingne-no-primavera-sound-sao-paulo-2026-em-interlagos",
-      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/06/24904097.jpeg",
-      "organizer": "",
-      "description": {
-        "pt": "Cara Delevingne no Primavera Sound São Paulo 2026 em Interlagos Cara Delevingne se apresenta no ~Primavera Sound São Paulo 2026, no Autódromo de Interlagos, em São Paulo. O evento integra a programação de grandes…"
-      },
-      "tags": [
-        "shows",
-        "eletronica",
-        "festival-musica",
-        "massivo"
-      ],
-      "status": "confirmado",
-      "descricao_completa": "Cara Delevingne no Primavera Sound São Paulo 2026 em Interlagos Cara Delevingne se apresenta no ~Primavera Sound São Paulo 2026, no Autódromo de Interlagos, em São Paulo. O evento integra a programação de grandes encontros musicais no circuito paulistano, com foco em pop, festival e música ao vivo e experiência de público em formato de festival. A apresentação reforça a força do Autódromo de Interlagos como palco de grandes eventos, recebendo artistas nacionais e internacionais em uma agenda voltada para fãs de música ao vivo, pistas eletrônicas e festivais de grande porte na cidade de São Paulo. 📅 Data: 05/12/2026 ⏰ Horário: 15h00 📍 Local: Autódromo de Interlagos, São Paulo 💸 Ingressos: Informação disponível na bilheteria oficial Compra oficial: https://www.bandsintown.com/pt/e/1038974530-cara-delevingne-at-autodromo-interlagos?came_from=253&utm_medium=web&utm_source=venue_page&utm_campaign=event",
-      "categoria": "shows",
-      "bairro": "Interlagos",
-      "source": "Agenda Cultural SP — Shows",
-      "fonte": "agendacultural:sp-shows",
-      "via": "feed",
-      "id": "2026-12-05-cara-delevingne-no-primavera-sound-sao-paulo-202",
-      "added": "2026-11-30",
-      "vistos": [
-        {
-          "fonte": "agendacultural:sp-shows",
-          "via": "feed",
-          "data": "2026-11-30"
-        },
-        {
-          "fonte": "agendacultural:sp-fim-de-semana",
-          "via": "feed",
-          "data": "2026-11-30"
-        }
-      ],
-      "capacidade": 100000
-    },
-    {
       "title": "Maumau Galeria e Outros Organismos Vivos: A Arte Contemporânea no Cotidiano Coletivo",
       "start": "2026-12-05",
       "end": "2026-12-05",
@@ -1898,6 +1849,93 @@
       ]
     },
     {
+      "title": "FLOW São Paulo",
+      "start": "2026-12-11T20:00:00-03:00",
+      "time_known": false,
+      "venue": "Complexo Canindé",
+      "address": "Rua Comendador Nestor Pereira, 33, Canindé, São Paulo - SP",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://www.ingresse.com/flow-sao-paulo/",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Festival FLOW no Complexo Canindé. Ingressos na Ingresse.",
+        "en": "FLOW festival at Complexo Canindé. Tickets on Ingresse."
+      },
+      "tags": [
+        "shows",
+        "festival-musica"
+      ],
+      "status": "confirmado",
+      "bairro": "Canindé",
+      "source": "Curadoria manual",
+      "categoria": "shows",
+      "idioma": "pt",
+      "added": "2026-12-04",
+      "urls": [
+        "https://www.ingresse.com/flow-sao-paulo/"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-04"
+        }
+      ],
+      "id": "2026-12-11-flow-sao-paulo"
+    },
+    {
+      "title": "TodayLand :: Nexus",
+      "start": "2026-12-11T23:00:00-03:00",
+      "time_known": true,
+      "venue": "Komplexo Tempo",
+      "address": "Av. Henry Ford, 511, Mooca, São Paulo - SP",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://www.ingresse.com/todayland-nexus/",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Noite de techno com Wade, Ashibah, Classmatic e Viot, a partir das 23h.",
+        "en": "Techno night with Wade, Ashibah, Classmatic and Viot, from 11pm."
+      },
+      "tags": [
+        "eletronica"
+      ],
+      "status": "confirmado",
+      "bairro": "Mooca",
+      "source": "Curadoria manual",
+      "categoria": "festas",
+      "idioma": "pt",
+      "added": "2026-12-04",
+      "urls": [
+        "https://www.ingresse.com/todayland-nexus/"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-04"
+        }
+      ],
+      "id": "2026-12-11-todayland-nexus"
+    },
+    {
       "title": "São Paulo Super Match 2026 – Duelo Histórico de Tênis no Allianz Parque",
       "start": "2026-12-12",
       "end": "2026-12-12",
@@ -2584,6 +2622,50 @@
       ],
       "id": "2026-12-19-lionel-richie-no-nubank-parque",
       "capacidade": 45000
+    },
+    {
+      "title": "Mundo Psicodélico Festival",
+      "start": "2026-12-19T20:00:00-03:00",
+      "time_known": false,
+      "venue": "Estádio do Canindé - Portuguesa",
+      "address": "Rua Comendador Nestor Pereira, 33, Canindé, São Paulo - SP",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://www.ingresse.com/mundo-psicodelico-sao-paulo/",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Festival no Estádio do Canindé. Ingressos na Ingresse.",
+        "en": "Festival at Estádio do Canindé. Tickets on Ingresse."
+      },
+      "tags": [
+        "eletronica",
+        "festival-musica"
+      ],
+      "status": "confirmado",
+      "bairro": "Canindé",
+      "source": "Curadoria manual",
+      "categoria": "festas",
+      "idioma": "pt",
+      "added": "2026-12-04",
+      "urls": [
+        "https://www.ingresse.com/mundo-psicodelico-sao-paulo/"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-04"
+        }
+      ],
+      "id": "2026-12-19-mundo-psicodelico-festival"
     },
     {
       "title": "Victor & Leo encerram a turnê Essência em São Paulo com apresentação especial em dezembro",
