@@ -6,6 +6,13 @@
       "data": "2026-11-30",
       "fonte": "agendacultural:sp-fim-de-semana",
       "via": "feed"
+    },
+    {
+      "url": "https://agendaculturalsaopaulo.com/eventos/cara-delevingne-no-primavera-sound-sao-paulo-2026-em-interlagos",
+      "motivo": "duplicado: parte do Primavera Sound São Paulo 2026 (evento já listado)",
+      "data": "2026-12-04",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed"
     }
   ]
 }
