@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "events": [
     {
       "title": "Cloud Sessions #4 - Gestão de Nuvem e IA [Exclusivo para CTOs]",
@@ -297,6 +297,44 @@
       }
     },
     {
+      "title": "Product Night · From Voice to Conversation, with Agora & BytePlus",
+      "start": "2026-12-08T18:00:00-03:00",
+      "end": "2026-12-08T21:30:00-03:00",
+      "time_known": true,
+      "venue": "Assador",
+      "address": "Assador",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "inscricao",
+      "url": "https://luma.com/newhack-3w3h",
+      "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/kc/73a1d20f-96ce-4192-abe3-ef537eef51d8.png",
+      "organizer": "NewHack",
+      "description": {
+        "pt": "An invite-only dinner for product and AI leaders taking voice and video agents from pilot to production. Conversational AI has left the lab. The questions now are product questions: where voice really solves the…"
+      },
+      "tags": [
+        "produto"
+      ],
+      "status": "confirmado",
+      "source": "Luma São Paulo (Luma)",
+      "fonte": "luma:sp",
+      "via": "feed",
+      "descricao_completa": "An invite-only dinner for product and AI leaders taking voice and video agents from pilot to production.\nConversational AI has left the lab. The questions now are product questions: where voice really solves the problem, what it costs at scale, how latency holds up, and how you govern an agent that talks to millions of customers.\nFor one evening, we're bringing together a small group of heads of product, AI and innovation to trade answers with the people building it.\nHow the night works\nNo stage, no slides. Conversations happen at the table, each with its own theme and moderator.\nLive demos: the UNMUTE hackathon winners show what they built in one weekend, and an app gets built live, just by talking.\nAfter the dinner, every guest receives a short summary of the key insights from each table.\nAgenda\n6:00 PM · Arrival and networking\n6:45 PM · Welcome from Agora × BytePlus\n6:50 PM · Live demos\n7:30 PM · Dinner and table conversations\n9:30 PM · Close\nWho it's for: heads and directors of product, AI, innovation and technology at fintechs, banks, contact centers and BPOs, and healthcare companies.\nSeats are limited. Every request is reviewed by the hosts.\nHosted by Agora & BytePlus · With NewHack",
+      "id": "2026-12-08-product-night-from-voice-to-conversation-with-ag",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "luma:sp",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
       "title": "PHPSP Pub",
       "start": "2026-12-10T19:00:00-03:00",
       "end": "2026-12-10T22:00:00-03:00",
@@ -334,6 +372,86 @@
           "fonte": "meetup:php-sp",
           "via": "feed",
           "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title": "124º AWS UG SP: Community Recap: O que aprendemos no AWS re:Invent 2026",
+      "start": "2026-12-16T18:00:00-03:00",
+      "end": "2026-12-16T21:30:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/awsusergroupsp/events/317702867",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "AWS User Group São Paulo \\\\# Community Recap: O que aprendemos no AWS re:Invent e nos eventos de 2026 ATENÇÃO, SUA CONFIRMAÇÃO AQUI NO MEETUP.COM NÃO GARANTE PRESENÇA. CONFIRME SUA PRESENÇA COM INSCRIÇÃO NA PÁGINA…"
+      },
+      "tags": [
+        "ia",
+        "cloud",
+        "devops",
+        "founders",
+        "networking"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "AWS User Group São Paulo\n\\\\# Community Recap: O que aprendemos no AWS re:Invent e nos eventos de 2026\n\nATENÇÃO, SUA CONFIRMAÇÃO AQUI NO MEETUP.COM NÃO GARANTE PRESENÇA. CONFIRME SUA PRESENÇA COM INSCRIÇÃO NA PÁGINA OFICIAL DO EVENTO NO AWS BUILDER CENTER AQUI: [https://builder.aws.com/connect/event/6300f82b-3242-3b38-91af-870d7c280760](https://builder.aws.com/connect/event/6300f82b-3242-3b38-91af-870d7c280760)\n\nSalve comunidade!\n\nNo dia 16/12 (quarta), às 19h, o AWS User Group São Paulo fecha o ano no AWS Builder Loft São Paulo, na Vila Madalena, a nova casa da comunidade em SP!\n\nA ideia é ir além do recap do AWS re:Invent 2026: vamos revisitar tudo o que a comunidade movimentou em 2026, com gostinho de celebração, de união e de espaço para conexões que viram novas construções em 2027.\n\nE tem participação especial do nosso amado fundador, Francisco Edilton, AWS Community Hero. Teremos apresentação, roda de conversa e bons drinks e comidinhas para encerrar o ano com muita energia!\n\nAgradecimentos especiais: Time AWS Builder Loft e DevRel por abrir as portas pra gente. ![💜](https://fonts.gstatic.com/s/e/notoemoji/17.0/1f49c/72.png)\n\n\\\\*\\\\*\\\\*\n\n**![🗓️](https://fonts.gstatic.com/s/e/notoemoji/17.0/1f5d3_fe0f/72.png) Programação**\n\n**18h30** Abertura das portas: credenciamento, boas-vindas e networking\n**19h15** Abertura e boas-vindas pela organização do AWS User Group São Paulo\n**19h30** Do primeiro meetup a 2027: a história desta comunidade, com Francisco Edilton\n**19h45** Recap do AWS re:Invent 2026: destaques para builders, com Will Peixoto, Amanda Silva de Souza e Leticia Massae Uchida\n**20h30** Roda de conversa: o que aprendemos em 2026 e o que construímos juntos em 2027, com todos os speakers, mediação de Vanessa Santos e perguntas do público\n**21h00** Happy Hour, networking e foto da comunidade\n**21h45** Fim do Evento\n\n**👥 Sobre quem fala**\n\n* Francisco Edilton · BRQ Digital Solutions Gambiarreiro Senior: AWS, IA, Linux, ISO 27001. AWS Community Hero.\n\n* Vanessa Santos · Equinix Senior Manager, Global Value Advisory na Equinix, traduzindo infraestrutura digital em decisões que executivos conseguem medir, em qualquer mercado onde atuem. AWS Community Hero. Pesquisa infraestrutura digital: quem constrói, quem depende e o que isso decide sobre o futuro econômico de um país.\n\n* Will Peixoto · Serverless Guru Solutions Architect especialista em AWS serverless e arquiteturas orientadas a eventos. Líder do AWS User Group São Paulo, co-organizador do ServerlessDays SP e AWS Community Builder desde 2020. Escreve sobre AWS e arquitetura cloud no willpeixoto.dev e no AWS Builder Center. Fora das telas, é pai de um casal e faixa roxa de Jiu-Jitsu.\n\n* Amanda Silva de Souza · Bradesco Senior SRE no Bradesco, com 11 anos de experiência em TI. Especialista em confiabilidade, observabilidade, cloud e DevOps. MBA em Gestão de Projetos pela USP e múltiplas certificações em Cloud, DevOps e SRE. AWS User Group Leader e AWS Community Builder. Autista e mãe da cachorrinha Canjica.\n\n* Leticia Massae Uchida · GFT Especialista DevOps e Technical Account Manager na GFT. Experiente em desenvolver soluções organizacionais automatizadas e seguras, tendo trabalhado com uma ampla gama de serviços AWS para diversas empresas\n\n**⚠️ Informações IMPORTANTES!!!**\n\n* CONFIRMAÇÃO VÁLIDA EXCLUSIVAMENTE NA PÁGINA NO [AWS BUILDER CENTER.](https://builder.aws.com/connect/event/6300f82b-3242-3b38-91af-870d7c280760)\n* Se você se inscreveu e não puder ir, **cancele a inscrição no Builder Center** para liberar a vaga para a próxima pessoa da fila.\n\n* **Na recepção, apresente um documento oficial físico ou digital com foto**.\n\nConfirma a sua presença e vem fechar 2026 com a gente na Vila Madalena! 🚀\n#AWS #AWSCommunity #AWSUGSP #AWSreInvent #AWSBuilderLoft\n\n**🤝 Código de Conduta**\nOs encontros do AWS User Group São Paulo seguem o Código de Conduta disponível em: [https://github.com/AWSUserGroupSP/codigo-de-conduta](https://github.com/AWSUserGroupSP/codigo-de-conduta) — ao confirmar participação, você concorda automaticamente com o código.",
+      "source": "AWS User Group São Paulo (Meetup)",
+      "fonte": "meetup:sao-paulo-amazon-web-services-aws-meetup",
+      "via": "feed",
+      "id": "2026-12-16-124o-aws-ug-sp-community-recap-o-que-aprendemos-",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "meetup:sao-paulo-amazon-web-services-aws-meetup",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "title": "Enterpoint Meetup (feat OpenAI) #4",
+      "start": "2026-12-16T18:30:00-03:00",
+      "end": "2026-12-16T23:00:00-03:00",
+      "time_known": true,
+      "venue": "R. Capote Valente, 839",
+      "address": "R. Capote Valente, 839",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "inscricao",
+      "url": "https://luma.com/6rhe46ny",
+      "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/event-covers/to/974ecfd9-0b83-4237-bf7c-1040bd83bec8.png",
+      "organizer": "Filipe Lauar",
+      "description": {
+        "pt": "🚀 Enterpoint Meetup (feat OpenAI) #4 Bem vindos/as ao quarto Enterpoint meetup, dessa vez em parceria com a OpenAI. 🎤 Palestras André Lopes (AI Specialist @OpenAI) Mike Mac-Vicar (Co-founder & CTO @Enter) 📅 Data: 16 de…"
+      },
+      "tags": [
+        "meetup"
+      ],
+      "status": "confirmado",
+      "source": "Luma São Paulo (Luma)",
+      "fonte": "luma:sp",
+      "via": "feed",
+      "descricao_completa": "🚀 Enterpoint Meetup (feat OpenAI) #4\nBem vindos/as ao quarto Enterpoint meetup, dessa vez em parceria com a OpenAI.\n🎤 Palestras\nAndré Lopes (AI Specialist @OpenAI)\nMike Mac-Vicar (Co-founder & CTO @Enter)\n📅 Data: 16 de Dezembro de 2026\n🕖 Horário: 18:30h às 22h\n📍 Local: Rua Capote Valente, 839 - 8º andar, Pinheiros/SP\n🍻 Com comidas e bebidas, claro!",
+      "id": "2026-12-16-enterpoint-meetup-feat-openai-4",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "luma:sp",
+          "via": "feed",
+          "data": "2026-12-04"
         }
       ]
     },

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "events": [
     {
       "title": "III Ciclo do programa SandBox.Rio",
@@ -7130,7 +7130,9 @@
       "url": "https://luma.com/wdjtmtzx",
       "image": null,
       "organizer": null,
-      "description": {},
+      "description": {
+        "pt": "HAPPY HOUR + TALK: DATA CENTERS Por trás de praticamente toda tecnologia que usamos hoje existe uma infraestrutura que torna tudo possível. Dos serviços em nuvem à inteligência artificial, os data centers desempenham…"
+      },
       "tags": [
         "networking"
       ],
@@ -7164,7 +7166,8 @@
           "data": "2026-11-30",
           "aplicado": true
         }
-      ]
+      ],
+      "descricao_completa": "HAPPY HOUR + TALK: DATA CENTERS\nPor trás de praticamente toda tecnologia que usamos hoje existe uma infraestrutura que torna tudo possível. Dos serviços em nuvem à inteligência artificial, os data centers desempenham um papel cada vez mais estratégico na transformação digital.\nNesse Happy Hour, receberemos a Startups.com para uma conversa sobre o presente e o futuro desse setor, explorando tendências, desafios e oportunidades em um mercado que cresce junto com a demanda por dados, conectividade e inovação.\n📅 Data: 10/12\n🕔 Horário: A partir das 17h\n📍 Local: Porto Maravalley – Av. Professor Pereira Reis, 76 – Santo Cristo\nEsperamos você para mais uma noite de boas conversas, novas conexões e muito conteúdo no Maravalley!"
     },
     {
       "id": "2026-12-12-cafe-em-codigo-experience",
@@ -7211,6 +7214,41 @@
         "en": "A one-day hands-on immersion on building, testing and securing AI agents, covering safety, governance, observability and evals, with a prize challenge backed by Solana. Bring a laptop.",
         "es": "Inmersión práctica de un día para construir, probar y proteger agentes de IA, con temas de seguridad, gobernanza, observabilidad y evaluación, y un desafío con premios respaldado por Solana. Se recomienda llevar laptop."
       }
+    },
+    {
+      "title": "Celebração de Final de Ano Maravalley",
+      "start": "2026-12-17T17:00:00-03:00",
+      "end": "2026-12-17T21:00:00-03:00",
+      "time_known": true,
+      "venue": "Av. Prof. Pereira Reis, 76 - Santo Cristo, Rio de Janeiro - RJ, 20220-800, Brasil",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://luma.com/dzbg916c",
+      "image": null,
+      "organizer": null,
+      "description": {},
+      "tags": [
+        "comunidade"
+      ],
+      "status": "confirmado",
+      "source": "Maravalley (Luma)",
+      "fonte": "luma:maravalley",
+      "via": "feed",
+      "id": "2026-12-17-celebracao-de-final-de-ano-maravalley",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "luma:maravalley",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
     },
     {
       "title": "RioTech Happy Hour",
