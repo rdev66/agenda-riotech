@@ -10943,6 +10943,52 @@
       }
     },
     {
+      "title": "Sorriso Eu Gosto no Pagode RJ",
+      "start": "2027-01-16T20:00:00-03:00",
+      "time_known": false,
+      "venue": "Riocentro",
+      "address": "Av. Salvador Allende, 6555, Barra da Tijuca, Rio de Janeiro - RJ",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://www.ingresse.com/sorriso-eu-gosto-no-pagode-rj/",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Sorriso Maroto — Sorriso Eu Gosto no Pagode, no Riocentro. Ingressos na Ingresse.",
+        "en": "Sorriso Maroto's «Sorriso Eu Gosto no Pagode» at Riocentro. Tickets on Ingresse."
+      },
+      "tags": [
+        "shows",
+        "pagode",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "bairro": "Barra da Tijuca",
+      "source": "Curadoria manual",
+      "categoria": "shows",
+      "idioma": "pt",
+      "added": "2026-12-04",
+      "urls": [
+        "https://www.ingresse.com/sorriso-eu-gosto-no-pagode-rj/"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-04"
+        }
+      ],
+      "id": "2027-01-16-sorriso-eu-gosto-no-pagode-rj",
+      "capacidade": 20000
+    },
+    {
       "title": "Woof Week Rio 2027 transforma a cidade em destino LGBTQIA+ internacional",
       "start": "2027-01-17T13:00:00-03:00",
       "end": "2027-01-24T23:00:00-03:00",
@@ -11605,6 +11651,49 @@
       }
     },
     {
+      "title": "Baile da Syon — Carnaval",
+      "start": "2027-02-08T20:00:00-03:00",
+      "time_known": false,
+      "venue": "Local a confirmar (Rio de Janeiro)",
+      "address": "Rio de Janeiro - RJ",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://www.ingresse.com/baile-da-syon-carnava-08-02-2027/",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Baile de Carnaval da Syon. Local no site da Ingresse.",
+        "en": "Syon Carnival ball. Venue on Ingresse."
+      },
+      "tags": [
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "bairro": null,
+      "source": "Curadoria manual",
+      "categoria": "festas",
+      "idioma": "pt",
+      "added": "2026-12-04",
+      "urls": [
+        "https://www.ingresse.com/baile-da-syon-carnava-08-02-2027/"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-04"
+        }
+      ],
+      "id": "2027-02-08-baile-da-syon-carnaval"
+    },
+    {
       "title": "Jack Johnson - SURFILMUSIC Tour",
       "start": "2027-02-16T21:00:00-03:00",
       "end": "2027-02-16T23:00:00-03:00",
@@ -11839,6 +11928,51 @@
         "en": "\"Vivo Social Clube\" at Arte Viva Atelier, combining music, dance and poetry with the flavors and knowledge of Arte Viva Gourmet. It aims to encourage play, self-discovery and fun, with engaging multimedia content.",
         "es": "\"Vivo Social Clube\" en Arte Viva Atelier, con música, danza y poesía junto a sabores y saberes de Arte Viva Gourmet. Busca fomentar el juego, el autoconocimiento y la diversión, con contenido multimedia creativo."
       }
+    },
+    {
+      "title": "Keinemusik Brasil 2027",
+      "start": "2027-03-06T20:00:00-03:00",
+      "time_known": false,
+      "venue": "Axia Marina da Glória",
+      "address": "Av. Infante Dom Henrique, s/n, Glória, Rio de Janeiro - RJ",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://www.ingresse.com/keinemusik/",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Keinemusik (Âme, &ME, Rampa, Adam Port) na Marina da Glória. Ingressos na Ingresse.",
+        "en": "Keinemusik at Marina da Glória. Tickets on Ingresse."
+      },
+      "tags": [
+        "eletronica",
+        "grande"
+      ],
+      "status": "confirmado",
+      "bairro": "Glória",
+      "source": "Curadoria manual",
+      "categoria": "festas",
+      "idioma": "pt",
+      "added": "2026-12-04",
+      "urls": [
+        "https://www.ingresse.com/keinemusik/"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-04"
+        }
+      ],
+      "id": "2027-03-06-keinemusik-brasil-2027",
+      "capacidade": 10000
     },
     {
       "title": "God Save the Queen homenageia Freddie Mercury e Queen no Vivo Rio",

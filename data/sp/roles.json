@@ -3549,6 +3549,51 @@
       "capacidade": 45000
     },
     {
+      "title": "Turnê Dominguinho — São Paulo",
+      "start": "2027-01-16T20:00:00-03:00",
+      "time_known": false,
+      "venue": "Mercado Livre Arena Pacaembu",
+      "address": "Praça Charles Miller, s/n, Pacaembu, São Paulo - SP",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://www.ingresse.com/dominguinho-sao-paulo/",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Turnê Dominguinho no Pacaembu. Ingressos na Ingresse.",
+        "en": "Dominguinho tour at Pacaembu. Tickets on Ingresse."
+      },
+      "tags": [
+        "shows",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "bairro": "Pacaembu",
+      "source": "Curadoria manual",
+      "categoria": "shows",
+      "idioma": "pt",
+      "added": "2026-12-04",
+      "urls": [
+        "https://www.ingresse.com/dominguinho-sao-paulo/"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-04"
+        }
+      ],
+      "id": "2027-01-16-turne-dominguinho-sao-paulo",
+      "capacidade": 26000
+    },
+    {
       "title": "Rush no Allianz Parque (24 e 26/1)",
       "start": "2027-01-24T20:00:00-03:00",
       "end": "2027-01-26T23:59:00-03:00",
@@ -3650,6 +3695,49 @@
       }
     },
     {
+      "title": "Carnaval na Cidade",
+      "start": "2027-02-07T20:00:00-03:00",
+      "time_known": false,
+      "venue": "Local a confirmar (São Paulo)",
+      "address": "São Paulo - SP",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://www.ingresse.com/carnavalnacidade/",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Festa de Carnaval em São Paulo. Local no site da Ingresse.",
+        "en": "Carnival party in São Paulo. Venue on Ingresse."
+      },
+      "tags": [
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "bairro": null,
+      "source": "Curadoria manual",
+      "categoria": "festas",
+      "idioma": "pt",
+      "added": "2026-12-04",
+      "urls": [
+        "https://www.ingresse.com/carnavalnacidade/"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-04"
+        }
+      ],
+      "id": "2027-02-07-carnaval-na-cidade"
+    },
+    {
       "title": "Karol G — Tropitour no Pacaembu",
       "start": "2027-02-12T20:00:00-03:00",
       "time_known": false,
@@ -3698,6 +3786,49 @@
         "en": "Karol G performs her «Viajando Por El Mundo – Tropitour» tour at the Pacaembu, in Brazil. It is her only show in the country.",
         "es": "Karol G presenta su gira «Viajando Por El Mundo – Tropitour» en el Pacaembu, en Brasil. Es su único show en el país."
       }
+    },
+    {
+      "title": "A La Sangalo",
+      "start": "2027-03-06T20:00:00-03:00",
+      "time_known": false,
+      "venue": "Parque Ibirapuera — Portão 10",
+      "address": "Av. Pedro Álvares Cabral, Portão 10, Ibirapuera, São Paulo - SP",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://www.ingresse.com/alasangalo/",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Ivete Sangalo no Parque Ibirapuera. Ingressos na Ingresse.",
+        "en": "Ivete Sangalo at Ibirapuera Park. Tickets on Ingresse."
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "bairro": "Ibirapuera",
+      "source": "Curadoria manual",
+      "categoria": "shows",
+      "idioma": "pt",
+      "added": "2026-12-04",
+      "urls": [
+        "https://www.ingresse.com/alasangalo/"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-04"
+        }
+      ],
+      "id": "2027-03-06-a-la-sangalo"
     },
     {
       "title": "U2 — The Greatest Show On Earth (10, 12, 14 e 16/3)",
@@ -3801,6 +3932,52 @@
         "en": "Lollapalooza Brasil 2027, a three-day festival at Interlagos on March 19–21. The description gives no lineup, prices or target audience.",
         "es": "Festival Lollapalooza Brasil 2027, de tres días, en Interlagos, los días 19 a 21 de marzo. La descripción no indica el cartel, los precios ni el público objetivo."
       }
+    },
+    {
+      "title": "Gop Tun Festival 2027",
+      "start": "2027-04-09T20:00:00-03:00",
+      "time_known": false,
+      "venue": "Praça Charles Miller",
+      "address": "Praça Charles Miller, s/n, Pacaembu, São Paulo - SP",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://www.ingresse.com/gop-tun-festival-2027/",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Festival de música eletrônica do coletivo Gop Tun. Ingressos na Ingresse.",
+        "en": "Electronic music festival by the Gop Tun collective. Tickets on Ingresse."
+      },
+      "tags": [
+        "eletronica",
+        "festival-musica",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "bairro": "Pacaembu",
+      "source": "Curadoria manual",
+      "categoria": "festas",
+      "idioma": "pt",
+      "added": "2026-12-04",
+      "urls": [
+        "https://www.ingresse.com/gop-tun-festival-2027/"
+      ],
+      "fonte": "manual",
+      "via": "manual",
+      "vistos": [
+        {
+          "fonte": "manual",
+          "via": "manual",
+          "data": "2026-12-04"
+        }
+      ],
+      "id": "2027-04-09-gop-tun-festival-2027",
+      "capacidade": 26000
     }
   ]
 }
