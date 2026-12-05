@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "events": [
     {
       "title": "Entrada Oficial para o Estádio do Maracanã",
@@ -4671,7 +4671,12 @@
           "via": "feed",
           "data": "2026-12-04"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Roda de samba especial Veste Branco, do projeto Terreiro de Crioulo, no Quintal da Clementina (Rua do Senado, 20, Centro do Rio). Acontece na sexta-feira, 4/12, das 17h à meia-noite, com ingressos na bilheteria.",
+        "en": "Special samba circle \"Veste Branco\" by Terreiro de Crioulo at Quintal da Clementina (Rua do Senado, 20, Downtown Rio). Takes place Friday, Dec 4, from 5pm to midnight; tickets at the box office.",
+        "es": "Rueda de samba especial \"Veste Branco\" de Terreiro de Crioulo en el Quintal da Clementina (Rua do Senado, 20, Centro de Río). Será el viernes 4/12, de 17h a medianoche; entradas en taquilla."
+      }
     },
     {
       "title": "Nosso Pagode abre a programação de sexta-feira no Terraço da Vila",
@@ -6269,7 +6274,7 @@
       "end": "2026-12-05T20:00:00-03:00",
       "time_known": true,
       "venue": "Teatro Municipal Ruth de Souza, Rua Murtinho Nobre, 169, Santa Teresa, Rio de Janeiro - RJ",
-      "address": "",
+      "address": "Av. das Américas, 5300 - Barra da Tijuca, Rio de Janeiro, 5300, Rio de Janeiro - Rio de Janeiro",
       "city": "Rio de Janeiro",
       "format": "presencial",
       "cost": {
@@ -6301,6 +6306,16 @@
           "fonte": "agendacultural:shows",
           "via": "feed",
           "data": "2026-12-04"
+        },
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-12-05"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-05"
         }
       ],
       "capacidade": 2200
@@ -7560,7 +7575,12 @@
           "data": "2026-11-28"
         }
       ],
-      "capacidade": 400
+      "capacidade": 400,
+      "resumo": {
+        "pt": "Show de Isabella Taviani com banda (Sérgio Melo, Tavinho Menezes e Marco Britto) para divulgar o EP \"Confissões (de Amor)\", no Teatro Rival Petrobras, Centro do Rio, em 05/12/2026 às 19:30. Classificação indicativa de 18 anos.",
+        "en": "Isabella Taviani performs with her band (Sérgio Melo, Tavinho Menezes and Marco Britto) to promote the EP \"Confissões (de Amor)\", at Teatro Rival Petrobras in downtown Rio, on 12/05/2026 at 7:30 PM. Age rating: 18+.",
+        "es": "Show de Isabella Taviani con banda (Sérgio Melo, Tavinho Menezes y Marco Britto) para promocionar el EP \"Confissões (de Amor)\", en el Teatro Rival Petrobras, centro de Río, el 5 de diciembre de 2026 a las 19:30. Clasificación: 18 años."
+      }
     },
     {
       "title": "Samba dos Guimarães celebra 12 anos com samba e forró em Santa Teresa",
@@ -7602,6 +7622,46 @@
           "fonte": "agendacultural:shows",
           "via": "feed",
           "data": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "title": "Armazém Brasil: Petite Danse apresenta espetáculo de dança no VillageMall",
+      "start": "2026-12-05T19:30:00-03:00",
+      "end": "2026-12-05T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Teatro Multiplan VillageMall, Avenida das Américas, 3900, Barra da Tijuca, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/armazem-brasil-petite-danse-apresenta-espetaculo-de-danca-no-villagemall",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/2etdahvgsg4h2jd2u9ph90ep4a826t7tgobgca7eo5rkv7sq0ison5759rs97dp3nojk5kn0dci6ci9qk5pjlj6i33pff0hn86rhral.webp",
+      "organizer": "",
+      "description": {
+        "pt": "O Teatro Multiplan, na Barra da Tijuca, recebe Armazém Brasil, espetáculo da escola de dança Petite Danse, nos dias 5 e 6 de dezembro. A apresentação reúne o trabalho das unidades da Tijuca e do Shopping Metropolitano,…"
+      },
+      "tags": [
+        "teatro"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Teatro Multiplan, na Barra da Tijuca, recebe Armazém Brasil, espetáculo da escola de dança Petite Danse, nos dias 5 e 6 de dezembro. A apresentação reúne o trabalho das unidades da Tijuca e do Shopping Metropolitano, com sessões previstas para as 19h30. O projeto integra o calendário de apresentações de fim de ano das escolas de dança, momento em que o trabalho desenvolvido em sala de aula ganha a dimensão de uma montagem de palco. A realização em um teatro permite aos participantes vivenciar a experiência de apresentar coreografias diante de uma plateia, com a estrutura própria de uma produção cênica. Armazém Brasil anuncia, pelo título, uma referência à cultura brasileira, mas a relação das coreografias e das músicas não foi detalhada na divulgação consultada. A programação pode ser acompanhada por familiares e por interessados na dança carioca. SERVIÇO 5 e 6 de dezembro, às 19h30. Consulte valores e disponibilidade na bilheteria. Local: Teatro Multiplan VillageMall, Avenida das Américas, 3900, Barra da Tijuca, Rio de Janeiro - RJ Ingressos / página oficial: https://bileto.sympla.com.br/event/127856",
+      "categoria": "cultura",
+      "bairro": "Barra da Tijuca",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-05-armazem-brasil-petite-danse-apresenta-espetaculo",
+      "added": "2026-12-05",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-05"
         }
       ]
     },
@@ -7757,6 +7817,50 @@
       ]
     },
     {
+      "title": "Um Belo Sábado: festa Intimistas recebe DJ Thiago Mello na Barra",
+      "start": "2026-12-05T20:00:00-03:00",
+      "end": "2026-12-06T04:00:00-03:00",
+      "time_known": true,
+      "venue": "Bar do Belo, Avenida das Américas, 13970, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/um-belo-sabado-festa-intimistas-recebe-dj-thiago-mello-na-barra",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/6b0d7d31bbb66.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A edição Um Belo Sábado da festa Intimistas acontece no Bar do Belo no dia 5 de dezembro. A programação tem início às 20h e anuncia a participação do DJ Thiago Mello, com encerramento previsto para as 4h da manhã de…"
+      },
+      "tags": [
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A edição Um Belo Sábado da festa Intimistas acontece no Bar do Belo no dia 5 de dezembro. A programação tem início às 20h e anuncia a participação do DJ Thiago Mello, com encerramento previsto para as 4h da manhã de domingo. A iniciativa integra a oferta de entretenimento noturno da região da Barra, com formato voltado à pista de dança e à convivência em um mesmo espaço. A presença de um DJ na programação permite uma sequência musical que se estende pela noite, em vez de um único horário de apresentação. A festa é destinada ao público adulto. Quem pretende participar deve consultar previamente a página de ingressos, tanto para verificar os lotes disponíveis quanto as condições de acesso ao estabelecimento. SERVIÇO 5 de dezembro, das 20h às 4h de 6 de dezembro. Classificação: 18 anos. Local: Bar do Belo, Avenida das Américas, 13970, Rio de Janeiro - RJ Ingressos / página oficial: https://www.sympla.com.br/evento/um-belo-sabado-intimistas/3670546",
+      "categoria": "festas",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-05-um-belo-sabado-festa-intimistas-recebe-dj-thiago",
+      "added": "2026-12-05",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-05"
+        }
+      ],
+      "resumo": {
+        "pt": "Festa Intimistas, edição \"Um Belo Sábado\", no Bar do Belo (Barra, Rio de Janeiro), com o DJ Thiago Mello, das 20h de 5 de dezembro às 4h de 6 de dezembro. Voltada ao público adulto (18 anos), com foco em pista de dança.",
+        "en": "Intimistas party, \"Um Belo Sábado\" edition, at Bar do Belo (Barra, Rio de Janeiro), featuring DJ Thiago Mello, from 8 pm on December 5 to 4 am on December 6. For adults aged 18+, with a dance-floor format.",
+        "es": "Fiesta Intimistas, edición \"Um Belo Sábado\", en Bar do Belo (Barra, Río de Janeiro), con el DJ Thiago Mello, del 5 de diciembre a las 20h al 6 de diciembre a las 4h. Para público adulto (18 años), con formato de pista de baile."
+      }
+    },
+    {
       "title": "Salgueiro recebe a Grande Rio em noite de samba na quadra do Andaraí",
       "start": "2026-12-05T20:30:00-03:00",
       "end": null,
@@ -7795,7 +7899,12 @@
           "via": "feed",
           "data": "2026-12-03"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Encontro do projeto Salgueiro Convida, no sábado, 5 de dezembro de 2026, às 20h30, na quadra do Salgueiro no Andaraí, Rio de Janeiro, com a Acadêmicos do Grande Rio. Ingressos e lotes na Guichê Web.",
+        "en": "Salgueiro Convida event on Saturday, December 5, 2026, at 8:30 pm, at the Salgueiro samba school quadra in Andaraí, Rio de Janeiro, with Acadêmicos do Grande Rio. Tickets are sold via Guichê Web.",
+        "es": "Encuentro del proyecto Salgueiro Convida el sábado 5 de diciembre de 2026, a las 20:30, en la quadra del Salgueiro en Andaraí, Río de Janeiro, con la Acadêmicos do Grande Rio. Entradas en Guichê Web."
+      }
     },
     {
       "title": "Thiaguinho — Bem Black no Espaço Hall",
@@ -7886,8 +7995,18 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-12-04"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-05"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Festa temática Britney Bday no Pink Flamingo, em Copacabana (Rio de Janeiro), com pista dedicada aos sucessos de Britney Spears no sábado, 5 de dezembro de 2026, das 21h às 5h do dia 6. Não é apresentação da cantora.",
+        "en": "Britney Bday themed party at Pink Flamingo in Copacabana (Rio de Janeiro), with a dance floor devoted to Britney Spears hits on Saturday, December 5, 2026, from 9pm to 5am the next day. It is not a performance by the singer.",
+        "es": "Fiesta temática Britney Bday en Pink Flamingo, en Copacabana (Río de Janeiro), con una pista dedicada a los éxitos de Britney Spears el sábado 5 de diciembre de 2026, de 21h a 5h del día siguiente. No es una actuación de la cantante."
+      }
     },
     {
       "title": "Mangueira recebe Salgueiro em noite de samba no Palácio do Samba",
@@ -7925,6 +8044,51 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-12-04"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "title": "Jovens Idosos retorna à Vizinha 123 com DJ Dodô em Botafogo",
+      "start": "2026-12-05T21:00:00-03:00",
+      "end": "2026-12-06T03:00:00-03:00",
+      "time_known": true,
+      "venue": "Vizinha 123, Rua Henrique de Novaes, 123, Botafogo, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 30"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/jovens-idosos-retorna-a-vizinha-123-com-dj-dodo-em-botafogo",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/6afe45e5cb08b.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A festa Jovens Idosos realiza sua edição de dezembro na Vizinha 123, em Botafogo, no sábado, dia 5. DJ Dodô comanda a seleção musical do encontro, que começa às 21h e tem previsão de encerramento às 3h. A proposta…"
+      },
+      "tags": [
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A festa Jovens Idosos realiza sua edição de dezembro na Vizinha 123, em Botafogo, no sábado, dia 5. DJ Dodô comanda a seleção musical do encontro, que começa às 21h e tem previsão de encerramento às 3h. A proposta brinca com a ideia de conciliar a vontade de dançar com o conforto de uma noite entre amigos. Além da pista, a organização destaca a existência de espaços para sentar e conversar, um dos elementos que diferenciam o formato de uma festa convencional. A tradição da edição inclui a distribuição de caldo de ervilha no fim da programação. A iniciativa já teve outras edições no bairro, mas esta é a data específica de dezembro de 2026. A venda de ingressos acontece por lotes, e a produção solicita que os participantes levem documento de identidade. SERVIÇO 5 de dezembro, das 21h às 3h de 6 de dezembro. Ingressos anunciados de R$ 30 a R$ 60, conforme o lote. Local: Vizinha 123, Rua Henrique de Novaes, 123, Botafogo, Rio de Janeiro - RJ Ingressos / página oficial: https://www.sympla.com.br/evento/jovens-idosos-dezembro/3660481",
+      "categoria": "festas",
+      "bairro": "Botafogo",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-05-jovens-idosos-retorna-a-vizinha-123-com-dj-dodo-",
+      "added": "2026-12-05",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-05"
         }
       ]
     },
@@ -8100,6 +8264,46 @@
       },
       "urls": [
         "https://agendaculturalriodejaneiro.com/events/svrvrv-leva-bridge-br-tour-a-praca-xv-em-dezembro"
+      ]
+    },
+    {
+      "title": "Ana Carolina celebra 25 anos de carreira no Morro da Urca",
+      "start": "2026-12-05T22:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": null,
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/ana-carolina-celebra-25-anos-de-carreira-no-morro-da-urca",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/1790988188.3262787.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Ana Carolina leva a turnê comemorativa de 25 anos ao Morro da Urca, no sábado, 5 de dezembro, a partir das 22h. A apresentação faz parte da programação Noites de Verão 2026/27 e revisita uma trajetória que ocupa um…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Ana Carolina leva a turnê comemorativa de 25 anos ao Morro da Urca, no sábado, 5 de dezembro, a partir das 22h. A apresentação faz parte da programação Noites de Verão 2026/27 e revisita uma trajetória que ocupa um lugar de destaque na música popular brasileira. A cantora consolidou sua presença na MPB com uma combinação de interpretação, composição e repertório que aproxima diferentes gerações. A divulgação da turnê destaca canções como Quem de Nós Dois, Garganta e É Isso Aí entre os sucessos associados à celebração de carreira. A apresentação acontece em um dos cenários mais conhecidos do Rio de Janeiro, combinando a experiência de um show noturno com a paisagem da Urca. A programação é uma oportunidade para acompanhar ao vivo a artista em um momento de retrospectiva musical. Os interessados devem consultar a Ingresse para verificar os valores e as condições de acesso ao espaço. Serviço Data: 5 de dezembro de 2026. Horário: 22h. Local: Morro da Urca, Urca, Rio de Janeiro, RJ Bilheteria oficial: https://www.ingresse.com/ana-carolina-turne-25-anos-noites-de-verao-2026/",
+      "categoria": "shows",
+      "bairro": "Urca",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-05-ana-carolina-celebra-25-anos-de-carreira-no-morr",
+      "added": "2026-12-05",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-05"
+        }
       ]
     },
     {
@@ -8368,6 +8572,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-12-04"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-05"
         }
       ],
       "capacidade": 1500
@@ -8410,6 +8619,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-12-04"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-05"
         }
       ]
     },
@@ -8540,6 +8754,45 @@
       ]
     },
     {
+      "title": "Filmes que Dançam une referências do cinema e dança na Areninha Gilberto Gil",
+      "start": "2026-12-06T10:00:00-03:00",
+      "end": "2026-12-06T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Areninha Cultural Gilberto Gil, Avenida Marechal Fontenele, 5000, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/filmes-que-dancam-une-referencias-do-cinema-e-danca-na-areninha-gilberto-gil",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/3d2vg78tndsin3kqiu543i12nj65o3h6i5h6q1vte310gia6nm4oc2bpuku04sfgn9dkirglbkvluor0gkoj8och8llsobv8gvo35k.jpeg",
+      "organizer": "",
+      "description": {
+        "pt": "A Areninha Cultural Gilberto Gil apresenta Filmes que Dançam no domingo, 6 de dezembro, às 10h. A proposta aproxima a linguagem da dança do universo do cinema, como indica o cartaz que utiliza elementos associados às…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Areninha Cultural Gilberto Gil apresenta Filmes que Dançam no domingo, 6 de dezembro, às 10h. A proposta aproxima a linguagem da dança do universo do cinema, como indica o cartaz que utiliza elementos associados às produções cinematográficas e ao palco. As duas linguagens compartilham um amplo repertório de possibilidades expressivas, da criação de atmosferas por meio da música à construção de personagens e narrativas pelo movimento. Espetáculos com esse ponto de partida oferecem ao público a possibilidade de reconhecer a relação entre a imagem em movimento e a interpretação corporal. A apresentação faz parte da programação de fim de semana da rede de espaços culturais municipais do Rio de Janeiro. A lista de filmes de referência, a ficha técnica e a duração não foram informadas na divulgação disponível. A página de ingressos permite consultar as condições para acompanhar a sessão. SERVIÇO 6 de dezembro, às 10h. Local: Areninha Cultural Gilberto Gil, Avenida Marechal Fontenele, 5000, Rio de Janeiro - RJ Ingressos / página oficial: https://bileto.sympla.com.br/event/126161",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "categoria": "shows",
+      "id": "2026-12-06-filmes-que-dancam-une-referencias-do-cinema-e-da",
+      "added": "2026-12-05",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-05"
+        }
+      ]
+    },
+    {
       "title": "Céu na Terra — ensaios abertos na Fundição Progresso",
       "start": "2026-12-06T11:00:00-03:00",
       "end": "2026-12-13T15:30:00-03:00",
@@ -8585,6 +8838,87 @@
         }
       ],
       "capacidade": 5000
+    },
+    {
+      "title": "Encontro de violonistas compositores reúne quatro músicos na Tijuca",
+      "start": "2026-12-06T11:00:00-03:00",
+      "end": "2026-12-06T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Centro da Música Carioca Artur da Távola, Rua Conde de Bonfim, 824, Tijuca, Rio de Janeiro, RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/encontro-de-violonistas-compositores-reune-quatro-musicos-na-tijuca",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/8j6usa0u9ik6usnirc7teip7teau1p5v3kp1kovo4orb33ml1n3jvqqb938cj2ol9utk2ivk2s3q3lhlb85fj234h85uhmjkm6o94g.jpeg",
+      "organizer": "",
+      "description": {
+        "pt": "O primeiro Encontro de Violonistas Compositores acontece no Centro da Música Carioca Artur da Távola, na Tijuca, no domingo, 6 de dezembro, às 11h. A programação anuncia a participação de Cyro Delvizio, Luis Carlos…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O primeiro Encontro de Violonistas Compositores acontece no Centro da Música Carioca Artur da Távola, na Tijuca, no domingo, 6 de dezembro, às 11h. A programação anuncia a participação de Cyro Delvizio, Luis Carlos Barbieri, Maria do Ceu e Vicente Paschoal. O concerto coloca em evidência o violão como instrumento de criação e interpretação, reunindo artistas ligados à composição. Presente em diferentes tradições musicais brasileiras, o instrumento ocupa um espaço importante tanto na música popular quanto no repertório de concerto. A iniciativa oferece uma opção de programação musical pela manhã e valoriza a produção de compositores e intérpretes. O encontro acontece em um espaço municipal dedicado à música carioca, ampliando a oferta cultural da Tijuca para públicos interessados em apresentações instrumentais. A relação completa das obras não consta na divulgação consultada. Serviço Data: 6 de dezembro de 2026. Horário: 11h. Local: Centro da Música Carioca Artur da Távola, Rua Conde de Bonfim, 824, Tijuca, Rio de Janeiro, RJ Bilheteria oficial: https://bileto.sympla.com.br/event/130356",
+      "categoria": "shows",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-06-encontro-de-violonistas-compositores-reune-quatr",
+      "added": "2026-12-05",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "title": "Samba do Passeio dedica set especial a Djavan no Passeio Público",
+      "start": "2026-12-06T12:00:00-03:00",
+      "end": "2026-12-06T22:00:00-03:00",
+      "time_known": true,
+      "venue": "Passeio Público, Rua do Passeio, Centro, Rio de Janeiro, RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/samba-do-passeio-dedica-set-especial-a-djavan-no-passeio-publico",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/6a5fcf08b3314.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Samba do Passeio realiza uma edição especial dedicada a Djavan no domingo, 6 de dezembro, no Passeio Público, no Centro do Rio. A programação anunciada começa ao meio-dia e se estende até as 22h. A escolha do…"
+      },
+      "tags": [
+        "shows",
+        "samba-roda"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Samba do Passeio realiza uma edição especial dedicada a Djavan no domingo, 6 de dezembro, no Passeio Público, no Centro do Rio. A programação anunciada começa ao meio-dia e se estende até as 22h. A escolha do compositor alagoano como referência do set aproxima o universo do samba de uma obra que reúne influências da MPB, do jazz e de diferentes tradições rítmicas brasileiras. A homenagem oferece ao público uma oportunidade de revisitar o cancioneiro de Djavan em um encontro de música ao vivo e convivência coletiva. O evento ocupa um espaço histórico da região central carioca e integra as alternativas de programação musical durante o domingo. A divulgação não apresenta uma lista completa de canções, portanto o repertório específico deve ser considerado sujeito à programação do dia. Os interessados podem verificar as condições de participação diretamente na página oficial do organizador na Sympla. Serviço Data: 6 de dezembro de 2026. Horário: 12h. Local: Passeio Público, Rua do Passeio, Centro, Rio de Janeiro, RJ Bilheteria oficial: https://www.sympla.com.br/evento/samba-do-passeio-canta-djavan-set-especial/3670997",
+      "categoria": "shows",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-06-samba-do-passeio-dedica-set-especial-a-djavan-no",
+      "added": "2026-12-05",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-05"
+        }
+      ]
     },
     {
       "title": "Piquenique Poliglota na Quinta da Boa Vista",
@@ -8666,6 +9000,86 @@
           "fonte": "agendacultural:shows",
           "via": "feed",
           "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "title": "Bruno Bellandi e banda apresentam Feijão Retrô na Areninha Jacob do Bandolim",
+      "start": "2026-12-06T14:00:00-03:00",
+      "end": "2026-12-06T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Areninha Cultural Municipal Jacob do Bandolim, Praça do Barro Vermelho, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/bruno-bellandi-e-banda-apresentam-feijao-retro-na-areninha-jacob-do-bandolim",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/29qgeep6chvdj2lpkodq3k0pom2v6igoldpbc8lak5rfiam7f83janvb47k6mctjrq41qd1vt8ut02kl2fn8sju4n7thvlife0re2e.jpeg",
+      "organizer": "",
+      "description": {
+        "pt": "Bruno Bellandi e banda apresentam o projeto Feijão Retrô no domingo, 6 de dezembro, na Areninha Cultural Jacob do Bandolim. O show tem início às 14h e integra a programação de música ao vivo dos equipamentos culturais…"
+      },
+      "tags": [
+        "shows",
+        "rock"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Bruno Bellandi e banda apresentam o projeto Feijão Retrô no domingo, 6 de dezembro, na Areninha Cultural Jacob do Bandolim. O show tem início às 14h e integra a programação de música ao vivo dos equipamentos culturais municipais. Bellandi é conhecido também por sua participação em projetos de música pop e rock, entre eles a banda Popcast. No encontro de dezembro, o cantor aparece à frente de uma proposta diferente, denominada Feijão Retrô. A seleção de músicas desta apresentação não foi divulgada de forma detalhada. A programação vespertina oferece uma alternativa aos shows noturnos e ajuda a ampliar a oferta de atividades culturais nos bairros do Rio. A página de ingressos da apresentação é disponibilizada pela plataforma Sympla. SERVIÇO 6 de dezembro, às 14h. Consulte as condições de ingresso na bilheteria. Local: Areninha Cultural Municipal Jacob do Bandolim, Praça do Barro Vermelho, Rio de Janeiro - RJ Ingressos / página oficial: https://bileto.sympla.com.br/event/128236",
+      "categoria": "shows",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-06-bruno-bellandi-e-banda-apresentam-feijao-retro-n",
+      "added": "2026-12-05",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "title": "Décadas: Uma viagem em movimento atravessa gerações da dança na Gávea",
+      "start": "2026-12-06T14:30:00-03:00",
+      "end": "2026-12-06T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Teatro Clara Nunes, Rua Marquês de São Vicente, 52, loja 370, Gávea, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/decadas-uma-viagem-em-movimento-atravessa-geracoes-da-danca-na-gavea",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/1ik6nar84qm8gpkseee6rmf1a7tskqas3al5472rcfun5mo5941400p82v4t9kh39d9qut2464ooh1hme3jgaceh8rjsjsq0gfrpdoh.webp",
+      "organizer": "",
+      "description": {
+        "pt": "O Ballet Fernanda Duarte apresenta Décadas: Uma viagem em movimento no Teatro Clara Nunes, na Gávea, em 6 de dezembro. A proposta percorre referências culturais de diferentes períodos, dos anos 1970 à década de 2020,…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Ballet Fernanda Duarte apresenta Décadas: Uma viagem em movimento no Teatro Clara Nunes, na Gávea, em 6 de dezembro. A proposta percorre referências culturais de diferentes períodos, dos anos 1970 à década de 2020, traduzindo essa passagem do tempo para a linguagem da dança. A ideia de organizar a apresentação em torno das décadas permite estabelecer relações entre música, memória e movimento. O espetáculo ocupa o teatro do Shopping da Gávea no domingo, com duas sessões anunciadas. A programação informa apresentações às 14h30 e às 16h30. A página de bilheteria abaixo corresponde à segunda sessão; verifique na plataforma a disponibilidade da primeira. SERVIÇO Data e horário: 6 de dezembro, às 14h30 e 16h30. Segunda sessão anunciada até 17h45. Local: Teatro Clara Nunes, Rua Marquês de São Vicente, 52, loja 370, Gávea, Rio de Janeiro - RJ Ingressos / bilheteria oficial: https://bileto.sympla.com.br/event/129687",
+      "bairro": "Gávea",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "categoria": "shows",
+      "id": "2026-12-06-decadas-uma-viagem-em-movimento-atravessa-geraco",
+      "added": "2026-12-05",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-05"
         }
       ]
     },
@@ -8808,6 +9222,207 @@
       "capacidade": 10000
     },
     {
+      "title": "Rapha Mendes e Nanda Monteiro animam o Puro Suco do Samba na Gigóia",
+      "start": "2026-12-06T15:00:00-03:00",
+      "end": "2026-12-06T23:00:00-03:00",
+      "time_known": true,
+      "venue": "Badalado Gigóia, Ilha do Ipê, 52, loja 04, Barra da Tijuca, Rio de Janeiro, RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/events/rapha-mendes-e-nanda-monteiro-animam-o-puro-suco-do-samba-na-gigoia",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/6b0711e02b220.png",
+      "organizer": "",
+      "description": {
+        "pt": "O domingo na Ilha da Gigóia terá uma programação de samba com Rapha Mendes, Nanda Monteiro e DJ Mitto. A edição do Puro Suco do Samba está marcada para 6 de dezembro, das 15h às 23h, no Badalado Gigóia. O encontro…"
+      },
+      "tags": [
+        "shows",
+        "samba-roda"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O domingo na Ilha da Gigóia terá uma programação de samba com Rapha Mendes, Nanda Monteiro e DJ Mitto. A edição do Puro Suco do Samba está marcada para 6 de dezembro, das 15h às 23h, no Badalado Gigóia. O encontro combina música ao vivo e seleção de DJ em um espaço situado no complexo lagunar da Barra da Tijuca. A programação se estende da tarde à noite e constitui uma alternativa de lazer para quem procura samba na Zona Oeste. O acesso à ilha é feito por barco e o transporte não está incluído na cortesia. A entrada gratuita anunciada pela organização é válida até as 18h, mediante as condições da bilheteria. Depois desse horário, devem ser consultados os ingressos disponíveis. SERVIÇO Data: 6 de dezembro de 2026 Horário: 15h00 às 23h00 Local: Badalado Gigóia, Ilha do Ipê, 52, loja 04, Barra da Tijuca, Rio de Janeiro, RJ Bilheteria ou inscrição oficial: https://www.sympla.com.br/evento/puro-suco-do-samba-06-12/3666590",
+      "categoria": "shows",
+      "bairro": "Barra da Tijuca",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-06-rapha-mendes-e-nanda-monteiro-animam-o-puro-suco",
+      "added": "2026-12-05",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "title": "Samba da Alvorada leva roda de domingo ao Terraço da Vila",
+      "start": "2026-12-06T15:00:00-03:00",
+      "end": "2026-12-06T22:00:00-03:00",
+      "time_known": true,
+      "venue": "Terraço da Vila, Shopping Boulevard Rio, Rua Barão de São Francisco, 236, 6º piso, Vila Isabel, Rio de Janeiro, RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/samba-da-alvorada-leva-roda-de-domingo-ao-terraco-da-vila",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/6b0c29a294ddd.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Samba da Alvorada integra a programação de domingo do Terraço da Vila, em Vila Isabel. A edição de 6 de dezembro acontece das 15h às 22h no espaço instalado no sexto piso do Shopping Boulevard Rio. A roda oferece uma…"
+      },
+      "tags": [
+        "samba-roda"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Samba da Alvorada integra a programação de domingo do Terraço da Vila, em Vila Isabel. A edição de 6 de dezembro acontece das 15h às 22h no espaço instalado no sexto piso do Shopping Boulevard Rio. A roda oferece uma opção de lazer musical para moradores e visitantes da Zona Norte, em uma região que guarda importantes vínculos com a história do samba. A realização durante a tarde e o início da noite permite acompanhar a programação antes do retorno à rotina da semana. O organizador disponibiliza cortesia para entrada até as 18h, mediante voucher. Quem chegar depois ou sem o ingresso de cortesia deve consultar o valor do couvert. A página de inscrição reúne as regras de acesso. SERVIÇO Data: 6 de dezembro de 2026 Horário: 15h00 às 22h00 Local: Terraço da Vila, Shopping Boulevard Rio, Rua Barão de São Francisco, 236, 6º piso, Vila Isabel, Rio de Janeiro, RJ Bilheteria ou inscrição oficial: https://www.sympla.com.br/evento/samba-da-alvorada-no-terraco-da-vila/3669876",
+      "categoria": "festas",
+      "bairro": "Vila Isabel",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-06-samba-da-alvorada-leva-roda-de-domingo-ao-terrac",
+      "added": "2026-12-05",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "title": "Samba do Embalo reúne André Carvalho, Maycon Jonas e convidados no Engenho Novo",
+      "start": "2026-12-06T15:00:00-03:00",
+      "end": "2026-12-06T22:00:00-03:00",
+      "time_known": true,
+      "venue": "Ponto de Cultura Embalo, Rua 24 de Maio, 983, Engenho Novo, Rio de Janeiro, RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/events/samba-do-embalo-reune-andre-carvalho-maycon-jonas-e-convidados-no-engenho-novo",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/6b0ed4cbc88de.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Ponto de Cultura Embalo recebe uma roda de samba no domingo, 6 de dezembro, com André Carvalho, Maycon Jonas e convidados. A programação acontece das 15h às 22h, no Engenho Novo. O encontro apresenta diferentes…"
+      },
+      "tags": [
+        "samba-roda"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Ponto de Cultura Embalo recebe uma roda de samba no domingo, 6 de dezembro, com André Carvalho, Maycon Jonas e convidados. A programação acontece das 15h às 22h, no Engenho Novo. O encontro apresenta diferentes tradições do gênero, passando pelo samba de terreiro, pelo partido-alto e pelo samba-enredo. Essa variedade ajuda a destacar a riqueza do repertório carioca, que se desenvolve tanto nas quadras das escolas quanto nos espaços comunitários e nas rodas de bairro. A organização anuncia retirada gratuita de ingresso. Para quem chegar após as 18h sem voucher, está prevista contribuição voluntária. A página oficial reúne os detalhes da programação e as condições de participação. SERVIÇO Data: 6 de dezembro de 2026 Horário: 15h00 às 22h00 Local: Ponto de Cultura Embalo, Rua 24 de Maio, 983, Engenho Novo, Rio de Janeiro, RJ Bilheteria ou inscrição oficial: https://www.sympla.com.br/evento/samba-do-embalo/3672010",
+      "categoria": "festas",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-06-samba-do-embalo-reune-andre-carvalho-maycon-jona",
+      "added": "2026-12-05",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "title": "Casuarina celebra 25 anos com João Cavalcanti e Moyseis Marques no Centro do Rio",
+      "start": "2026-12-06T16:00:00-03:00",
+      "end": "2026-12-06T23:59:00-03:00",
+      "time_known": true,
+      "venue": "Quintal da Clementina, Rua do Senado, 20, Centro, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 25"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/casuarina-celebra-25-anos-com-joao-cavalcanti-e-moyseis-marques-no-centro-do-rio",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/6b030dda848c5.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Quintal da Clementina recebe no domingo, 6 de dezembro, a comemoração dos 25 anos do Casuarina. O encontro reúne integrantes da formação original, entre eles João Cavalcanti e Moyseis Marques, em uma celebração da…"
+      },
+      "tags": [
+        "samba-roda",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Quintal da Clementina recebe no domingo, 6 de dezembro, a comemoração dos 25 anos do Casuarina. O encontro reúne integrantes da formação original, entre eles João Cavalcanti e Moyseis Marques, em uma celebração da trajetória do grupo no samba carioca. A programação começa à tarde, com Samba D'Boa às 17h, e reserva para as 20h a apresentação do Casuarina. As seleções dos DJs By Café e Julio EleMesmo complementam o encontro. O aniversário permite revisitar a história de um grupo ligado à renovação do samba no Rio, em um formato de festa que valoriza o encontro entre músicos e público. A programação ocupa o Quintal da Clementina até o fim da noite. Os lotes anunciados incluem valores de R$ 25, R$ 30 e R$ 35. A disponibilidade e os eventuais encargos devem ser conferidos na plataforma de venda. SERVIÇO Data e horário: 6 de dezembro, das 16h às 23h59. Samba D'Boa às 17h; Casuarina às 20h. Local: Quintal da Clementina, Rua do Senado, 20, Centro, Rio de Janeiro - RJ Ingressos / bilheteria oficial: https://www.sympla.com.br/evento/casuarina-25-anos-joao-cavalcanti-e-moyseis-marques-no-quintal-da-clementina-06-12-domingo/3662766",
+      "categoria": "festas",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-06-casuarina-celebra-25-anos-com-joao-cavalcanti-e-",
+      "added": "2026-12-05",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "title": "Natal de Botafogo terá árvore de 80 metros e show gratuito dos Gilsons com Gilberto Gil",
+      "start": "2026-12-06T17:30:00-03:00",
+      "end": "2027-01-06T19:00:00-03:00",
+      "time_known": true,
+      "venue": "Enseada de Botafogo, Rio de Janeiro, RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/events/natal-de-botafogo-tera-arvore-de-80-metros-e-show-gratuito-dos-gilsons-com-gilberto-gil",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/077A3187-2-1-300x200.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A Enseada de Botafogo recebe em 6 de dezembro a abertura da edição de 2026 do Natal do Rio. A estrutura de 80 metros será instalada na areia e terá um palco na base. O evento inaugural contará com os Gilsons e…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Enseada de Botafogo recebe em 6 de dezembro a abertura da edição de 2026 do Natal do Rio. A estrutura de 80 metros será instalada na areia e terá um palco na base. O evento inaugural contará com os Gilsons e participações de Gilberto Gil, Flor Gil e Bento Gil, reunindo diferentes gerações da família em uma apresentação aberta ao público. A decoração utiliza mais de dois milhões de luzes de LED e terá acendimento diário às 19h. A inauguração inclui um espetáculo que combina fogos e música. Outras apresentações pirotécnicas estão previstas para os dias 12, 13, 19, 20 e 25 de dezembro. A temporada, que se estende até o Dia de Reis, amplia as opções de lazer gratuito na Zona Sul. O público pode acompanhar a iluminação em diferentes datas, enquanto o concerto dos Gilsons está anunciado especificamente para a abertura. Não confunda a programação da Enseada com a árvore da Lagoa Rodrigo de Freitas. SERVIÇO Inauguração: 6/12, a partir das 17h30. Temporada até 6/1/2027. Acendimento diário às 19h. Entrada gratuita. Local: Enseada de Botafogo, Rio de Janeiro, RJ Organização: Natal do Rio / Riotur Bilheteria ou página oficial: https://riotur.rio/editorial/arvores-e-decoracoes-de-natal-pelo-rio/",
+      "categoria": "shows",
+      "bairro": "Botafogo",
+      "source": "Agenda Cultural RJ — Grátis",
+      "fonte": "agendacultural:gratuitos",
+      "via": "feed",
+      "id": "2026-12-06-natal-de-botafogo-tera-arvore-de-80-metros-e-sho",
+      "added": "2026-12-05",
+      "vistos": [
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-12-05"
+        }
+      ]
+    },
+    {
       "title": "Moacyr Franco recebe Elymar Santos em show no Teatro Città, na Barra da Tijuca",
       "start": "2026-12-06T18:00:00-03:00",
       "end": "2026-12-06T20:00:00-03:00",
@@ -8894,6 +9509,47 @@
         }
       ],
       "capacidade": 400
+    },
+    {
+      "title": "Encontro sobre indicações geográficas debate identidade e produção fluminense no Centro do Rio",
+      "start": "2026-12-07T09:00:00-03:00",
+      "end": "2026-12-07T18:00:00-03:00",
+      "time_known": true,
+      "venue": "Auditório SEPLAG, Edifício Estácio de Sá, Avenida Erasmo Braga, 118, 10º andar, Centro, Rio de Janeiro, RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/encontro-sobre-indicacoes-geograficas-debate-identidade-e-producao-fluminense-no-centro-do-rio",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/6af26d67614cb.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O segundo encontro O Rio de Janeiro no MAPA das Indicações Geográficas acontece em 7 de dezembro, das 9h às 18h, no Centro da capital. Organizada pela FAETEC com apoio da FAPERJ e da Secretaria de Estado de…"
+      },
+      "tags": [
+        "festa-popular",
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O segundo encontro O Rio de Janeiro no MAPA das Indicações Geográficas acontece em 7 de dezembro, das 9h às 18h, no Centro da capital. Organizada pela FAETEC com apoio da FAPERJ e da Secretaria de Estado de Desenvolvimento Econômico, a programação discute a valorização de produtos ligados à identidade dos territórios fluminenses. O encontro dá continuidade à articulação iniciada em Petrópolis em 2025 e pretende desenvolver uma agenda de cooperação para 2027. Indicações geográficas são instrumentos que relacionam produtos a características ou reputações de determinados lugares. Entre os projetos previstos na programação estão cafés especiais, vinhos de inverno da Região Serrana, tainha da Lagoa de Araruama, aipim de Santa Cruz e outros produtos regionais. A abertura institucional está prevista para as 9h30, após o credenciamento. Às 10h20, começa o bloco dedicado aos projetos apoiados pela FAPERJ. O encontro será híbrido, com participação presencial e transmissão ao vivo. A inscrição e a programação completa estão na página oficial. SERVIÇO Data: 7 de dezembro de 2026 Horário: 09h00 às 18h00 Local: Auditório SEPLAG, Edifício Estácio de Sá, Avenida Erasmo Braga, 118, 10º andar, Centro, Rio de Janeiro, RJ Bilheteria ou inscrição oficial: https://www.sympla.com.br/evento/o-rio-de-janeiro-no-mapa-das-igs-para-onde-vamos/3649788",
+      "categoria": "festas",
+      "bairro": "Santa Cruz",
+      "source": "Agenda Cultural RJ — Grátis",
+      "fonte": "agendacultural:gratuitos",
+      "via": "feed",
+      "id": "2026-12-07-encontro-sobre-indicacoes-geograficas-debate-ide",
+      "added": "2026-12-05",
+      "vistos": [
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-12-05"
+        }
+      ]
     },
     {
       "title": "Mundo Lingo Botafogo/Humaitá",
@@ -9585,6 +10241,46 @@
         "en": "Zé Renato celebrates 50 years of career in a solo show at Teatro Rival Petrobras in Rio de Janeiro on 12/10/2026 at 7:30 PM, with a special guest, João Moschkovich. Rated 18+.",
         "es": "Zé Renato celebra 50 años de carrera en un espectáculo en solitario en el Teatro Rival Petrobras de Río de Janeiro, el 10/12/2026 a las 19:30, con la participación especial de João Moschkovich. Clasificación de 18 años."
       }
+    },
+    {
+      "title": "Reunião & Palestra — Cruz Vermelha Brasileira (Nova Iguaçu - RJ)",
+      "start": "2026-12-11T14:00:00-03:00",
+      "end": "2026-12-11T18:00:00-03:00",
+      "time_known": true,
+      "venue": "Mercure Rio de Janeiro Nova Iguacu",
+      "address": null,
+      "city": "Nova Iguaçu",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://luma.com/4lnwgkza",
+      "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/1x/32c342cc-c2da-43d6-9c10-fae1b896d57b.jpg",
+      "organizer": "Cruz Vermelha Brasileira — Nova Iguaçu (RJ)",
+      "description": {
+        "pt": "REUNIÃO E PALESTRA: PREPARAÇÃO PARA O EL NIÑO (2026–2027) E IA NA AJUDA HUMANITÁRIA Projeções oficiais do INMET, acompanhadas em conjunto com o CEMADEN e o INPE em 2026, apontam alta probabilidade de um El Niño muito…"
+      },
+      "tags": [
+        "palestras"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "REUNIÃO E PALESTRA: PREPARAÇÃO PARA O EL NIÑO (2026–2027) E IA NA AJUDA HUMANITÁRIA\nProjeções oficiais do INMET, acompanhadas em conjunto com o CEMADEN e o INPE em 2026, apontam alta probabilidade de um El Niño muito forte entre a primavera de 2026 e o verão de 2026–2027. Somado ao aquecimento global, o fenômeno eleva o risco de eventos extremos no Brasil — de secas severas e queimadas no centro-norte a cheias na Região Sul. No Sudeste, com atenção crítica ao Estado do Rio de Janeiro, a combinação de ondas de calor, chuvas intensas, alagamentos e deslizamentos em áreas vulneráveis exige preparo antecipado e resposta coordenada.\nDiante desse cenário, a Cruz Vermelha Brasileira de Nova Iguaçu – RJ, presidida pelo jornalista Renato Muniz, convida entidades civis e militares para uma Reunião e Palestra focada na proteção da população. Com a participação de Renato Muniz, do Dr. Sérgio Almeida e do Engenheiro de Sistemas André Silva, o encontro busca transformar o diagnóstico climático em ações práticas — integrando monitoramento, mapeamento de vulnerabilidades, capacitação de voluntários e organização de estoques humanitários em parceria com a Defesa Civil e órgãos públicos. A programação conta ainda com a Palestra Especial \"A importância das ferramentas de IA na ajuda Humanitária para salvar Vidas\", ministrada pelo Eng. André Silva, unindo tecnologia e ação humanitária sob o lema \"Entender, Prevenir e Proteger a Nossa Gente!\".\nData e horário: 11 de dezembro de 2026, às 14h\nLocal: Mercure Hotel de Nova Iguaçu – RJ\nApoio Institucional e dúvidas: renatomunizjornalista@gmail.com | WhatsApp: (21) 97627-7953",
+      "categoria": "cultura",
+      "bairro": "Centro",
+      "source": "Luma (Rio)",
+      "fonte": "luma:rio",
+      "via": "feed",
+      "id": "2026-12-11-reuniao-palestra-cruz-vermelha-brasileira-nova-i",
+      "added": "2026-12-05",
+      "vistos": [
+        {
+          "fonte": "luma:rio",
+          "via": "feed",
+          "data": "2026-12-05"
+        }
+      ]
     },
     {
       "title": "Baile Charme Essência Black 11/12",
@@ -12007,7 +12703,10 @@
         "pt": "Encontro de corrida no Maracanã, no Rio de Janeiro, para quem quer criar o hábito de correr. Acontece às terças e quintas, às 19:30, em ritmo tranquilo, entre 5:30 e 6:30 por km.",
         "en": "Running meetup at the Maracanã in Rio de Janeiro for people who want to build a running habit. It takes place on Tuesdays and Thursdays at 19:30, at an easy pace between 5:30 and 6:30 per km.",
         "es": "Encuentro de running en el Maracanã, en Río de Janeiro, para quienes quieren crear el hábito de correr. Se realiza los martes y jueves a las 19:30, a un ritmo tranquilo de entre 5:30 y 6:30 por km."
-      }
+      },
+      "urls": [
+        "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/317706794"
+      ]
     },
     {
       "title": "Encontro de Natal em Copacabana: Zeca Pagodinho, Alcione e Jorge Aragão",
@@ -12426,6 +13125,51 @@
         "pt": "Encontro semanal no Rio de Janeiro (Botafogo/Humaitá) para socializar e praticar idiomas, aberto a pessoas de todas as idades e níveis, locais e estrangeiras. A recepção é das 19h às 22h, e o evento é gratuito, com bebidas em promoção.",
         "en": "Weekly meetup in Rio de Janeiro (Botafogo/Humaitá) where people of all ages and levels, locals and foreigners, socialise and practise languages. Free; reception 7–10pm, with drink specials.",
         "es": "Encuentro semanal en Río de Janeiro (Botafogo/Humaitá) para socializar y practicar idiomas, abierto a personas de todas las edades y niveles, locales y extranjeras. Gratis; recepción de 19 a 22 h, con ofertas en bebidas."
+      }
+    },
+    {
+      "title": " corrida no Maracanã ",
+      "start": "2026-12-29T19:00:00-03:00",
+      "end": "2026-12-29T20:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/ptvbbpyjcqbmc",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Meetup de Corrida Rio de Janeiro pessoal correremos todas as terças e quintas as 19:30. corrida tranquila, pois a ideia eh tornar isso um hábito, que posso garantir que eh muito bom. pace entre 5:30 e 6:30, dependendo…"
+      },
+      "tags": [
+        "corrida"
+      ],
+      "status": "confirmado",
+      "categoria": "ao-ar-livre",
+      "bairro": "Maracanã",
+      "descricao_completa": "Meetup de Corrida Rio de Janeiro\npessoal correremos todas as terças e quintas as 19:30. corrida tranquila, pois a ideia eh tornar isso um hábito, que posso garantir que eh muito bom. pace entre 5:30 e 6:30, dependendo do grupo que aparecer para correr no dia, já que a ideia eh um incentivar o outro. Grande abraço.",
+      "source": "Meetup · Corrida Rio de Janeiro",
+      "fonte": "meetup:meetup-de-corrida-rio-de-janeiro",
+      "via": "feed",
+      "id": "2026-12-29-corrida-no-maracana",
+      "added": "2026-12-05",
+      "vistos": [
+        {
+          "fonte": "meetup:meetup-de-corrida-rio-de-janeiro",
+          "via": "feed",
+          "data": "2026-12-05"
+        }
+      ],
+      "resumo": {
+        "pt": "Encontro de corrida no Rio de Janeiro, no Maracanã, às terças e quintas, às 19:30. É uma corrida tranquila, com pace entre 5:30 e 6:30 min/km, pensada para criar o hábito e incentivar uns aos outros.",
+        "en": "Casual running meetup in Rio de Janeiro, at Maracanã, every Tuesday and Thursday at 19:30. It is a relaxed run at a pace of 5:30 to 6:30 min/km, meant to build a habit and encourage one another.",
+        "es": "Encuentro de running casual en Río de Janeiro, en el Maracanã, todos los martes y jueves a las 19:30. Es una carrera tranquila, con un ritmo de 5:30 a 6:30 min/km, pensada para crear el hábito y motivarse entre todos."
       }
     },
     {
