@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "events": [
     {
       "title": "Cloud Sessions #4 - Gestão de Nuvem e IA [Exclusivo para CTOs]",
@@ -497,6 +497,44 @@
       ]
     },
     {
+      "title": "Festa da Firma | ZeroOnze Startups 2026",
+      "start": "2026-12-19T16:00:00-03:00",
+      "end": "2026-12-19T22:00:00-03:00",
+      "time_known": true,
+      "venue": "São Paulo, SP",
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 150,00"
+      },
+      "registration": "ingresso",
+      "url": "https://luma.com/4wqdpuo2",
+      "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/cp/04417cdd-f991-4630-a9cb-d8cca920df0c.png",
+      "organizer": "ZeroOnze Startups - Comunidade de Startups de São Paulo",
+      "description": {
+        "pt": "a firma vai fechar em festa. 🎉 A Festa da Firma é a festa de fim de ano da comunidade de startups de São Paulo. É como a confraternização da firma, só que a firma é o ecossistema inteiro. Quem faz é a ZeroOnze, e a…"
+      },
+      "tags": [
+        "startups"
+      ],
+      "status": "confirmado",
+      "source": "Luma São Paulo (Luma)",
+      "fonte": "luma:sp",
+      "via": "feed",
+      "descricao_completa": "a firma vai fechar em festa. 🎉\n\nA Festa da Firma é a festa de fim de ano da comunidade de startups de São Paulo. É como a confraternização da firma, só que a firma é o ecossistema inteiro.\n\nQuem faz é a ZeroOnze, e a festa existe desde 2017. A ideia sempre foi simples: depois de um ano de reunião, pitch, rodada, contratação, demissão, pivot e muita entrega, a comunidade merece um momento para comemorar junta. Sem palco, sem painel e sem crachá de networking. Só a galera que constrói startup em SP no mesmo lugar, celebrando o que conquistou no ano.\n\nVão founders, times inteiros, mentores, investidores, aceleradoras, parceiros e todo mundo que fez o ecossistema girar. Às vezes é a primeira vez que você encontra pessoalmente aquela pessoa com quem trocou mensagem o ano todo. 🤝\n\n👥 leve o time\nA festa é pensada para ir em grupo. Tem combo de ingressos para startups, para você levar o time e fechar o ano junto.\n\n🗓️ a firma desde 2017\nA primeira edição foi feita por voluntários e reuniu cerca de 300 pessoas. Nos anos seguintes a festa ganhou identidade própria, patrocinadores e virou tradição no calendário do ecossistema. Agora é a vez de 2026.\n\nFesta da Firma · by ZeroOnze",
+      "id": "2026-12-19-festa-da-firma-zeroonze-startups-2026",
+      "added": "2026-12-05",
+      "vistos": [
+        {
+          "fonte": "luma:sp",
+          "via": "feed",
+          "data": "2026-12-05"
+        }
+      ]
+    },
+    {
       "title": "PHPSP Pub",
       "start": "2027-01-14T19:00:00-03:00",
       "end": "2027-01-14T22:00:00-03:00",
@@ -541,6 +579,48 @@
         "en": "PHPSP Pub is an in-person meetup on the second Thursday of each month for PHP fans and the community. It runs networking from 7pm to 8pm, announcements and the Sharkbowl dynamic from 8pm to 10pm, then informal chat.",
         "es": "PHPSP Pub es un encuentro presencial el segundo jueves de cada mes para interesados en PHP y la comunidad. Incluye networking de 19 h a 20 h, anuncios y la dinámica Sharkbowl de 20 h a 22 h, y charla informal después."
       }
+    },
+    {
+      "title": "[Reserve a Agenda] AWS UG SP [Presencial] LinuxFest Install 2027",
+      "start": "2027-01-30T08:30:00-03:00",
+      "end": "2027-01-30T12:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/awsusergroupsp/events/317707701",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "AWS User Group São Paulo 🐧🌱 Linux Install Fest 2027 Saaaaaaaaaaaaaaalve comunidade! No sábado, 30/01, das 8h30 às 12h o AWS User Group São Paulo abre 2027 com a mão na massa: o Linux Install Fest, um encontro para…"
+      },
+      "tags": [
+        "dados",
+        "cloud",
+        "networking",
+        "workshop",
+        "comunidade"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "AWS User Group São Paulo\n🐧🌱 Linux Install Fest 2027\n\nSaaaaaaaaaaaaaaalve comunidade!\n\nNo sábado, 30/01, das 8h30 às 12h o AWS User Group São Paulo abre 2027 com a mão na massa: o Linux Install Fest, um encontro para conhecer Linux e software livre na prática, instalar uma distribuição no seu próprio notebook com o apoio de voluntários e transformar equipamento parado em acesso à tecnologia para quem precisa.\n\n🎤 Linux: história, evolução e ecossistema Open Source\nAbrimos com uma apresentação sobre a origem do Linux, sua evolução, as principais distribuições e o papel dele na tecnologia moderna e na computação em nuvem. Palestrante a confirmar.\n\n💻 Linux Install Fest: hands-on\nDuas horas de instalação assistida de Ubuntu, Fedora, Linux Mint e outras distribuições, com voluntários da comunidade ao seu lado. Aquele notebook que já não dá conta dos sistemas atuais? Traga. Uma distribuição mais leve pode devolver a ele anos de uso.\n\n♻️ Doe um notebook parado\nTem um notebook antigo sem uso em casa? Traga para doação. Durante o evento, os equipamentos recebem uma instalação Linux e uma preparação básica para depois seguir para pessoas ou instituições que vão usá-los. A organização orienta sobre a remoção segura dos seus dados pessoais.\n\n🙋 Chamada para voluntários\nManja de Linux e quer ajudar outras pessoas na instalação e na recuperação dos notebooks? Inscreva-se como voluntário pelo Sessionize:\n\n🗓️ Programação\n08h30 Credenciamento, welcome coffee e networking\n09h00 Linux: história, evolução e ecossistema Open Source\n09h30 Linux Install Fest: hands-on, com instalação assistida, recuperação de notebooks antigos e preparação dos equipamentos para doação\n11h30 Recap, perguntas e encerramento\n12h00 Fim do evento\nSobre o evento\n📅 Data: sábado, 30/01/2027\n🕗 Horário: 8h30 às 12h\n📍 Local: São Paulo/SP, endereço a confirmar\n💻 Formato: presencial e gratuito\n🎒 Traga: seu notebook, antigo ou não, e um notebook parado para doar, se tiver\n🎟️ Confirme sua preseça: LINK SERÁ ANUNCIADO EM BREVE VIA AWS BUILDER CENTER\n\n🤝 Código de Conduta\nOs encontros do AWS User Group São Paulo seguem o Código de Conduta disponível em: https://github.com/AWSUserGroupSP/codigo-de-conduta. Ao confirmar participação, você concorda automaticamente com o código.\nTraga seu notebook antigo, instale Linux e dê uma segunda vida à tecnologia! 🐧🌱🚀\n\n#AWS #AWSCommunity #AWSUGSP #Linux #OpenSource #SoftwareLivre #InstallFest #InclusaoDigital #EconomiaCircular",
+      "source": "AWS User Group São Paulo (Meetup)",
+      "fonte": "meetup:sao-paulo-amazon-web-services-aws-meetup",
+      "via": "feed",
+      "id": "2027-01-30-reserve-a-agenda-aws-ug-sp-presencial-linuxfest-",
+      "added": "2026-12-05",
+      "vistos": [
+        {
+          "fonte": "meetup:sao-paulo-amazon-web-services-aws-meetup",
+          "via": "feed",
+          "data": "2026-12-05"
+        }
+      ]
     },
     {
       "title": "PHPSP Pub",

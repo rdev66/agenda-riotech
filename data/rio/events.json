@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "events": [
     {
       "title": "III Ciclo do programa SandBox.Rio",
@@ -7076,6 +7076,44 @@
       ]
     },
     {
+      "title": "Learning session: Transformação Organizacional na Era da IA com Greg Shea",
+      "start": "2026-12-10T08:30:00-03:00",
+      "end": "2026-12-10T11:00:00-03:00",
+      "time_known": true,
+      "venue": "Instituto 12, Av. Ataulfo de Paiva, 1120 - Leblon, Rio de Janeiro - RJ, 22440-035, Brasil",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://luma.com/muvlgs3y",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Greg Shea, professor da Wharton School (University of Pennsylvania), vem ao Brasil e fará um encontro exclusivo promovido pela Visagio em parceria com o Instituto 12, a Human SA e a EO (Entrepreneurs' Organization). Há…"
+      },
+      "tags": [
+        "ia"
+      ],
+      "status": "confirmado",
+      "source": "Instituto 12 (Luma)",
+      "fonte": "luma:instituto-12",
+      "via": "feed",
+      "descricao_completa": "Greg Shea, professor da Wharton School (University of Pennsylvania), vem ao Brasil e fará um encontro exclusivo promovido pela Visagio em parceria com o Instituto 12, a Human SA e a EO (Entrepreneurs' Organization).\nHá mais de 35 anos, Greg assessora CEOs, conselhos e equipes executivas em grandes processos de mudança, em setores como serviços financeiros, tecnologia, indústria, energia, telecomunicações e saúde. Neste encontro, ele vai falar sobre transformação organizacional na era da IA: o que precisa mudar na liderança, nas equipes e na organização para que a adoção de IA vá além das ferramentas e se transforme em novos comportamentos e valor de longo prazo.\nPor que participar?\nGreg parte de uma constatação simples e poderosa: as pessoas se adaptam com muito mais facilidade a novas condições do que mudam só porque foram orientadas a isso. Treinamento, comunicação e liderança inspiradora importam, mas não bastam para mudar em escala. A partir do seu Work Systems Model, ele mostra como identificar quais comportamentos precisam mudar e como ajustar de forma coordenada os elementos da organização que os incentivam ou dificultam.\nSobre Greg Shea\nProfessor adjunto da Wharton School e diretor acadêmico do programa Leading Organizational Change\nSenior Fellow do Center for Leadership and Change Management\nCoautor de Leading Successful Change, com endossos de Adam Grant e Michael Useem\nMais de 60 publicações, incluindo trabalhos na Harvard Business Review e na MIT Sloan Management Review\nFormado em Harvard, mestre pela London School of Economics e PhD por Yale. Recebeu o Excellence in Teaching Award da Wharton\nParticipe\n📅 Quinta-feira, 10 de dezembro, das 8h30 às 11h\n📍 Instituto 12: Avenida Ataulfo de Paiva, 1120, Leblon, Rio de Janeiro (entrada pelo SO_Lo Café)\n🗣️ Encontro presencial, em inglês\n🎟️ Vagas limitadas\nCo-organização: Grupo Visagio · Instituto 12 · Human SA · Entrepreneurs' Organization",
+      "id": "2026-12-10-learning-session-transformacao-organizacional-na",
+      "added": "2026-12-05",
+      "vistos": [
+        {
+          "fonte": "luma:instituto-12",
+          "via": "feed",
+          "data": "2026-12-05"
+        }
+      ]
+    },
+    {
       "title": "Maravalley convida | Masterclass para servidores públicos",
       "start": "2026-12-10T09:00:00-03:00",
       "end": "2026-12-10T13:00:00-03:00",
@@ -7214,6 +7252,41 @@
         "en": "A one-day hands-on immersion on building, testing and securing AI agents, covering safety, governance, observability and evals, with a prize challenge backed by Solana. Bring a laptop.",
         "es": "Inmersión práctica de un día para construir, probar y proteger agentes de IA, con temas de seguridad, gobernanza, observabilidad y evaluación, y un desafío con premios respaldado por Solana. Se recomienda llevar laptop."
       }
+    },
+    {
+      "title": "NextGen Summit",
+      "start": "2026-12-15T13:00:00-03:00",
+      "end": "2026-12-15T19:00:00-03:00",
+      "time_known": true,
+      "venue": "Instituto 12, Av. Ataulfo de Paiva, 1120 - Leblon, Rio de Janeiro - RJ, 22440-035, Brasil",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://luma.com/jq0ij8k5",
+      "image": null,
+      "organizer": null,
+      "description": {},
+      "tags": [
+        "conferencia"
+      ],
+      "status": "confirmado",
+      "source": "Instituto 12 (Luma)",
+      "fonte": "luma:instituto-12",
+      "via": "feed",
+      "id": "2026-12-15-nextgen-summit",
+      "added": "2026-12-05",
+      "vistos": [
+        {
+          "fonte": "luma:instituto-12",
+          "via": "feed",
+          "data": "2026-12-05"
+        }
+      ]
     },
     {
       "title": "Celebração de Final de Ano Maravalley",
