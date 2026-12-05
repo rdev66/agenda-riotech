@@ -5385,7 +5385,12 @@
           "via": "feed",
           "data": "2026-12-04"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Tributo ao Slayer com Marcello Pompeu, vocalista do Korzus, no Heavy Beer Bar (Rua Ceará, Praça da Bandeira, Rio de Janeiro), na sexta-feira, 4 de dezembro, a partir das 20h. Modalidade de cortesia, sujeita às condições da inscrição.",
+        "en": "Slayer tribute with Marcello Pompeu, Korzus vocalist, at Heavy Beer Bar (Rua Ceará, Praça da Bandeira, Rio de Janeiro) on Friday, December 4, starting at 8 pm. Complimentary entry, subject to registration conditions.",
+        "es": "Tributo a Slayer con Marcello Pompeu, vocalista de Korzus, en Heavy Beer Bar (Rua Ceará, Praça da Bandeira, Río de Janeiro) el viernes 4 de diciembre desde las 20 h. Entrada de cortesía, sujeta a las condiciones de inscripción."
+      }
     },
     {
       "title": "Pagode e Gelinho recebe Robinho e Maguzinho na Zona Oeste do Rio",
@@ -6487,7 +6492,12 @@
           "via": "feed",
           "data": "2026-12-04"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Feira de Natal em Jacarepaguá (Rio de Janeiro) no sábado, 5 de dezembro, das 12h às 21h, no Condomínio Eldorado, com artesanato, moda, gastronomia, banda, DJ e personagens. Ingresso solidário: 1 kg de alimento não perecível.",
+        "en": "Christmas fair in Jacarepaguá (Rio de Janeiro) on Saturday, December 5, from 12pm to 9pm, at Condomínio Eldorado, with crafts, fashion, food, a band, a DJ and characters. Entry is a donation of 1 kg of non-perishable food.",
+        "es": "Feria navideña en Jacarepaguá (Río de Janeiro) el sábado 5 de diciembre, de 12:00 a 21:00, en el Condomínio Eldorado, con artesanías, moda, gastronomía, banda, DJ y personajes. La entrada solidaria es 1 kg de alimento no perecedero."
+      }
     },
     {
       "title": "Cocada Boat — abertura da temporada de verão",
@@ -7480,7 +7490,12 @@
           "via": "feed",
           "data": "2026-12-04"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Festa Se Essa Rua Fosse Pop com edição tributo à obra de Alcione, no Beco da Cultura, Centro do Rio de Janeiro, no sábado, 5 de dezembro, das 19h às 3h do domingo. A DJ Vic Roque está entre as atrações; Alcione não se apresenta.",
+        "en": "Se Essa Rua Fosse Pop party, a tribute to Alcione's music, at Beco da Cultura in downtown Rio de Janeiro, Saturday, December 5, from 7pm to 3am on Sunday. DJ Vic Roque is among the announced acts; Alcione will not perform.",
+        "es": "Fiesta Se Essa Rua Fosse Pop, con una edición homenaje a la obra de Alcione, en el Beco da Cultura, centro de Río de Janeiro, el sábado 5 de diciembre, de 19h a 3h del domingo. La DJ Vic Roque está entre las atracciones; Alcione no actúa."
+      }
     },
     {
       "title": "Pagode da Beta grava audiovisual no Samba Redentor, na Lagoa",
@@ -8579,7 +8594,12 @@
           "data": "2026-12-05"
         }
       ],
-      "capacidade": 1500
+      "capacidade": 1500,
+      "resumo": {
+        "pt": "A edição Dogma do D-Edge Rio, no sábado, 5 de dezembro de 2026, a partir das 23h, na Avenida Rodrigues Alves, 293, Saúde, Rio de Janeiro, reúne Gui Boratto, Elisa Amaral, Man from Rio e Underdogs em noite de música eletrônica.",
+        "en": "The Dogma edition of D-Edge Rio takes place Saturday, December 5, 2026, from 11pm, at Avenida Rodrigues Alves, 293, Saúde, Rio de Janeiro. It features Gui Boratto, Elisa Amaral, Man from Rio and Underdogs for an electronic music night.",
+        "es": "La edición Dogma de D-Edge Rio será el sábado 5 de diciembre de 2026, desde las 23h, en Avenida Rodrigues Alves, 293, Saúde, Río de Janeiro. Incluye a Gui Boratto, Elisa Amaral, Man from Rio y Underdogs en una noche de música electrónica."
+      }
     },
     {
       "title": "Playground transforma cinema de Botafogo em festa inspirada em Vice City",

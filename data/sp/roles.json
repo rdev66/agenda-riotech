@@ -2344,7 +2344,12 @@
           "via": "feed",
           "data": "2026-12-04"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Tributo ao jazz de Vince Guaraldi, trilha de A Charlie Brown Christmas, com apresentação do Musicman Jazz no Blue Note São Paulo em 10/12/2026, às 20h. Para quem gosta de jazz, música de Natal e cultura pop.",
+        "en": "A tribute to Vince Guaraldi's jazz score for A Charlie Brown Christmas, performed by Musicman Jazz at Blue Note São Paulo on 12/10/2026 at 8 pm. Suited to fans of jazz, Christmas music and pop culture.",
+        "es": "Homenaje al jazz de Vince Guaraldi, banda sonora de A Charlie Brown Christmas, interpretado por Musicman Jazz en Blue Note São Paulo el 10/12/2026 a las 20 h. Para fans del jazz, la música navideña y la cultura pop."
+      }
     },
     {
       "title": "Funkifize celebra James Brown e Tower of Power em noite de soul e funk na Paulista",
@@ -3767,7 +3772,12 @@
           "via": "feed",
           "data": "2026-12-04"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Show da guitarrista Gabi Anias com homenagem a Eric Clapton, revisitando a influência do músico sobre o blues e o rock, no Blue Note São Paulo (Avenida Paulista), em 17/12/2026, às 20h.",
+        "en": "Guitarist Gabi Anias pays tribute to Eric Clapton, revisiting his influence on blues and rock, at Blue Note São Paulo on Avenida Paulista, on 12/17/2026 at 8 p.m.",
+        "es": "La guitarrista Gabi Anias rinde homenaje a Eric Clapton, revisitando su influencia en el blues y el rock, en Blue Note São Paulo (Avenida Paulista), el 17/12/2026 a las 20 h."
+      }
     },
     {
       "title": "A Espetacular Charanga do França leva sua música ao Blue Note em dezembro",
@@ -4819,7 +4829,12 @@
           "via": "feed",
           "data": "2026-12-03"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Réveillon com pagode no Mirante Esperia, em São Paulo, da noite de 31/12/2026 até as 5h de 1º/01/2027. Inclui recepção gastronômica, jantar entre 22h e 23h30, sobremesas, lanches da madrugada, café da manhã e bebidas incluídas no ingresso.",
+        "en": "New Year's Eve pagode party at Mirante Esperia in São Paulo, running from 8 pm on Dec 31, 2026 to 5 am on Jan 1, 2027. Includes a gastronomic reception, dinner, desserts, late-night snacks, breakfast and drinks included with the ticket.",
+        "es": "Fiesta de pagode de Nochevieja en el Mirante Esperia, en São Paulo, del 31/12/2026 a las 5 h del 01/01/2027. Incluye recepción gastronómica, cena, postres, aperitivos de madrugada, desayuno y bebidas incluidas en la entrada."
+      }
     },
     {
       "title": "Réveillon Agrada Gregos 2027 terá nove horas de pop e funk na Audio, em São Paulo",
