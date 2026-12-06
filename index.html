@@ -745,8 +745,9 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
     return achou[1] + ("0" + achou[2]).slice(-2) + ":" + (achou[3] || "00");
   }
   var REPO = (document.querySelector('meta[name="riotech:repo"]') || {}).content || "";
-  var SUPABASE_URL = "https://oiqnfcrmhodkecdncwkr.supabase.co";
-  var SUPABASE_KEY = "sb_publishable_yhQxJ3-1aE6FjLx3ctL25w_qLWuOvb4";
+  // Função serverless (Vercel) que guarda o feedback como comentário num
+  // issue do dia. Sem chave no cliente: o token do GitHub fica no servidor.
+  var FEEDBACK_URL = "https://agenda-riotech.vercel.app/api/feedback";
   var SUGESTOES = ["ia", "whatsapp", "bairro", "gratis"];
 
   var T = {
@@ -1666,9 +1667,9 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
     return new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
   }
   function postFeedback(body) {
-    return fetch(SUPABASE_URL + "/rest/v1/feedback", {
+    return fetch(FEEDBACK_URL, {
       method: "POST",
-      headers: { apikey: SUPABASE_KEY, "Content-Type": "application/json", Prefer: "return=minimal" },
+      headers: { "Content-Type": "application/json" },
       body: JSON.stringify(body)
     }).then(function (r) { if (!r.ok) throw new Error(String(r.status)); });
   }
