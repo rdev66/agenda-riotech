@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "events": [
     {
       "title": "Meu Caminho: Paulo Kaetano apresenta show de música e poesia em São Paulo",
@@ -141,6 +141,70 @@
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-03",
           "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-04",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-04",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-04",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-04",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-04",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-04",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-04",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-04",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-05",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-05",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-05",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-05",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-05",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-05",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-05",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-05",
+          "aplicado": false
         }
       ]
     },
@@ -229,6 +293,38 @@
           "depois": "2026-12-03",
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-03",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-04",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-04",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-04",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-04",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-05",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-05",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-05",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-05",
           "aplicado": false
         }
       ]
@@ -641,7 +737,12 @@
           "via": "feed",
           "data": "2026-11-30"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "FUSA – Festival da Família, com sabores de dez países, pratos brasileiros, Mundo Doce, feira de artesanato, música ao vivo e DJs. Sábado, 5 de dezembro, das 10h às 21h, no Parque da Mooca, com entrada gratuita.",
+        "en": "FUSA – Festival da Família, with food from ten countries, Brazilian dishes, a dessert area, craft fair, live music and DJs. Saturday, December 5, 10am–9pm, at Parque da Mooca, free entry.",
+        "es": "FUSA – Festival de la Familia, con sabores de diez países, platos brasileños, zona de postres, feria artesanal, música en vivo y DJs. Sábado 5 de diciembre, de 10h a 21h, en el Parque da Mooca, entrada gratuita."
+      }
     },
     {
       "title": "Maumau Galeria e Outros Organismos Vivos: A Arte Contemporânea no Cotidiano Coletivo",
@@ -691,7 +792,41 @@
         "pt": "Lançamento do livro de Irma Brown sobre a Maumau, espaço independente e comunitário de arte no Espinheiro, Recife, em atividade desde 2009. Os lançamentos acontecem em Recife (3/12), São Paulo (5 e 10/12) e Rio de Janeiro (13/12).",
         "en": "Launch of Irma Brown's book on Maumau, an independent, community-run art space in Espinheiro, Recife, active since 2009. Launch events are set for Recife (Dec 3), São Paulo (Dec 5 and 10) and Rio de Janeiro (Dec 13).",
         "es": "Lanzamiento del libro de Irma Brown sobre Maumau, espacio independiente y comunitario de arte en Espinheiro, Recife, activo desde 2009. Los lanzamientos son en Recife (3/12), São Paulo (5 y 10/12) y Río de Janeiro (13/12)."
-      }
+      },
+      "historico": [
+        {
+          "campo": "start",
+          "antes": "2026-12-05",
+          "depois": "2026-12-06",
+          "fonte": "agendacultural:sp-gratuitos",
+          "data": "2026-12-05",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-05",
+          "depois": "2026-12-06",
+          "fonte": "agendacultural:sp-gratuitos",
+          "data": "2026-12-05",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-05",
+          "depois": "2026-12-06",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-05",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-05",
+          "depois": "2026-12-06",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-05",
+          "aplicado": false
+        }
+      ]
     },
     {
       "title": "Ateliê Aberto 358",
@@ -1018,6 +1153,52 @@
           "fonte": "agendacultural:sp-fim-de-semana",
           "via": "feed",
           "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "title": "Netinho de Paula, Chrigor e Marcio Art reúnem o pagode dos anos 1990 na Varanda Estaiada",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "time_known": false,
+      "venue": "Varanda Estaiada, Avenida Doutor Chucri Zaidan, 155, Vila Cordeiro, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/netinho-de-paula-chrigor-e-marcio-art-reunem-o-pagode-dos-anos-1990-na-varanda-estaiada",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/63efa210-8d90-4d73-9555-58e3f6b2036b-r1.webp",
+      "organizer": "",
+      "description": {
+        "pt": "Três vozes associadas à popularização do pagode romântico nos anos 1990 se encontram na Varanda Estaiada para o projeto Samba 90. Netinho de Paula, Chrigor e Marcio Art são os nomes centrais da programação, que também…"
+      },
+      "tags": [
+        "samba-roda",
+        "pagode",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Três vozes associadas à popularização do pagode romântico nos anos 1990 se encontram na Varanda Estaiada para o projeto Samba 90. Netinho de Paula, Chrigor e Marcio Art são os nomes centrais da programação, que também inclui os DJs Will e Good. A festa recupera a atmosfera de uma época em que grupos de pagode conquistaram as rádios e levaram o gênero a grandes palcos de todo o país. A reunião é especialmente voltada a quem acompanhou esse movimento e ao público mais jovem que descobriu suas canções em novas versões. O evento tem abertura durante a tarde e oferece uma alternativa de programação musical para o sábado na região da Ponte Estaiada. SERVIÇO Data: 05/12/2026 Horário e informações: Abertura às 14h. Modalidade solidária condicionada à entrega de 1 kg de alimento não perecível; consulte as regras na bilheteria. Local: Varanda Estaiada, Avenida Doutor Chucri Zaidan, 155, Vila Cordeiro, São Paulo, SP, Brasil Informações e ingressos: https://www.ticket360.com.br/evento/34447/ingressos-para-samba-90-com-netinho-de-paula-chrigor-e-marcio-art Imagem: material de divulgação, via 2SP. Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "festas",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-05-netinho-de-paula-chrigor-e-marcio-art-reunem-o-p",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-04"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-04"
         }
       ]
     },
@@ -1515,6 +1696,184 @@
       "capacidade": 4500
     },
     {
+      "title": "Grupo Mosaico celebra uma década de música coral com apresentação em São Paulo",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "time_known": false,
+      "venue": "Teatro Renaissance, Alameda Santos, 2233, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 50 inteira; R$ 25 meia ou meia social com 1 kg de alimento não perecível; taxas da plataforma à parte Informações e ingressos:"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/grupo-mosaico-celebra-uma-decada-de-musica-coral-com-apresentacao-em-sao-paulo",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/Dez-Anos-de-Mosaico-foto-destaque-site-445x290-.png",
+      "organizer": "",
+      "description": {
+        "pt": "O Grupo Mosaico comemora dez anos de atividade com um espetáculo matinal no Teatro Renaissance. Sob direção artística de Luís Anselmi, o coletivo independente reúne cantores, estudantes e profissionais da música em…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Grupo Mosaico comemora dez anos de atividade com um espetáculo matinal no Teatro Renaissance. Sob direção artística de Luís Anselmi, o coletivo independente reúne cantores, estudantes e profissionais da música em torno da pesquisa de arranjos vocais. A proposta aproxima a prática coral do repertório popular brasileiro, explorando as possibilidades expressivas das vozes em conjunto. O projeto integra uma associação cultural que também mantém outros coros, ampliando a circulação dessa linguagem musical. A apresentação de aniversário oferece ainda uma modalidade de ingresso social mediante a entrega de alimento não perecível. SERVIÇO Data e horário: 06/12/2026, às 11h30. Bilheteria abre às 10h. Local: Teatro Renaissance, Alameda Santos, 2233, São Paulo, SP, Brasil Ingressos: R$ 50 inteira; R$ 25 meia ou meia social com 1 kg de alimento não perecível; taxas da plataforma à parte Informações e ingressos: https://teatrorenaissance.com.br/10-anos-de-mosaico/ Imagem: divulgação da programação oficial. Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "categoria": "shows",
+      "id": "2026-12-06-grupo-mosaico-celebra-uma-decada-de-musica-coral",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "title": "Gina Garcia revisita a obra de Gal Costa em show na Avenida Paulista",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "time_known": false,
+      "venue": "Blue Note São Paulo, Conjunto Nacional, Avenida Paulista, 2073, 2º andar, Consolação, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/gina-garcia-revisita-a-obra-de-gal-costa-em-show-na-avenida-paulista",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/08-Site-Blue-Note-SP-400x480px_Gina.webp",
+      "organizer": "",
+      "description": {
+        "pt": "A cantora Gina Garcia retorna ao Blue Note com Gina Canta Gal, projeto dedicado à obra de Gal Costa. A apresentação reúne canções como Nuvem Negra, O Amor e Baby, que atravessam diferentes momentos da música popular…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A cantora Gina Garcia retorna ao Blue Note com Gina Canta Gal, projeto dedicado à obra de Gal Costa. A apresentação reúne canções como Nuvem Negra, O Amor e Baby, que atravessam diferentes momentos da música popular brasileira. O tributo é uma oportunidade de reencontrar o repertório da intérprete baiana por meio de outra voz, preservando a centralidade da canção e da interpretação. A noite acontece no Conjunto Nacional, em uma sala que privilegia a proximidade entre artistas e plateia. SERVIÇO Data e horário: 6/12/2026, às 19h Local: Blue Note São Paulo, Conjunto Nacional, Avenida Paulista, 2073, 2º andar, Consolação, São Paulo, SP, Brasil Informações e ingressos: https://bluenotesp.com/shows/gina-canta-gal/ Imagem: divulgação da programação oficial. Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Consolação",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-06-gina-garcia-revisita-a-obra-de-gal-costa-em-show",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ],
+      "resumo": {
+        "pt": "Gina Garcia apresenta o show Gina Canta Gal no Blue Note São Paulo, no Conjunto Nacional, na Avenida Paulista, em 6/12/2026, às 19h. O tributo revisita canções de Gal Costa, como Nuvem Negra, O Amor e Baby.",
+        "en": "Gina Garcia performs Gina Canta Gal at Blue Note São Paulo, in the Conjunto Nacional on Avenida Paulista, on 12/6/2026 at 7pm. The tribute revisits Gal Costa songs such as Nuvem Negra, O Amor and Baby.",
+        "es": "Gina Garcia presenta el show Gina Canta Gal en Blue Note São Paulo, en el Conjunto Nacional de la Avenida Paulista, el 6/12/2026 a las 19h. El tributo revisita canciones de Gal Costa como Nuvem Negra, O Amor y Baby."
+      }
+    },
+    {
+      "title": "Ana Caetano e integrantes do Lagum e Daparte se reúnem no show Foto em Grupo em São Paulo",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "time_known": false,
+      "venue": "Audio, Avenida Francisco Matarazzo, 694, Barra Funda, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/ana-caetano-e-integrantes-do-lagum-e-daparte-se-reunem-no-show-foto-em-grupo-em-sao-paulo",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/1489a.png",
+      "organizer": "",
+      "description": {
+        "pt": "O projeto Foto em Grupo chega à Audio com um encontro entre artistas de diferentes formações da música pop brasileira. Ana Caetano, do duo Anavitória, divide a proposta com Pedro Calais e Otavio Zani Cardoso, do Lagum,…"
+      },
+      "tags": [
+        "shows",
+        "medio"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O projeto Foto em Grupo chega à Audio com um encontro entre artistas de diferentes formações da música pop brasileira. Ana Caetano, do duo Anavitória, divide a proposta com Pedro Calais e Otavio Zani Cardoso, do Lagum, e João Ferreira, do Daparte. As trajetórias se cruzam em uma apresentação que aproxima a canção de caráter intimista das influências do folk, do indie e do pop contemporâneo. O interesse do espetáculo está justamente na colaboração entre músicos conhecidos por seus trabalhos em grupo, agora reunidos em uma configuração diferente. A apresentação de domingo acontece na Barra Funda e oferece ao público a possibilidade de acompanhar esse diálogo em um palco dedicado a grandes shows. SERVIÇO Data: 06/12/2026 Horário e informações: Abertura às 18h; show às 20h. Classificação anunciada: 16 anos. Local: Audio, Avenida Francisco Matarazzo, 694, Barra Funda, São Paulo, SP, Brasil Informações e ingressos: https://www.ticket360.com.br/evento/34442/ingressos-para-foto-em-grupo Imagem: divulgação da programação oficial. Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Barra Funda",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-06-ana-caetano-e-integrantes-do-lagum-e-daparte-se-",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-04"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ],
+      "capacidade": 3000
+    },
+    {
+      "title": "Maurício Manieri leva a turnê Classics Inesquecível ao Espaço Unimed com sucessos românticos",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "time_known": false,
+      "venue": "Espaço Unimed, Rua Tagipuru, 795, Barra Funda, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "Valores divulgados entre R$ 120 e R$ 900; sujeitos a disponibilidade. Informações e ingressos:"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/mauricio-manieri-leva-a-turne-classics-inesquecivel-ao-espaco-unimed-com-sucessos-romanticos",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/3fdac86d-0712-43ff-adfb-7fea858f48c7-r1.webp",
+      "organizer": "",
+      "description": {
+        "pt": "Maurício Manieri apresenta no Espaço Unimed uma nova etapa do projeto Classics, dedicado ao repertório romântico que marcou sua carreira e às referências do pop internacional. O espetáculo Inesquecível foi concebido…"
+      },
+      "tags": [
+        "shows",
+        "grande"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Maurício Manieri apresenta no Espaço Unimed uma nova etapa do projeto Classics, dedicado ao repertório romântico que marcou sua carreira e às referências do pop internacional. O espetáculo Inesquecível foi concebido com atualização de cenário, figurinos e elementos de palco, preservando a presença do piano como parte da identidade musical do cantor. Entre suas canções mais conhecidas estão Minha Menina e Bem Querer, que ajudaram a consolidar sua ligação com a música romântica brasileira. O show se insere na programação de dezembro de uma das principais casas de espetáculos da Barra Funda e é voltado a quem procura uma noite de música ao vivo que atravesse diferentes gerações de ouvintes. SERVIÇO Data: 06/12/2026 Horário e informações: Abertura às 18h; show às 20h. Local: Espaço Unimed, Rua Tagipuru, 795, Barra Funda, São Paulo, SP, Brasil Ingressos: Valores divulgados entre R$ 120 e R$ 900; sujeitos a disponibilidade. Informações e ingressos: https://www.espacounimed.com.br/show/mauricio-manieri-classics/ Imagem: material de divulgação, via 2SP. Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Barra Funda",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-06-mauricio-manieri-leva-a-turne-classics-inesqueci",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-04"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ],
+      "capacidade": 8000
+    },
+    {
       "title": "Festival gratuito de cinema em São Paulo reúne 24 filmes sobre animais e a relação com os humanos",
       "start": "2026-12-08",
       "end": "2026-12-16",
@@ -1594,6 +1953,183 @@
           "data": "2026-12-03"
         }
       ]
+    },
+    {
+      "title": "Blue Note recebe homenagem a John Coltrane e ao álbum A Love Supreme",
+      "start": "2026-12-08",
+      "end": "2026-12-08",
+      "time_known": false,
+      "venue": "Blue Note São Paulo, Conjunto Nacional, Avenida Paulista, 2073, 2º andar, Consolação, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/blue-note-recebe-homenagem-a-john-coltrane-e-ao-album-a-love-supreme",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/Show_DEZ08_TributoJohnColtrane.webp",
+      "organizer": "",
+      "description": {
+        "pt": "O projeto Musicman Jazz dedica a noite de 8 de dezembro a A Love Supreme, obra que ocupa um lugar central na história do jazz de John Coltrane. O álbum, lançado em 1965, aproxima improvisação, intensidade rítmica e uma…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O projeto Musicman Jazz dedica a noite de 8 de dezembro a A Love Supreme, obra que ocupa um lugar central na história do jazz de John Coltrane. O álbum, lançado em 1965, aproxima improvisação, intensidade rítmica e uma dimensão espiritual que influenciou gerações de músicos. A homenagem no Blue Note propõe um reencontro com esse universo musical em um espaço de escuta próxima. É uma opção para quem acompanha jazz instrumental e deseja conhecer a programação musical da Avenida Paulista durante dezembro. SERVIÇO Data e horário: 8/12/2026, às 20h Local: Blue Note São Paulo, Conjunto Nacional, Avenida Paulista, 2073, 2º andar, Consolação, São Paulo, SP, Brasil Informações e ingressos: https://bluenotesp.com/shows/tributo-a-john-coltrane-a-love-supreme-musicman-jazz/ Imagem: divulgação da programação oficial. Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Consolação",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-08-blue-note-recebe-homenagem-a-john-coltrane-e-ao-",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ],
+      "resumo": {
+        "pt": "Homenagem ao álbum A Love Supreme, de John Coltrane (1965), pelo projeto Musicman Jazz, no Blue Note São Paulo, em 8/12/2026, às 20h. Indicada para quem acompanha jazz instrumental.",
+        "en": "A tribute to John Coltrane's 1965 album A Love Supreme by the Musicman Jazz project, at Blue Note São Paulo on December 8, 2026, at 8 pm. Aimed at fans of instrumental jazz.",
+        "es": "Homenaje al álbum A Love Supreme de John Coltrane (1965), por el proyecto Musicman Jazz, en el Blue Note São Paulo, el 8/12/2026, a las 20h. Dirigido a quienes siguen el jazz instrumental."
+      }
+    },
+    {
+      "title": "George Harrison ganha homenagem com 15 canções dos Beatles e da carreira solo em São Paulo",
+      "start": "2026-12-08",
+      "end": "2026-12-08",
+      "time_known": false,
+      "venue": "Centro da Terra, Rua Piracuama, 19, Sumaré, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/george-harrison-ganha-homenagem-com-15-cancoes-dos-beatles-e-da-carreira-solo-em-sao-paulo",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2022/09/AGENDA-CULTURAL-SAO-PAULO.png",
+      "organizer": "",
+      "description": {
+        "pt": "O guitarrista Zé Antonio Algodoal, conhecido pelo trabalho com a banda Pin Ups, leva ao Centro da Terra um espetáculo dedicado à obra de George Harrison. Batizado de Cloud 9, o projeto revisita 15 composições que…"
+      },
+      "tags": [
+        "shows",
+        "nerd-geek"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O guitarrista Zé Antonio Algodoal, conhecido pelo trabalho com a banda Pin Ups, leva ao Centro da Terra um espetáculo dedicado à obra de George Harrison. Batizado de Cloud 9, o projeto revisita 15 composições que atravessam o período dos Beatles e a trajetória solo do músico britânico. Em vez de simplesmente reproduzir os discos, a apresentação propõe novos arranjos e aproxima esse repertório da produção musical independente brasileira. A banda Antiprisma participa do encontro, que também reúne convidados como Mario Manga, Fabio Tagliaferri, Léo Cavalcanti e Blubell. A reunião oferece ao público uma oportunidade de reencontrar a música de Harrison em um espaço de escuta próximo dos artistas, com diferentes linguagens e interpretações. SERVIÇO Data: 08/12/2026 Horário e informações: Show às 20h; duração anunciada de 90 minutos. Local: Centro da Terra, Rua Piracuama, 19, Sumaré, São Paulo, SP, Brasil Informações e ingressos: https://www.centrodaterra.org.br/ze-antonio-algodoal-cloud-9 Imagem: divulgação da programação oficial. Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Centro",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-08-george-harrison-ganha-homenagem-com-15-cancoes-d",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "title": "Pianista italiana Francesca Tandoi estreia turnê brasileira com clássicos de Tom Jobim",
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "time_known": false,
+      "venue": "Blue Note São Paulo, Conjunto Nacional, Avenida Paulista, 2073, 2º andar, Consolação, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/pianista-italiana-francesca-tandoi-estreia-turne-brasileira-com-classicos-de-tom-jobim",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/08-Site-Blue-Note-SP-400x480px_Tandoi.webp",
+      "organizer": "",
+      "description": {
+        "pt": "Francesca Tandoi chega a São Paulo em sua primeira turnê pelo Brasil. A pianista italiana apresenta composições próprias e releituras de Antônio Carlos Jobim, aproximando o jazz da tradição da bossa nova. A artista…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Francesca Tandoi chega a São Paulo em sua primeira turnê pelo Brasil. A pianista italiana apresenta composições próprias e releituras de Antônio Carlos Jobim, aproximando o jazz da tradição da bossa nova. A artista divide o palco com Matheus Nicolaiewsky no baixo e Kiko Freitas na bateria. O formato de trio favorece o diálogo instrumental e a exploração de arranjos que dão novas perspectivas ao repertório brasileiro. O encontro internacional integra a programação de dezembro do Blue Note, no Conjunto Nacional. SERVIÇO Data e horário: 9/12/2026, às 20h Local: Blue Note São Paulo, Conjunto Nacional, Avenida Paulista, 2073, 2º andar, Consolação, São Paulo, SP, Brasil Informações e ingressos: https://bluenotesp.com/shows/francesca-tandoi/ Imagem: divulgação da programação oficial. Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Consolação",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-09-pianista-italiana-francesca-tandoi-estreia-turne",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ],
+      "resumo": {
+        "pt": "Show da pianista italiana Francesca Tandoi, em trio com Matheus Nicolaiewsky (baixo) e Kiko Freitas (bateria), com composições próprias e releituras de Tom Jobim, no Blue Note São Paulo (Conjunto Nacional), em 9/12/2026, às 20h.",
+        "en": "Concert by Italian pianist Francesca Tandoi, in a trio with Matheus Nicolaiewsky (bass) and Kiko Freitas (drums), playing her own compositions and reworkings of Tom Jobim, at Blue Note São Paulo (Conjunto Nacional) on 9/12/2026 at 8 p.m.",
+        "es": "Concierto de la pianista italiana Francesca Tandoi, en trío con Matheus Nicolaiewsky (bajo) y Kiko Freitas (batería), con composiciones propias y versiones de Tom Jobim, en Blue Note São Paulo (Conjunto Nacional), el 9/12/2026 a las 20 h."
+      }
+    },
+    {
+      "title": "Clemente celebra 50 anos de rock e resistência em show no Blue Note",
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "time_known": false,
+      "venue": "Blue Note São Paulo, Conjunto Nacional, Avenida Paulista, 2073, 2º andar, Consolação, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/clemente-celebra-50-anos-de-rock-e-resistencia-em-show-no-blue-note",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/08-Site-Blue-Note-SP-400x480px_Clemente.webp",
+      "organizer": "",
+      "description": {
+        "pt": "A programação de dezembro do Blue Note abre espaço para a trajetória de Clemente com o espetáculo 50 Anos de Rock e Resistência. O artista está ligado à história do punk e do rock independente brasileiro, um movimento…"
+      },
+      "tags": [
+        "shows",
+        "rock"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A programação de dezembro do Blue Note abre espaço para a trajetória de Clemente com o espetáculo 50 Anos de Rock e Resistência. O artista está ligado à história do punk e do rock independente brasileiro, um movimento que encontrou na música uma forma de expressão urbana e crítica social. A apresentação marca a celebração de uma carreira construída em diferentes fases dessa cena. A sessão noturna oferece aos fãs a possibilidade de acompanhar o projeto em uma sala de menor porte, na Avenida Paulista. SERVIÇO Data e horário: 9/12/2026, às 22h30 Local: Blue Note São Paulo, Conjunto Nacional, Avenida Paulista, 2073, 2º andar, Consolação, São Paulo, SP, Brasil Informações e ingressos: https://bluenotesp.com/shows/clemente-50-anos-de-rock-e-resistencia/ Imagem: divulgação da programação oficial. Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Consolação",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-09-clemente-celebra-50-anos-de-rock-e-resistencia-e",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ],
+      "resumo": {
+        "pt": "Show \"50 Anos de Rock e Resistência\", de Clemente, que celebra a trajetória do artista ligado ao punk e ao rock independente brasileiro. Acontece em 9/12/2026, às 22h30, no Blue Note São Paulo, na Avenida Paulista.",
+        "en": "Concert \"50 Anos de Rock e Resistência\" by Clemente, celebrating the career of an artist linked to Brazilian punk and independent rock. It takes place on 12/9/2026 at 10:30 PM at Blue Note São Paulo, on Avenida Paulista.",
+        "es": "Concierto \"50 Anos de Rock e Resistência\" de Clemente, que celebra la trayectoria de un artista vinculado al punk y al rock independiente brasileño. Será el 9/12/2026 a las 22:30 en Blue Note São Paulo, en la Avenida Paulista."
+      }
     },
     {
       "title": "ENCTRL SP | Cineclube: O Outro Lado das Redes",
@@ -1770,6 +2306,98 @@
       ]
     },
     {
+      "title": "Natal com jazz: trilha de A Charlie Brown Christmas ganha tributo em São Paulo",
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "time_known": false,
+      "venue": "Blue Note São Paulo, Conjunto Nacional, Avenida Paulista, 2073, 2º andar, Consolação, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/natal-com-jazz-trilha-de-a-charlie-brown-christmas-ganha-tributo-em-sao-paulo",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/08-Site-Blue-Note-SP-400x480px_Vince.webp",
+      "organizer": "",
+      "description": {
+        "pt": "A música do especial natalino A Charlie Brown Christmas inspira uma apresentação do Musicman Jazz no Blue Note. O trabalho de Vince Guaraldi ajudou a aproximar o jazz de um público amplo por meio do universo de Charlie…"
+      },
+      "tags": [
+        "shows",
+        "trilha"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A música do especial natalino A Charlie Brown Christmas inspira uma apresentação do Musicman Jazz no Blue Note. O trabalho de Vince Guaraldi ajudou a aproximar o jazz de um público amplo por meio do universo de Charlie Brown e Snoopy. O espetáculo revisita essa referência da cultura pop e oferece uma alternativa musical às tradicionais atrações de dezembro. A homenagem coloca o repertório instrumental no centro da celebração, em uma noite dedicada à relação entre animação, memória afetiva e música de Natal. SERVIÇO Data e horário: 10/12/2026, às 20h Local: Blue Note São Paulo, Conjunto Nacional, Avenida Paulista, 2073, 2º andar, Consolação, São Paulo, SP, Brasil Informações e ingressos: https://bluenotesp.com/shows/tributo-vince-guaraldi-a-charlie-brown-christmas/ Imagem: divulgação da programação oficial. Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Consolação",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-10-natal-com-jazz-trilha-de-a-charlie-brown-christm",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ],
+      "resumo": {
+        "pt": "Tributo ao jazz de Vince Guaraldi, trilha de A Charlie Brown Christmas, com apresentação do Musicman Jazz no Blue Note São Paulo em 10/12/2026, às 20h. Para quem gosta de jazz, música de Natal e cultura pop.",
+        "en": "A tribute to Vince Guaraldi's jazz score for A Charlie Brown Christmas, performed by Musicman Jazz at Blue Note São Paulo on 12/10/2026 at 8 pm. Suited to fans of jazz, Christmas music and pop culture.",
+        "es": "Homenaje al jazz de Vince Guaraldi, banda sonora de A Charlie Brown Christmas, interpretado por Musicman Jazz en Blue Note São Paulo el 10/12/2026 a las 20 h. Para fans del jazz, la música navideña y la cultura pop."
+      }
+    },
+    {
+      "title": "Funkifize celebra James Brown e Tower of Power em noite de soul e funk na Paulista",
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "time_known": false,
+      "venue": "Blue Note São Paulo, Conjunto Nacional, Avenida Paulista, 2073, 2º andar, Consolação, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/funkifize-celebra-james-brown-e-tower-of-power-em-noite-de-soul-e-funk-na-paulista",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/08-Site-Blue-Note-SP-400x480px_Funkifize.webp",
+      "organizer": "",
+      "description": {
+        "pt": "O Blue Note apresenta Funkifize, espetáculo inspirado em dois nomes fundamentais da música negra norte-americana: James Brown e Tower of Power. A proposta reúne referências do funk e do soul, estilos nos quais a…"
+      },
+      "tags": [
+        "shows",
+        "funk"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Blue Note apresenta Funkifize, espetáculo inspirado em dois nomes fundamentais da música negra norte-americana: James Brown e Tower of Power. A proposta reúne referências do funk e do soul, estilos nos quais a construção rítmica e a energia dos arranjos ocupam papel decisivo. A programação coloca em evidência a influência que esses artistas exerceram sobre a música popular, das pistas de dança aos palcos de jazz. A sessão acontece na noite de 10 de dezembro, no Conjunto Nacional. SERVIÇO Data e horário: 10/12/2026, às 22h30 Local: Blue Note São Paulo, Conjunto Nacional, Avenida Paulista, 2073, 2º andar, Consolação, São Paulo, SP, Brasil Informações e ingressos: https://bluenotesp.com/shows/funkifize-tower-of-power-james-brown-experience/ Imagem: divulgação da programação oficial. Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Consolação",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-10-funkifize-celebra-james-brown-e-tower-of-power-e",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ],
+      "resumo": {
+        "pt": "Funkifize é um espetáculo no Blue Note São Paulo, no Conjunto Nacional, que celebra James Brown e Tower of Power com repertório de funk e soul. A sessão acontece em 10/12/2026, às 22h30, para quem gosta de funk, soul e jazz.",
+        "en": "Funkifize is a show at Blue Note São Paulo, in the Conjunto Nacional, celebrating James Brown and Tower of Power with funk and soul music. The session is on 12/10/2026 at 10:30 PM, for fans of funk, soul and jazz.",
+        "es": "Funkifize es un espectáculo en Blue Note São Paulo, en el Conjunto Nacional, que celebra a James Brown y Tower of Power con funk y soul. La sesión será el 10/12/2026 a las 22:30, para fans del funk, el soul y el jazz."
+      }
+    },
+    {
       "title": "Replit Executive Brunch",
       "start": "2026-12-10T08:00:00-03:00",
       "end": "2026-12-10T11:00:00-03:00",
@@ -1847,6 +2475,97 @@
           "data": "2026-12-03"
         }
       ]
+    },
+    {
+      "title": "Saulo Fernandes apresenta duas sessões especiais no Blue Note São Paulo",
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "time_known": false,
+      "venue": "Blue Note São Paulo, Conjunto Nacional, Avenida Paulista, 2073, 2º andar, Consolação, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/saulo-fernandes-apresenta-duas-sessoes-especiais-no-blue-note-sao-paulo",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/08-Site-Blue-Note-SP-400x480px_Saulo.webp",
+      "organizer": "",
+      "description": {
+        "pt": "Saulo Fernandes integra a série Blue Note Sessions com duas apresentações em uma mesma noite. O cantor baiano, cuja trajetória está associada à música popular da Bahia e ao axé, leva sua presença de palco a uma sala de…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Saulo Fernandes integra a série Blue Note Sessions com duas apresentações em uma mesma noite. O cantor baiano, cuja trajetória está associada à música popular da Bahia e ao axé, leva sua presença de palco a uma sala de formato intimista na Avenida Paulista. A programação oferece duas opções de horário para o público que deseja acompanhar o artista fora do ambiente dos grandes festivais. Cada sessão tem ingresso próprio, conforme a dinâmica da casa. O repertório detalhado deve ser consultado na divulgação oficial. SERVIÇO Data e horário: 11/12/2026, às 20h e 22h30; ingressos separados por sessão. Local: Blue Note São Paulo, Conjunto Nacional, Avenida Paulista, 2073, 2º andar, Consolação, São Paulo, SP, Brasil Informações e ingressos: https://bluenotesp.com/shows/saulo-fernandes/ Imagem: divulgação da programação oficial. Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Consolação",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-11-saulo-fernandes-apresenta-duas-sessoes-especiais",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ],
+      "resumo": {
+        "pt": "Saulo Fernandes, cantor baiano ligado à música popular da Bahia e ao axé, faz duas sessões na mesma noite (11/12/2026, às 20h e 22h30) no Blue Note São Paulo, na Avenida Paulista, com ingressos separados por sessão.",
+        "en": "Saulo Fernandes, a Bahian singer linked to Bahian popular music and axé, performs two sessions on the same night (11/12/2026, at 8 pm and 10:30 pm) at Blue Note São Paulo on Avenida Paulista, with separate tickets for each session.",
+        "es": "Saulo Fernandes, cantante bahiano vinculado a la música popular de Bahía y al axé, ofrece dos sesiones la misma noche (11/12/2026, a las 20h y 22h30) en Blue Note São Paulo, en la Avenida Paulista, con entradas separadas por sesión."
+      }
+    },
+    {
+      "title": "ENCTRL SP | Clube do Livro: Pessoas Irresponsáveis, de Sarah Wynn-Williams",
+      "start": "2026-12-11T18:00:00-03:00",
+      "end": "2026-12-11T22:30:00-03:00",
+      "time_known": true,
+      "venue": "Galeria Metrópole",
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://luma.com/vjngracn",
+      "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/ny/1673dd22-b9c1-47d0-818e-7b52b5ab2a05.png",
+      "organizer": "Ctrl+Z",
+      "description": {
+        "pt": "Para fechar o primeiro ano de (muito) trabalho, a CTRL+Z convida a sua comunidade a sair das telas! O ENCTRL SP é a primeira edição de uma série de eventos que pretende reunir presencialmente pessoas interessadas em…"
+      },
+      "tags": [
+        "cineclubes",
+        "leitura",
+        "palestras"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Para fechar o primeiro ano de (muito) trabalho, a CTRL+Z convida a sua comunidade a sair das telas! O ENCTRL SP é a primeira edição de uma série de eventos que pretende reunir presencialmente pessoas interessadas em discutir e encontrar soluções ao monopólio das big techs.\nNo dia 11 de dezembro, será realizado nosso clube do livro, com o lançamento e debate de Pessoas Irresponsáveis, de Sarah Wynn-Williams, publicado pela Universo dos Livros.\nNo livro, Sarah conta sua experiência trabalhando no Facebook, onde entrou acreditando no potencial transformador da tecnologia e acabou se tornando testemunha de bastidores que a Meta tentou silenciar na Justiça. A partir desse relato, vamos conversar com Dani Silva, diretora executiva da CTRL+Z, Matheus Sodré, pesquisador e criador de conteúdo, com a mediação de Allana Gama, coordenadora de comunidade da CTRL+Z.\nENCTRL SP | Clube do Livro: Pessoas Irresponsáveis, de Sarah Wynn-Williams\n📅 Data: 11 de dezembro, sexta-feira\n🕖 Horário:\n18h - Abertura da Casa\n19h - Clube do Livro presencial sobre o Pessoas Irresponsáveis de Sarah Wynn-Williams\n21h - Convivência na deliciosa sacada do Capela Galeria\n📍 Local: Capela Galeria – Terraço da Galeria Metrópole, Av. São Luís, 187, Terraço, Loja 5, República, São Paulo.\nAgradecemos à Universo dos Livros, nossa parceira nesta edição do Clube do Livro, e à Capela Galeria, que nos recebe para esse encontro tão especial. 💚\nOBS: E no dia 09/12 o convite é para o Cineclube do Filme O outro lado das redes com mais roda de conversa! Inscreva-se em: https://luma.com/vjngracn\nSobre a CTRL+Z\nA CTRL+Z é uma organização brasileira que enfrenta o modelo de operação das big techs no país por meio de jornalismo investigativo, litigância estratégica e mobilização social. Nosso trabalho também olha para a forma como as plataformas amplificam desigualdades de raça e gênero.\nNão recebemos dinheiro de big techs e acreditamos que as respostas ao poder dessas empresas precisam ser construídas coletivamente.\nQuer continuar essa conversa? Conheça a Comunidade CTRL+Z, um espaço fora das grandes plataformas, com debates, clube do livro, oficinas e trocas sobre como construir uma relação mais livre com a tecnologia.\nAcesse: comunidade.ctrlz.org.br\nEsperamos você para esse encontro! 💚",
+      "categoria": "cinema",
+      "source": "Luma (SP)",
+      "fonte": "luma:sp",
+      "via": "feed",
+      "id": "2026-12-11-enctrl-sp-clube-do-livro-pessoas-irresponsaveis-",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "luma:sp",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ],
+      "resumo": {
+        "pt": "Clube do Livro presencial do ENCTRL SP, da CTRL+Z, em 11 de dezembro (sexta), a partir das 18h, na Capela Galeria em São Paulo. Será debatido o livro \"Pessoas Irresponsáveis\", de Sarah Wynn-Williams, sobre sua experiência no Facebook/Meta.",
+        "en": "In-person book club of ENCTRL SP, by CTRL+Z, on Friday, December 11, from 6 pm at Capela Galeria in São Paulo. The group will discuss \"Pessoas Irresponsáveis\" by Sarah Wynn-Williams, about her time at Facebook/Meta.",
+        "es": "Club de lectura presencial del ENCTRL SP, de CTRL+Z, el viernes 11 de diciembre desde las 18 h en Capela Galeria, São Paulo. Se debatirá el libro \"Pessoas Irresponsáveis\", de Sarah Wynn-Williams, sobre su experiencia en Facebook/Meta."
+      }
     },
     {
       "title": "FLOW São Paulo",
@@ -1933,7 +2652,12 @@
           "data": "2026-12-04"
         }
       ],
-      "id": "2026-12-11-todayland-nexus"
+      "id": "2026-12-11-todayland-nexus",
+      "resumo": {
+        "pt": "Noite de techno no evento TodayLand :: Nexus, com Wade, Ashibah, Classmatic e Viot, a partir das 23h. Não há mais detalhes sobre local ou preço.",
+        "en": "Techno night at TodayLand :: Nexus, featuring Wade, Ashibah, Classmatic and Viot, starting at 11pm. No further details on venue or price are given.",
+        "es": "Noche de techno en TodayLand :: Nexus, con Wade, Ashibah, Classmatic y Viot, a partir de las 23 h. No se dan más detalles sobre el lugar ni el precio."
+      }
     },
     {
       "title": "São Paulo Super Match 2026 – Duelo Histórico de Tênis no Allianz Parque",
@@ -1979,7 +2703,12 @@
           "data": "2026-12-01"
         }
       ],
-      "capacidade": 45000
+      "capacidade": 45000,
+      "resumo": {
+        "pt": "Exibição de tênis no gramado do Allianz Parque, em São Paulo, em 12/12/2026 às 17h, com Carlos Alcaraz enfrentando João Fonseca. Entrada permitida para todas as idades; crianças até 15 anos acompanhadas dos responsáveis.",
+        "en": "Exhibition tennis match on the pitch at Allianz Parque, São Paulo, on 12/12/2026 at 5pm, with Carlos Alcaraz facing João Fonseca. Open to all ages; children up to 15 must be accompanied by a guardian.",
+        "es": "Partido de exhibición de tenis en el campo del Allianz Parque, en São Paulo, el 12/12/2026 a las 17h, con Carlos Alcaraz contra João Fonseca. Entrada para todas las edades; menores de 15 años acompañados por responsables."
+      }
     },
     {
       "title": "Ziza Fernandes reúne música e reflexão em summit com show na Unibes Cultural",
@@ -2062,6 +2791,200 @@
           "fonte": "agendacultural:sp-fim-de-semana",
           "via": "feed",
           "data": "2026-12-03"
+        },
+        {
+          "fonte": "agendacultural:sp-gratuitos",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "title": "Claudia Leitte leva o clima do Carnaval à Varanda Estaiada com o projeto Reimaginário",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "time_known": false,
+      "venue": "Varanda Estaiada, Avenida Doutor Chucri Zaidan, 155, Vila Cordeiro, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "Valores divulgados entre R$ 130 e R$ 420; sujeitos a disponibilidade. Informações e ingressos:"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/claudia-leitte-leva-o-clima-do-carnaval-a-varanda-estaiada-com-o-projeto-reimaginario",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/cf34b9cf-decf-4d79-862a-97bef0de989b-r1.webp",
+      "organizer": "",
+      "description": {
+        "pt": "Claudia Leitte apresenta Reimaginário na Varanda Estaiada, em uma programação que antecipa a energia das festas de verão na capital paulista. A cantora, cuja carreira está ligada ao axé e aos grandes eventos de…"
+      },
+      "tags": [
+        "shows",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Claudia Leitte apresenta Reimaginário na Varanda Estaiada, em uma programação que antecipa a energia das festas de verão na capital paulista. A cantora, cuja carreira está ligada ao axé e aos grandes eventos de Carnaval, leva seu projeto a um espaço com a Ponte Estaiada como parte da paisagem. A proposta reúne a experiência de um show de música popular brasileira com a atmosfera de uma festa que começa ainda durante o dia. A bilheteria anuncia diferentes modalidades de acesso, incluindo setores de pista e camarotes, permitindo ao público escolher como acompanhar a apresentação. É um dos encontros musicais de dezembro voltados aos fãs de axé e das celebrações que antecedem a temporada carnavalesca. SERVIÇO Data: 12/12/2026 Horário e informações: Abertura às 14h; horário do show a consultar. Classificação: 18 anos. Ingresso social condicionado à entrega de alimento conforme regulamento. Local: Varanda Estaiada, Avenida Doutor Chucri Zaidan, 155, Vila Cordeiro, São Paulo, SP, Brasil Ingressos: Valores divulgados entre R$ 130 e R$ 420; sujeitos a disponibilidade. Informações e ingressos: https://www.ticket360.com.br/evento/34436/ingressos-para-reimaginario-com-claudia-leitte Imagem: material de divulgação, via 2SP. Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Paulista",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-12-claudia-leitte-leva-o-clima-do-carnaval-a-varand",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-04"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "title": "Pollo anuncia O Retorno em apresentação na Central 1926 em São Paulo",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "time_known": false,
+      "venue": "Central 1926, Praça da Bandeira, 137, Centro, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/pollo-anuncia-o-retorno-em-apresentacao-na-central-1926-em-sao-paulo",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/0365b430-d184-4dc3-8143-d53c77837939-r1.webp",
+      "organizer": "",
+      "description": {
+        "pt": "O grupo Pollo é atração da programação O Retorno na Central 1926, no Centro da capital paulista. A formação ganhou projeção nacional ao aproximar o rap da música pop e das canções de temática romântica, especialmente…"
+      },
+      "tags": [
+        "shows",
+        "hiphop",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O grupo Pollo é atração da programação O Retorno na Central 1926, no Centro da capital paulista. A formação ganhou projeção nacional ao aproximar o rap da música pop e das canções de temática romântica, especialmente com o sucesso Vagalumes. A apresentação cria uma oportunidade de reencontro com o público que acompanhou o grupo durante sua popularização e com ouvintes que chegaram a essas músicas por meio das plataformas digitais. O evento de sábado tem início durante a tarde e se estende até a noite, em um formato de festa que vai além da duração da apresentação principal. A organização não divulgou um repertório fechado na informação consultada, por isso os títulos mais conhecidos do grupo não devem ser interpretados como uma lista confirmada de músicas do show. SERVIÇO Data: 12/12/2026 Horário e informações: Evento das 15h às 23h; horário individual do show a consultar. Classificação: 18 anos. Local: Central 1926, Praça da Bandeira, 137, Centro, São Paulo, SP, Brasil Informações e ingressos: https://zig.tickets/evento/central-apresenta-pollo-o-retorno-1212-sabado Imagem: material de divulgação, via 2SP. Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Paulista",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-12-pollo-anuncia-o-retorno-em-apresentacao-na-centr",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-04"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-05"
+        }
+      ],
+      "resumo": {
+        "pt": "O grupo Pollo, conhecido pelo sucesso \"Vagalumes\", se apresenta em \"O Retorno\" na Central 1926, no Centro de São Paulo, em evento de sábado (12/12/2026) das 15h às 23h, com classificação de 18 anos. O repertório não foi divulgado.",
+        "en": "Pollo, known for the hit \"Vagalumes\", performs in \"O Retorno\" at Central 1926 in downtown São Paulo on Saturday, 12/12/2026, from 3pm to 11pm, for ages 18 and up. The setlist has not been announced.",
+        "es": "El grupo Pollo, conocido por el éxito \"Vagalumes\", se presenta en \"O Retorno\" en Central 1926, en el Centro de São Paulo, el sábado 12/12/2026, de 15h a 23h, para mayores de 18 años. No se ha anunciado el repertorio."
+      }
+    },
+    {
+      "title": "Armandinho apresenta Se o Tempo Passa em show na Audio com sucessos do reggae brasileiro",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "time_known": false,
+      "venue": "Audio, Avenida Francisco Matarazzo, 694, Barra Funda, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/armandinho-apresenta-se-o-tempo-passa-em-show-na-audio-com-sucessos-do-reggae-brasileiro",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/1417a.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Armandinho volta aos palcos de São Paulo com Se o Tempo Passa, projeto que reúne 15 faixas anteriormente lançadas como singles e três músicas inéditas. O cantor leva à Audio uma etapa de sua trajetória dedicada à…"
+      },
+      "tags": [
+        "shows",
+        "medio"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Armandinho volta aos palcos de São Paulo com Se o Tempo Passa, projeto que reúne 15 faixas anteriormente lançadas como singles e três músicas inéditas. O cantor leva à Audio uma etapa de sua trajetória dedicada à combinação de reggae, pop e canção brasileira, com a banda que o acompanha nos shows. Desenho de Deus, Outra Vida, Casinha e Ana Lua estão entre os títulos associados ao repertório que fez o artista conquistar ouvintes de diferentes gerações. A apresentação oferece uma oportunidade de acompanhar tanto esse universo de músicas conhecidas quanto a produção mais recente reunida no projeto. O encontro acontece no sábado à noite, na Barra Funda, e conta com modalidades de ingresso divulgadas pela bilheteria. SERVIÇO Data: 12/12/2026 Horário e informações: Abertura às 21h; horário do show a consultar. Classificação: 18 anos. Ingresso solidário sujeito à entrega de alimento conforme regulamento. Local: Audio, Avenida Francisco Matarazzo, 694, Barra Funda, São Paulo, SP, Brasil Informações e ingressos: https://www.ticket360.com.br/evento/33222/ingressos-para-armandinho-se-o-tempo-passa Imagem: divulgação da programação oficial. Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Barra Funda",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-12-armandinho-apresenta-se-o-tempo-passa-em-show-na",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-04"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-05"
+        }
+      ],
+      "capacidade": 3000,
+      "resumo": {
+        "pt": "Armandinho apresenta o show Se o Tempo Passa na Audio, em São Paulo, com 15 faixas já lançadas como singles e três inéditas, reunindo reggae, pop e canção brasileira. Classificação 18 anos; abertura às 21h em 12/12/2026.",
+        "en": "Armandinho presents the show Se o Tempo Passa at Audio in São Paulo, featuring 15 previously released singles and three new songs that blend reggae, pop and Brazilian song. Age rating 18+; doors open at 21:00 on 12/12/2026.",
+        "es": "Armandinho presenta el show Se o Tempo Passa en Audio, en São Paulo, con 15 canciones lanzadas como singles y tres inéditas que mezclan reggae, pop y canción brasileña. Clasificación 18 años; apertura a las 21h el 12/12/2026."
+      }
+    },
+    {
+      "title": "Musical sobre Tarsila do Amaral ocupa o Theatro Municipal de São Paulo com Claudia Raia e Jarbas Homem de Mello",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "time_known": false,
+      "venue": "Theatro Municipal de São Paulo, Praça Ramos de Azevedo, s/n, República, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 30 a R$ 420 (inteira) Informações:"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/musical-sobre-tarsila-do-amaral-ocupa-o-theatro-municipal-de-sao-paulo-com-claudia-raia-e-jarbas-homem-de-mello",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/creditos-paschoal-rodriguez-10-scaled.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A trajetória de uma das figuras centrais do modernismo brasileiro chega ao palco do Theatro Municipal de São Paulo em dezembro. O musical Tarsila, a Brasileira reúne Claudia Raia e Jarbas Homem de Mello em uma produção…"
+      },
+      "tags": [
+        "teatro"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A trajetória de uma das figuras centrais do modernismo brasileiro chega ao palco do Theatro Municipal de São Paulo em dezembro. O musical Tarsila, a Brasileira reúne Claudia Raia e Jarbas Homem de Mello em uma produção dedicada à artista que ajudou a transformar a identidade visual da arte produzida no país. A montagem, com direção de José Possi Neto, oferece uma oportunidade de aproximar o público da história de Tarsila do Amaral por meio da linguagem do teatro musical. A vida da pintora atravessou um período decisivo para a cultura brasileira, marcado por debates sobre a criação de uma arte capaz de dialogar com as vanguardas internacionais sem abandonar as referências locais. O espetáculo terá quatro apresentações no fim de semana, permitindo escolher entre sessões à tarde e à noite. A passagem pelo Municipal também coloca em diálogo duas expressões importantes do patrimônio cultural paulistano: a história da arte moderna e um dos palcos mais emblemáticos da cidade. SERVIÇO 12 e 13 de dezembro de 2026, às 15h e às 20h, nos dois dias. Duração: 150 minutos. Local: Theatro Municipal de São Paulo, Praça Ramos de Azevedo, s/n, República, São Paulo - SP, Brasil Ingressos: R$ 30 a R$ 420 (inteira) Informações: https://theatromunicipal.org.br/eventos/tarsila-a-brasileira/ Imagem: Paschoal Rodriguez Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "cultura",
+      "source": "Agenda Cultural SP — Fim de semana",
+      "fonte": "agendacultural:sp-fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-12-musical-sobre-tarsila-do-amaral-ocupa-o-theatro-",
+      "added": "2026-12-05",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-05"
         }
       ]
     },
@@ -2102,6 +3025,16 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-03"
+        },
+        {
+          "fonte": "agendacultural:sp-gratuitos",
+          "via": "feed",
+          "data": "2026-12-05"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-05"
         }
       ]
     },
@@ -2143,6 +3076,11 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-03"
+        },
+        {
+          "fonte": "agendacultural:sp-gratuitos",
+          "via": "feed",
+          "data": "2026-12-05"
         }
       ],
       "resumo": {
@@ -2239,6 +3177,356 @@
       }
     },
     {
+      "title": "Thiaguinho e Péricles dividem a programação de uma domingueira de pagode no Komplexo Tempo",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "time_known": false,
+      "venue": "Komplexo Tempo, Avenida Henry Ford, 511, Parque da Mooca, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/thiaguinho-e-pericles-dividem-a-programacao-de-uma-domingueira-de-pagode-no-komplexo-tempo",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/5e9df6e9-9358-4002-896a-fb66261a4ef6-r1.webp",
+      "organizer": "",
+      "description": {
+        "pt": "O Casa Blanca Fest prepara uma domingueira de pagode com Thiaguinho e Péricles no Komplexo Tempo, na Mooca. Os dois cantores têm trajetórias que se cruzam na história do gênero, especialmente pelo período em que…"
+      },
+      "tags": [
+        "pagode",
+        "festival-musica"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Casa Blanca Fest prepara uma domingueira de pagode com Thiaguinho e Péricles no Komplexo Tempo, na Mooca. Os dois cantores têm trajetórias que se cruzam na história do gênero, especialmente pelo período em que integraram o Exaltasamba, e desenvolveram carreiras solo de grande alcance. A presença de ambos na mesma programação reúne públicos ligados ao pagode romântico e à produção contemporânea do estilo. O evento começa durante a tarde e oferece uma opção de lazer musical para o domingo na zona leste da capital. A organização não detalhou os horários individuais das apresentações na informação consultada; o público deve acompanhar a bilheteria para conhecer eventuais atualizações e condições de acesso. SERVIÇO Data: 13/12/2026 Horário e informações: Bilheteria anuncia 15h; cartaz indica 15h30. Confirme o horário com a organização. Classificação: 18 anos. Local: Komplexo Tempo, Avenida Henry Ford, 511, Parque da Mooca, São Paulo, SP, Brasil Informações e ingressos: https://zig.tickets/evento/casa-blanca-fest-domingueira-thiaguinho-e-pericles Imagem: material de divulgação, via 2SP. Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "festas",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-13-thiaguinho-e-pericles-dividem-a-programacao-de-u",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ],
+      "resumo": {
+        "pt": "Domingueira de pagode com Thiaguinho e Péricles, organizada pelo Casa Blanca Fest, no Komplexo Tempo (Mooca, São Paulo), no domingo, 13/12/2026, a partir da tarde (bilheteria anuncia 15h; cartaz indica 15h30). Classificação 18 anos.",
+        "en": "Pagode afternoon party featuring Thiaguinho and Péricles, presented by Casa Blanca Fest at Komplexo Tempo in Mooca, São Paulo, on Sunday, 13/12/2026, starting in the afternoon (box office says 3pm; poster says 3:30pm). Age rating 18+.",
+        "es": "Fiesta de pagode con Thiaguinho y Péricles, organizada por Casa Blanca Fest en el Komplexo Tempo (Mooca, São Paulo), el domingo 13/12/2026, desde la tarde (taquilla: 15h; cartel: 15h30). Clasificación: 18 años."
+      }
+    },
+    {
+      "title": "City Runners Summer Festival reúne corrida, bem-estar, jazz e música eletrônica no Centro de São Paulo",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "time_known": false,
+      "venue": "Central 1926, Praça da Bandeira, 137, Centro, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "Valores divulgados entre R$ 40 e R$ 45; sujeitos a disponibilidade. Informações e ingressos:"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/city-runners-summer-festival-reune-corrida-bem-estar-jazz-e-musica-eletronica-no-centro-de-sao-paulo",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/5a2dfe72-8f59-44c1-8d5f-160b75b255e8-r1.webp",
+      "organizer": "",
+      "description": {
+        "pt": "O City Runners Summer Festival propõe um encontro entre atividade física, convivência e programação musical na Central 1926. O evento de domingo anuncia atrações como Deekapz e Cleiton Rasta e reúne referências que vão…"
+      },
+      "tags": [
+        "eletronica",
+        "festival-musica",
+        "corrida"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O City Runners Summer Festival propõe um encontro entre atividade física, convivência e programação musical na Central 1926. O evento de domingo anuncia atrações como Deekapz e Cleiton Rasta e reúne referências que vão da música eletrônica ao jazz. A divulgação também menciona atividades de bem-estar, yoga no rooftop e nomes como Pé de Vento, Rádio Fleezus, Carol Yume e Midnight Club. A programação inclui um aquecimento de corrida de cinco quilômetros anunciado para o sábado anterior, associado ao mesmo projeto. O festival busca aproximar públicos que frequentam eventos esportivos urbanos e festas culturais, em vez de separar essas experiências em programações distintas. Consulte as orientações da organização para confirmar quais atividades exigem inscrição específica e os respectivos horários. SERVIÇO Data: 13/12/2026 Horário e informações: Festival anunciado para 13/12, das 15h às 23h; aquecimento de 5 km em 12/12. Confirme os horários finais e as inscrições. Classificação: 18 anos. Local: Central 1926, Praça da Bandeira, 137, Centro, São Paulo, SP, Brasil Ingressos: Valores divulgados entre R$ 40 e R$ 45; sujeitos a disponibilidade. Informações e ingressos: https://zig.tickets/evento/city-runners-summer-festival-com-deekapz-e-cleiton-rasta-1312-domingo Imagem: material de divulgação, via 2SP. Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "festas",
+      "bairro": "Centro",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-13-city-runners-summer-festival-reune-corrida-bem-e",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "title": "Terra Celta leva encontro de folk e rock ao Blue Note com o show Pé na Estrada",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "time_known": false,
+      "venue": "Blue Note São Paulo, Conjunto Nacional, Avenida Paulista, 2073, 2º andar, Consolação, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/terra-celta-leva-encontro-de-folk-e-rock-ao-blue-note-com-o-show-pe-na-estrada",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/08-Site-Blue-Note-SP-400x480px_Celta.webp",
+      "organizer": "",
+      "description": {
+        "pt": "A banda Terra Celta apresenta Pé na Estrada no domingo, 13 de dezembro. Conhecido pela aproximação entre referências da música celta e a energia do rock, o grupo oferece uma alternativa à programação tradicional de…"
+      },
+      "tags": [
+        "shows",
+        "rock"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A banda Terra Celta apresenta Pé na Estrada no domingo, 13 de dezembro. Conhecido pela aproximação entre referências da música celta e a energia do rock, o grupo oferece uma alternativa à programação tradicional de jazz do Blue Note. O encontro entre instrumentos de diferentes tradições musicais constitui uma das marcas de sua identidade artística. A apresentação integra a agenda de fim de semana da casa, no Conjunto Nacional, e interessa especialmente ao público que acompanha folk, música instrumental e experiências musicais que atravessam fronteiras culturais. SERVIÇO Data e horário: 13/12/2026, às 19h Local: Blue Note São Paulo, Conjunto Nacional, Avenida Paulista, 2073, 2º andar, Consolação, São Paulo, SP, Brasil Informações e ingressos: https://bluenotesp.com/shows/terra-celta/ Imagem: divulgação da programação oficial. Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Consolação",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-13-terra-celta-leva-encontro-de-folk-e-rock-ao-blue",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ],
+      "resumo": {
+        "pt": "A banda Terra Celta apresenta o show Pé na Estrada no Blue Note São Paulo, no Conjunto Nacional, em 13/12/2026, às 19h. Mistura referências da música celta com energia do rock, atraindo quem acompanha folk e música instrumental.",
+        "en": "Celtic-rock band Terra Celta presents the show Pé na Estrada at Blue Note São Paulo, Conjunto Nacional, on December 13, 2026, at 7 pm. It blends Celtic music with rock energy and suits fans of folk and instrumental music.",
+        "es": "La banda Terra Celta presenta el show Pé na Estrada en el Blue Note São Paulo, Conjunto Nacional, el 13 de diciembre de 2026, a las 19 h. Mezcla música celta con energía de rock y atrae a quienes siguen el folk y la música instrumental."
+      }
+    },
+    {
+      "title": "Teatro japonês de papel chega à Japan House em apresentação gratuita para famílias",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "time_known": false,
+      "venue": "Japan House São Paulo, Avenida Paulista, 52, Bela Vista, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalsaopaulo.com/eventos/teatro-japones-de-papel-chega-a-japan-house-em-apresentacao-gratuita-para-familias",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/Cia-Koi_Foto-Emily-Carvalho_O-Kamishibai-vai-Comecar.jpg-scaled.webp",
+      "organizer": "",
+      "description": {
+        "pt": "A Cia Koi apresenta O Kamishibai Vai Começar na Japan House São Paulo. A atividade utiliza uma tradição japonesa de narração de histórias em que imagens de papel e a voz dos narradores se combinam para dar vida aos…"
+      },
+      "tags": [
+        "teatro",
+        "eletronica"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Cia Koi apresenta O Kamishibai Vai Começar na Japan House São Paulo. A atividade utiliza uma tradição japonesa de narração de histórias em que imagens de papel e a voz dos narradores se combinam para dar vida aos personagens e às situações. O programa reúne quatro histórias e convida o público a conhecer uma forma de teatro em que a imaginação é estimulada pela passagem das ilustrações. A apresentação oferece uma experiência cultural para famílias e uma oportunidade de apresentar às crianças diferentes formas de contar histórias, para além do livro convencional. SERVIÇO Data e horário: 13/12, das 11h às 11h50 Local: Japan House São Paulo, Avenida Paulista, 52, Bela Vista, São Paulo, SP, Brasil Ingressos: Gratuito; senhas 30 minutos antes Informações oficiais: https://japanhousesp.com.br/evento/ccf-na-jhsp-o-kamishibai-vai-comecar/ Imagem: Divulgação / Japan House São Paulo Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "cultura",
+      "bairro": "Paulista",
+      "source": "Agenda Cultural SP — Grátis",
+      "fonte": "agendacultural:sp-gratuitos",
+      "via": "feed",
+      "id": "2026-12-13-teatro-japones-de-papel-chega-a-japan-house-em-a",
+      "added": "2026-12-05",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-gratuitos",
+          "via": "feed",
+          "data": "2026-12-05"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "title": "Casa das Rosas recebe teatro gratuito em miniatura com histórias contadas dentro de caixas",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "time_known": false,
+      "venue": "Casa das Rosas, Avenida Paulista, 37, Bela Vista, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalsaopaulo.com/eventos/casa-das-rosas-recebe-teatro-gratuito-em-miniatura-com-historias-contadas-dentro-de-caixas",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/2024-08-contos-da-colmeia-19-retouche-2000x1333-1-1024x682.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Contos da Colmeia leva à Casa das Rosas a linguagem do teatro lambe-lambe, que utiliza pequenas estruturas cênicas para apresentar histórias em miniatura. A instalação integra a programação cultural da Avenida Paulista…"
+      },
+      "tags": [
+        "teatro"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Contos da Colmeia leva à Casa das Rosas a linguagem do teatro lambe-lambe, que utiliza pequenas estruturas cênicas para apresentar histórias em miniatura. A instalação integra a programação cultural da Avenida Paulista e é realizada em colaboração com o Itaú Cultural. As narrativas acontecem em caixas que funcionam como pequenos palcos, permitindo uma relação próxima entre espectador e universo teatral. A experiência valoriza detalhes, objetos e a imaginação, mostrando como uma história pode ser construída em um espaço reduzido. O público poderá conhecer essa forma de teatro durante a programação gratuita de domingo. SERVIÇO Data e horário: 13/12, das 11h30 às 12h30 Local: Casa das Rosas, Avenida Paulista, 37, Bela Vista, São Paulo, SP, Brasil Ingressos: Gratuito Informações oficiais: https://casadasrosas.org.br/programacao/instalacao/4498/ Imagem: Divulgação / Casa das Rosas Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "cultura",
+      "bairro": "Paulista",
+      "source": "Agenda Cultural SP — Grátis",
+      "fonte": "agendacultural:sp-gratuitos",
+      "via": "feed",
+      "id": "2026-12-13-casa-das-rosas-recebe-teatro-gratuito-em-miniatu",
+      "added": "2026-12-05",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-gratuitos",
+          "via": "feed",
+          "data": "2026-12-05"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-05"
+        }
+      ],
+      "resumo": {
+        "pt": "Contos da Colmeia é uma instalação de teatro lambe-lambe, com histórias contadas em pequenas caixas cênicas, na Casa das Rosas (Avenida Paulista, 37). Gratuita, acontece no domingo, 13/12, das 11h30 às 12h30.",
+        "en": "Contos da Colmeia is a \"lambe-lambe\" miniature theater installation where stories are told inside small box-stages at Casa das Rosas (Avenida Paulista, 37). It is free and takes place on Sunday, 13/12, from 11:30 to 12:30.",
+        "es": "Contos da Colmeia es una instalación de teatro lambe-lambe, con historias contadas en pequeñas cajas escénicas, en la Casa das Rosas (Avenida Paulista, 37). Es gratuita y se realiza el domingo 13/12, de 11:30 a 12:30."
+      }
+    },
+    {
+      "title": "Key Sawao homenageia precursor do butô no Brasil em espetáculo gratuito de dança na Paulista",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "time_known": false,
+      "venue": "Itaú Cultural, Avenida Paulista, 149, Bela Vista, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalsaopaulo.com/eventos/key-sawao-homenageia-precursor-do-buto-no-brasil-em-espetaculo-gratuito-de-danca-na-paulista",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/Dancas_para_Takao_Key_Sawao_divulgacao-scaled.webp",
+      "organizer": "",
+      "description": {
+        "pt": "A artista Key Sawao apresenta Dança para Takao no Itaú Cultural, em parceria com a Japan House São Paulo. O espetáculo homenageia Takao Kusuno, figura importante na introdução da dança butô no Brasil, e revisita sua…"
+      },
+      "tags": [
+        "teatro",
+        "eletronica"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A artista Key Sawao apresenta Dança para Takao no Itaú Cultural, em parceria com a Japan House São Paulo. O espetáculo homenageia Takao Kusuno, figura importante na introdução da dança butô no Brasil, e revisita sua contribuição por meio da criação contemporânea. O trabalho investiga a presença do corpo no espaço, o tempo e as possibilidades expressivas de movimentos sutis. A homenagem propõe um encontro entre memória artística e pesquisa corporal, oferecendo ao público uma oportunidade de conhecer uma linguagem de dança que dialoga com a cultura japonesa e com a trajetória das artes cênicas brasileiras. SERVIÇO Data e horário: 13/12, das 17h às 18h Local: Itaú Cultural, Avenida Paulista, 149, Bela Vista, São Paulo, SP, Brasil Ingressos: Gratuito, mediante reserva pela plataforma indicada Informações oficiais: https://japanhousesp.com.br/evento/jhsp-no-itau-cultural-dancas-do-dia-danca-para-takao-com-key-sawao/ Imagem: Divulgação / Japan House São Paulo e Itaú Cultural Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "cultura",
+      "bairro": "Paulista",
+      "source": "Agenda Cultural SP — Grátis",
+      "fonte": "agendacultural:sp-gratuitos",
+      "via": "feed",
+      "id": "2026-12-13-key-sawao-homenageia-precursor-do-buto-no-brasil",
+      "added": "2026-12-05",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-gratuitos",
+          "via": "feed",
+          "data": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "title": "Kika reúne canções autorais e releituras de João Donato, Zé Ramalho e The Clash em show na capital",
+      "start": "2026-12-14",
+      "end": "2026-12-14",
+      "time_known": false,
+      "venue": "Centro da Terra, Rua Piracuama, 19, Sumaré, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/kika-reune-cancoes-autorais-e-releituras-de-joao-donato-ze-ramalho-e-the-clash-em-show-na-capital",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2022/09/AGENDA-CULTURAL-SAO-PAULO.png",
+      "organizer": "",
+      "description": {
+        "pt": "Dez anos após seu trabalho solo, Kika apresenta Coletânea, um encontro entre composições próprias e músicas de artistas que fazem parte de seu universo musical. No palco do Centro da Terra, a cantora divide a…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Dez anos após seu trabalho solo, Kika apresenta Coletânea, um encontro entre composições próprias e músicas de artistas que fazem parte de seu universo musical. No palco do Centro da Terra, a cantora divide a apresentação com Aline Falcão, Klaus Sena e Vitor Blum. O repertório anunciado aproxima referências brasileiras, como Zé Ramalho, João Donato e Lucas Santtana, de nomes internacionais como The Clash e Jimmy Cliff. O reggae e o dub ajudam a costurar essas influências, dando unidade a uma seleção que não se limita às fronteiras de um gênero musical. A proposta permite acompanhar o percurso artístico de Kika por meio das canções que ela escreveu e das que escolheu reinterpretar, em um formato voltado à experimentação e ao diálogo entre músicos. SERVIÇO Data: 14/12/2026 Horário e informações: Show às 20h. Local: Centro da Terra, Rua Piracuama, 19, Sumaré, São Paulo, SP, Brasil Informações e ingressos: https://www.centrodaterra.org.br/kika-coletanea Imagem: divulgação da programação oficial. Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Centro",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-14-kika-reune-cancoes-autorais-e-releituras-de-joao",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "title": "Orquestra de jovens musicistas apresenta clássicos de Michael Jackson em concerto sinfônico em São Paulo",
+      "start": "2026-12-14",
+      "end": "2026-12-14",
+      "time_known": false,
+      "venue": "Teatro Santander, Avenida Presidente Juscelino Kubitschek, 2041, Itaim Bibi, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 30 a R$ 70 Informações e ingressos:"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/orquestra-de-jovens-musicistas-apresenta-classicos-de-michael-jackson-em-concerto-sinfonico-em-sao-paulo",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/01.png",
+      "organizer": "",
+      "description": {
+        "pt": "O Teatro Santander recebe Chiquinha Jackson, espetáculo que aproxima a música pop de Michael Jackson da formação orquestral. A apresentação reúne 52 jovens musicistas, com idades entre 13 e 21 anos, oriundas de escolas…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Teatro Santander recebe Chiquinha Jackson, espetáculo que aproxima a música pop de Michael Jackson da formação orquestral. A apresentação reúne 52 jovens musicistas, com idades entre 13 e 21 anos, oriundas de escolas públicas do Rio de Janeiro. Sob regência de Priscila Bomfim, o grupo divide o palco com o cantor Thiago Millores e o Coro Juvenil do Rio de Janeiro. O programa anunciado inclui Billie Jean, Beat It, Thriller e Black or White, canções que atravessaram gerações e ganharão uma leitura sinfônica. Além da homenagem ao artista, o concerto coloca em evidência o trabalho de formação musical de meninas e jovens mulheres. É uma oportunidade de conhecer a atuação de uma nova geração de instrumentistas por meio de um repertório familiar ao grande público. SERVIÇO Data: 14/12/2026 Horário e informações: Concerto às 20h. Local: Teatro Santander, Avenida Presidente Juscelino Kubitschek, 2041, Itaim Bibi, São Paulo, SP, Brasil Ingressos: R$ 30 a R$ 70 Informações e ingressos: https://www.teatrosantander.com.br/programacao/chiquinha-jackson.html Imagem: divulgação da programação oficial. Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Itaim Bibi",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-14-orquestra-de-jovens-musicistas-apresenta-classic",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
       "title": "Legião Urbana Tributo",
       "start": "2026-12-15",
       "end": "2026-12-15",
@@ -2274,6 +3562,127 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title": "João Carlos Martins celebra o Natal com Bach, Tchaikovsky e música de cinema no Teatro Santander",
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "time_known": false,
+      "venue": "Teatro Santander, Avenida Presidente Juscelino Kubitschek, 2041, Itaim Bibi, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 39,60 a R$ 100 Informações e ingressos:"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/joao-carlos-martins-celebra-o-natal-com-bach-tchaikovsky-e-musica-de-cinema-no-teatro-santander",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/joao-carlos-martins-em-concerto-de-natal-2026.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O maestro João Carlos Martins volta ao Teatro Santander para um concerto de Natal com a Bachiana Filarmônica SESI-SP e o tenor Jean William. A programação percorre diferentes épocas da música, do canto gregoriano e de…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O maestro João Carlos Martins volta ao Teatro Santander para um concerto de Natal com a Bachiana Filarmônica SESI-SP e o tenor Jean William. A programação percorre diferentes épocas da música, do canto gregoriano e de Johann Sebastian Bach a obras de Shostakovich, trechos da suíte de O Quebra-Nozes, de Tchaikovsky, e música de Ennio Morricone. A tradicional Noite Feliz também integra a proposta natalina. O encontro combina peças do repertório de concerto com melodias associadas às celebrações de fim de ano, criando uma ponte entre a música clássica e o público que busca uma programação especial em dezembro. A participação do tenor amplia as possibilidades de interpretação do programa, que reúne momentos instrumentais e vocais em uma mesma noite. SERVIÇO Data: 15/12/2026 Horário e informações: Concerto às 20h. Local: Teatro Santander, Avenida Presidente Juscelino Kubitschek, 2041, Itaim Bibi, São Paulo, SP, Brasil Ingressos: R$ 39,60 a R$ 100 Informações e ingressos: https://www.teatrosantander.com.br/programacao/joao-carlos-martins-em-concerto-de-natal-2026.html Imagem: divulgação da programação oficial. Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Itaim Bibi",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-15-joao-carlos-martins-celebra-o-natal-com-bach-tch",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "title": "Devin Ocampo e M. Takara se encontram em São Paulo para uma noite de improvisação musical",
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "time_known": false,
+      "venue": "Centro da Terra, Rua Piracuama, 19, Sumaré, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/devin-ocampo-e-m-takara-se-encontram-em-sao-paulo-para-uma-noite-de-improvisacao-musical",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2022/09/AGENDA-CULTURAL-SAO-PAULO.png",
+      "organizer": "",
+      "description": {
+        "pt": "O projeto Closed and Open Doors reúne o músico norte-americano Devin Ocampo e o brasileiro M. Takara no Centro da Terra. O encontro marca uma primeira colaboração entre artistas ligados a cenas independentes distintas.…"
+      },
+      "tags": [
+        "shows",
+        "eletronica"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O projeto Closed and Open Doors reúne o músico norte-americano Devin Ocampo e o brasileiro M. Takara no Centro da Terra. O encontro marca uma primeira colaboração entre artistas ligados a cenas independentes distintas. Ocampo tem trajetória associada à música alternativa de Washington, D.C., enquanto Takara desenvolve trabalhos entre a percussão, a música experimental e projetos como Hurtmold e São Paulo Underground. No palco, a combinação de guitarra, bateria e recursos eletrônicos abre espaço para a improvisação e para a construção de ideias sonoras em tempo real. A proposta se distancia do formato de um show convencional de repertório fixo e oferece ao público a possibilidade de acompanhar a interação entre dois músicos que exploram diferentes formas de composição e escuta. SERVIÇO Data: 15/12/2026 Horário e informações: Apresentação às 20h. Local: Centro da Terra, Rua Piracuama, 19, Sumaré, São Paulo, SP, Brasil Informações e ingressos: https://www.centrodaterra.org.br/david-ocampo-m-takara Imagem: divulgação da programação oficial. Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Centro",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-15-devin-ocampo-e-m-takara-se-encontram-em-sao-paul",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "title": "Cordel do Fogo Encantado celebra 25 anos do primeiro disco em show gratuito na Paulista",
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "time_known": false,
+      "venue": "Centro Cultural FIESP, Avenida Paulista, 1313, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalsaopaulo.com/eventos/cordel-do-fogo-encantado-celebra-25-anos-do-primeiro-disco-em-show-gratuito-na-paulista",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2022/09/AGENDA-CULTURAL-SAO-PAULO.png",
+      "organizer": "",
+      "description": {
+        "pt": "O Cordel do Fogo Encantado volta às origens de sua discografia em um espetáculo gratuito no Centro Cultural FIESP. A apresentação celebra os 25 anos do álbum de estreia e retoma elementos da montagem que apresentou o…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Cordel do Fogo Encantado volta às origens de sua discografia em um espetáculo gratuito no Centro Cultural FIESP. A apresentação celebra os 25 anos do álbum de estreia e retoma elementos da montagem que apresentou o grupo ao público. A homenagem a Naná Vasconcelos destaca a relação entre percussão, poesia, oralidade e experimentação cênica que caracteriza a trajetória da formação pernambucana. O show integra a programação musical de dezembro do SESI-SP, com acesso gratuito mediante as condições de reserva da instituição. SERVIÇO Data e horário: 16/12/2026, às 20h. Reserva pela página oficial. Local: Centro Cultural FIESP, Avenida Paulista, 1313, São Paulo, SP, Brasil Ingressos: Gratuito Informações e ingressos: https://www.sesisp.org.br/evento/f4a48b00-ff31-4df0-945d-e6220832a34d/cordel-do-fogo-encantado-apresenta-o-primeiro-disco Imagem: divulgação da programação oficial. Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Paulista",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-16-cordel-do-fogo-encantado-celebra-25-anos-do-prim",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-04"
         }
       ]
     },
@@ -2323,6 +3732,133 @@
         "en": "Slayer plays Nubank Parque in São Paulo on December 17, 2026, celebrating 40 years of Reign in Blood with a full performance of the album. Korzus and Kreator also perform; gates open at 5 pm.",
         "es": "Slayer toca en el Nubank Parque de São Paulo el 17 de diciembre de 2026, celebrando 40 años de Reign in Blood con la ejecución íntegra del álbum. También actúan Korzus y Kreator; las puertas abren a las 17 h."
       }
+    },
+    {
+      "title": "Gabi Anias homenageia Eric Clapton em show dedicado à guitarra e ao blues",
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "time_known": false,
+      "venue": "Blue Note São Paulo, Conjunto Nacional, Avenida Paulista, 2073, 2º andar, Consolação, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/gabi-anias-homenageia-eric-clapton-em-show-dedicado-a-guitarra-e-ao-blues",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/08-Site-Blue-Note-SP-400x480px_Gabi.webp",
+      "organizer": "",
+      "description": {
+        "pt": "A guitarrista Gabi Anias conduz uma homenagem a Eric Clapton no Blue Note. O espetáculo propõe revisitar a influência do músico britânico sobre o blues e o rock, dois gêneros que se cruzam em diferentes períodos de sua…"
+      },
+      "tags": [
+        "shows",
+        "rock"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A guitarrista Gabi Anias conduz uma homenagem a Eric Clapton no Blue Note. O espetáculo propõe revisitar a influência do músico britânico sobre o blues e o rock, dois gêneros que se cruzam em diferentes períodos de sua carreira. A guitarra ocupa o centro dessa proposta, oferecendo aos fãs uma leitura ao vivo de um universo musical que atravessa gerações. A apresentação acontece na Avenida Paulista e integra a programação de tributos da casa para o encerramento do ano. SERVIÇO Data e horário: 17/12/2026, às 20h Local: Blue Note São Paulo, Conjunto Nacional, Avenida Paulista, 2073, 2º andar, Consolação, São Paulo, SP, Brasil Informações e ingressos: https://bluenotesp.com/shows/eric-clapton-tribute-gabi-anias/ Imagem: divulgação da programação oficial. Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Consolação",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-17-gabi-anias-homenageia-eric-clapton-em-show-dedic",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ],
+      "resumo": {
+        "pt": "Show da guitarrista Gabi Anias com homenagem a Eric Clapton, revisitando a influência do músico sobre o blues e o rock, no Blue Note São Paulo (Avenida Paulista), em 17/12/2026, às 20h.",
+        "en": "Guitarist Gabi Anias pays tribute to Eric Clapton, revisiting his influence on blues and rock, at Blue Note São Paulo on Avenida Paulista, on 12/17/2026 at 8 p.m.",
+        "es": "La guitarrista Gabi Anias rinde homenaje a Eric Clapton, revisitando su influencia en el blues y el rock, en Blue Note São Paulo (Avenida Paulista), el 17/12/2026 a las 20 h."
+      }
+    },
+    {
+      "title": "A Espetacular Charanga do França leva sua música ao Blue Note em dezembro",
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "time_known": false,
+      "venue": "Blue Note São Paulo, Conjunto Nacional, Avenida Paulista, 2073, 2º andar, Consolação, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/a-espetacular-charanga-do-franca-leva-sua-musica-ao-blue-note-em-dezembro",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/08-Site-Blue-Note-SP-400x480px_Paulinho.webp",
+      "organizer": "",
+      "description": {
+        "pt": "A Espetacular Charanga do França sobe ao palco do Blue Note na noite de 17 de dezembro. O projeto, associado ao saxofonista Thiago França, reúne referências das bandas de rua, das fanfarras e do carnaval paulistano. A…"
+      },
+      "tags": [
+        "shows",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Espetacular Charanga do França sobe ao palco do Blue Note na noite de 17 de dezembro. O projeto, associado ao saxofonista Thiago França, reúne referências das bandas de rua, das fanfarras e do carnaval paulistano. A apresentação desloca essa linguagem coletiva e marcada pelos instrumentos de sopro para o ambiente de uma casa de shows. O encontro é uma oportunidade de acompanhar um dos projetos ligados à renovação das sonoridades festivas da cidade, em uma sessão noturna no Conjunto Nacional. SERVIÇO Data e horário: 17/12/2026, às 22h30 Local: Blue Note São Paulo, Conjunto Nacional, Avenida Paulista, 2073, 2º andar, Consolação, São Paulo, SP, Brasil Informações e ingressos: https://bluenotesp.com/shows/a-espetacular-charanga-do-franca/ Imagem: divulgação da programação oficial. Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Consolação",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-17-a-espetacular-charanga-do-franca-leva-sua-musica",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "title": "Matheus & Kauan apresentam show sertanejo no Villa Country em dezembro",
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "time_known": false,
+      "venue": "Villa Country, Avenida Francisco Matarazzo, 774, Barra Funda, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "Valores divulgados entre R$ 70 e R$ 650; sujeitos a disponibilidade. Informações e ingressos:"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/matheus-kauan-apresentam-show-sertanejo-no-villa-country-em-dezembro",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/b8fdbad3-6aad-4a28-938c-53043c6cbc6e-r1.webp",
+      "organizer": "",
+      "description": {
+        "pt": "A dupla Matheus & Kauan integra a programação de fim de ano do Villa Country, na Barra Funda. Os irmãos goianos construíram uma trajetória no sertanejo contemporâneo com músicas de temática romântica, interpretações em…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A dupla Matheus & Kauan integra a programação de fim de ano do Villa Country, na Barra Funda. Os irmãos goianos construíram uma trajetória no sertanejo contemporâneo com músicas de temática romântica, interpretações em dupla e apresentações em grandes festas pelo Brasil. O encontro em São Paulo acontece em uma casa conhecida pela programação sertaneja e pela ambientação inspirada no universo country. A abertura está prevista para o início da noite, enquanto a apresentação principal foi anunciada para mais tarde. A bilheteria disponibiliza diferentes setores de acesso, com valores variáveis conforme a modalidade escolhida. O show oferece uma opção de programação musical de quinta-feira para os fãs do gênero, já na reta final das celebrações de dezembro. SERVIÇO Data: 17/12/2026 Horário e informações: Abertura às 20h; show às 23h30. Classificação: 18 anos. Local: Villa Country, Avenida Francisco Matarazzo, 774, Barra Funda, São Paulo, SP, Brasil Ingressos: Valores divulgados entre R$ 70 e R$ 650; sujeitos a disponibilidade. Informações e ingressos: https://www.ticket360.com.br/evento/34186/ingressos-para-matheus-e-kauan Imagem: material de divulgação, via 2SP. Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Barra Funda",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-17-matheus-kauan-apresentam-show-sertanejo-no-villa",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
     },
     {
       "title": "Slayer + Kreator no Allianz Parque",
@@ -2405,6 +3941,218 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "title": "Fernando Deluqui apresenta Sarau Rock’n Roll na Avenida Paulista",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "time_known": false,
+      "venue": "Blue Note São Paulo, Conjunto Nacional, Avenida Paulista, 2073, 2º andar, Consolação, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/fernando-deluqui-apresenta-sarau-rockn-roll-na-avenida-paulista",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/08-Site-Blue-Note-SP-400x480px_Deluqui.webp",
+      "organizer": "",
+      "description": {
+        "pt": "Fernando Deluqui, conhecido por sua trajetória no rock brasileiro e pela participação no RPM, apresenta o Sarau Rock'n Roll no Blue Note. A proposta coloca o músico em um ambiente mais próximo da plateia do que os…"
+      },
+      "tags": [
+        "shows",
+        "rock",
+        "leitura"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Fernando Deluqui, conhecido por sua trajetória no rock brasileiro e pela participação no RPM, apresenta o Sarau Rock'n Roll no Blue Note. A proposta coloca o músico em um ambiente mais próximo da plateia do que os grandes palcos associados à história do gênero. O show integra uma noite de programação diversificada na Avenida Paulista, com espaço para artistas e projetos ligados a diferentes vertentes da música popular. O repertório específico da apresentação pode ser consultado na página do evento. SERVIÇO Data e horário: 18/12/2026, às 20h Local: Blue Note São Paulo, Conjunto Nacional, Avenida Paulista, 2073, 2º andar, Consolação, São Paulo, SP, Brasil Informações e ingressos: https://bluenotesp.com/shows/fernando-deluqui/ Imagem: divulgação da programação oficial. Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Consolação",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-18-fernando-deluqui-apresenta-sarau-rockn-roll-na-a",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "title": "Pedro Baby e Lucio Mauro Filho apresentam Manifesto Tropical com DJ Tutu Moraes",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "time_known": false,
+      "venue": "Blue Note São Paulo, Conjunto Nacional, Avenida Paulista, 2073, 2º andar, Consolação, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/pedro-baby-e-lucio-mauro-filho-apresentam-manifesto-tropical-com-dj-tutu-moraes",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/08-Site-Blue-Note-SP-400x480px_Manifesto.webp",
+      "organizer": "",
+      "description": {
+        "pt": "O projeto Manifesto Tropical reúne Pedro Baby e Lucio Mauro Filho em uma apresentação no Blue Note, com DJ set de Tutu Moraes. O encontro aproxima artistas de trajetórias ligadas à música e à cultura brasileira,…"
+      },
+      "tags": [
+        "shows",
+        "eletronica"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O projeto Manifesto Tropical reúne Pedro Baby e Lucio Mauro Filho em uma apresentação no Blue Note, com DJ set de Tutu Moraes. O encontro aproxima artistas de trajetórias ligadas à música e à cultura brasileira, propondo uma noite dedicada ao diálogo entre referências da produção popular do país. A presença do DJ acrescenta outra dimensão à programação musical. O evento acontece na sexta-feira, 18 de dezembro, no Conjunto Nacional, e é uma opção para quem procura música ao vivo na Avenida Paulista. SERVIÇO Data e horário: 18/12/2026, às 20h Local: Blue Note São Paulo, Conjunto Nacional, Avenida Paulista, 2073, 2º andar, Consolação, São Paulo, SP, Brasil Informações e ingressos: https://bluenotesp.com/shows/manifesto-tropical-com-pedro-baby-e-lucio-mauro-filho/ Imagem: divulgação da programação oficial. Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Consolação",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-18-pedro-baby-e-lucio-mauro-filho-apresentam-manife",
+      "added": "2026-12-05",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "title": "Tássia Reis e Bebé unem rap, jazz e R&B em show gratuito na zona leste de São Paulo",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "time_known": false,
+      "venue": "Centro Cultural SESI Itaquera, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalsaopaulo.com/eventos/tassia-reis-e-bebe-unem-rap-jazz-e-rb-em-show-gratuito-na-zona-leste-de-sao-paulo",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2022/09/AGENDA-CULTURAL-SAO-PAULO.png",
+      "organizer": "",
+      "description": {
+        "pt": "Tássia Reis convida Bebé para um encontro musical no Centro Cultural SESI Itaquera. Concebida especialmente para a programação do SESI-SP, a apresentação aproxima a trajetória da rapper e compositora das referências de…"
+      },
+      "tags": [
+        "shows",
+        "hiphop"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Tássia Reis convida Bebé para um encontro musical no Centro Cultural SESI Itaquera. Concebida especialmente para a programação do SESI-SP, a apresentação aproxima a trajetória da rapper e compositora das referências de jazz, R&B e indie exploradas por Bebé. O diálogo entre as duas artistas coloca em evidência diferentes caminhos da música brasileira contemporânea, com espaço para identidade e experimentação sonora. O espetáculo acontece na zona leste da capital, integrando uma agenda de shows gratuitos que amplia as opções culturais de dezembro para além da região central. SERVIÇO Data e horário: 18/12/2026, às 20h. Reserva pela página oficial. Local: Centro Cultural SESI Itaquera, São Paulo, SP, Brasil Ingressos: Gratuito Informações e ingressos: https://www.sesisp.org.br/evento/60c9d66a-93d0-4bd5-98a9-ac6d59461e30/tassia-reis-convida-bebe Imagem: divulgação da programação oficial. Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Centro",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-18-tassia-reis-e-bebe-unem-rap-jazz-e-r-b-em-show-g",
+      "added": "2026-12-05",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "title": "Don L se apresenta no Centro de São Paulo em noite dedicada ao rap e à cultura urbana",
+      "start": "2026-12-18",
+      "end": "2026-12-19",
+      "time_known": false,
+      "venue": "Central 1926, Praça da Bandeira, 137, Centro, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "Valor divulgado de R$ 35; sujeito a disponibilidade. Informações e ingressos:"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/don-l-se-apresenta-no-centro-de-sao-paulo-em-noite-dedicada-ao-rap-e-a-cultura-urbana",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/c1b4cc78-65ae-47b2-aee3-05bc5b398c43-r1.webp",
+      "organizer": "",
+      "description": {
+        "pt": "A Central 1926 recebe Don L em uma programação noturna no Centro de São Paulo. O rapper cearense construiu uma obra marcada pelo trabalho com a palavra, pelas referências à vida urbana e pela articulação de diferentes…"
+      },
+      "tags": [
+        "shows",
+        "hiphop",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Central 1926 recebe Don L em uma programação noturna no Centro de São Paulo. O rapper cearense construiu uma obra marcada pelo trabalho com a palavra, pelas referências à vida urbana e pela articulação de diferentes tradições do hip-hop brasileiro. Sua presença na casa aproxima o público de uma vertente autoral do rap, em um evento que integra a programação cultural da região central na última quinzena de dezembro. A festa tem início na sexta-feira e se prolonga pela madrugada de sábado. O horário de encerramento divulgado corresponde à programação do evento como um todo, não à duração do show individual. A bilheteria reúne as informações de acesso e os ingressos disponíveis para a noite. SERVIÇO Data: 18/12/2026 Horário e informações: Evento das 22h de 18/12 às 6h de 19/12. Classificação: 18 anos. Local: Central 1926, Praça da Bandeira, 137, Centro, São Paulo, SP, Brasil Ingressos: Valor divulgado de R$ 35; sujeito a disponibilidade. Informações e ingressos: https://zig.tickets/evento/central-apresenta-don-l-1812-sexta-feira Imagem: material de divulgação, via 2SP. Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Centro",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-18-don-l-se-apresenta-no-centro-de-sao-paulo-em-noi",
+      "added": "2026-12-05",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-05"
+        }
+      ],
+      "resumo": {
+        "pt": "Noite de rap e cultura urbana com o rapper cearense Don L na Central 1926, no Centro de São Paulo, em 18/12/2026, das 22h às 6h do dia seguinte. Classificação 18 anos; ingresso divulgado a R$ 35, sujeito a disponibilidade.",
+        "en": "A night of rap and urban culture with Cearense rapper Don L at Central 1926 in downtown São Paulo, on 12/18/2026, from 10 pm to 6 am the next day. Age rating 18+; advertised ticket price R$ 35, subject to availability.",
+        "es": "Noche de rap y cultura urbana con el rapero cearense Don L en Central 1926, en el centro de São Paulo, el 18/12/2026, de 22h a 6h del día siguiente. Clasificación 18 años; entrada anunciada a R$ 35, sujeta a disponibilidad."
+      }
+    },
+    {
+      "title": "Luna Di revisita a chanson francesa em homenagem a Édith Piaf",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "time_known": false,
+      "venue": "Blue Note São Paulo, Conjunto Nacional, Avenida Paulista, 2073, 2º andar, Consolação, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/luna-di-revisita-a-chanson-francesa-em-homenagem-a-edith-piaf",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/08-Site-Blue-Note-SP-400x480px_LunaDI.webp",
+      "organizer": "",
+      "description": {
+        "pt": "Luna Di apresenta um tributo a Édith Piaf no Blue Note São Paulo. O espetáculo recupera a tradição da chanson francesa, gênero em que a interpretação vocal e a narrativa das canções assumem especial importância. A…"
+      },
+      "tags": [
+        "shows",
+        "rock"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Luna Di apresenta um tributo a Édith Piaf no Blue Note São Paulo. O espetáculo recupera a tradição da chanson francesa, gênero em que a interpretação vocal e a narrativa das canções assumem especial importância. A homenagem à cantora que marcou a cultura popular francesa do século XX oferece um contraponto à agenda de rock, jazz e música brasileira da casa. A sessão está marcada para a noite de 18 de dezembro, em um espaço de apresentação intimista na Avenida Paulista. SERVIÇO Data e horário: 18/12/2026, às 22h30 Local: Blue Note São Paulo, Conjunto Nacional, Avenida Paulista, 2073, 2º andar, Consolação, São Paulo, SP, Brasil Informações e ingressos: https://bluenotesp.com/shows/luna-di-canta-edith-piaf/ Imagem: divulgação da programação oficial. Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Consolação",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-18-luna-di-revisita-a-chanson-francesa-em-homenagem",
+      "added": "2026-12-05",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-05"
         }
       ]
     },
@@ -2954,7 +4702,12 @@
           "via": "feed",
           "data": "2026-12-03"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Réveillon no pub O'Malley's, no Jardim Paulista (São Paulo), das 20h de 31/12/2026 às 4h de 1º/1/2027, com rock ao vivo e gastronomia. A banda Sondbroder toca às 22h30, e à meia-noite há mesa de frutas e sopa de lentilha.",
+        "en": "New Year's Eve at O'Malley's pub in Jardim Paulista, São Paulo, from 8 pm on Dec 31, 2026 to 4 am on Jan 1, 2027, with live rock and food. Band Sondbroder plays at 10:30 pm, and a fruit and lentil soup table is served at midnight.",
+        "es": "Fin de año en el pub O'Malley's, en Jardim Paulista (São Paulo), de 20:00 del 31/12/2026 a 4:00 del 1/1/2027, con rock en vivo y gastronomía. La banda Sondbroder toca a las 22:30 y a medianoche hay mesa de frutas y sopa de lentejas."
+      }
     },
     {
       "title": "Bourbon Street recebe 2027 com clássicos dos anos 70 e 80 e música ao vivo em Moema",
@@ -3076,7 +4829,12 @@
           "via": "feed",
           "data": "2026-12-03"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Réveillon com pagode no Mirante Esperia, em São Paulo, da noite de 31/12/2026 até as 5h de 1º/01/2027. Inclui recepção gastronômica, jantar entre 22h e 23h30, sobremesas, lanches da madrugada, café da manhã e bebidas incluídas no ingresso.",
+        "en": "New Year's Eve pagode party at Mirante Esperia in São Paulo, running from 8 pm on Dec 31, 2026 to 5 am on Jan 1, 2027. Includes a gastronomic reception, dinner, desserts, late-night snacks, breakfast and drinks included with the ticket.",
+        "es": "Fiesta de pagode de Nochevieja en el Mirante Esperia, en São Paulo, del 31/12/2026 a las 5 h del 01/01/2027. Incluye recepción gastronómica, cena, postres, aperitivos de madrugada, desayuno y bebidas incluidas en la entrada."
+      }
     },
     {
       "title": "Réveillon Agrada Gregos 2027 terá nove horas de pop e funk na Audio, em São Paulo",
@@ -3119,7 +4877,12 @@
           "data": "2026-12-03"
         }
       ],
-      "capacidade": 3000
+      "capacidade": 3000,
+      "resumo": {
+        "pt": "Réveillon Agrada Gregos 2027 na Audio, na Água Branca, em São Paulo: festa de pop, funk e dança das 21h de 31/12/2026 às 6h de 1º/1/2027, com shows e discotecagem, indicada para maiores de 18 anos.",
+        "en": "Réveillon Agrada Gregos 2027 at Audio in Água Branca, São Paulo: a pop, funk and dance party from 9pm on Dec 31, 2026 to 6am on Jan 1, 2027, with shows and DJ sets. For people 18 and over.",
+        "es": "Réveillon Agrada Gregos 2027 en Audio, en Água Branca, São Paulo: fiesta de pop, funk y baile de 21h del 31/12/2026 a las 6h del 1/1/2027, con shows y sesiones de DJ. Para mayores de 18 años."
+      }
     },
     {
       "title": "Bixiga terá Réveillon com axé, brega, piseiro e brasilidades no Mundo Pensante",
@@ -3200,7 +4963,12 @@
           "via": "feed",
           "data": "2026-12-03"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Réveillon no High Club, na Casa Verde, em São Paulo, com programação eletrônica com DJs como Tomer Maizner e Las Bibas, fogos à meia-noite e pista ao ar livre. Começa às 21h de 31 de dezembro de 2026; ingressos de pista e mezanino VIP.",
+        "en": "New Year's Eve party at High Club in Casa Verde, São Paulo, with electronic lineup including Tomer Maizner and Las Bibas, midnight fireworks and an outdoor floor. Starts 9 pm on December 31, 2026; floor and VIP mezzanine tickets.",
+        "es": "Fiesta de Nochevieja en High Club, en Casa Verde, São Paulo, con DJs como Tomer Maizner y Las Bibas, fuegos artificiales a medianoche y pista al aire libre. Comienza a las 21h del 31 de diciembre de 2026; entradas de pista y mezanine VIP."
+      }
     },
     {
       "title": "Sampa Festival prepara Réveillon com pagode, sertanejo e show de fogos no Canindé",
@@ -3284,7 +5052,12 @@
           "via": "feed",
           "data": "2026-12-03"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Festa de Réveillon com música ao vivo e DJ, gastronomia assinada pelo chef Filipe Leite e ceia no rooftop do Mirante Congonhas, em São Paulo, das 21h às 6h na virada para 2027. Ingressos a partir de R$ 750 + taxa.",
+        "en": "New Year's Eve party with live music, a DJ, and food by chef Filipe Leite, with supper on the Mirante Congonhas rooftop in São Paulo, from 9pm to 6am for the 2027 turnover. Tickets from R$ 750 plus fee.",
+        "es": "Fiesta de Nochevieja con música en vivo, DJ y gastronomía del chef Filipe Leite, con cena en la azotea del Mirante Congonhas en São Paulo, de 21h a 6h para recibir 2027. Entradas desde R$ 750 más tasa."
+      }
     },
     {
       "title": "Réveillon com tributo a Bon Jovi e clássicos do rock agita o Itaim Bibi",
@@ -3460,7 +5233,12 @@
           "via": "feed",
           "data": "2026-12-03"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Réveillon no Rooftop City, na City América (São Paulo), das 21h de 31/12/2026 às 4h de 1º/01/2027, com música ao vivo, DJ e serviço de alimentação e bebidas. Destinado a maiores de 18 anos; os artistas ainda não foram confirmados.",
+        "en": "New Year's Eve party at Rooftop City, in City América (São Paulo), from 9 pm on Dec 31, 2026 to 4 am on Jan 1, 2027, with live music, a DJ, and food and drink service. For ages 18 and up; artists have not been confirmed.",
+        "es": "Fiesta de Nochevieja en Rooftop City, en City América (São Paulo), de 21h del 31/12/2026 a 4h del 01/01/2027, con música en vivo, DJ y servicio de comida y bebidas. Para mayores de 18 años; los artistas aún no están confirmados."
+      }
     },
     {
       "title": "Fabiana Bombom comanda roda de samba na virada do ano na Vila Madalena",
@@ -3828,7 +5606,12 @@
           "data": "2026-12-04"
         }
       ],
-      "id": "2027-03-06-a-la-sangalo"
+      "id": "2027-03-06-a-la-sangalo",
+      "resumo": {
+        "pt": "Show da cantora Ivete Sangalo no Parque Ibirapuera, em São Paulo. Os ingressos são vendidos pela Ingresse.",
+        "en": "Concert by singer Ivete Sangalo at Ibirapuera Park, in São Paulo. Tickets are sold through Ingresse.",
+        "es": "Concierto de la cantante Ivete Sangalo en el Parque Ibirapuera, en São Paulo. Las entradas se venden a través de Ingresse."
+      }
     },
     {
       "title": "U2 — The Greatest Show On Earth (10, 12, 14 e 16/3)",

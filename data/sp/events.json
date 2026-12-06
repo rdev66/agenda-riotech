@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "events": [
     {
       "title": "Cloud Sessions #4 - Gestão de Nuvem e IA [Exclusivo para CTOs]",
@@ -297,6 +297,44 @@
       }
     },
     {
+      "title": "Product Night · From Voice to Conversation, with Agora & BytePlus",
+      "start": "2026-12-08T18:00:00-03:00",
+      "end": "2026-12-08T21:30:00-03:00",
+      "time_known": true,
+      "venue": "Assador",
+      "address": "Assador",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "inscricao",
+      "url": "https://luma.com/newhack-3w3h",
+      "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/kc/73a1d20f-96ce-4192-abe3-ef537eef51d8.png",
+      "organizer": "NewHack",
+      "description": {
+        "pt": "An invite-only dinner for product and AI leaders taking voice and video agents from pilot to production. Conversational AI has left the lab. The questions now are product questions: where voice really solves the…"
+      },
+      "tags": [
+        "produto"
+      ],
+      "status": "confirmado",
+      "source": "Luma São Paulo (Luma)",
+      "fonte": "luma:sp",
+      "via": "feed",
+      "descricao_completa": "An invite-only dinner for product and AI leaders taking voice and video agents from pilot to production.\nConversational AI has left the lab. The questions now are product questions: where voice really solves the problem, what it costs at scale, how latency holds up, and how you govern an agent that talks to millions of customers.\nFor one evening, we're bringing together a small group of heads of product, AI and innovation to trade answers with the people building it.\nHow the night works\nNo stage, no slides. Conversations happen at the table, each with its own theme and moderator.\nLive demos: the UNMUTE hackathon winners show what they built in one weekend, and an app gets built live, just by talking.\nAfter the dinner, every guest receives a short summary of the key insights from each table.\nAgenda\n6:00 PM · Arrival and networking\n6:45 PM · Welcome from Agora × BytePlus\n6:50 PM · Live demos\n7:30 PM · Dinner and table conversations\n9:30 PM · Close\nWho it's for: heads and directors of product, AI, innovation and technology at fintechs, banks, contact centers and BPOs, and healthcare companies.\nSeats are limited. Every request is reviewed by the hosts.\nHosted by Agora & BytePlus · With NewHack",
+      "id": "2026-12-08-product-night-from-voice-to-conversation-with-ag",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "luma:sp",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
       "title": "PHPSP Pub",
       "start": "2026-12-10T19:00:00-03:00",
       "end": "2026-12-10T22:00:00-03:00",
@@ -338,6 +376,86 @@
       ]
     },
     {
+      "title": "124º AWS UG SP: Community Recap: O que aprendemos no AWS re:Invent 2026",
+      "start": "2026-12-16T18:00:00-03:00",
+      "end": "2026-12-16T21:30:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/awsusergroupsp/events/317702867",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "AWS User Group São Paulo \\\\# Community Recap: O que aprendemos no AWS re:Invent e nos eventos de 2026 ATENÇÃO, SUA CONFIRMAÇÃO AQUI NO MEETUP.COM NÃO GARANTE PRESENÇA. CONFIRME SUA PRESENÇA COM INSCRIÇÃO NA PÁGINA…"
+      },
+      "tags": [
+        "ia",
+        "cloud",
+        "devops",
+        "founders",
+        "networking"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "AWS User Group São Paulo\n\\\\# Community Recap: O que aprendemos no AWS re:Invent e nos eventos de 2026\n\nATENÇÃO, SUA CONFIRMAÇÃO AQUI NO MEETUP.COM NÃO GARANTE PRESENÇA. CONFIRME SUA PRESENÇA COM INSCRIÇÃO NA PÁGINA OFICIAL DO EVENTO NO AWS BUILDER CENTER AQUI: [https://builder.aws.com/connect/event/6300f82b-3242-3b38-91af-870d7c280760](https://builder.aws.com/connect/event/6300f82b-3242-3b38-91af-870d7c280760)\n\nSalve comunidade!\n\nNo dia 16/12 (quarta), às 19h, o AWS User Group São Paulo fecha o ano no AWS Builder Loft São Paulo, na Vila Madalena, a nova casa da comunidade em SP!\n\nA ideia é ir além do recap do AWS re:Invent 2026: vamos revisitar tudo o que a comunidade movimentou em 2026, com gostinho de celebração, de união e de espaço para conexões que viram novas construções em 2027.\n\nE tem participação especial do nosso amado fundador, Francisco Edilton, AWS Community Hero. Teremos apresentação, roda de conversa e bons drinks e comidinhas para encerrar o ano com muita energia!\n\nAgradecimentos especiais: Time AWS Builder Loft e DevRel por abrir as portas pra gente. ![💜](https://fonts.gstatic.com/s/e/notoemoji/17.0/1f49c/72.png)\n\n\\\\*\\\\*\\\\*\n\n**![🗓️](https://fonts.gstatic.com/s/e/notoemoji/17.0/1f5d3_fe0f/72.png) Programação**\n\n**18h30** Abertura das portas: credenciamento, boas-vindas e networking\n**19h15** Abertura e boas-vindas pela organização do AWS User Group São Paulo\n**19h30** Do primeiro meetup a 2027: a história desta comunidade, com Francisco Edilton\n**19h45** Recap do AWS re:Invent 2026: destaques para builders, com Will Peixoto, Amanda Silva de Souza e Leticia Massae Uchida\n**20h30** Roda de conversa: o que aprendemos em 2026 e o que construímos juntos em 2027, com todos os speakers, mediação de Vanessa Santos e perguntas do público\n**21h00** Happy Hour, networking e foto da comunidade\n**21h45** Fim do Evento\n\n**👥 Sobre quem fala**\n\n* Francisco Edilton · BRQ Digital Solutions Gambiarreiro Senior: AWS, IA, Linux, ISO 27001. AWS Community Hero.\n\n* Vanessa Santos · Equinix Senior Manager, Global Value Advisory na Equinix, traduzindo infraestrutura digital em decisões que executivos conseguem medir, em qualquer mercado onde atuem. AWS Community Hero. Pesquisa infraestrutura digital: quem constrói, quem depende e o que isso decide sobre o futuro econômico de um país.\n\n* Will Peixoto · Serverless Guru Solutions Architect especialista em AWS serverless e arquiteturas orientadas a eventos. Líder do AWS User Group São Paulo, co-organizador do ServerlessDays SP e AWS Community Builder desde 2020. Escreve sobre AWS e arquitetura cloud no willpeixoto.dev e no AWS Builder Center. Fora das telas, é pai de um casal e faixa roxa de Jiu-Jitsu.\n\n* Amanda Silva de Souza · Bradesco Senior SRE no Bradesco, com 11 anos de experiência em TI. Especialista em confiabilidade, observabilidade, cloud e DevOps. MBA em Gestão de Projetos pela USP e múltiplas certificações em Cloud, DevOps e SRE. AWS User Group Leader e AWS Community Builder. Autista e mãe da cachorrinha Canjica.\n\n* Leticia Massae Uchida · GFT Especialista DevOps e Technical Account Manager na GFT. Experiente em desenvolver soluções organizacionais automatizadas e seguras, tendo trabalhado com uma ampla gama de serviços AWS para diversas empresas\n\n**⚠️ Informações IMPORTANTES!!!**\n\n* CONFIRMAÇÃO VÁLIDA EXCLUSIVAMENTE NA PÁGINA NO [AWS BUILDER CENTER.](https://builder.aws.com/connect/event/6300f82b-3242-3b38-91af-870d7c280760)\n* Se você se inscreveu e não puder ir, **cancele a inscrição no Builder Center** para liberar a vaga para a próxima pessoa da fila.\n\n* **Na recepção, apresente um documento oficial físico ou digital com foto**.\n\nConfirma a sua presença e vem fechar 2026 com a gente na Vila Madalena! 🚀\n#AWS #AWSCommunity #AWSUGSP #AWSreInvent #AWSBuilderLoft\n\n**🤝 Código de Conduta**\nOs encontros do AWS User Group São Paulo seguem o Código de Conduta disponível em: [https://github.com/AWSUserGroupSP/codigo-de-conduta](https://github.com/AWSUserGroupSP/codigo-de-conduta) — ao confirmar participação, você concorda automaticamente com o código.",
+      "source": "AWS User Group São Paulo (Meetup)",
+      "fonte": "meetup:sao-paulo-amazon-web-services-aws-meetup",
+      "via": "feed",
+      "id": "2026-12-16-124o-aws-ug-sp-community-recap-o-que-aprendemos-",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "meetup:sao-paulo-amazon-web-services-aws-meetup",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "title": "Enterpoint Meetup (feat OpenAI) #4",
+      "start": "2026-12-16T18:30:00-03:00",
+      "end": "2026-12-16T23:00:00-03:00",
+      "time_known": true,
+      "venue": "R. Capote Valente, 839",
+      "address": "R. Capote Valente, 839",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "inscricao",
+      "url": "https://luma.com/6rhe46ny",
+      "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/event-covers/to/974ecfd9-0b83-4237-bf7c-1040bd83bec8.png",
+      "organizer": "Filipe Lauar",
+      "description": {
+        "pt": "🚀 Enterpoint Meetup (feat OpenAI) #4 Bem vindos/as ao quarto Enterpoint meetup, dessa vez em parceria com a OpenAI. 🎤 Palestras André Lopes (AI Specialist @OpenAI) Mike Mac-Vicar (Co-founder & CTO @Enter) 📅 Data: 16 de…"
+      },
+      "tags": [
+        "meetup"
+      ],
+      "status": "confirmado",
+      "source": "Luma São Paulo (Luma)",
+      "fonte": "luma:sp",
+      "via": "feed",
+      "descricao_completa": "🚀 Enterpoint Meetup (feat OpenAI) #4\nBem vindos/as ao quarto Enterpoint meetup, dessa vez em parceria com a OpenAI.\n🎤 Palestras\nAndré Lopes (AI Specialist @OpenAI)\nMike Mac-Vicar (Co-founder & CTO @Enter)\n📅 Data: 16 de Dezembro de 2026\n🕖 Horário: 18:30h às 22h\n📍 Local: Rua Capote Valente, 839 - 8º andar, Pinheiros/SP\n🍻 Com comidas e bebidas, claro!",
+      "id": "2026-12-16-enterpoint-meetup-feat-openai-4",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "luma:sp",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
       "title": "Encontro de IA empresarial em dezembro",
       "start": "2026-12-17T18:30:00-03:00",
       "end": "2026-12-17T21:00:00-03:00",
@@ -375,6 +493,44 @@
           "fonte": "meetup:aidev-saopaulo",
           "via": "feed",
           "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title": "Festa da Firma | ZeroOnze Startups 2026",
+      "start": "2026-12-19T16:00:00-03:00",
+      "end": "2026-12-19T22:00:00-03:00",
+      "time_known": true,
+      "venue": "São Paulo, SP",
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 150,00"
+      },
+      "registration": "ingresso",
+      "url": "https://luma.com/4wqdpuo2",
+      "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/cp/04417cdd-f991-4630-a9cb-d8cca920df0c.png",
+      "organizer": "ZeroOnze Startups - Comunidade de Startups de São Paulo",
+      "description": {
+        "pt": "a firma vai fechar em festa. 🎉 A Festa da Firma é a festa de fim de ano da comunidade de startups de São Paulo. É como a confraternização da firma, só que a firma é o ecossistema inteiro. Quem faz é a ZeroOnze, e a…"
+      },
+      "tags": [
+        "startups"
+      ],
+      "status": "confirmado",
+      "source": "Luma São Paulo (Luma)",
+      "fonte": "luma:sp",
+      "via": "feed",
+      "descricao_completa": "a firma vai fechar em festa. 🎉\n\nA Festa da Firma é a festa de fim de ano da comunidade de startups de São Paulo. É como a confraternização da firma, só que a firma é o ecossistema inteiro.\n\nQuem faz é a ZeroOnze, e a festa existe desde 2017. A ideia sempre foi simples: depois de um ano de reunião, pitch, rodada, contratação, demissão, pivot e muita entrega, a comunidade merece um momento para comemorar junta. Sem palco, sem painel e sem crachá de networking. Só a galera que constrói startup em SP no mesmo lugar, celebrando o que conquistou no ano.\n\nVão founders, times inteiros, mentores, investidores, aceleradoras, parceiros e todo mundo que fez o ecossistema girar. Às vezes é a primeira vez que você encontra pessoalmente aquela pessoa com quem trocou mensagem o ano todo. 🤝\n\n👥 leve o time\nA festa é pensada para ir em grupo. Tem combo de ingressos para startups, para você levar o time e fechar o ano junto.\n\n🗓️ a firma desde 2017\nA primeira edição foi feita por voluntários e reuniu cerca de 300 pessoas. Nos anos seguintes a festa ganhou identidade própria, patrocinadores e virou tradição no calendário do ecossistema. Agora é a vez de 2026.\n\nFesta da Firma · by ZeroOnze",
+      "id": "2026-12-19-festa-da-firma-zeroonze-startups-2026",
+      "added": "2026-12-05",
+      "vistos": [
+        {
+          "fonte": "luma:sp",
+          "via": "feed",
+          "data": "2026-12-05"
         }
       ]
     },
@@ -423,6 +579,48 @@
         "en": "PHPSP Pub is an in-person meetup on the second Thursday of each month for PHP fans and the community. It runs networking from 7pm to 8pm, announcements and the Sharkbowl dynamic from 8pm to 10pm, then informal chat.",
         "es": "PHPSP Pub es un encuentro presencial el segundo jueves de cada mes para interesados en PHP y la comunidad. Incluye networking de 19 h a 20 h, anuncios y la dinámica Sharkbowl de 20 h a 22 h, y charla informal después."
       }
+    },
+    {
+      "title": "[Reserve a Agenda] AWS UG SP [Presencial] LinuxFest Install 2027",
+      "start": "2027-01-30T08:30:00-03:00",
+      "end": "2027-01-30T12:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/awsusergroupsp/events/317707701",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "AWS User Group São Paulo 🐧🌱 Linux Install Fest 2027 Saaaaaaaaaaaaaaalve comunidade! No sábado, 30/01, das 8h30 às 12h o AWS User Group São Paulo abre 2027 com a mão na massa: o Linux Install Fest, um encontro para…"
+      },
+      "tags": [
+        "dados",
+        "cloud",
+        "networking",
+        "workshop",
+        "comunidade"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "AWS User Group São Paulo\n🐧🌱 Linux Install Fest 2027\n\nSaaaaaaaaaaaaaaalve comunidade!\n\nNo sábado, 30/01, das 8h30 às 12h o AWS User Group São Paulo abre 2027 com a mão na massa: o Linux Install Fest, um encontro para conhecer Linux e software livre na prática, instalar uma distribuição no seu próprio notebook com o apoio de voluntários e transformar equipamento parado em acesso à tecnologia para quem precisa.\n\n🎤 Linux: história, evolução e ecossistema Open Source\nAbrimos com uma apresentação sobre a origem do Linux, sua evolução, as principais distribuições e o papel dele na tecnologia moderna e na computação em nuvem. Palestrante a confirmar.\n\n💻 Linux Install Fest: hands-on\nDuas horas de instalação assistida de Ubuntu, Fedora, Linux Mint e outras distribuições, com voluntários da comunidade ao seu lado. Aquele notebook que já não dá conta dos sistemas atuais? Traga. Uma distribuição mais leve pode devolver a ele anos de uso.\n\n♻️ Doe um notebook parado\nTem um notebook antigo sem uso em casa? Traga para doação. Durante o evento, os equipamentos recebem uma instalação Linux e uma preparação básica para depois seguir para pessoas ou instituições que vão usá-los. A organização orienta sobre a remoção segura dos seus dados pessoais.\n\n🙋 Chamada para voluntários\nManja de Linux e quer ajudar outras pessoas na instalação e na recuperação dos notebooks? Inscreva-se como voluntário pelo Sessionize:\n\n🗓️ Programação\n08h30 Credenciamento, welcome coffee e networking\n09h00 Linux: história, evolução e ecossistema Open Source\n09h30 Linux Install Fest: hands-on, com instalação assistida, recuperação de notebooks antigos e preparação dos equipamentos para doação\n11h30 Recap, perguntas e encerramento\n12h00 Fim do evento\nSobre o evento\n📅 Data: sábado, 30/01/2027\n🕗 Horário: 8h30 às 12h\n📍 Local: São Paulo/SP, endereço a confirmar\n💻 Formato: presencial e gratuito\n🎒 Traga: seu notebook, antigo ou não, e um notebook parado para doar, se tiver\n🎟️ Confirme sua preseça: LINK SERÁ ANUNCIADO EM BREVE VIA AWS BUILDER CENTER\n\n🤝 Código de Conduta\nOs encontros do AWS User Group São Paulo seguem o Código de Conduta disponível em: https://github.com/AWSUserGroupSP/codigo-de-conduta. Ao confirmar participação, você concorda automaticamente com o código.\nTraga seu notebook antigo, instale Linux e dê uma segunda vida à tecnologia! 🐧🌱🚀\n\n#AWS #AWSCommunity #AWSUGSP #Linux #OpenSource #SoftwareLivre #InstallFest #InclusaoDigital #EconomiaCircular",
+      "source": "AWS User Group São Paulo (Meetup)",
+      "fonte": "meetup:sao-paulo-amazon-web-services-aws-meetup",
+      "via": "feed",
+      "id": "2027-01-30-reserve-a-agenda-aws-ug-sp-presencial-linuxfest-",
+      "added": "2026-12-05",
+      "vistos": [
+        {
+          "fonte": "meetup:sao-paulo-amazon-web-services-aws-meetup",
+          "via": "feed",
+          "data": "2026-12-05"
+        }
+      ]
     },
     {
       "title": "PHPSP Pub",
