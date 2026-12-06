@@ -1,5 +1,5 @@
 {
-  "_leia": "Fontes da agenda Rolês. O importador lê iCal ou schema.org/Event em JSON-LD. Única exceção de HTML: «artigo_agenda», artigo de agenda de turnês internacionais lido só para fatos (artista, datas, cidade, recinto), uma vez por semana (segunda-feira; «frequencia»: «semanal»). «ativo»: false fica de fora. Sem Instagram, Facebook ou WhatsApp de terceiros.",
+  "_leia": "Fontes da agenda Rolês. O importador lê iCal ou schema.org/Event em JSON-LD. Exceções de HTML, só para fatos: «artigo_agenda» (turnês internacionais, segunda-feira; «frequencia»: «semanal») e «sesc» (programação do Sesc RJ pelo ajax que o próprio site usa, todo dia). «ativo»: false fica de fora. Sem Instagram, Facebook ou WhatsApp de terceiros.",
   "fontes": [
     {
       "id": "ra",
@@ -349,7 +349,19 @@
       "url": "https://www.sescrio.org.br/programacao/",
       "ativo": false,
       "metodo": "jsonld",
-      "nota": "robots.txt permite o site. A programação não traz schema.org/Event nem iCal."
+      "nota": "robots.txt permite o site. A programação não traz schema.org/Event nem iCal. A leitura do município do Rio ficou na fonte sesc:rio."
+    },
+    {
+      "id": "sesc:rio",
+      "nome": "Sesc RJ (município do Rio)",
+      "cidade": "rio",
+      "tipo": "sesc",
+      "url": "https://www.sescrio.org.br/programacao/",
+      "ativo": true,
+      "frequencia": "diaria",
+      "metodo": "ajax",
+      "categoria_padrao": "shows",
+      "nota": "Conferido em 04/12/2026. robots.txt tem User-agent: * e Disallow vazio (a programação pode ser lida). Não há página de termos de uso: o rodapé só aponta a Política de Privacidade, que trata de dados pessoais e LGPD e não proíbe leitura automática. O wp-json responde 403. O RSS /programacao/?feed=rss2 não traz data, unidade nem preço. O importador usa o mesmo admin-ajax.php (action=filtro_ajax_programacoes) que a página chama e, na ficha, guarda só fatos (unidade, data, horário, preço), com descrição própria. Entram unidades do município: Copacabana, Tijuca, Flamengo (Arte Sesc e bistrô), Engenho de Dentro, Madureira, Ramos, Cocotá, Ginástico (Centro), Barra da Tijuca, Botafogo e as outras casas com endereço no município. Niterói, São Gonçalo, Nova Iguaçu, Duque de Caxias, São João de Meriti e qualquer unidade de fora saem com o motivo «fora do município do Rio». Ficam de fora curso, oficina com inscrição, natação, ginástica, atividade só infantil, exposição longa (abertura de um dia entra), grade de cinema e evento só online. Híbrido entra. Preço pago: «R$ X (inteira) · R$ Y (meia)», e «· R$ Z (comerciário)» quando a credencial plena está publicada. Gratuito continua grátis."
     },
     {
       "id": "arte-que-acontece",

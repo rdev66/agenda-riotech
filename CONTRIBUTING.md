@@ -56,7 +56,7 @@ As tags vêm de `data/tags_roles.json`. Concerto e show entram em Música ao viv
 
 `data/<cidade>/roles_fixos.json` guarda o que se repete. Cada item precisa de `rrule` (`FREQ=WEEKLY` ou `FREQ=MONTHLY`, com `BYDAY`), `time`, `fonte` (URL que confirma, não o id da origem) e `verificado_em` (`AAAA-MM-DD`). `end_time` no dia seguinte, como `00:00`, vale. A página gera as próximas 4 semanas. O cartão mostra «Fixo · confira antes».
 
-O importador da Rolês é `python3 scripts/importar.py --agenda roles --fontes fontes_roles.json`. Lê iCal ou JSON-LD, e só de fonte cujo `robots.txt` e termos deixam. A exceção é `artigo_agenda` (agenda de turnês internacionais, semanal, só fatos), que gera `url` com sufixo `#show-<artista>-<cidade>` quando o texto não traz link de ingresso. **InterNations não se importa:** é só para membros. Quem for membro sugere o encontro pela issue, com a agenda Rolês.
+O importador da Rolês é `python3 scripts/importar.py --agenda roles --fontes fontes_roles.json`. Lê iCal ou JSON-LD, e só de fonte cujo `robots.txt` e termos deixam. As exceções de HTML, só para fatos, são `artigo_agenda` (agenda de turnês internacionais, semanal; `url` com sufixo `#show-<artista>-<cidade>` quando o texto não traz link de ingresso) e `sesc` (programação do Sesc RJ, diária, pelo ajax do próprio site; cada sessão usa `#show-<unidade>-<data>`). **InterNations não se importa:** é só para membros. Quem for membro sugere o encontro pela issue, com a agenda Rolês.
 
 ## Tags e filtros
 
