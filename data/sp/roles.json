@@ -3458,7 +3458,12 @@
           "via": "feed",
           "data": "2026-12-05"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Apresentação gratuita de kamishibai, teatro japonês de histórias com imagens de papel, pela Cia Koi, na Japan House São Paulo. Reúne quatro histórias e é voltada a famílias, dia 13/12, das 11h às 11h50.",
+        "en": "Free kamishibai, a Japanese paper-picture storytelling theater, performed by Cia Koi at Japan House São Paulo. Four stories for families on 13/12, from 11am to 11:50am.",
+        "es": "Función gratuita de kamishibai, teatro japonés de narración con imágenes de papel, por la Cia Koi en Japan House São Paulo. Cuatro historias para familias el 13/12, de 11:00 a 11:50."
+      }
     },
     {
       "title": "Casa das Rosas recebe teatro gratuito em miniatura com histórias contadas dentro de caixas",
@@ -4661,7 +4666,12 @@
         }
       ],
       "id": "2026-12-19-lionel-richie-no-nubank-parque",
-      "capacidade": 45000
+      "capacidade": 45000,
+      "resumo": {
+        "pt": "Show de Lionel Richie no Nubank Parque, poucos dias antes do Natal. Os ingressos são vendidos pela Eventim.",
+        "en": "Lionel Richie concert at Nubank Parque, a few days before Christmas. Tickets are sold through Eventim.",
+        "es": "Concierto de Lionel Richie en el Nubank Parque, pocos días antes de Navidad. Las entradas se venden a través de Eventim."
+      }
     },
     {
       "title": "Mundo Psicodélico Festival",

@@ -10995,7 +10995,12 @@
           "data": "2026-12-06"
         }
       ],
-      "capacidade": 2200
+      "capacidade": 2200,
+      "resumo": {
+        "pt": "Celso Fonseca apresenta com sua banda um show voltado ao universo do Clube da Esquina, no projeto Terças no Ipanema, dia 8 de dezembro, às 20h, no Teatro Municipal Ipanema Rubens Corrêa, no Rio de Janeiro. Classificação livre.",
+        "en": "Celso Fonseca performs with his band a show centered on the Clube da Esquina movement as part of the Terças no Ipanema series, on December 8 at 8 pm, at Teatro Municipal Ipanema Rubens Corrêa in Rio de Janeiro. Rated free for all ages.",
+        "es": "Celso Fonseca presenta con su banda un show dedicado al universo del Clube da Esquina, dentro del proyecto Terças no Ipanema, el 8 de diciembre a las 20h, en el Teatro Municipal Ipanema Rubens Corrêa, en Río de Janeiro. Clasificación libre."
+      }
     },
     {
       "title": "Tributo à Legião Urbana revisita o rock brasileiro no Teatro Cândido Mendes",
@@ -13631,7 +13636,12 @@
           "via": "feed",
           "data": "2026-12-06"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Corrida e caminhada de 7 km inspirada em Maui, da tradição polinésia, no Parque Madureira (Rio de Janeiro), em 13/12/2026, com largada às 7h30. O evento inclui arrecadação de alimentos para projetos sociais.",
+        "en": "A 7 km run and walk inspired by Maui from Polynesian tradition, held at Parque Madureira in Rio de Janeiro on 13/12/2026, with the start at 7:30 am. The event includes a food collection for social projects.",
+        "es": "Carrera y caminata de 7 km inspirada en Maui, de la tradición polinesia, en el Parque Madureira (Río de Janeiro), el 13/12/2026, con salida a las 7:30. Incluye una recolección de alimentos para proyectos sociales."
+      }
     },
     {
       "title": "Feijoada do Rival com Ito Melodia no Teatro Rival Petrobras",
