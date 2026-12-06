@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "events": [
     {
       "title": "Entrada Oficial para o Estádio do Maracanã",
@@ -1219,6 +1219,22 @@
           "depois": "2026-12-05",
           "fonte": "agendacultural:fim-de-semana",
           "data": "2026-12-04",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-07T16:00:00-03:00",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-06",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-07",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-06",
           "aplicado": false
         }
       ],
@@ -2537,6 +2553,22 @@
           "depois": "2026-12-13",
           "fonte": "agendacultural:fim-de-semana",
           "data": "2026-12-02",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-28T18:00:00-03:00",
+          "depois": "2026-12-13T18:00:00-03:00",
+          "fonte": "agendacultural:shows",
+          "data": "2026-12-06",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-28",
+          "depois": "2026-12-13",
+          "fonte": "agendacultural:shows",
+          "data": "2026-12-06",
           "aplicado": false
         }
       ]
@@ -4522,6 +4554,45 @@
       ]
     },
     {
+      "title": "Maestro Selvagem",
+      "start": "2026-12-04T15:00:00-03:00",
+      "end": "2026-12-04T16:00:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Madureira",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 15 (inteira) · R$ 7,50 (meia)"
+      },
+      "registration": "ingresso",
+      "url": "https://www.sescrio.org.br/programacao/cultura/maestro-selvagem/#show-sesc-madureira-2026-12-04",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/10/Maestro-Selvagem-scaled.webp",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Teatro no Sesc Madureira."
+      },
+      "tags": [
+        "teatro"
+      ],
+      "categoria": "cultura",
+      "status": "confirmado",
+      "bairro": "Madureira",
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-04-maestro-selvagem",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
       "title": "6ª Mostra de Cinema Árabe Feminino no CCBB Rio",
       "start": "2026-12-04T16:00:00-03:00",
       "end": "2026-12-07T19:31:00-03:00",
@@ -4805,6 +4876,45 @@
       ]
     },
     {
+      "title": "La strada – Os que Vieram Antes de Nós",
+      "start": "2026-12-04T18:00:00-03:00",
+      "end": "2026-12-06",
+      "time_known": true,
+      "venue": "Sesc Tijuca",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://www.sescrio.org.br/programacao/cultura/la-strada-os-que-vieram-antes-de-nos/#show-sesc-tijuca-2026-12-04",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/10/LA-STRADA-creditos-En-La-Barca-Jacuba-Producoes-Artisticas-scaled.jpg",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Teatro no Sesc Tijuca."
+      },
+      "tags": [
+        "teatro"
+      ],
+      "categoria": "cultura",
+      "status": "confirmado",
+      "bairro": "Tijuca",
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-04-la-strada-os-que-vieram-antes-de-nos",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
       "title": "Prática de conversação ",
       "start": "2026-12-04T19:00:00-03:00",
       "end": "2026-12-04T21:00:00-03:00",
@@ -5020,6 +5130,85 @@
         }
       ],
       "capacidade": 45000
+    },
+    {
+      "title": "Pororoca",
+      "start": "2026-12-04T19:00:00-03:00",
+      "end": "2026-12-06T18:30:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Ginástico",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 50 (inteira) · R$ 25 (meia) · R$ 15 (comerciário)"
+      },
+      "registration": "ingresso",
+      "url": "https://www.sescrio.org.br/programacao/cultura/pororoca/#show-sesc-ginastico-2026-12-04",
+      "image": "https://sescrio.org.br/wp-content/uploads/2026/10/Pororoca-scaled.webp",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Teatro no Sesc Ginástico."
+      },
+      "tags": [
+        "teatro"
+      ],
+      "categoria": "cultura",
+      "status": "confirmado",
+      "bairro": "Centro",
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-04-pororoca",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "title": "Espetáculo “À[e]spera”",
+      "start": "2026-12-04T19:00:00-03:00",
+      "end": "2026-12-06T17:50:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Copacabana",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 40 (inteira) · R$ 20 (meia) · R$ 28 (comerciário)"
+      },
+      "registration": "ingresso",
+      "url": "https://www.sescrio.org.br/programacao/cultura/espetaculo-aespera/#show-sesc-copacabana-2026-12-04",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/11/Aespera-scaled.webp",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Teatro no Sesc Copacabana."
+      },
+      "tags": [
+        "teatro"
+      ],
+      "categoria": "cultura",
+      "status": "confirmado",
+      "bairro": "Copacabana",
+      "idade_minima": 18,
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-04-espetaculo-a-e-spera",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
     },
     {
       "title": "The Jazz Room: Um Tributo a Frank Sinatra e Louis Armstrong no TEATRO RIVAL PETROBRAS",
@@ -5437,6 +5626,84 @@
         "en": "Pagode e Gelinho edition featuring Robinho inviting Maguzinho for a live pagode night at Bar do Belo, Avenida das Américas, in Rio's West Zone. Held Friday, Dec 4, from 8 pm, with programming until 4 am Saturday (Dec 5).",
         "es": "Edición de Pagode e Gelinho con Robinho invitando a Maguzinho a una noche de pagode en vivo en el Bar do Belo, Avenida das Américas, Zona Oeste de Río. Será el viernes 4/12 desde las 20h, con programación hasta las 4h del sábado 5/12."
       }
+    },
+    {
+      "title": "Espetáculo “{FÉ}STA”",
+      "start": "2026-12-04T20:00:00-03:00",
+      "end": "2026-12-06T19:15:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Copacabana",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 40 (inteira) · R$ 20 (meia) · R$ 28 (comerciário)"
+      },
+      "registration": "ingresso",
+      "url": "https://www.sescrio.org.br/programacao/cultura/espetaculo-festa/#show-sesc-copacabana-2026-12-04",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/11/FEsta-scaled.webp",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Teatro no Sesc Copacabana."
+      },
+      "tags": [
+        "teatro"
+      ],
+      "categoria": "cultura",
+      "status": "confirmado",
+      "bairro": "Copacabana",
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-04-espetaculo-fe-sta",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "title": "A Solidão do Feio",
+      "start": "2026-12-04T20:30:00-03:00",
+      "end": "2026-12-06T20:20:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Copacabana",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 40 (inteira) · R$ 20 (meia) · R$ 28 (comerciário)"
+      },
+      "registration": "ingresso",
+      "url": "https://www.sescrio.org.br/programacao/cultura/a-solidao-do-feio/#show-sesc-copacabana-2026-12-04",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/11/A-solidao-do-feio-scaled.webp",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Teatro no Sesc Copacabana."
+      },
+      "tags": [
+        "teatro"
+      ],
+      "categoria": "cultura",
+      "status": "confirmado",
+      "bairro": "Copacabana",
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-04-a-solidao-do-feio",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
     },
     {
       "title": "Blame it on Rio e Noite Icônica movimentam o Pink Flamingo em Copacabana",
@@ -6841,6 +7108,45 @@
       ]
     },
     {
+      "title": "Apresentação de dança livre e ballet",
+      "start": "2026-12-05T15:00:00-03:00",
+      "end": "2026-12-05T16:00:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Madureira",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://www.sescrio.org.br/programacao/cultura/apresentacao-de-danca-livre-e-ballet/#show-sesc-madureira-2026-12-05",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/02/ballet.jpg",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Espetáculo de dança no Sesc Madureira."
+      },
+      "tags": [
+        "arte"
+      ],
+      "categoria": "cultura",
+      "status": "confirmado",
+      "bairro": "Madureira",
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-05-apresentacao-de-danca-livre-e-ballet",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
       "title": "Arlindinho grava projeto audiovisual das antigas com convidados na Penha",
       "start": "2026-12-05T16:00:00-03:00",
       "end": "2026-12-05T23:59:00-03:00",
@@ -6926,6 +7232,45 @@
         "en": "Singer Suel headlines Pagode do Adame at Mirante do Arvrão in Vidigal, Rio de Janeiro, on Saturday, December 5, from 4pm to 1am. A romantic pagode event with live music and panoramic city views, for pagode fans.",
         "es": "El cantante Suel encabeza el Pagode do Adame en el Mirante do Arvrão, en Vidigal (Río de Janeiro), el sábado 5 de diciembre, de 16h a 1h. Evento de pagode romántico con música en vivo y vistas panorámicas de la ciudad."
       }
+    },
+    {
+      "title": "Cadê o Sobrevento?",
+      "start": "2026-12-05T16:00:00-03:00",
+      "end": "2026-12-06T17:16:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Tijuca",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 20 (inteira) · R$ 10 (meia)"
+      },
+      "registration": "ingresso",
+      "url": "https://www.sescrio.org.br/programacao/vem-viver/cade-o-sobrevento/#show-sesc-tijuca-2026-12-05",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/10/Cade-o-sobrevento-scaled.webp",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Teatro no Sesc Tijuca."
+      },
+      "tags": [
+        "teatro"
+      ],
+      "categoria": "cultura",
+      "status": "confirmado",
+      "bairro": "Tijuca",
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-05-cade-o-sobrevento",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
     },
     {
       "title": "Burning Love Band homenageia Elvis Presley em show na Tijuca",
@@ -8809,6 +9154,33 @@
           "fonte": "agendacultural:shows",
           "via": "feed",
           "data": "2026-12-05"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ],
+      "urls": [
+        "https://agendaculturalriodejaneiro.com/events/diogo-defante-apresenta-especial-de-fim-de-ano-na-areninha-gilberto-gil"
+      ],
+      "bairro": "Realengo",
+      "historico": [
+        {
+          "campo": "start",
+          "antes": "2026-12-06T10:00:00-03:00",
+          "depois": "2026-12-06T20:30:00-03:00",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-06",
+          "aplicado": false
+        },
+        {
+          "campo": "venue",
+          "antes": "Areninha Cultural Gilberto Gil, Avenida Marechal Fontenele, 5000, Rio de Janeiro - RJ",
+          "depois": "Areninha Cultural Gilberto Gil, Avenida Marechal Fontenele, 5000, Realengo, Rio de Janeiro - RJ",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-06",
+          "aplicado": false
         }
       ]
     },
@@ -8941,47 +9313,6 @@
       ]
     },
     {
-      "title": "Piquenique Poliglota na Quinta da Boa Vista",
-      "start": "2026-12-06T14:00:00-03:00",
-      "end": "2026-12-06T17:00:00-03:00",
-      "time_known": true,
-      "venue": null,
-      "address": null,
-      "city": "Rio de Janeiro",
-      "format": "presencial",
-      "cost": {
-        "type": "gratis",
-        "text": "Grátis"
-      },
-      "registration": "livre",
-      "url": "https://www.meetup.com/clubepoliglotarj/events/317593581",
-      "image": null,
-      "organizer": null,
-      "description": {
-        "pt": "Clube Poliglota Rio de Janeiro 🌍 Picnic Poliglota RJ 🧺 Que tal praticar idiomas, conhecer pessoas novas e aproveitar uma tarde ao ar livre? O Clube Poliglota RJ convida você para mais uma edição do nosso Picnic…"
-      },
-      "tags": [
-        "idiomas"
-      ],
-      "status": "confirmado",
-      "categoria": "comunidades",
-      "idioma": "multi",
-      "bairro": "São Cristóvão",
-      "descricao_completa": "Clube Poliglota Rio de Janeiro\n🌍 Picnic Poliglota RJ 🧺\n\nQue tal praticar idiomas, conhecer pessoas novas e aproveitar uma tarde ao ar livre?\n\nO Clube Poliglota RJ convida você para mais uma edição do nosso Picnic Poliglota, desta vez na Quinta da Boa Vista!\n\nA proposta é reunir pessoas interessadas em idiomas para conversar, trocar experiências e fazer novas amizades em um ambiente descontraído.\n\nOs idiomas mais praticados são inglês, espanhol e francês, mas todos os idiomas são bem-vindos!\n\n📅 Domingo, 6 de dezembro de 2026\n⏰ Das 14h às 17h\n📍 Quinta da Boa Vista, São Cristóvão, Rio de Janeiro\n🎟️ Evento totalmente gratuito!\n\n🧺 O que levar?\n\n• Algo para comer ou beber e compartilhar.\n• Uma canga ou toalha para sentar na grama.\n• Disposição para conversar e praticar idiomas!\n\n🌎 Preciso falar outro idioma fluentemente?\n\nNão! Todos os níveis são bem-vindos, inclusive iniciantes.\n\nO objetivo é praticar idiomas de maneira natural, sem pressão e sem medo de cometer erros.\n\nEsperamos vocês na Quinta da Boa Vista!",
-      "source": "Meetup · Clube Poliglota RJ",
-      "fonte": "meetup:clubepoliglotarj",
-      "via": "feed",
-      "id": "2026-12-06-piquenique-poliglota-na-quinta-da-boa-vista",
-      "added": "2026-11-27",
-      "vistos": [
-        {
-          "fonte": "meetup:clubepoliglotarj",
-          "via": "feed",
-          "data": "2026-11-27"
-        }
-      ]
-    },
-    {
       "title": "Donada recebe Grupo Clareou em tarde de pagode no Shopping Metropolitano",
       "start": "2026-12-06T14:00:00-03:00",
       "end": "2026-12-06T20:00:00-03:00",
@@ -9060,6 +9391,46 @@
           "fonte": "agendacultural:shows",
           "via": "feed",
           "data": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "title": "Catumbi 27",
+      "start": "2026-12-06T14:00:00-03:00",
+      "end": "2026-12-06T15:00:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Madureira",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 10 (inteira) · R$ 5 (meia)"
+      },
+      "registration": "ingresso",
+      "url": "https://www.sescrio.org.br/programacao/cultura/catumbi-27/#show-sesc-madureira-2026-12-06",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/08/catumbi-27-scaled.jpg",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Show no Sesc Madureira."
+      },
+      "tags": [
+        "shows"
+      ],
+      "categoria": "shows",
+      "status": "confirmado",
+      "bairro": "Madureira",
+      "idade_minima": 18,
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-06-catumbi-27",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-04"
         }
       ]
     },
@@ -9399,6 +9770,343 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-12-05"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "title": "Coloridos Coral apresenta Amores Coloridos em tarde musical para crianças na Tijuca",
+      "start": "2026-12-06T16:00:00-03:00",
+      "end": "2026-12-06T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Centro da Música Carioca Artur da Távola, Rua Conde de Bonfim, 824, Tijuca, Rio de Janeiro - RJ",
+      "address": "Av. Infante Dom Henrique, S/N - Glória, Rio de Janeiro - RJ, 20021-140, Brasil",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/coloridos-coral-apresenta-amores-coloridos-em-tarde-musical-para-criancas-na-tijuca",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/3ranp40gdal6k888ts7sbdk52o8decv35f6eghe870prgh2upgq1h4n0mvvu8umbt67djat11ulfl2r0g11l8st2q3nrtactp716hu9.webp",
+      "organizer": "",
+      "description": {
+        "pt": "O projeto Domingo das Crianças recebe o Coloridos Coral com a apresentação Amores Coloridos, no Centro da Música Carioca Artur da Távola. O encontro está marcado para a tarde de 6 de dezembro e integra a programação…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O projeto Domingo das Crianças recebe o Coloridos Coral com a apresentação Amores Coloridos, no Centro da Música Carioca Artur da Távola. O encontro está marcado para a tarde de 6 de dezembro e integra a programação musical voltada ao público infantil na Tijuca. A proposta coloca o canto coletivo no centro da experiência cultural, aproximando crianças e acompanhantes de uma forma de fazer música que depende da escuta entre diferentes vozes. A fotografia de divulgação reúne os integrantes do coral no palco. O evento acontece às 16h, em um equipamento municipal dedicado à música carioca. Os responsáveis pelas crianças podem consultar na bilheteria as condições de entrada e reservar os ingressos disponíveis. SERVIÇO Datas e horários: 6/12 às 16h. Local: Centro da Música Carioca Artur da Távola, Rua Conde de Bonfim, 824, Tijuca, Rio de Janeiro - RJ Ingressos / bilheteria oficial: https://bileto.sympla.com.br/event/130986",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "categoria": "shows",
+      "id": "2026-12-06-coloridos-coral-apresenta-amores-coloridos-em-ta",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-06"
+        },
+        {
+          "fonte": "agendacultural:marina-da-gloria",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "title": "Batuq em Verde e Rosa reúne Fabinho, Renato da Rocinha e bateria da Mangueira",
+      "start": "2026-12-06T16:00:00-03:00",
+      "end": "2026-12-07T01:00:00-03:00",
+      "time_known": true,
+      "venue": "Quadra da Mangueira, Rua Visconde de Niterói, 1072, Mangueira, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/batuq-em-verde-e-rosa-reune-fabinho-renato-da-rocinha-e-bateria-da-mangueira",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/6af230978593b.png",
+      "organizer": "",
+      "description": {
+        "pt": "A quadra da Estação Primeira de Mangueira recebe a quinta edição do Batuq em Verde e Rosa no domingo, 6 de dezembro. Fabinho, Renato da Rocinha, Alex Explosão e a bateria da Mangueira integram a programação que se…"
+      },
+      "tags": [
+        "samba-roda"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A quadra da Estação Primeira de Mangueira recebe a quinta edição do Batuq em Verde e Rosa no domingo, 6 de dezembro. Fabinho, Renato da Rocinha, Alex Explosão e a bateria da Mangueira integram a programação que se inicia às 16h e segue até a madrugada de segunda-feira. O encontro é resultado de uma parceria entre a Batuq Casa de Samba e a escola de samba, aproximando a programação de uma casa dedicada ao gênero da tradição musical da agremiação. A participação da bateria acrescenta ao evento a dimensão rítmica que marca o trabalho das escolas de samba cariocas. A quadra da Mangueira é um espaço de convivência e criação musical que mantém atividades para além do período dos desfiles. A edição de dezembro permite acompanhar essa relação entre a cultura das rodas de samba e a produção artística das escolas em uma mesma programação. Os ingressos estão disponíveis na bilheteria oficial. SERVIÇO 6 de dezembro, das 16h à 1h de 7 de dezembro. Local: Quadra da Mangueira, Rua Visconde de Niterói, 1072, Mangueira, Rio de Janeiro - RJ Ingressos / página oficial: https://www.sympla.com.br/evento/batuq-em-verde-e-rosa-5a-edicao-fabinho-renato-da-rocinha-alex-explosao-e-bateria-da-mangueira/3649271",
+      "categoria": "festas",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-06-batuq-em-verde-e-rosa-reune-fabinho-renato-da-ro",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "title": "Vou pro Sereno anima domingo de pagode no Vidigal",
+      "start": "2026-12-06T16:00:00-03:00",
+      "end": "2026-12-07T01:00:00-03:00",
+      "time_known": true,
+      "venue": "Mirante do Arvrão, Rua Armando Almeida Lima, 8, Vidigal, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/vou-pro-sereno-anima-domingo-de-pagode-no-vidigal",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/1792880530.2844272.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O grupo Vou pro Sereno se apresenta no Mirante do Arvrão, no Vidigal, no domingo, 6 de dezembro. A programação está anunciada para começar às 16h e seguir até a madrugada de segunda-feira, acrescentando mais uma opção…"
+      },
+      "tags": [
+        "samba-roda",
+        "pagode",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O grupo Vou pro Sereno se apresenta no Mirante do Arvrão, no Vidigal, no domingo, 6 de dezembro. A programação está anunciada para começar às 16h e seguir até a madrugada de segunda-feira, acrescentando mais uma opção de pagode ao primeiro fim de semana do mês no Rio de Janeiro. O encontro reúne o universo das rodas de pagode com a proposta de um espaço panorâmico, localizado em uma das áreas mais conhecidas da Zona Sul. O repertório do grupo está associado à tradição do samba e do pagode, estilos em que a participação do público e a convivência são elementos importantes da experiência musical. A apresentação é um evento independente da programação de sábado no mesmo local e possui bilheteria própria. Os horários divulgados correspondem ao período total da festa. O público deve consultar as orientações de acesso ao espaço e os lotes disponíveis na página oficial antes de se deslocar ao Vidigal. SERVIÇO Data: 6/12, das 16h à 1h de 7/12 (horário geral). Local: Mirante do Arvrão, Rua Armando Almeida Lima, 8, Vidigal, Rio de Janeiro - RJ Bilheteria oficial / inscrição: https://www.ingresse.com/vou-pro-sereno-no-mirante-do-arvrao-06-12/",
+      "categoria": "festas",
+      "bairro": "Vidigal",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-06-vou-pro-sereno-anima-domingo-de-pagode-no-vidiga",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ],
+      "resumo": {
+        "pt": "O grupo Vou pro Sereno faz um show de pagode no Mirante do Arvrão, no Vidigal, Rio de Janeiro, no domingo, 6 de dezembro, das 16h até 1h da madrugada de segunda. O evento é independente da programação de sábado e tem bilheteria própria.",
+        "en": "The group Vou pro Sereno performs a pagode show at Mirante do Arvrão in Vidigal, Rio de Janeiro, on Sunday, December 6, from 4 pm until 1 am on Monday. It is separate from Saturday's programming and has its own ticket sales.",
+        "es": "El grupo Vou pro Sereno ofrece un show de pagode en el Mirante do Arvrão, en Vidigal, Río de Janeiro, el domingo 6 de diciembre, de 16 h a 1 h del lunes. Es independiente de la programación del sábado y tiene venta de entradas propia."
+      }
+    },
+    {
+      "title": "Princesas: Deu a Louca nas Histórias apresenta teatro infantil na Areninha Hermeto Pascoal",
+      "start": "2026-12-06T16:00:00-03:00",
+      "end": "2026-12-06T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Areninha Cultural Hermeto Pascoal, Praça Primeiro de Maio, s/n, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/princesas-deu-a-louca-nas-historias-apresenta-teatro-infantil-na-areninha-hermeto-pascoal",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/31rahf8roalih0ei0h1oh174bctf74qj11hnsv0kiasuva05ls5k5e9s97qulu46qcikgprpb18mgqkgqpsicurlrclj40qnt3k6cfn.webp",
+      "organizer": "",
+      "description": {
+        "pt": "A Cia Ação Contínua e a Oficina de Teatro para Crianças apresentam Princesas: Deu a Louca nas Histórias no domingo, 6 de dezembro, na Areninha Cultural Hermeto Pascoal. A sessão tem direção de Marcelo Lavinas e…"
+      },
+      "tags": [
+        "teatro"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Cia Ação Contínua e a Oficina de Teatro para Crianças apresentam Princesas: Deu a Louca nas Histórias no domingo, 6 de dezembro, na Areninha Cultural Hermeto Pascoal. A sessão tem direção de Marcelo Lavinas e classificação livre. A produção recorre ao universo das princesas e dos contos de fadas, colocando a prática teatral infantil no centro da programação. O encontro também permite acompanhar o trabalho desenvolvido em uma oficina voltada à formação de crianças nas artes cênicas. A apresentação está marcada para as 16h. No mesmo espaço, a programação de domingo inclui outro espetáculo infantil mais tarde, Quem Matou o Leão?, com bilheteria própria. SERVIÇO Data e horário: 6 de dezembro, às 16h. Classificação livre. Local: Areninha Cultural Hermeto Pascoal, Praça Primeiro de Maio, s/n, Rio de Janeiro - RJ Ingressos / bilheteria oficial: https://bileto.sympla.com.br/event/130713",
+      "categoria": "cultura",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-06-princesas-deu-a-louca-nas-historias-apresenta-te",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "title": "O que você quer ser quando crescer? Espetáculo infantil chega à Arena Fernando Torres",
+      "start": "2026-12-06T16:00:00-03:00",
+      "end": "2026-12-06T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Arena Carioca Fernando Torres, Rua Bernardino de Andrade, 200, Parque de Madureira, Rio de Janeiro, RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/o-que-voce-quer-ser-quando-crescer-espetaculo-infantil-chega-a-arena-fernando-torres",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/23j1rg1apk61q4jn0cme8gn41g8dnj9jcss7k2m0f48apse5k6vq5geq6psnh957cnebr0b4dn57tbtk89j8nk3ovq2aq80amojf874.jpeg",
+      "organizer": "",
+      "description": {
+        "pt": "A Arena Cultural Fernando Torres, no Parque de Madureira, recebe no domingo, 6 de dezembro, o espetáculo O que você quer ser quando crescer?, apresentado pelo Instituto Verde Criando Vidas. A divulgação da montagem…"
+      },
+      "tags": [
+        "teatro"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Arena Cultural Fernando Torres, no Parque de Madureira, recebe no domingo, 6 de dezembro, o espetáculo O que você quer ser quando crescer?, apresentado pelo Instituto Verde Criando Vidas. A divulgação da montagem traz personagens associados a diferentes profissões, convidando o público infantil a pensar sobre as possibilidades do futuro. A apresentação integra as opções de programação cultural da Zona Norte no primeiro fim de semana de dezembro. O cartaz oficial indica produção do instituto e venda de ingressos na bilheteria do espaço e pela Sympla. Os detalhes do elenco, da duração e da classificação indicativa não foram divulgados no material consultado. SERVIÇO 6 de dezembro, às 16h. Ingressos na bilheteria da arena ou pela Sympla. Local: Arena Carioca Fernando Torres, Rua Bernardino de Andrade, 200, Parque de Madureira, Rio de Janeiro, RJ Organização: Instituto Verde Criando Vidas Bilheteria ou página oficial: https://bileto.sympla.com.br/event/129088",
+      "categoria": "cultura",
+      "bairro": "Madureira",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-06-o-que-voce-quer-ser-quando-crescer-espetaculo-in",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "title": "Pororoca",
+      "start": "2026-12-06T17:00:00-03:00",
+      "end": "2026-12-06T18:30:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Ginástico",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 50 (inteira) · R$ 25 (meia) · R$ 15 (comerciário)"
+      },
+      "registration": "ingresso",
+      "url": "https://www.sescrio.org.br/programacao/cultura/pororoca/#show-sesc-ginastico-2026-12-06",
+      "image": "https://sescrio.org.br/wp-content/uploads/2026/10/Pororoca-scaled.webp",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Teatro no Sesc Ginástico."
+      },
+      "tags": [
+        "teatro"
+      ],
+      "categoria": "cultura",
+      "status": "confirmado",
+      "bairro": "Centro",
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-06-pororoca",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "title": "Espetáculo “À[e]spera”",
+      "start": "2026-12-06T17:00:00-03:00",
+      "end": "2026-12-06T17:50:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Copacabana",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 40 (inteira) · R$ 20 (meia) · R$ 28 (comerciário)"
+      },
+      "registration": "ingresso",
+      "url": "https://www.sescrio.org.br/programacao/cultura/espetaculo-aespera/#show-sesc-copacabana-2026-12-06",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/11/Aespera-scaled.webp",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Espetáculo de dança no Sesc Copacabana."
+      },
+      "tags": [
+        "arte"
+      ],
+      "categoria": "cultura",
+      "status": "confirmado",
+      "bairro": "Copacabana",
+      "idade_minima": 18,
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-06-espetaculo-a-e-spera",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "title": "Baile das Antigas leva funk e memória das pistas cariocas à quadra do Salgueiro",
+      "start": "2026-12-06T17:00:00-03:00",
+      "end": "2026-12-06T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Quadra do Salgueiro, Rua Silva Teles, 104, Andaraí, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/baile-das-antigas-leva-funk-e-memoria-das-pistas-cariocas-a-quadra-do-salgueiro",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/09-09-2026_23-01-22.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A quadra do Salgueiro recebe o Baile das Antigas no domingo, 6 de dezembro, a partir das 17h. A programação reúne nomes ligados à história das pistas cariocas, entre os quais MC Andinho, MC Sabrina e MC Duda do Borel,…"
+      },
+      "tags": [
+        "samba-roda",
+        "funk",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A quadra do Salgueiro recebe o Baile das Antigas no domingo, 6 de dezembro, a partir das 17h. A programação reúne nomes ligados à história das pistas cariocas, entre os quais MC Andinho, MC Sabrina e MC Duda do Borel, além de equipes e DJs anunciados no material de divulgação. A proposta retoma referências da cultura dos bailes funk que ajudaram a consolidar o gênero no Rio de Janeiro. Ao revisitar repertórios de diferentes momentos dessa trajetória, o evento aproxima as experiências de quem frequentou as festas de outras décadas das novas gerações de ouvintes. Realizada na quadra de uma escola de samba, a festa também reflete a diversidade de usos desses espaços na vida cultural da cidade. O início está confirmado para o fim da tarde, mas a bilheteria não informa o horário de encerramento. SERVIÇO 6 de dezembro, às 17h. Ingressos pela Guichê Web. Local: Quadra do Salgueiro, Rua Silva Teles, 104, Andaraí, Rio de Janeiro - RJ Ingressos / página oficial: https://www.guicheweb.com.br/baile-das-antigas_55356",
+      "categoria": "festas",
+      "bairro": "Andaraí",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-06-baile-das-antigas-leva-funk-e-memoria-das-pistas",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-06"
         }
       ]
     },
@@ -9484,6 +10192,85 @@
       ]
     },
     {
+      "title": "Espetáculo “{FÉ}STA”",
+      "start": "2026-12-06T18:00:00-03:00",
+      "end": "2026-12-06T19:15:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Copacabana",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 40 (inteira) · R$ 20 (meia) · R$ 28 (comerciário)"
+      },
+      "registration": "ingresso",
+      "url": "https://www.sescrio.org.br/programacao/cultura/espetaculo-festa/#show-sesc-copacabana-2026-12-06",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/11/FEsta-scaled.webp",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Teatro no Sesc Copacabana."
+      },
+      "tags": [
+        "teatro"
+      ],
+      "categoria": "cultura",
+      "status": "confirmado",
+      "bairro": "Copacabana",
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-06-espetaculo-fe-sta",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "title": "ZoinkszFest #05 reúne música independente na Audio Rebel com O Fuzz do Amor",
+      "start": "2026-12-06T18:00:00-03:00",
+      "end": "2026-12-06T22:00:00-03:00",
+      "time_known": true,
+      "venue": "Audio Rebel, Rua Visconde de Silva, 55, Botafogo, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 20"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/zoinkszfest-05-reune-musica-independente-na-audio-rebel-com-o-fuzz-do-amor",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2021/11/gabriel-rissi-JoJuM-n20zo-unsplash-e1636655168259.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A quinta edição do ZoinkszFest, batizada O Fuzz do Amor, acontece no domingo, 6 de dezembro, na Audio Rebel. A programação anuncia apresentações de música independente, incluindo Hyperfoco e Reverso Revés, em uma…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A quinta edição do ZoinkszFest, batizada O Fuzz do Amor, acontece no domingo, 6 de dezembro, na Audio Rebel. A programação anuncia apresentações de música independente, incluindo Hyperfoco e Reverso Revés, em uma jornada de quatro horas em Botafogo. O encontro também prevê trabalhos de colagem, aproximando a produção visual da programação musical. A combinação de artistas em uma mesma noite oferece ao público a possibilidade de conhecer projetos diferentes da cena independente. A divulgação informa ingressos a partir de R$ 20 na modalidade de lista social. As condições para essa modalidade e os demais valores estão disponíveis na bilheteria. SERVIÇO Data e horário: 6 de dezembro, das 18h às 22h. Ingressos anunciados a partir de R$ 20 na lista social. Local: Audio Rebel, Rua Visconde de Silva, 55, Botafogo, Rio de Janeiro - RJ Ingressos / bilheteria oficial: https://lets.events/e/zoinkszfest-05-o-fuzz-do-amor/",
+      "bairro": "Botafogo",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "categoria": "shows",
+      "id": "2026-12-06-zoinkszfest-05-reune-musica-independente-na-audi",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ]
+    },
+    {
       "title": "Matheus Pessanha — Entrelaçando Sambas e Histórias no Teatro Rival Petrobras",
       "start": "2026-12-06T19:00:00-03:00",
       "end": "2026-12-06T20:00:00-03:00",
@@ -9531,6 +10318,123 @@
       "capacidade": 400
     },
     {
+      "title": "La strada – Os que Vieram Antes de Nós",
+      "start": "2026-12-06T19:00:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Tijuca",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://www.sescrio.org.br/programacao/cultura/la-strada-os-que-vieram-antes-de-nos/#show-sesc-tijuca-2026-12-06",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/10/LA-STRADA-creditos-En-La-Barca-Jacuba-Producoes-Artisticas-scaled.jpg",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Teatro no Sesc Tijuca."
+      },
+      "tags": [
+        "teatro"
+      ],
+      "categoria": "cultura",
+      "status": "confirmado",
+      "bairro": "Tijuca",
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-06-la-strada-os-que-vieram-antes-de-nos",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "title": "Espetáculo “A Solidão do Feio”",
+      "start": "2026-12-06T19:00:00-03:00",
+      "end": "2026-12-06T20:20:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Copacabana",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 40 (inteira) · R$ 20 (meia) · R$ 28 (comerciário)"
+      },
+      "registration": "ingresso",
+      "url": "https://www.sescrio.org.br/programacao/cultura/a-solidao-do-feio/#show-sesc-copacabana-2026-12-06",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/11/A-solidao-do-feio-scaled.webp",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Teatro no Sesc Copacabana."
+      },
+      "tags": [
+        "teatro"
+      ],
+      "categoria": "cultura",
+      "status": "confirmado",
+      "bairro": "Copacabana",
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-06-espetaculo-a-solidao-do-feio",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "title": "Contando Samba combina histórias e música no Teatro Brigitte Blair",
+      "start": "2026-12-06T20:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Teatro Brigitte Blair, Rua Miguel Lemos, 51, loja H, Copacabana, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/contando-samba-combina-historias-e-musica-no-teatro-brigitte-blair",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/102jc0d3vvcmlbkubijp23ag0i3barb58g161miipcu193o2ht25vto8qhngso4bpsk8f64hd5r1e9ajck9psb8sgaab0vfj97p6sb4.webp",
+      "organizer": "",
+      "description": {
+        "pt": "Contando Samba volta à programação do Teatro Brigitte Blair, em Copacabana, no domingo, 6 de dezembro. O espetáculo estabelece um diálogo entre a tradição musical brasileira e as histórias que circulam em torno de…"
+      },
+      "tags": [
+        "samba-roda"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Contando Samba volta à programação do Teatro Brigitte Blair, em Copacabana, no domingo, 6 de dezembro. O espetáculo estabelece um diálogo entre a tradição musical brasileira e as histórias que circulam em torno de compositores, intérpretes e canções. O projeto anuncia Paula Peres, Tomas Gonzaga, Claudio Torres Gonzaga e Suzana Abranches. A presença de artistas de diferentes trajetórias permite explorar o samba não apenas como gênero musical, mas também como parte da memória coletiva da cidade. A combinação de relatos e música aproxima o formato de um encontro cênico-musical. A apresentação desta temporada está prevista para as 20h. Trata-se de uma nova data de um espetáculo que já passou por outras programações culturais, incluindo apresentações anteriores no mesmo teatro. Os valores podem ser consultados na página oficial de venda de ingressos. SERVIÇO 6 de dezembro, às 20h. Local: Teatro Brigitte Blair, Rua Miguel Lemos, 51, loja H, Copacabana, Rio de Janeiro - RJ Ingressos / página oficial: https://bileto.sympla.com.br/event/109245",
+      "categoria": "festas",
+      "bairro": "Copacabana",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-06-contando-samba-combina-historias-e-musica-no-tea",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ]
+    },
+    {
       "title": "Encontro sobre indicações geográficas debate identidade e produção fluminense no Centro do Rio",
       "start": "2026-12-07T09:00:00-03:00",
       "end": "2026-12-07T18:00:00-03:00",
@@ -9570,6 +10474,173 @@
           "data": "2026-12-05"
         }
       ]
+    },
+    {
+      "title": "Rio Conecta Som promove encontro gratuito sobre o mercado da música independente",
+      "start": "2026-12-07T13:00:00-03:00",
+      "end": "2026-12-07T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Teatro Solar de Botafogo, Rua General Polidoro, 180, Botafogo, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/events/rio-conecta-som-promove-encontro-gratuito-sobre-o-mercado-da-musica-independente",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/6ae9fd8996c6c.png",
+      "organizer": "",
+      "description": {
+        "pt": "O Teatro Solar de Botafogo recebe no dia 7 de dezembro o Rio Conecta Som, encontro gratuito dedicado à aproximação entre artistas independentes e profissionais do mercado musical. A atividade encerra o projeto Música…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Teatro Solar de Botafogo recebe no dia 7 de dezembro o Rio Conecta Som, encontro gratuito dedicado à aproximação entre artistas independentes e profissionais do mercado musical. A atividade encerra o projeto Música Tocando Negócios e foi desenvolvida pelos participantes do programa, com realização da Music Rio Academy e do IATEC e apoio do Sebrae RJ. O dia começa com credenciamento às 13h. Às 14h, seis projetos serão apresentados a uma banca de profissionais e, paralelamente, Carol Ficheira aborda o financiamento de iniciativas artísticas. Às 16h, Anita Carvalho, Elsa Costa, Marina Mattoso e Roberta Senna discutem estratégias para formar público, enquanto uma rodada de negócios reservada aos selecionados acontece em outra sala. Após o intervalo das 17h30, três artistas selecionados apresentam seus trabalhos a partir das 18h. O encerramento está previsto para as 20h. A atividade oferece a músicos, produtores e estudantes uma oportunidade de acompanhar discussões sobre a sustentabilidade da carreira artística e a circulação da música independente. A entrada para assistir à programação é franca, mediante inscrição. SERVIÇO 7 de dezembro, das 13h às 20h. Entrada gratuita com inscrição. Local: Teatro Solar de Botafogo, Rua General Polidoro, 180, Botafogo, Rio de Janeiro - RJ Ingressos / página oficial: https://www.sympla.com.br/evento/rio-conecta-som/3641563",
+      "bairro": "Botafogo",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "categoria": "shows",
+      "id": "2026-12-07-rio-conecta-som-promove-encontro-gratuito-sobre-",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "title": "Liturgy faz duas noites de metal experimental na Audio Rebel em Botafogo",
+      "start": "2026-12-07T20:00:00-03:00",
+      "end": "2026-12-07T23:00:00-03:00",
+      "time_known": true,
+      "venue": "Audio Rebel, Rua Visconde de Silva, 55, Botafogo, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/liturgy-faz-duas-noites-de-metal-experimental-na-audio-rebel-em-botafogo",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2021/11/gabriel-rissi-JoJuM-n20zo-unsplash-e1636655168259.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O projeto norte-americano Liturgy chega à Audio Rebel para duas apresentações consecutivas nos dias 7 e 8 de dezembro. As noites de segunda e terça-feira têm início anunciado para as 20h e integram a programação de…"
+      },
+      "tags": [
+        "rock"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O projeto norte-americano Liturgy chega à Audio Rebel para duas apresentações consecutivas nos dias 7 e 8 de dezembro. As noites de segunda e terça-feira têm início anunciado para as 20h e integram a programação de música alternativa em Botafogo. Liturgy é associado à experimentação dentro do metal, explorando formas de composição que ultrapassam os limites tradicionais do gênero. A passagem pela casa carioca coloca esse repertório em um espaço dedicado a apresentações de diferentes vertentes da música independente. A primeira noite anuncia a abertura de zEros. A segunda possui uma página de ingressos própria. As duas apresentações foram reunidas neste único registro para facilitar a consulta das datas e evitar a duplicação da agenda. SERVIÇO Data e horário: 7 e 8 de dezembro, das 20h às 23h. Abertura de zEros anunciada para 7/12. Local: Audio Rebel, Rua Visconde de Silva, 55, Botafogo, Rio de Janeiro - RJ Informações adicionais / segunda sessão: https://lets.events/e/liturgy-eua-na-audio-rebel-08-12/ Ingressos / bilheteria oficial: https://lets.events/e/liturgy-eua-na-audio-rebel-abertura-de-zeros-07-12/",
+      "categoria": "festas",
+      "bairro": "Botafogo",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-07-liturgy-faz-duas-noites-de-metal-experimental-na",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ],
+      "resumo": {
+        "pt": "Liturgy, projeto norte-americano de metal experimental, faz duas apresentações consecutivas na Audio Rebel, em Botafogo, Rio de Janeiro, nos dias 7 e 8 de dezembro, às 20h. Na noite de 7/12, há abertura anunciada de zEros.",
+        "en": "Liturgy, the American experimental metal project, plays two consecutive shows at Audio Rebel in Botafogo, Rio de Janeiro, on December 7 and 8, starting at 8 pm. zEros is announced as opener for the December 7 night.",
+        "es": "Liturgy, proyecto estadounidense de metal experimental, ofrece dos presentaciones consecutivas en Audio Rebel, en Botafogo, Río de Janeiro, los días 7 y 8 de diciembre, a las 20h. La noche del 7/12 tiene como telonero anunciado a zEros."
+      }
+    },
+    {
+      "title": "Onírico: teatro gratuito inspirado em álbuns de Taylor Swift chega a Botafogo",
+      "start": "2026-12-07T20:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "base LABo, Rua São João Batista, 16, sobrado, Botafogo, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/events/onirico-teatro-gratuito-inspirado-em-albuns-de-taylor-swift-chega-a-botafogo",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/6b0c9041b3f78.png",
+      "organizer": "",
+      "description": {
+        "pt": "A Tramela Cia Teatral apresenta Onírico na base LABo, em Botafogo, nos dias 7 e 8 de dezembro. A peça, com dramaturgia de Davi Dias e direção compartilhada com Fernanda Tiago, transforma referências à discografia de…"
+      },
+      "tags": [
+        "teatro",
+        "lgbtqia"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Tramela Cia Teatral apresenta Onírico na base LABo, em Botafogo, nos dias 7 e 8 de dezembro. A peça, com dramaturgia de Davi Dias e direção compartilhada com Fernanda Tiago, transforma referências à discografia de Taylor Swift em matéria para uma narrativa teatral. O ponto de partida é a busca de um escritor por um amor capaz de durar. A estrutura reúne dez histórias inspiradas em álbuns da cantora, articuladas a partir de uma perspectiva queer. A música serve de referência para a construção dramatúrgica, e não de anúncio de uma apresentação da artista norte-americana. O projeto começou a ser desenvolvido na Universidade de Brasília em 2022 e estreou em julho de 2023. A passagem pelo Rio oferece uma oportunidade de acompanhar esse trabalho em um espaço dedicado à experimentação artística. A programação prevê três sessões. A entrada é anunciada como gratuita, e a reserva deve ser feita pela página do evento. SERVIÇO Data e horário: 7 de dezembro às 20h; 8 de dezembro às 16h e 19h30. Entrada gratuita. Local: base LABo, Rua São João Batista, 16, sobrado, Botafogo, Rio de Janeiro - RJ Ingressos / bilheteria oficial: https://www.sympla.com.br/evento/onirico/3670150",
+      "categoria": "cultura",
+      "bairro": "Botafogo",
+      "source": "Agenda Cultural RJ — Grátis",
+      "fonte": "agendacultural:gratuitos",
+      "via": "feed",
+      "id": "2026-12-07-onirico-teatro-gratuito-inspirado-em-albuns-de-t",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "title": "Show: Padre Omar e Convidado",
+      "start": "2026-12-08T17:00:00-03:00",
+      "end": "2026-12-08T18:10:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Ginástico",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://www.sescrio.org.br/programacao/cultura/show-padre-omar-e-convidado/#show-sesc-ginastico-2026-12-08",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/11/Padre-Omar-scaled.webp",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Show no Sesc Ginástico."
+      },
+      "tags": [
+        "shows",
+        "intimo"
+      ],
+      "categoria": "shows",
+      "status": "confirmado",
+      "bairro": "Centro",
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-08-show-padre-omar-e-convidado",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ],
+      "capacidade": 500
     },
     {
       "title": "Mundo Lingo Botafogo/Humaitá",
@@ -9711,6 +10782,93 @@
       }
     },
     {
+      "title": "Nama Pariret – Mawaca em cena",
+      "start": "2026-12-08T19:00:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Tijuca",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 15 (inteira) · R$ 7,50 (meia) · R$ 10,50 (comerciário)"
+      },
+      "registration": "ingresso",
+      "url": "https://www.sescrio.org.br/programacao/vem-viver/nama-pariret-mawaca-em-cena/#show-sesc-tijuca-2026-12-08",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/08/Nama-pariret-mawaca-em-cena-scaled.webp",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Show no Sesc Tijuca."
+      },
+      "tags": [
+        "shows",
+        "intimo"
+      ],
+      "categoria": "shows",
+      "status": "confirmado",
+      "bairro": "Tijuca",
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-08-nama-pariret-mawaca-em-cena",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ],
+      "capacidade": 400
+    },
+    {
+      "title": "Orquestra Furiosa Portátil celebra os 80 anos de Cristóvão Bastos no Teatro Carlos Gomes",
+      "start": "2026-12-08T19:00:00-03:00",
+      "end": "2026-12-08T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Teatro Municipal Carlos Gomes, Praça Tiradentes, Centro, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/orquestra-furiosa-portatil-celebra-os-80-anos-de-cristovao-bastos-no-teatro-carlos-gomes",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/2mqs8l7ls1oa0s8qi6fo5k0l0v60mla9gnq712kufbksvtu4vh8s1sq4i8qgac4n5072nrb8tqr5jd89fj1k1qaqrop81vvdqdgmppb.webp",
+      "organizer": "",
+      "description": {
+        "pt": "A Orquestra Furiosa Portátil homenageia o pianista, compositor e arranjador Cristóvão Bastos em concerto no Teatro Municipal Carlos Gomes. A apresentação comemora os 80 anos do músico e prolonga a celebração que passou…"
+      },
+      "tags": [
+        "shows",
+        "medio"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Orquestra Furiosa Portátil homenageia o pianista, compositor e arranjador Cristóvão Bastos em concerto no Teatro Municipal Carlos Gomes. A apresentação comemora os 80 anos do músico e prolonga a celebração que passou pela Casa do Choro no fim de novembro. Sob regência de Pedro Aragão, o conjunto reúne a tradição do choro e o trabalho de formação musical desenvolvido pela Escola Portátil de Música. A coordenação artística do projeto é assinada por Jayme Vignoli, Luciana Rabello, Mauricio Carrilho e Paulo Aragão. O encontro destaca uma trajetória que conecta a escrita instrumental à canção brasileira. A homenagem também permite observar como o choro permanece uma linguagem viva, aberta a novos arranjos e a diferentes gerações de músicos. A apresentação acontece na Praça Tiradentes, região histórica do teatro e da música no Centro do Rio. SERVIÇO Datas e horários: 8/12 às 19h. Local: Teatro Municipal Carlos Gomes, Praça Tiradentes, Centro, Rio de Janeiro - RJ Ingressos / bilheteria oficial: https://bileto.sympla.com.br/event/128474 Página oficial: https://cristovaobastos.blogspot.com/p/agenda.html",
+      "categoria": "shows",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-08-orquestra-furiosa-portatil-celebra-os-80-anos-de",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ],
+      "capacidade": 2200,
+      "resumo": {
+        "pt": "A Orquestra Furiosa Portátil faz concerto no Teatro Municipal Carlos Gomes, no Rio de Janeiro, em homenagem aos 80 anos do pianista Cristóvão Bastos, sob regência de Pedro Aragão. A apresentação é em 8/12, às 19h.",
+        "en": "The Orquestra Furiosa Portátil performs at the Teatro Municipal Carlos Gomes in Rio de Janeiro, honoring pianist Cristóvão Bastos on his 80th birthday, conducted by Pedro Aragão. The concert is on 12/8 at 7 pm.",
+        "es": "La Orquestra Furiosa Portátil ofrece un concierto en el Teatro Municipal Carlos Gomes de Río de Janeiro, en homenaje al pianista Cristóvão Bastos por sus 80 años, bajo la dirección de Pedro Aragão. Será el 8/12 a las 19 h."
+      }
+    },
+    {
       "title": "Ana Bispo canta Te Amos — 20 anos de carreira no Teatro Rival Petrobras",
       "start": "2026-12-08T19:30:00-03:00",
       "end": "2026-12-08T20:00:00-03:00",
@@ -9756,6 +10914,129 @@
         "es": "La cantante Ana Bispo celebra 20 años de carrera con Te Amos, un espectáculo sobre las distintas formas de amar, en el Teatro Rival Petrobras, en Cinelândia, Río de Janeiro, el 8 de diciembre de 2026 a las 19:30. Clasificación: 18 años."
       },
       "capacidade": 400
+    },
+    {
+      "title": "Coralito comemora 25 anos com apresentação única no Teatro Cesgranrio",
+      "start": "2026-12-08T20:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Teatro Cesgranrio, Rua Santa Alexandrina, 1011, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/coralito-comemora-25-anos-com-apresentacao-unica-no-teatro-cesgranrio",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/11e7i235n6of2ofmg7ggkvsrb7ukob9r7d350derd004ep5e5mv7ebe1io3a76tmbrpeg3nk2l4hc0pc1pq7voh8k1lalhj1h7rsih2.jpeg",
+      "organizer": "",
+      "description": {
+        "pt": "O Coralito celebra 25 anos de trajetória com Nossa História Dá um Show, apresentação única marcada para 8 de dezembro no Teatro Cesgranrio. O espetáculo tem regência de Ignez Perdigão e coloca a música brasileira no…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Coralito celebra 25 anos de trajetória com Nossa História Dá um Show, apresentação única marcada para 8 de dezembro no Teatro Cesgranrio. O espetáculo tem regência de Ignez Perdigão e coloca a música brasileira no centro da comemoração. A data representa um quarto de século de atividade do grupo e oferece ao público uma oportunidade de acompanhar um projeto de canto coletivo em um formato de celebração. A música coral reúne diferentes registros vocais, exigindo escuta, equilíbrio e construção conjunta dos arranjos. A proposta anunciada valoriza esse encontro por meio do repertório nacional. O concerto acontece às 20h e tem classificação livre. A plataforma oficial de vendas é a Sympla, onde podem ser consultados os valores e a disponibilidade dos ingressos. SERVIÇO Datas e horários: 8/12 às 20h. Local: Teatro Cesgranrio, Rua Santa Alexandrina, 1011, Rio de Janeiro - RJ Classificação: livre. Ingressos / bilheteria oficial: https://bileto.sympla.com.br/event/131069",
+      "categoria": "shows",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-08-coralito-comemora-25-anos-com-apresentacao-unica",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "title": "Celso Fonseca canta Clube da Esquina no projeto Terças no Ipanema",
+      "start": "2026-12-08T20:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Teatro Municipal Ipanema Rubens Corrêa, Rua Prudente de Morais, 824, Ipanema, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/celso-fonseca-canta-clube-da-esquina-no-projeto-tercas-no-ipanema",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/15l0t1fdk2bkqhap1pmdp0eh35oucg8hhhvjd3pugaeac5jmfvlug5robbpkfi3fptknhfrbp66bki6u50efhh4b98588oac0f68dul.webp",
+      "organizer": "",
+      "description": {
+        "pt": "O cantor, guitarrista, compositor e produtor Celso Fonseca é a atração de 8 de dezembro do projeto Terças no Ipanema. O artista apresenta com sua banda um trabalho voltado ao universo do Clube da Esquina, movimento que…"
+      },
+      "tags": [
+        "shows",
+        "medio"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O cantor, guitarrista, compositor e produtor Celso Fonseca é a atração de 8 de dezembro do projeto Terças no Ipanema. O artista apresenta com sua banda um trabalho voltado ao universo do Clube da Esquina, movimento que deixou uma marca profunda na música popular brasileira. A escolha do repertório aproxima a sonoridade de Fonseca, associada à bossa nova e à canção brasileira, da produção de compositores ligados à cena mineira que ganhou projeção nacional nos anos 1970. Entre os trabalhos autorais do músico está Sorte, parceria com Ronaldo Bastos que se tornou conhecida na interpretação de Gal Costa. O show integra a programação de dezembro do projeto, que também anuncia João Nabuco e Sandra Pêra em outras terças-feiras. A apresentação de Celso Fonseca acontece às 20h no Teatro Municipal Ipanema Rubens Corrêa. SERVIÇO Datas e horários: 8/12 às 20h. Local: Teatro Municipal Ipanema Rubens Corrêa, Rua Prudente de Morais, 824, Ipanema, Rio de Janeiro - RJ Classificação: livre. Ingressos / bilheteria oficial: https://bileto.sympla.com.br/event/130586 Página oficial: https://linktr.ee/tercasnoipanema",
+      "categoria": "shows",
+      "bairro": "Ipanema",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-08-celso-fonseca-canta-clube-da-esquina-no-projeto-",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ],
+      "capacidade": 2200
+    },
+    {
+      "title": "Tributo à Legião Urbana revisita o rock brasileiro no Teatro Cândido Mendes",
+      "start": "2026-12-08T20:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Teatro Cândido Mendes, Rua Joana Angélica, 63, Ipanema, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/tributo-a-legiao-urbana-revisita-o-rock-brasileiro-no-teatro-candido-mendes",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/g7hjgaejc3dsb3odgo9k4nmktkhr3vae1q9dun4vt24ebb52rskja82pkr5jmih86m6qv0adhsntebsjrogcggi38fulf4st15nma3.jpeg",
+      "organizer": "",
+      "description": {
+        "pt": "O Teatro Cândido Mendes recebe um tributo à Legião Urbana na noite de 8 de dezembro. O espetáculo é dedicado à memória de uma das bandas mais influentes do rock brasileiro, cuja obra se consolidou na década de 1980 e…"
+      },
+      "tags": [
+        "rock",
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Teatro Cândido Mendes recebe um tributo à Legião Urbana na noite de 8 de dezembro. O espetáculo é dedicado à memória de uma das bandas mais influentes do rock brasileiro, cuja obra se consolidou na década de 1980 e alcançou sucessivas gerações de ouvintes. A formação clássica, com Renato Russo, Dado Villa-Lobos e Marcelo Bonfá, marcou a música nacional com letras que abordam juventude, relações pessoais e inquietações sociais. O repertório da banda segue presente na cultura popular, com canções que se tornaram referências do rock produzido no país. O tributo é uma oportunidade de revisitar esse universo em uma sala de teatro de Ipanema. A programação detalhada de músicas e os nomes dos intérpretes não estão especificados no cartaz; a apresentação está marcada para as 20h. SERVIÇO Datas e horários: 8/12 às 20h. Local: Teatro Cândido Mendes, Rua Joana Angélica, 63, Ipanema, Rio de Janeiro - RJ Ingressos / bilheteria oficial: https://bileto.sympla.com.br/event/125723",
+      "categoria": "festas",
+      "bairro": "Ipanema",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-08-tributo-a-legiao-urbana-revisita-o-rock-brasilei",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ]
     },
     {
       "title": "Maior exposição de Gordon Parks na América Latina chega ao CCBB RJ em dezembro",
@@ -9849,6 +11130,48 @@
           "data": "2026-11-28"
         }
       ]
+    },
+    {
+      "title": "UERJ recebe debate gratuito sobre futebol e sociedade no cenário contemporâneo",
+      "start": "2026-12-09T16:30:00-03:00",
+      "end": "2026-12-09T18:30:00-03:00",
+      "time_known": true,
+      "venue": "UERJ, Auditório João Maia, sala 10.121, bloco F, Rua São Francisco Xavier, 524, Maracanã, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/events/uerj-recebe-debate-gratuito-sobre-futebol-e-sociedade-no-cenario-contemporaneo",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/6b047a9e9aa63.png",
+      "organizer": "",
+      "description": {
+        "pt": "A Universidade do Estado do Rio de Janeiro recebe na quarta-feira, 9 de dezembro, o debate Futebol e Sociedade: contradições e desafios no cenário atual. A atividade acontece das 16h30 às 18h30, no auditório João Maia,…"
+      },
+      "tags": [
+        "festa-popular",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Universidade do Estado do Rio de Janeiro recebe na quarta-feira, 9 de dezembro, o debate Futebol e Sociedade: contradições e desafios no cenário atual. A atividade acontece das 16h30 às 18h30, no auditório João Maia, com participação de Jean-Michel de Waele, Lívia Laranjeira e Leda Costa. O futebol ultrapassa os limites do esporte e constitui um fenômeno social, cultural, econômico e político. As relações entre torcidas, instituições, meios de comunicação e identidades coletivas ajudam a compreender por que o tema mobiliza pesquisadores de diferentes áreas. A proposta do encontro é discutir contradições e desafios do futebol contemporâneo a partir de perspectivas acadêmicas. O debate acontece no campus Maracanã, em espaço ligado ao Programa de Pós-Graduação em Comunicação da UERJ, aproximando o estudo do esporte das discussões sobre sociedade e cultura. A atividade é gratuita e possui inscrição pela plataforma oficial. SERVIÇO Data: 9/12, 16h30 às 18h30. Gratuito mediante inscrição. Local: UERJ, Auditório João Maia, sala 10.121, bloco F, Rua São Francisco Xavier, 524, Maracanã, Rio de Janeiro - RJ Bilheteria oficial / inscrição: https://www.sympla.com.br/evento/futebol-e-sociedade-contradicoes-e-desafios-no-cenario-atual/3663873",
+      "categoria": "festas",
+      "bairro": "Maracanã",
+      "source": "Agenda Cultural RJ — Grátis",
+      "fonte": "agendacultural:gratuitos",
+      "via": "feed",
+      "id": "2026-12-09-uerj-recebe-debate-gratuito-sobre-futebol-e-soci",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ],
+      "capacidade": 78000
     },
     {
       "title": "PT-BR — Mostra de Teatro Brasil no CCBB Rio",
@@ -9990,6 +11313,257 @@
         "en": "Assucena and Catto perform at Teatro Nelson Rodrigues (CAIXA Cultural Rio de Janeiro, downtown) on Wednesday, December 9, 2026, at 7pm. Check ticket prices and access conditions at the official box office.",
         "es": "Assucena y Catto se presentan en el Teatro Nelson Rodrigues (CAIXA Cultural Río de Janeiro, centro) el miércoles 9 de diciembre de 2026, a las 19 h. Consulte precios y condiciones de acceso en la taquilla oficial."
       }
+    },
+    {
+      "title": "Espetáculo “Nasce uma FrankStella”",
+      "start": "2026-12-09T19:00:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Tijuca",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://www.sescrio.org.br/programacao/cultura/espetaculo-nasce-uma-frankstella/#show-sesc-tijuca-2026-12-09",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/11/nasce-uma-frankstella-scaled.jpg",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Teatro no Sesc Tijuca."
+      },
+      "tags": [
+        "teatro"
+      ],
+      "categoria": "cultura",
+      "status": "confirmado",
+      "bairro": "Tijuca",
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-09-espetaculo-nasce-uma-frankstella",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "title": "Quarteto de Cordas da UFF apresenta música de câmara no Espaço Abu",
+      "start": "2026-12-09T19:00:00-03:00",
+      "end": "2026-12-09T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Espaço Abu, Avenida Nossa Senhora de Copacabana, 249, loja E, Copacabana, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/quarteto-de-cordas-da-uff-apresenta-musica-de-camara-no-espaco-abu",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/15qrbf4er37fpvvhdltbj7m7k7nc0sbo20cam241r2ce8umelbqnaajjllftncnl68h8vcv8vsplobkmj602fugj18ig46pf3ro2bmo.jpeg",
+      "organizer": "",
+      "description": {
+        "pt": "O Quarteto de Cordas da Universidade Federal Fluminense se apresenta no Espaço Abu, em Copacabana, na quarta-feira, 9 de dezembro. A atividade integra a programação Música no Abu, dedicada ao encontro do público com…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Quarteto de Cordas da Universidade Federal Fluminense se apresenta no Espaço Abu, em Copacabana, na quarta-feira, 9 de dezembro. A atividade integra a programação Música no Abu, dedicada ao encontro do público com apresentações musicais em uma sala de formato intimista. A formação de quarteto de cordas é uma das mais tradicionais da música de câmara. O diálogo entre os quatro instrumentos permite acompanhar de perto diferentes linhas melódicas e perceber como a interpretação de cada músico contribui para a sonoridade do conjunto. O encontro aproxima a produção musical universitária da vida cultural da Zona Sul do Rio. O programa específico de obras não consta no material consultado, mas o horário está confirmado para as 19h. SERVIÇO Datas e horários: 9/12 às 19h. Local: Espaço Abu, Avenida Nossa Senhora de Copacabana, 249, loja E, Copacabana, Rio de Janeiro - RJ Ingressos / bilheteria oficial: https://bileto.sympla.com.br/event/130291",
+      "bairro": "Copacabana",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "categoria": "shows",
+      "id": "2026-12-09-quarteto-de-cordas-da-uff-apresenta-musica-de-ca",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ],
+      "resumo": {
+        "pt": "O Quarteto de Cordas da UFF se apresenta no Espaço Abu, em Copacabana, na quarta-feira, 9 de dezembro, às 19h, como parte da programação Música no Abu. O programa de obras não foi divulgado no material consultado.",
+        "en": "The Quarteto de Cordas da UFF performs chamber music at Espaço Abu in Copacabana on Wednesday, December 9, at 7 pm, as part of the Música no Abu series. The program of works was not included in the material consulted.",
+        "es": "El Cuarteto de Cuerdas de la UFF se presenta en el Espacio Abu, en Copacabana, el miércoles 9 de diciembre, a las 19 h, dentro de la programación Música no Abu. El programa de obras no figura en el material consultado."
+      }
+    },
+    {
+      "title": "Adilson da Vila leva samba ao Rio Scenarium em noite no Centro histórico",
+      "start": "2026-12-09T19:00:00-03:00",
+      "end": "2026-12-09T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Rio Scenarium, Rua do Lavradio, 20, Centro, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/adilson-da-vila-leva-samba-ao-rio-scenarium-em-noite-no-centro-historico",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/2hgl6v1lm9tvbc3ob08rdsnbur9q15nhfeh9v2qomov23d57n0g18835ccvbgt0sdnpua290qrmsrfunh3vbu7sl9cebum5b5m3g18t.webp",
+      "organizer": "",
+      "description": {
+        "pt": "O Rio Scenarium recebe Adilson da Vila na quarta-feira, 9 de dezembro, em uma noite dedicada ao samba. A programação está marcada para as 19h na casa da Rua do Lavradio, no Centro do Rio. A apresentação integra o…"
+      },
+      "tags": [
+        "shows",
+        "samba-roda"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Rio Scenarium recebe Adilson da Vila na quarta-feira, 9 de dezembro, em uma noite dedicada ao samba. A programação está marcada para as 19h na casa da Rua do Lavradio, no Centro do Rio. A apresentação integra o circuito de música ao vivo que ocupa a região da Lapa e do Centro durante a semana. A divulgação também anuncia DJ nos intervalos, mantendo a programação musical entre os momentos de palco. A bilheteria disponibiliza uma página específica para a noite. Consulte os valores e as condições de acesso antes de se deslocar. SERVIÇO Data e horário: 9 de dezembro, a partir das 19h. Local: Rio Scenarium, Rua do Lavradio, 20, Centro, Rio de Janeiro - RJ Ingressos / bilheteria oficial: https://bileto.sympla.com.br/event/130704",
+      "categoria": "shows",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-09-adilson-da-vila-leva-samba-ao-rio-scenarium-em-n",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ],
+      "resumo": {
+        "pt": "Adilson da Vila se apresenta com samba no Rio Scenarium, na Rua do Lavradio, Centro do Rio, na quarta-feira, 9 de dezembro, a partir das 19h. A noite tem DJ nos intervalos e faz parte do circuito de música ao vivo da Lapa e do Centro.",
+        "en": "Adilson da Vila performs samba at Rio Scenarium, on Rua do Lavradio in downtown Rio, on Wednesday, December 9, from 7 pm. The night includes a DJ between sets and is part of the live music circuit in Lapa and downtown.",
+        "es": "Adilson da Vila toca samba en Rio Scenarium, en la Rua do Lavradio, centro de Río, el miércoles 9 de diciembre desde las 19h. La noche incluye DJ entre los intervalos y forma parte del circuito de música en vivo de Lapa y el Centro."
+      }
+    },
+    {
+      "title": "Natal é Jesus! reúne Padre Gleuson Gomes e convidados na Cidade das Artes",
+      "start": "2026-12-09T19:00:00-03:00",
+      "end": "2026-12-09T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Cidade das Artes, Avenida das Américas, 5300, Barra da Tijuca, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/natal-e-jesus-reune-padre-gleuson-gomes-e-convidados-na-cidade-das-artes",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/2dg7s03e7jf9ek8hr68jbekqihbd154aobr5uogihas8aqava3f3paam3rc22l8hof2mmhsprip05ml498f5t85bf88nntpslm8q2cq.jpeg",
+      "organizer": "",
+      "description": {
+        "pt": "A Cidade das Artes recebe em 9 de dezembro Natal é Jesus!, apresentação de temática cristã com Padre Gleuson Gomes. O encontro integra a programação de fim de ano na Barra da Tijuca e reúne convidados, entre eles Aline…"
+      },
+      "tags": [
+        "shows",
+        "medio"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Cidade das Artes recebe em 9 de dezembro Natal é Jesus!, apresentação de temática cristã com Padre Gleuson Gomes. O encontro integra a programação de fim de ano na Barra da Tijuca e reúne convidados, entre eles Aline Venturi e Olivia Ferreira. A proposta coloca a celebração religiosa do Natal no centro da programação musical. A apresentação oferece ao público uma alternativa aos eventos de fim de ano centrados exclusivamente em atrações comerciais ou cenográficas. O evento tem classificação livre e início anunciado para as 19h. Os ingressos são disponibilizados em página específica da Sympla, onde devem ser consultadas as opções de lugares e valores. SERVIÇO Data e horário: 9 de dezembro, às 19h. Classificação livre. Local: Cidade das Artes, Avenida das Américas, 5300, Barra da Tijuca, Rio de Janeiro - RJ Ingressos / bilheteria oficial: https://bileto.sympla.com.br/event/128297",
+      "bairro": "Barra da Tijuca",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "categoria": "shows",
+      "id": "2026-12-09-natal-e-jesus-reune-padre-gleuson-gomes-e-convid",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ],
+      "capacidade": 1200
+    },
+    {
+      "title": "Ladies’ Night Celebration leva clássicos da música pop ao Teatro Fashion Mall",
+      "start": "2026-12-09T19:00:00-03:00",
+      "end": "2026-12-09T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Teatro Fashion Mall, Sala Rosamaria Murtinho, Estrada da Gávea, 899, São Conrado, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 65"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/ladies-night-celebration-leva-classicos-da-musica-pop-ao-teatro-fashion-mall",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/tsjp3tvdp3ju2ct27jel6uu40ge2jvbkap7a0hm2s07ii08i2aeiv809nss8upr0ibd15t69sbqjvvc5sbrr7o5alft3scvcfavbtn.jpeg",
+      "organizer": "",
+      "description": {
+        "pt": "O Teatro Fashion Mall apresenta Ladies' Night Celebration em duas sessões na quarta-feira, 9 de dezembro, às 19h e às 21h30. A produção musical reúne quatro vocalistas acompanhadas por uma banda ao vivo, em um…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Teatro Fashion Mall apresenta Ladies' Night Celebration em duas sessões na quarta-feira, 9 de dezembro, às 19h e às 21h30. A produção musical reúne quatro vocalistas acompanhadas por uma banda ao vivo, em um repertório que revisita diferentes momentos da música popular. A proposta passa por referências da disco music, do pop e de canções associadas ao cinema. São universos que marcaram diferentes gerações de ouvintes e que, reunidos em uma apresentação de palco, oferecem uma viagem por estilos ligados tanto à pista de dança quanto à memória afetiva do público. O formato com vocalistas e instrumentistas permite explorar a interpretação coletiva e os arranjos de banda, em vez de uma reprodução das gravações originais. A apresentação acontece na Sala Rosamaria Murtinho, no complexo teatral de São Conrado. Há duas opções de horário no mesmo dia, com ingressos distribuídos por setores. SERVIÇO Sessões: 9/12, às 19h e 21h30. Valores anunciados entre R$ 65 e R$ 200, conforme setor. Local: Teatro Fashion Mall, Sala Rosamaria Murtinho, Estrada da Gávea, 899, São Conrado, Rio de Janeiro - RJ Bilheteria oficial / inscrição: https://bileto.sympla.com.br/event/126831",
+      "categoria": "shows",
+      "bairro": "São Conrado",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-09-ladies-night-celebration-leva-classicos-da-music",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "title": "Sinedades estreia no Rio com a turnê De par en par na Audio Rebel",
+      "start": "2026-12-09T20:00:00-03:00",
+      "end": "2026-12-09T23:00:00-03:00",
+      "time_known": true,
+      "venue": "Audio Rebel, Rua Visconde de Silva, 55, Botafogo, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/sinedades-estreia-no-rio-com-a-turne-de-par-en-par-na-audio-rebel",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2021/11/gabriel-rissi-JoJuM-n20zo-unsplash-e1636655168259.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A Audio Rebel recebe na quarta-feira, 9 de dezembro, a estreia carioca de Sinedades com a turnê De par en par. O duo trabalha com canção autoral e aproxima referências mediterrâneas e latino-americanas por meio de voz…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Audio Rebel recebe na quarta-feira, 9 de dezembro, a estreia carioca de Sinedades com a turnê De par en par. O duo trabalha com canção autoral e aproxima referências mediterrâneas e latino-americanas por meio de voz e violão. A apresentação propõe um encontro entre tradições musicais de diferentes regiões, em um formato que valoriza a composição e a interpretação. A passagem por Botafogo integra a agenda de projetos independentes que chegam ao Rio fora dos grandes circuitos de turnês. O evento acontece das 20h às 23h. A inscrição é realizada na plataforma Lets, onde o público pode consultar as condições de ingresso. SERVIÇO Data e horário: 9 de dezembro, das 20h às 23h. Local: Audio Rebel, Rua Visconde de Silva, 55, Botafogo, Rio de Janeiro - RJ Ingressos / bilheteria oficial: https://lets.events/e/sinedades-estreia-no-rio-com-a-turne-de-de-par-en-par-na-audio-rebel/",
+      "categoria": "shows",
+      "bairro": "Botafogo",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-09-sinedades-estreia-no-rio-com-a-turne-de-par-en-p",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ]
     },
     {
       "title": "Premiado na Mostra de Cinema de Tiradentes, filme-diário é exibido de graça em Bangu",
@@ -10216,6 +11790,46 @@
       }
     },
     {
+      "title": "Espetáculo “À[e]spera”",
+      "start": "2026-12-10T19:00:00-03:00",
+      "end": "2026-12-13T17:50:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Copacabana",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 40 (inteira) · R$ 20 (meia) · R$ 28 (comerciário)"
+      },
+      "registration": "ingresso",
+      "url": "https://www.sescrio.org.br/programacao/cultura/espetaculo-aespera/#show-sesc-copacabana-2026-12-10",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/11/Aespera-scaled.webp",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Teatro no Sesc Copacabana."
+      },
+      "tags": [
+        "teatro"
+      ],
+      "categoria": "cultura",
+      "status": "confirmado",
+      "bairro": "Copacabana",
+      "idade_minima": 18,
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-10-espetaculo-a-e-spera",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
       "title": "Zé Renato — Celebração, 50 anos de carreira no Teatro Rival Petrobras",
       "start": "2026-12-10T19:30:00-03:00",
       "end": "2026-12-10T20:00:00-03:00",
@@ -10353,6 +11967,45 @@
       }
     },
     {
+      "title": "Encontro de Corais",
+      "start": "2026-12-11T17:00:00-03:00",
+      "end": "2026-12-11T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Cocotá – Biblioteca Euclides da Cunha",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://www.sescrio.org.br/programacao/cultura/encontro-de-corais/#show-sesc-cocota-biblioteca-euclides-da-cunha-2026-12-11",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/11/coral-corais-canto-scaled.jpeg",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Show no Sesc Cocotá – Biblioteca Euclides da Cunha."
+      },
+      "tags": [
+        "shows"
+      ],
+      "categoria": "shows",
+      "status": "confirmado",
+      "bairro": "Ilha do Governador",
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-11-encontro-de-corais",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
       "title": "Tom Ribeira lança o EP “Vovóvovô’’ em show no Cosme Velho",
       "start": "2026-12-11T18:00:00-03:00",
       "end": "2026-12-11T23:00:00-03:00",
@@ -10474,6 +12127,44 @@
       "vistos": [
         {
           "fonte": "meetup:clubepoliglotarj",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "title": "Música Pulsar: Roberto Menescal e a Bossa Nova",
+      "start": "2026-12-11T19:00:00-03:00",
+      "time_known": true,
+      "venue": "Arte Sesc",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://www.sescrio.org.br/programacao/cultura/roberto-menescal-e-a-bossa-nova/#show-arte-sesc-2026-12-11",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/11/Roberto-Menescal-e-a-Bossa-Nova-scaled.webp",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Show no Arte Sesc."
+      },
+      "tags": [
+        "shows"
+      ],
+      "categoria": "shows",
+      "status": "confirmado",
+      "bairro": "Flamengo",
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-11-musica-pulsar-roberto-menescal-e-a-bossa-nova",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
           "via": "feed",
           "data": "2026-12-04"
         }
@@ -11113,6 +12804,45 @@
       ]
     },
     {
+      "title": "Cadê o Sobrevento?",
+      "start": "2026-12-12T16:00:00-03:00",
+      "end": "2026-12-13T17:16:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Tijuca",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 20 (inteira) · R$ 10 (meia)"
+      },
+      "registration": "ingresso",
+      "url": "https://www.sescrio.org.br/programacao/vem-viver/cade-o-sobrevento/#show-sesc-tijuca-2026-12-12",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/10/Cade-o-sobrevento-scaled.webp",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Teatro no Sesc Tijuca."
+      },
+      "tags": [
+        "teatro"
+      ],
+      "categoria": "cultura",
+      "status": "confirmado",
+      "bairro": "Tijuca",
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-12-cade-o-sobrevento",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
       "title": "Vivo Social Clube",
       "start": "2026-12-12T17:00:00-03:00",
       "end": "2026-12-12T21:00:00-03:00",
@@ -11253,6 +12983,46 @@
       }
     },
     {
+      "title": "Eek-A-Mouse no Rio de Janeiro",
+      "start": "2026-12-12T19:00:00-03:00",
+      "end": "2026-12-13T03:00:00-03:00",
+      "time_known": true,
+      "venue": "Glorioso Cultural, Rua do Catete, 97, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 130"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/eek-a-mouse-no-rio-de-janeiro",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/a_gooeue.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O cantor jamaicano Eek-A-Mouse apresenta seu trabalho no Glorioso Cultural, no Catete. Reconhecido por sua maneira singular de combinar reggae, deejay e expressões vocais rítmicas, o artista integra a história da…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O cantor jamaicano Eek-A-Mouse apresenta seu trabalho no Glorioso Cultural, no Catete. Reconhecido por sua maneira singular de combinar reggae, deejay e expressões vocais rítmicas, o artista integra a história da música jamaicana desde o final dos anos 1970. A apresentação oferece ao público carioca uma noite dedicada à cultura reggae, em um espaço cultural da Zona Sul. Data: 12/12/2026 a 13/12/2026 Horário: 19h às 3h. Local: Glorioso Cultural, Rua do Catete, 97, Rio de Janeiro - RJ Ingressos: A partir de R$ 130, conforme lote. Informações e ingressos: https://shotgun.live/pt-br/events/eek-a-mouse-no-rio-de-janeiro Imagem: Cartaz oficial / Shotgun Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "bairro": "Catete",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "categoria": "shows",
+      "id": "2026-12-12-eek-a-mouse-no-rio-de-janeiro",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ]
+    },
+    {
       "title": "Jota Quest — Segue o Baile na Brava Arena Jockey",
       "start": "2026-12-12T20:00:00-03:00",
       "end": null,
@@ -11291,6 +13061,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-11-29"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-06"
         }
       ],
       "capacidade": 7000
@@ -11372,6 +13147,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-11-29"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-06"
         }
       ],
       "resumo": {
@@ -11676,6 +13456,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-11-30"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-06"
         }
       ],
       "resumo": {
@@ -11728,6 +13513,232 @@
       ],
       "id": "2026-12-12-innersounds-com-tonaco",
       "capacidade": 1500
+    },
+    {
+      "title": "Arpak & Vici e Caio Ocean no Acervo",
+      "start": "2026-12-12T23:00:00-03:00",
+      "end": "2026-12-13T05:00:00-03:00",
+      "time_known": true,
+      "venue": "Acervo Bar, região da Praça Mauá, Avenida Rodrigues Alves, Saúde, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 50"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/arpak-vici-e-caio-ocean-no-acervo",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/ShotgunTH_CaioOcean_Flyer_SHOW_ACERVO_1_kknds7.png",
+      "organizer": "",
+      "description": {
+        "pt": "MÓCA Records e PoserConcert apresentam um encontro entre Arpak & Vici e Caio Ocean no Acervo. A programação destaca lançamentos da cena independente, incluindo TODO DURO VS HOLYFIELD e o EP Garoto Oceano. A noite reúne…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "MÓCA Records e PoserConcert apresentam um encontro entre Arpak & Vici e Caio Ocean no Acervo. A programação destaca lançamentos da cena independente, incluindo TODO DURO VS HOLYFIELD e o EP Garoto Oceano. A noite reúne ainda DJs convidados, entre eles Anninha, Nitcho, Vasconcelos e Sentimento, em uma programação de música urbana na região portuária. Data: 12/12/2026 a 13/12/2026 Horário: 23h às 5h. Local: Acervo Bar, região da Praça Mauá, Avenida Rodrigues Alves, Saúde, Rio de Janeiro - RJ Ingressos: A partir de R$ 50, conforme lote. Informações e ingressos: https://shotgun.live/pt-br/events/caio-ocean-x-arpak-vici-no-rj Imagem: Cartaz oficial / Shotgun Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "bairro": "Saúde",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "categoria": "shows",
+      "id": "2026-12-12-arpak-vici-e-caio-ocean-no-acervo",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "title": "Corrida de Natal 2026 — MUSAL",
+      "start": "2026-12-13T07:30:00-03:00",
+      "end": "2026-12-13T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Museu Aeroespacial, Campo dos Afonsos, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/corrida-de-natal-2026-musal",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/2026.799-Corre-Noel-2026.png",
+      "organizer": "",
+      "description": {
+        "pt": "O Museu Aeroespacial recebe uma corrida temática de Natal na manhã de 13 de dezembro. A programação inclui corrida de 5 quilômetros e caminhada de 3 quilômetros, permitindo a participação de pessoas com diferentes…"
+      },
+      "tags": [
+        "corrida"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Museu Aeroespacial recebe uma corrida temática de Natal na manhã de 13 de dezembro. A programação inclui corrida de 5 quilômetros e caminhada de 3 quilômetros, permitindo a participação de pessoas com diferentes objetivos esportivos. O encontro acontece no Campo dos Afonsos, em um cenário associado à história da aviação brasileira. A atividade integra o calendário de corridas de rua do fim de ano e combina a prática esportiva com uma experiência em um espaço cultural da cidade. Data: 13/12/2026 Horário: 07h30 Local: Museu Aeroespacial, Campo dos Afonsos, Rio de Janeiro - RJ Informações e ingressos: https://visitrio.com.br/evento/corrida-de-natal-2026-musal/ Imagem: Visit Rio / divulgação do evento Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "ao-ar-livre",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-13-corrida-de-natal-2026-musal",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "title": "Corrida e Caminhada Contos Clássicos — Maui",
+      "start": "2026-12-13T07:30:00-03:00",
+      "end": "2026-12-13T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Parque Madureira, portão 1, Madureira, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/corrida-e-caminhada-contos-classicos-maui",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/2026.829-CORRIDA-E-CAMINHADA-CONTOS-CLASSICOS-MAUI.png",
+      "organizer": "",
+      "description": {
+        "pt": "O Parque Madureira recebe uma edição do Circuito Carioca inspirada na figura de Maui, da tradição polinésia. A programação contempla corrida e caminhada de 7 quilômetros, com largada pela manhã. O evento reúne…"
+      },
+      "tags": [
+        "corrida"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Parque Madureira recebe uma edição do Circuito Carioca inspirada na figura de Maui, da tradição polinésia. A programação contempla corrida e caminhada de 7 quilômetros, com largada pela manhã. O evento reúne atividade física e uma proposta beneficente, com arrecadação de alimentos destinados a projetos sociais. A iniciativa oferece uma opção de lazer e esporte em um dos principais espaços públicos da Zona Norte do Rio de Janeiro. Data: 13/12/2026 Horário: 07h30 Local: Parque Madureira, portão 1, Madureira, Rio de Janeiro - RJ Informações e ingressos: https://visitrio.com.br/evento/corrida-e-caminhada-contos-classicos-maui/ Imagem: Visit Rio / divulgação do evento Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "ao-ar-livre",
+      "bairro": "Madureira",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-13-corrida-e-caminhada-contos-classicos-maui",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "title": "Feijoada do Rival com Ito Melodia no Teatro Rival Petrobras",
+      "start": "2026-12-13T13:00:00-03:00",
+      "end": "2026-12-13T17:30:00-03:00",
+      "time_known": true,
+      "venue": "Teatro Rival Petrobras, Rua Álvaro Alvim, 33/37, Centro, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/feijoada-do-rival-com-ito-melodia-no-teatro-rival-petrobras",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/12-13-26-Feijoada-do-Rival2-feed-720x720.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A Feijoada do Rival reúne gastronomia e música ao vivo em uma tarde comandada por Ito Melodia. O intérprete, conhecido por sua atuação no carnaval carioca, conduz uma roda que aproxima o público de sambas de diferentes…"
+      },
+      "tags": [
+        "shows",
+        "festa-popular",
+        "intimo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Feijoada do Rival reúne gastronomia e música ao vivo em uma tarde comandada por Ito Melodia. O intérprete, conhecido por sua atuação no carnaval carioca, conduz uma roda que aproxima o público de sambas de diferentes épocas. A seleção musical inclui sambas-enredo, composições do próprio artista e obras consagradas do gênero. O ingresso anunciado pelo teatro contempla tanto a apresentação quanto a feijoada, fazendo do encontro uma alternativa de lazer para o domingo no Centro do Rio de Janeiro. Data: 13/12/2026 Horário: 13:00 a 17:30 Local: Teatro Rival Petrobras, Rua Álvaro Alvim, 33/37, Centro, Rio de Janeiro - RJ Ingressos: Consulte os valores na bilheteria oficial. Classificação indicativa: 18 anos. Ingressos e informações: https://bileto.sympla.com.br/event/129957 Imagem: divulgação / Teatro Rival Petrobras Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-13-feijoada-do-rival-com-ito-melodia-no-teatro-riva",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-06"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ],
+      "capacidade": 400
+    },
+    {
+      "title": "Piquenique Poliglota na Quinta da Boa Vista",
+      "start": "2026-12-13T14:00:00-03:00",
+      "end": "2026-12-13T17:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://www.meetup.com/clubepoliglotarj/events/317593581",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Clube Poliglota Rio de Janeiro 🌍 Picnic Poliglota RJ 🧺 Que tal praticar idiomas, conhecer pessoas novas e aproveitar uma tarde ao ar livre? O Clube Poliglota RJ convida você para mais uma edição do nosso Picnic…"
+      },
+      "tags": [
+        "idiomas"
+      ],
+      "status": "confirmado",
+      "categoria": "comunidades",
+      "idioma": "multi",
+      "bairro": "São Cristóvão",
+      "descricao_completa": "Clube Poliglota Rio de Janeiro\n🌍 Picnic Poliglota RJ 🧺\n\nQue tal praticar idiomas, conhecer pessoas novas e aproveitar uma tarde ao ar livre?\n\nO Clube Poliglota RJ convida você para mais uma edição do nosso Picnic Poliglota, desta vez na Quinta da Boa Vista!\n\nA proposta é reunir pessoas interessadas em idiomas para conversar, trocar experiências e fazer novas amizades em um ambiente descontraído.\n\nOs idiomas mais praticados são inglês, espanhol e francês, mas todos os idiomas são bem-vindos!\n\n📅 Domingo, 6 de dezembro de 2026\n⏰ Das 14h às 17h\n📍 Quinta da Boa Vista, São Cristóvão, Rio de Janeiro\n🎟️ Evento totalmente gratuito!\n\n🧺 O que levar?\n\n• Algo para comer ou beber e compartilhar.\n• Uma canga ou toalha para sentar na grama.\n• Disposição para conversar e praticar idiomas!\n\n🌎 Preciso falar outro idioma fluentemente?\n\nNão! Todos os níveis são bem-vindos, inclusive iniciantes.\n\nO objetivo é praticar idiomas de maneira natural, sem pressão e sem medo de cometer erros.\n\nEsperamos vocês na Quinta da Boa Vista!",
+      "source": "Meetup · Clube Poliglota RJ",
+      "fonte": "meetup:clubepoliglotarj",
+      "via": "feed",
+      "id": "2026-12-06-piquenique-poliglota-na-quinta-da-boa-vista",
+      "added": "2026-11-27",
+      "vistos": [
+        {
+          "fonte": "meetup:clubepoliglotarj",
+          "via": "feed",
+          "data": "2026-11-27"
+        }
+      ],
+      "historico": [
+        {
+          "campo": "start",
+          "antes": "2026-12-06T14:00:00-03:00",
+          "depois": "2026-12-13T14:00:00-03:00",
+          "fonte": "meetup:clubepoliglotarj",
+          "data": "2026-12-06",
+          "aplicado": true
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-06T17:00:00-03:00",
+          "depois": "2026-12-13T17:00:00-03:00",
+          "fonte": "meetup:clubepoliglotarj",
+          "data": "2026-12-06",
+          "aplicado": true
+        }
+      ]
     },
     {
       "title": "Barko Abrindo o Verão leva baile funk e techno à Marina da Glória",
@@ -11935,6 +13946,84 @@
       ]
     },
     {
+      "title": "Fausto Fawcett apresenta o show Animakina",
+      "start": "2026-12-15T19:00:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Tijuca",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 15 (inteira) · R$ 7,50 (meia) · R$ 10,50 (comerciário)"
+      },
+      "registration": "ingresso",
+      "url": "https://www.sescrio.org.br/programacao/cultura/sesc-teresopolis-fausto-fawcett/#show-sesc-tijuca-2026-12-15",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/07/Fausto-Fawcett-Em-Animakina-scaled.jpg",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Show no Sesc Tijuca."
+      },
+      "tags": [
+        "shows",
+        "intimo"
+      ],
+      "categoria": "shows",
+      "status": "confirmado",
+      "bairro": "Tijuca",
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-15-fausto-fawcett-apresenta-o-show-animakina",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ],
+      "capacidade": 400
+    },
+    {
+      "title": "Apresentação da Turma de Canto e Coral de 2026",
+      "start": "2026-12-16T11:00:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Botafogo – Biblioteca Machado de Assis",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://www.sescrio.org.br/programacao/cultura/apresentacao-da-turma-de-canto-e-coral-de-2026/#show-sesc-botafogo-biblioteca-machado-de-assis-2026-12-16",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/11/coral-corais-canto-scaled.jpeg",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Show no Sesc Botafogo – Biblioteca Machado de Assis."
+      },
+      "tags": [
+        "shows"
+      ],
+      "categoria": "shows",
+      "status": "confirmado",
+      "bairro": "Botafogo",
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-16-apresentacao-da-turma-de-canto-e-coral-de-2026",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
       "title": "Mundo Lingo Rio - Botafogo",
       "start": "2026-12-17T19:00:00-03:00",
       "end": "2026-12-18T05:00:00-03:00",
@@ -12071,6 +14160,49 @@
           "data": "2026-11-30"
         }
       ]
+    },
+    {
+      "title": "Mariroots — Só Pedrada na Fundição Progresso",
+      "start": "2026-12-18T20:00:00-03:00",
+      "end": "2026-12-19T02:00:00-03:00",
+      "time_known": true,
+      "venue": "Fundição Progresso, Rua dos Arcos, 24, Lapa, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 30"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/mariroots-so-pedrada-na-fundicao-progresso",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/IMG_1319_kv2caf.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O projeto Mariroots realiza uma edição de Só Pedrada com programação voltada ao forró e às tradições musicais brasileiras. O encontro reúne Marimelo Big Band, Anastácia e DJ Black Caboclo em uma noite que também prevê…"
+      },
+      "tags": [
+        "shows",
+        "forro",
+        "grande"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O projeto Mariroots realiza uma edição de Só Pedrada com programação voltada ao forró e às tradições musicais brasileiras. O encontro reúne Marimelo Big Band, Anastácia e DJ Black Caboclo em uma noite que também prevê aula de Forró de Rua. A proposta associa música ao vivo e dança, aproximando públicos de diferentes gerações na Fundição Progresso. Data: 18/12/2026 a 19/12/2026 Horário: 20h às 2h. Local: Fundição Progresso, Rua dos Arcos, 24, Lapa, Rio de Janeiro - RJ Ingressos: A partir de R$ 30, conforme lote. Classificação indicativa: 18 anos. Informações e ingressos: https://shotgun.live/pt-br/events/mariroots-so-pedrada-na-fundicao-18-12 Imagem: Cartaz oficial / Shotgun Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Lapa",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-18-mariroots-so-pedrada-na-fundicao-progresso",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ],
+      "capacidade": 5000
     },
     {
       "title": "In Da Club com Victor Ruiz",
@@ -12350,6 +14482,138 @@
       }
     },
     {
+      "title": "Identidade — espetáculo de música e dança flamenca no Teatro Rival Petrobras",
+      "start": "2026-12-19T19:00:00-03:00",
+      "end": "2026-12-19T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Teatro Rival Petrobras, Rua Álvaro Alvim, 33/37, Centro, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/identidade-espetaculo-de-musica-e-danca-flamenca-no-teatro-rival-petrobras",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/12-19-26-Casa-Flamenca5-feed-710x720.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A Casa Flamenca Brasil apresenta Identidade, espetáculo de dança e música que investiga a expressão individual por meio do flamenco. Interpretada pelos alunos da escola, a montagem parte da relação entre pertencimento,…"
+      },
+      "tags": [
+        "shows",
+        "intimo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Casa Flamenca Brasil apresenta Identidade, espetáculo de dança e música que investiga a expressão individual por meio do flamenco. Interpretada pelos alunos da escola, a montagem parte da relação entre pertencimento, liberdade e a descoberta de uma voz própria. A linguagem corporal e a música estabelecem o fio condutor da apresentação, que valoriza diferentes maneiras de interpretar uma tradição artística compartilhada. A programação de dança ocupa o Teatro Rival Petrobras em um sábado de dezembro. Data: 19/12/2026 Horário: 19:00 Local: Teatro Rival Petrobras, Rua Álvaro Alvim, 33/37, Centro, Rio de Janeiro - RJ Ingressos: Consulte os valores na bilheteria oficial. Classificação indicativa: 18 anos. Ingressos e informações: https://bileto.sympla.com.br/event/128965 Imagem: divulgação / Teatro Rival Petrobras Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-19-identidade-espetaculo-de-musica-e-danca-flamenca",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ],
+      "capacidade": 400
+    },
+    {
+      "title": "Festa PLOC — Anos 80 na Brava Arena Jockey",
+      "start": "2026-12-19T20:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Brava Arena Jockey, Praça Santos Dumont, 31, Lagoa, Rio de Janeiro - RJ, 22470-060",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/festa-ploc-anos-80-na-brava-arena-jockey",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/ac623aa8-8ebc-4736-9fdf-df164e78b285-baj26kidticketmasterfestaploc-1.gif",
+      "organizer": "",
+      "description": {
+        "pt": "A Festa PLOC ocupa a Brava Arena Jockey em 19 de dezembro, com uma edição dedicada à memória musical dos anos 1980. A celebração, que completa 22 anos de trajetória segundo a divulgação da Riotur, integra o calendário…"
+      },
+      "tags": [
+        "festa-popular",
+        "grande"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Festa PLOC ocupa a Brava Arena Jockey em 19 de dezembro, com uma edição dedicada à memória musical dos anos 1980. A celebração, que completa 22 anos de trajetória segundo a divulgação da Riotur, integra o calendário de eventos de fim de ano no Rio. A proposta aproxima diferentes gerações em torno da cultura pop, das pistas de dança e das músicas que marcaram uma época. O evento é uma alternativa para quem procura programação noturna no último fim de semana antes do Natal. A relação completa de atrações deve ser consultada nos canais oficiais, uma vez que a página de ingressos não confirma todo o line-up. O público poderá acessar o espaço a partir das 18h, com início anunciado para as 20h. Data: 19/12/2026 Horário: 20h (abertura dos portões às 18h) Classificação indicativa: 16 anos Local: Brava Arena Jockey, Praça Santos Dumont, 31, Lagoa, Rio de Janeiro - RJ, 22470-060 Organização: Brava Arena Jockey Ingressos e informações: https://www.ticketmaster.com.br/event/festa-ploc-brava-arena-jockey Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Lagoa",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-19-festa-ploc-anos-80-na-brava-arena-jockey",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ],
+      "capacidade": 7000,
+      "resumo": {
+        "pt": "Festa PLOC, edição dedicada às músicas dos anos 1980, na Brava Arena Jockey (Lagoa, Rio de Janeiro), em 19/12/2026, às 20h, com portões às 18h. Para quem busca programação noturna no fim de ano, com classificação indicativa de 16 anos.",
+        "en": "PLOC Party, an edition dedicated to 1980s music, at Brava Arena Jockey (Lagoa, Rio de Janeiro) on 19/12/2026, starting at 8pm, with gates opening at 6pm. Suitable for ages 16 and up; a night-life option for the end of the year.",
+        "es": "Fiesta PLOC, edición dedicada a la música de los años 80, en Brava Arena Jockey (Lagoa, Río de Janeiro), el 19/12/2026, a las 20h, con apertura de puertas a las 18h. Clasificación indicativa de 16 años."
+      }
+    },
+    {
+      "title": "Barão Vermelho — Do Tamanho da Vida no Circo Voador",
+      "start": "2026-12-19T20:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Circo Voador, Rua dos Arcos, s/n, Lapa, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/barao-vermelho-do-tamanho-da-vida-no-circo-voador",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/BARAOVERMELHO-CIRCOVOADOR-EVENTIM-PROFILE-V2.png",
+      "organizer": "",
+      "description": {
+        "pt": "O Barão Vermelho volta ao Circo Voador para uma apresentação de fim de ano com o show Do Tamanho da Vida. A banda carioca reúne clássicos que marcaram a história do rock nacional e músicas de fases mais recentes de sua…"
+      },
+      "tags": [
+        "shows",
+        "rock",
+        "medio"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Barão Vermelho volta ao Circo Voador para uma apresentação de fim de ano com o show Do Tamanho da Vida. A banda carioca reúne clássicos que marcaram a história do rock nacional e músicas de fases mais recentes de sua trajetória. O repertório anunciado inclui Bete Balanço, Por Você e Pro Dia Nascer Feliz, canções que atravessaram gerações de ouvintes. O encontro na Lapa mantém a tradição das apresentações do grupo no espaço durante a programação de dezembro. Data: 19/12/2026 Horário: 20h (horário anunciado pela bilheteria; abertura dos portões, quando aplicável). Local: Circo Voador, Rua dos Arcos, s/n, Lapa, Rio de Janeiro - RJ Ingressos: Consulte a bilheteria oficial. Informações e ingressos: https://www.eventim.com.br/event/barao-vermelho-no-circo-voador-circo-voador-22044320/ Imagem: Eventim / Circo Voador Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Lapa",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-19-barao-vermelho-do-tamanho-da-vida-no-circo-voado",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ],
+      "capacidade": 2500
+    },
+    {
       "title": "Love Sessions Festival 2026",
       "start": "2026-12-19T21:00:00-03:00",
       "time_known": true,
@@ -12398,6 +14662,136 @@
         "en": "Love Sessions Festival 2026 is an electronic music festival running from 9 pm to 7 am, featuring Dubdogz, Illuzione, Omiki, Vitor Lou, Liu, Pandora, Benan and Ashiba.",
         "es": "Love Sessions Festival 2026 es un festival de música electrónica de 21:00 a 7:00, con Dubdogz, Illuzione, Omiki, Vitor Lou, Liu, Pandora, Benan y Ashiba."
       }
+    },
+    {
+      "title": "ConeCrewDiretoria — 20 anos na Fundição Progresso",
+      "start": "2026-12-19T21:00:00-03:00",
+      "end": "2026-12-20T02:00:00-03:00",
+      "time_known": true,
+      "venue": "Fundição Progresso, Rua dos Arcos, 24, Lapa, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 140"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/conecrewdiretoria-20-anos-na-fundicao-progresso",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/shotgun_cone_1920x1080_copiar_aeej9k.png",
+      "organizer": "",
+      "description": {
+        "pt": "A ConeCrewDiretoria comemora duas décadas de trajetória com um show na Fundição Progresso. O grupo carioca, ligado à expansão do rap independente brasileiro, reúne fãs de diferentes fases de sua produção musical em uma…"
+      },
+      "tags": [
+        "shows",
+        "hiphop",
+        "grande"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A ConeCrewDiretoria comemora duas décadas de trajetória com um show na Fundição Progresso. O grupo carioca, ligado à expansão do rap independente brasileiro, reúne fãs de diferentes fases de sua produção musical em uma noite de celebração na Lapa. A apresentação integra o calendário de grandes shows de dezembro. A bilheteria prevê modalidade solidária condicionada à entrega de alimento. Data: 19/12/2026 a 20/12/2026 Horário: 21h às 2h. Local: Fundição Progresso, Rua dos Arcos, 24, Lapa, Rio de Janeiro - RJ Ingressos: A partir de R$ 140, conforme lote. Classificação indicativa: 18 anos. Ingresso solidário mediante doação de 1 kg de alimento, conforme regras da bilheteria. Informações e ingressos: https://shotgun.live/pt-br/events/conecrew-20anos-na-fundicao Imagem: Cartaz oficial / Shotgun Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Lapa",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-19-conecrewdiretoria-20-anos-na-fundicao-progresso",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ],
+      "capacidade": 5000
+    },
+    {
+      "title": "Noise Democracy — Dina Summer e Local Suicide",
+      "start": "2026-12-19T23:00:00-03:00",
+      "end": "2026-12-20T06:00:00-03:00",
+      "time_known": true,
+      "venue": "Clube dos Democráticos, Rua Riachuelo, 91, Lapa, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 60"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/noise-democracy-dina-summer-e-local-suicide",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/shotgun_bautt2.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A Noise Democracy recebe Dina Summer em apresentação ao vivo e Local Suicide em DJ set, além de artistas da Subterrânea. O projeto berlinense Dina Summer aproxima referências de synthpop, new wave e italo disco da…"
+      },
+      "tags": [
+        "eletronica",
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Noise Democracy recebe Dina Summer em apresentação ao vivo e Local Suicide em DJ set, além de artistas da Subterrânea. O projeto berlinense Dina Summer aproxima referências de synthpop, new wave e italo disco da música eletrônica contemporânea. A edição no Clube dos Democráticos leva essas sonoridades à pista da Lapa, em uma programação que se estende pela madrugada. Data: 19/12/2026 a 20/12/2026 Horário: 23h às 6h. Local: Clube dos Democráticos, Rua Riachuelo, 91, Lapa, Rio de Janeiro - RJ Ingressos: A partir de R$ 60, conforme lote. Informações e ingressos: https://shotgun.live/pt-br/events/noise-democracy-dina-summer-live-local-suicide-dj-set Imagem: Cartaz oficial / Shotgun Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Lapa",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-19-noise-democracy-dina-summer-e-local-suicide",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ],
+      "resumo": {
+        "pt": "Noise Democracy traz Dina Summer ao vivo e Local Suicide em DJ set, com artistas da Subterrânea, no Clube dos Democráticos (Lapa, Rio de Janeiro), de 19 a 20/12/2026, das 23h às 6h. Ingressos a partir de R$ 60, conforme lote.",
+        "en": "Noise Democracy brings Berlin-based Dina Summer live and Local Suicide on DJ set, with Subterrânea artists, at Clube dos Democráticos in Lapa, Rio de Janeiro, on Dec 19–20, 2026, 11pm to 6am. Tickets from R$ 60, depending on batch.",
+        "es": "Noise Democracy presenta a Dina Summer en vivo y a Local Suicide en DJ set, con artistas de Subterrânea, en Clube dos Democráticos (Lapa, Río de Janeiro), del 19 al 20/12/2026, de 23h a 6h. Entradas desde R$ 60, según lote."
+      }
+    },
+    {
+      "title": "Circuito RJ 2026 — 3ª etapa Funk",
+      "start": "2026-12-20T06:30:00-03:00",
+      "end": "2026-12-20T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Aterro do Flamengo, Monumento aos Pracinhas, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/circuito-rj-2026-3a-etapa-funk",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/2026.828-CIRCUITO-RJ-2026-3-etapa.png",
+      "organizer": "",
+      "description": {
+        "pt": "O Circuito RJ realiza sua terceira etapa de 2026 no Aterro do Flamengo. A prova oferece percursos de 5 e 10 quilômetros com largada na região do Monumento aos Pracinhas. Organizada pela CPR Eventos e Produções, a…"
+      },
+      "tags": [
+        "funk",
+        "eletronica"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Circuito RJ realiza sua terceira etapa de 2026 no Aterro do Flamengo. A prova oferece percursos de 5 e 10 quilômetros com largada na região do Monumento aos Pracinhas. Organizada pela CPR Eventos e Produções, a competição prevê cronometragem eletrônica, medalhas para os concluintes e classificação por faixa etária e resultado geral. A prova integra a programação esportiva de dezembro no Rio, com informações de inscrição e regulamento disponíveis nos canais da organização. Data: 20/12/2026 Horário: 06h30 Local: Aterro do Flamengo, Monumento aos Pracinhas, Rio de Janeiro - RJ Informações e ingressos: https://visitrio.com.br/evento/circuito-rj-2026-3a-etapa/ Imagem: Visit Rio / divulgação do evento Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Flamengo",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-20-circuito-rj-2026-3a-etapa-funk",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ]
     },
     {
       "title": "Rodrigo Teaser - Tributo ao Rei do Pop - Data Extra 2",
@@ -12816,7 +15210,10 @@
         "pt": "Encontro de corrida do Meetup Corrida Rio de Janeiro na Quinta da Boa Vista, com percurso de 7 km passando por dois cartões-postais da cidade, a Quinta da Boa Vista e o Maracanã. O terreno é arborizado e tem variações de inclinação.",
         "en": "Running meetup by Meetup Corrida Rio de Janeiro at Quinta da Boa Vista, with a 7 km route past two city landmarks, Quinta da Boa Vista and Maracanã. The park is wooded and has varied terrain slopes.",
         "es": "Encuentro de running del Meetup Corrida Rio de Janeiro en la Quinta da Boa Vista, con un recorrido de 7 km que pasa por dos postales de la ciudad, la Quinta da Boa Vista y el Maracanã. El parque es arbolado y tiene desniveles variados."
-      }
+      },
+      "urls": [
+        "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/317722329"
+      ]
     },
     {
       "title": "Founders Running Club :: Rio de Janeiro",
@@ -12951,7 +15348,10 @@
         "pt": "Evento \"Vivo Social Clube\" no Arte Viva Atelier, com música, dança e poesia, unidos a sabores e saberes do Arte Viva Gourmet. A proposta é brincar, conhecer-se e se divertir, com conteúdos multimídia que estimulam a criatividade.",
         "en": "\"Vivo Social Clube\" at Arte Viva Atelier, with music, dance and poetry, paired with flavors and knowledge from Arte Viva Gourmet. It aims to encourage play, self-discovery and fun, with multimedia content that sparks creativity.",
         "es": "\"Vivo Social Clube\" en Arte Viva Atelier, con música, danza y poesía, junto a sabores y saberes de Arte Viva Gourmet. Busca fomentar el juego, el autoconocimiento y la diversión, con contenido multimedia que estimula la creatividad."
-      }
+      },
+      "urls": [
+        "https://www.meetup.com/arte-viva-atelier/events/317727267"
+      ]
     },
     {
       "title": "Patrice Bäumel",
@@ -14938,6 +17338,45 @@
       "id": "2027-02-08-baile-da-syon-carnaval"
     },
     {
+      "title": "Conversas com a Terra",
+      "start": "2027-02-14T19:00:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Madureira",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://www.sescrio.org.br/programacao/cultura/conversas-com-a-terra/#show-sesc-madureira-2027-02-14",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/10/Maos-que-Cultivam-Transformacao-scaled.jpeg",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Exposição no Sesc Madureira."
+      },
+      "tags": [
+        "exposicoes"
+      ],
+      "categoria": "cultura",
+      "status": "confirmado",
+      "bairro": "Madureira",
+      "idade_minima": 18,
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2027-02-14-conversas-com-a-terra",
+      "added": "2026-12-04",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
       "title": "Jack Johnson - SURFILMUSIC Tour",
       "start": "2027-02-16T21:00:00-03:00",
       "end": "2027-02-16T23:00:00-03:00",
@@ -15425,751 +17864,6 @@
         "en": "A-Front: Love Songs is a Valentine's Day-themed party at Baiúca DJBar in Santo Cristo, Rio de Janeiro, on Saturday, June 12, 2027, starting at 6 PM. It mixes R&B, hip hop and pop, with EFFY on the lineup.",
         "es": "A-Front: Love Songs es una fiesta con ambiente de Día de los Enamorados en el Baiúca DJBar, en Santo Cristo, Río de Janeiro, el sábado 12 de junio de 2027, a las 18 h. Mezcla R&B, hip hop y pop, con EFFY en el lineup."
       }
-    },
-    {
-      "title": "Maestro Selvagem",
-      "start": "2026-12-04T15:00:00-03:00",
-      "end": "2026-12-04T16:00:00-03:00",
-      "time_known": true,
-      "venue": "Sesc Madureira",
-      "address": null,
-      "city": "Rio de Janeiro",
-      "format": "presencial",
-      "cost": {
-        "type": "pago",
-        "text": "R$ 15 (inteira) · R$ 7,50 (meia)"
-      },
-      "registration": "ingresso",
-      "url": "https://www.sescrio.org.br/programacao/cultura/maestro-selvagem/#show-sesc-madureira-2026-12-04",
-      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/10/Maestro-Selvagem-scaled.webp",
-      "organizer": "Sesc RJ",
-      "description": {
-        "pt": "Teatro no Sesc Madureira."
-      },
-      "tags": [
-        "teatro"
-      ],
-      "categoria": "cultura",
-      "status": "confirmado",
-      "bairro": "Madureira",
-      "source": "Sesc RJ (município do Rio)",
-      "fonte": "sesc:rio",
-      "via": "feed",
-      "id": "2026-12-04-maestro-selvagem",
-      "added": "2026-12-04",
-      "vistos": [
-        {
-          "fonte": "sesc:rio",
-          "via": "feed",
-          "data": "2026-12-04"
-        }
-      ]
-    },
-    {
-      "title": "La strada – Os que Vieram Antes de Nós",
-      "start": "2026-12-04T18:00:00-03:00",
-      "end": "2026-12-06",
-      "time_known": true,
-      "venue": "Sesc Tijuca",
-      "address": null,
-      "city": "Rio de Janeiro",
-      "format": "presencial",
-      "cost": {
-        "type": "gratis",
-        "text": "Grátis"
-      },
-      "registration": "livre",
-      "url": "https://www.sescrio.org.br/programacao/cultura/la-strada-os-que-vieram-antes-de-nos/#show-sesc-tijuca-2026-12-04",
-      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/10/LA-STRADA-creditos-En-La-Barca-Jacuba-Producoes-Artisticas-scaled.jpg",
-      "organizer": "Sesc RJ",
-      "description": {
-        "pt": "Teatro no Sesc Tijuca."
-      },
-      "tags": [
-        "teatro"
-      ],
-      "categoria": "cultura",
-      "status": "confirmado",
-      "bairro": "Tijuca",
-      "source": "Sesc RJ (município do Rio)",
-      "fonte": "sesc:rio",
-      "via": "feed",
-      "id": "2026-12-04-la-strada-os-que-vieram-antes-de-nos",
-      "added": "2026-12-04",
-      "vistos": [
-        {
-          "fonte": "sesc:rio",
-          "via": "feed",
-          "data": "2026-12-04"
-        }
-      ]
-    },
-    {
-      "title": "Pororoca",
-      "start": "2026-12-04T19:00:00-03:00",
-      "end": "2026-12-06T18:30:00-03:00",
-      "time_known": true,
-      "venue": "Sesc Ginástico",
-      "address": null,
-      "city": "Rio de Janeiro",
-      "format": "presencial",
-      "cost": {
-        "type": "pago",
-        "text": "R$ 50 (inteira) · R$ 25 (meia) · R$ 15 (comerciário)"
-      },
-      "registration": "ingresso",
-      "url": "https://www.sescrio.org.br/programacao/cultura/pororoca/#show-sesc-ginastico-2026-12-04",
-      "image": "https://sescrio.org.br/wp-content/uploads/2026/10/Pororoca-scaled.webp",
-      "organizer": "Sesc RJ",
-      "description": {
-        "pt": "Teatro no Sesc Ginástico."
-      },
-      "tags": [
-        "teatro"
-      ],
-      "categoria": "cultura",
-      "status": "confirmado",
-      "bairro": "Centro",
-      "source": "Sesc RJ (município do Rio)",
-      "fonte": "sesc:rio",
-      "via": "feed",
-      "id": "2026-12-04-pororoca",
-      "added": "2026-12-04",
-      "vistos": [
-        {
-          "fonte": "sesc:rio",
-          "via": "feed",
-          "data": "2026-12-04"
-        }
-      ]
-    },
-    {
-      "title": "Espetáculo “À[e]spera”",
-      "start": "2026-12-04T19:00:00-03:00",
-      "end": "2026-12-06T17:50:00-03:00",
-      "time_known": true,
-      "venue": "Sesc Copacabana",
-      "address": null,
-      "city": "Rio de Janeiro",
-      "format": "presencial",
-      "cost": {
-        "type": "pago",
-        "text": "R$ 40 (inteira) · R$ 20 (meia) · R$ 28 (comerciário)"
-      },
-      "registration": "ingresso",
-      "url": "https://www.sescrio.org.br/programacao/cultura/espetaculo-aespera/#show-sesc-copacabana-2026-12-04",
-      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/11/Aespera-scaled.webp",
-      "organizer": "Sesc RJ",
-      "description": {
-        "pt": "Teatro no Sesc Copacabana."
-      },
-      "tags": [
-        "teatro"
-      ],
-      "categoria": "cultura",
-      "status": "confirmado",
-      "bairro": "Copacabana",
-      "idade_minima": 18,
-      "source": "Sesc RJ (município do Rio)",
-      "fonte": "sesc:rio",
-      "via": "feed",
-      "id": "2026-12-04-espetaculo-a-e-spera",
-      "added": "2026-12-04",
-      "vistos": [
-        {
-          "fonte": "sesc:rio",
-          "via": "feed",
-          "data": "2026-12-04"
-        }
-      ]
-    },
-    {
-      "title": "Espetáculo “{FÉ}STA”",
-      "start": "2026-12-04T20:00:00-03:00",
-      "end": "2026-12-06T19:15:00-03:00",
-      "time_known": true,
-      "venue": "Sesc Copacabana",
-      "address": null,
-      "city": "Rio de Janeiro",
-      "format": "presencial",
-      "cost": {
-        "type": "pago",
-        "text": "R$ 40 (inteira) · R$ 20 (meia) · R$ 28 (comerciário)"
-      },
-      "registration": "ingresso",
-      "url": "https://www.sescrio.org.br/programacao/cultura/espetaculo-festa/#show-sesc-copacabana-2026-12-04",
-      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/11/FEsta-scaled.webp",
-      "organizer": "Sesc RJ",
-      "description": {
-        "pt": "Teatro no Sesc Copacabana."
-      },
-      "tags": [
-        "teatro"
-      ],
-      "categoria": "cultura",
-      "status": "confirmado",
-      "bairro": "Copacabana",
-      "source": "Sesc RJ (município do Rio)",
-      "fonte": "sesc:rio",
-      "via": "feed",
-      "id": "2026-12-04-espetaculo-fe-sta",
-      "added": "2026-12-04",
-      "vistos": [
-        {
-          "fonte": "sesc:rio",
-          "via": "feed",
-          "data": "2026-12-04"
-        }
-      ]
-    },
-    {
-      "title": "A Solidão do Feio",
-      "start": "2026-12-04T20:30:00-03:00",
-      "end": "2026-12-06T20:20:00-03:00",
-      "time_known": true,
-      "venue": "Sesc Copacabana",
-      "address": null,
-      "city": "Rio de Janeiro",
-      "format": "presencial",
-      "cost": {
-        "type": "pago",
-        "text": "R$ 40 (inteira) · R$ 20 (meia) · R$ 28 (comerciário)"
-      },
-      "registration": "ingresso",
-      "url": "https://www.sescrio.org.br/programacao/cultura/a-solidao-do-feio/#show-sesc-copacabana-2026-12-04",
-      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/11/A-solidao-do-feio-scaled.webp",
-      "organizer": "Sesc RJ",
-      "description": {
-        "pt": "Teatro no Sesc Copacabana."
-      },
-      "tags": [
-        "teatro"
-      ],
-      "categoria": "cultura",
-      "status": "confirmado",
-      "bairro": "Copacabana",
-      "source": "Sesc RJ (município do Rio)",
-      "fonte": "sesc:rio",
-      "via": "feed",
-      "id": "2026-12-04-a-solidao-do-feio",
-      "added": "2026-12-04",
-      "vistos": [
-        {
-          "fonte": "sesc:rio",
-          "via": "feed",
-          "data": "2026-12-04"
-        }
-      ]
-    },
-    {
-      "title": "Apresentação de dança livre e ballet",
-      "start": "2026-12-05T15:00:00-03:00",
-      "end": "2026-12-05T16:00:00-03:00",
-      "time_known": true,
-      "venue": "Sesc Madureira",
-      "address": null,
-      "city": "Rio de Janeiro",
-      "format": "presencial",
-      "cost": {
-        "type": "gratis",
-        "text": "Grátis"
-      },
-      "registration": "livre",
-      "url": "https://www.sescrio.org.br/programacao/cultura/apresentacao-de-danca-livre-e-ballet/#show-sesc-madureira-2026-12-05",
-      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/02/ballet.jpg",
-      "organizer": "Sesc RJ",
-      "description": {
-        "pt": "Espetáculo de dança no Sesc Madureira."
-      },
-      "tags": [
-        "arte"
-      ],
-      "categoria": "cultura",
-      "status": "confirmado",
-      "bairro": "Madureira",
-      "source": "Sesc RJ (município do Rio)",
-      "fonte": "sesc:rio",
-      "via": "feed",
-      "id": "2026-12-05-apresentacao-de-danca-livre-e-ballet",
-      "added": "2026-12-04",
-      "vistos": [
-        {
-          "fonte": "sesc:rio",
-          "via": "feed",
-          "data": "2026-12-04"
-        }
-      ]
-    },
-    {
-      "title": "Cadê o Sobrevento?",
-      "start": "2026-12-05T16:00:00-03:00",
-      "end": "2026-12-06T17:16:00-03:00",
-      "time_known": true,
-      "venue": "Sesc Tijuca",
-      "address": null,
-      "city": "Rio de Janeiro",
-      "format": "presencial",
-      "cost": {
-        "type": "pago",
-        "text": "R$ 20 (inteira) · R$ 10 (meia)"
-      },
-      "registration": "ingresso",
-      "url": "https://www.sescrio.org.br/programacao/vem-viver/cade-o-sobrevento/#show-sesc-tijuca-2026-12-05",
-      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/10/Cade-o-sobrevento-scaled.webp",
-      "organizer": "Sesc RJ",
-      "description": {
-        "pt": "Teatro no Sesc Tijuca."
-      },
-      "tags": [
-        "teatro"
-      ],
-      "categoria": "cultura",
-      "status": "confirmado",
-      "bairro": "Tijuca",
-      "source": "Sesc RJ (município do Rio)",
-      "fonte": "sesc:rio",
-      "via": "feed",
-      "id": "2026-12-05-cade-o-sobrevento",
-      "added": "2026-12-04",
-      "vistos": [
-        {
-          "fonte": "sesc:rio",
-          "via": "feed",
-          "data": "2026-12-04"
-        }
-      ]
-    },
-    {
-      "title": "Catumbi 27",
-      "start": "2026-12-06T14:00:00-03:00",
-      "end": "2026-12-06T15:00:00-03:00",
-      "time_known": true,
-      "venue": "Sesc Madureira",
-      "address": null,
-      "city": "Rio de Janeiro",
-      "format": "presencial",
-      "cost": {
-        "type": "pago",
-        "text": "R$ 10 (inteira) · R$ 5 (meia)"
-      },
-      "registration": "ingresso",
-      "url": "https://www.sescrio.org.br/programacao/cultura/catumbi-27/#show-sesc-madureira-2026-12-06",
-      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/08/catumbi-27-scaled.jpg",
-      "organizer": "Sesc RJ",
-      "description": {
-        "pt": "Show no Sesc Madureira."
-      },
-      "tags": [
-        "shows"
-      ],
-      "categoria": "shows",
-      "status": "confirmado",
-      "bairro": "Madureira",
-      "idade_minima": 18,
-      "source": "Sesc RJ (município do Rio)",
-      "fonte": "sesc:rio",
-      "via": "feed",
-      "id": "2026-12-06-catumbi-27",
-      "added": "2026-12-04",
-      "vistos": [
-        {
-          "fonte": "sesc:rio",
-          "via": "feed",
-          "data": "2026-12-04"
-        }
-      ]
-    },
-    {
-      "title": "Show: Padre Omar e Convidado",
-      "start": "2026-12-08T17:00:00-03:00",
-      "end": "2026-12-08T18:10:00-03:00",
-      "time_known": true,
-      "venue": "Sesc Ginástico",
-      "address": null,
-      "city": "Rio de Janeiro",
-      "format": "presencial",
-      "cost": {
-        "type": "gratis",
-        "text": "Grátis"
-      },
-      "registration": "livre",
-      "url": "https://www.sescrio.org.br/programacao/cultura/show-padre-omar-e-convidado/#show-sesc-ginastico-2026-12-08",
-      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/11/Padre-Omar-scaled.webp",
-      "organizer": "Sesc RJ",
-      "description": {
-        "pt": "Show no Sesc Ginástico."
-      },
-      "tags": [
-        "shows",
-        "intimo"
-      ],
-      "categoria": "shows",
-      "status": "confirmado",
-      "bairro": "Centro",
-      "source": "Sesc RJ (município do Rio)",
-      "fonte": "sesc:rio",
-      "via": "feed",
-      "id": "2026-12-08-show-padre-omar-e-convidado",
-      "added": "2026-12-04",
-      "vistos": [
-        {
-          "fonte": "sesc:rio",
-          "via": "feed",
-          "data": "2026-12-04"
-        }
-      ],
-      "capacidade": 500
-    },
-    {
-      "title": "Nama Pariret – Mawaca em cena",
-      "start": "2026-12-08T19:00:00-03:00",
-      "time_known": true,
-      "venue": "Sesc Tijuca",
-      "address": null,
-      "city": "Rio de Janeiro",
-      "format": "presencial",
-      "cost": {
-        "type": "pago",
-        "text": "R$ 15 (inteira) · R$ 7,50 (meia) · R$ 10,50 (comerciário)"
-      },
-      "registration": "ingresso",
-      "url": "https://www.sescrio.org.br/programacao/vem-viver/nama-pariret-mawaca-em-cena/#show-sesc-tijuca-2026-12-08",
-      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/08/Nama-pariret-mawaca-em-cena-scaled.webp",
-      "organizer": "Sesc RJ",
-      "description": {
-        "pt": "Show no Sesc Tijuca."
-      },
-      "tags": [
-        "shows",
-        "intimo"
-      ],
-      "categoria": "shows",
-      "status": "confirmado",
-      "bairro": "Tijuca",
-      "source": "Sesc RJ (município do Rio)",
-      "fonte": "sesc:rio",
-      "via": "feed",
-      "id": "2026-12-08-nama-pariret-mawaca-em-cena",
-      "added": "2026-12-04",
-      "vistos": [
-        {
-          "fonte": "sesc:rio",
-          "via": "feed",
-          "data": "2026-12-04"
-        }
-      ],
-      "capacidade": 400
-    },
-    {
-      "title": "Espetáculo “Nasce uma FrankStella”",
-      "start": "2026-12-09T19:00:00-03:00",
-      "time_known": true,
-      "venue": "Sesc Tijuca",
-      "address": null,
-      "city": "Rio de Janeiro",
-      "format": "presencial",
-      "cost": {
-        "type": "gratis",
-        "text": "Grátis"
-      },
-      "registration": "livre",
-      "url": "https://www.sescrio.org.br/programacao/cultura/espetaculo-nasce-uma-frankstella/#show-sesc-tijuca-2026-12-09",
-      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/11/nasce-uma-frankstella-scaled.jpg",
-      "organizer": "Sesc RJ",
-      "description": {
-        "pt": "Teatro no Sesc Tijuca."
-      },
-      "tags": [
-        "teatro"
-      ],
-      "categoria": "cultura",
-      "status": "confirmado",
-      "bairro": "Tijuca",
-      "source": "Sesc RJ (município do Rio)",
-      "fonte": "sesc:rio",
-      "via": "feed",
-      "id": "2026-12-09-espetaculo-nasce-uma-frankstella",
-      "added": "2026-12-04",
-      "vistos": [
-        {
-          "fonte": "sesc:rio",
-          "via": "feed",
-          "data": "2026-12-04"
-        }
-      ]
-    },
-    {
-      "title": "Espetáculo “À[e]spera”",
-      "start": "2026-12-10T19:00:00-03:00",
-      "end": "2026-12-13T17:50:00-03:00",
-      "time_known": true,
-      "venue": "Sesc Copacabana",
-      "address": null,
-      "city": "Rio de Janeiro",
-      "format": "presencial",
-      "cost": {
-        "type": "pago",
-        "text": "R$ 40 (inteira) · R$ 20 (meia) · R$ 28 (comerciário)"
-      },
-      "registration": "ingresso",
-      "url": "https://www.sescrio.org.br/programacao/cultura/espetaculo-aespera/#show-sesc-copacabana-2026-12-10",
-      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/11/Aespera-scaled.webp",
-      "organizer": "Sesc RJ",
-      "description": {
-        "pt": "Teatro no Sesc Copacabana."
-      },
-      "tags": [
-        "teatro"
-      ],
-      "categoria": "cultura",
-      "status": "confirmado",
-      "bairro": "Copacabana",
-      "idade_minima": 18,
-      "source": "Sesc RJ (município do Rio)",
-      "fonte": "sesc:rio",
-      "via": "feed",
-      "id": "2026-12-10-espetaculo-a-e-spera",
-      "added": "2026-12-04",
-      "vistos": [
-        {
-          "fonte": "sesc:rio",
-          "via": "feed",
-          "data": "2026-12-04"
-        }
-      ]
-    },
-    {
-      "title": "Encontro de Corais",
-      "start": "2026-12-11T17:00:00-03:00",
-      "end": "2026-12-11T20:00:00-03:00",
-      "time_known": true,
-      "venue": "Sesc Cocotá – Biblioteca Euclides da Cunha",
-      "address": null,
-      "city": "Rio de Janeiro",
-      "format": "presencial",
-      "cost": {
-        "type": "gratis",
-        "text": "Grátis"
-      },
-      "registration": "livre",
-      "url": "https://www.sescrio.org.br/programacao/cultura/encontro-de-corais/#show-sesc-cocota-biblioteca-euclides-da-cunha-2026-12-11",
-      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/11/coral-corais-canto-scaled.jpeg",
-      "organizer": "Sesc RJ",
-      "description": {
-        "pt": "Show no Sesc Cocotá – Biblioteca Euclides da Cunha."
-      },
-      "tags": [
-        "shows"
-      ],
-      "categoria": "shows",
-      "status": "confirmado",
-      "bairro": "Ilha do Governador",
-      "source": "Sesc RJ (município do Rio)",
-      "fonte": "sesc:rio",
-      "via": "feed",
-      "id": "2026-12-11-encontro-de-corais",
-      "added": "2026-12-04",
-      "vistos": [
-        {
-          "fonte": "sesc:rio",
-          "via": "feed",
-          "data": "2026-12-04"
-        }
-      ]
-    },
-    {
-      "title": "Música Pulsar: Roberto Menescal e a Bossa Nova",
-      "start": "2026-12-11T19:00:00-03:00",
-      "time_known": true,
-      "venue": "Arte Sesc",
-      "address": null,
-      "city": "Rio de Janeiro",
-      "format": "presencial",
-      "cost": {
-        "type": "gratis",
-        "text": "Grátis"
-      },
-      "registration": "livre",
-      "url": "https://www.sescrio.org.br/programacao/cultura/roberto-menescal-e-a-bossa-nova/#show-arte-sesc-2026-12-11",
-      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/11/Roberto-Menescal-e-a-Bossa-Nova-scaled.webp",
-      "organizer": "Sesc RJ",
-      "description": {
-        "pt": "Show no Arte Sesc."
-      },
-      "tags": [
-        "shows"
-      ],
-      "categoria": "shows",
-      "status": "confirmado",
-      "bairro": "Flamengo",
-      "source": "Sesc RJ (município do Rio)",
-      "fonte": "sesc:rio",
-      "via": "feed",
-      "id": "2026-12-11-musica-pulsar-roberto-menescal-e-a-bossa-nova",
-      "added": "2026-12-04",
-      "vistos": [
-        {
-          "fonte": "sesc:rio",
-          "via": "feed",
-          "data": "2026-12-04"
-        }
-      ]
-    },
-    {
-      "title": "Cadê o Sobrevento?",
-      "start": "2026-12-12T16:00:00-03:00",
-      "end": "2026-12-13T17:16:00-03:00",
-      "time_known": true,
-      "venue": "Sesc Tijuca",
-      "address": null,
-      "city": "Rio de Janeiro",
-      "format": "presencial",
-      "cost": {
-        "type": "pago",
-        "text": "R$ 20 (inteira) · R$ 10 (meia)"
-      },
-      "registration": "ingresso",
-      "url": "https://www.sescrio.org.br/programacao/vem-viver/cade-o-sobrevento/#show-sesc-tijuca-2026-12-12",
-      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/10/Cade-o-sobrevento-scaled.webp",
-      "organizer": "Sesc RJ",
-      "description": {
-        "pt": "Teatro no Sesc Tijuca."
-      },
-      "tags": [
-        "teatro"
-      ],
-      "categoria": "cultura",
-      "status": "confirmado",
-      "bairro": "Tijuca",
-      "source": "Sesc RJ (município do Rio)",
-      "fonte": "sesc:rio",
-      "via": "feed",
-      "id": "2026-12-12-cade-o-sobrevento",
-      "added": "2026-12-04",
-      "vistos": [
-        {
-          "fonte": "sesc:rio",
-          "via": "feed",
-          "data": "2026-12-04"
-        }
-      ]
-    },
-    {
-      "title": "Fausto Fawcett apresenta o show Animakina",
-      "start": "2026-12-15T19:00:00-03:00",
-      "time_known": true,
-      "venue": "Sesc Tijuca",
-      "address": null,
-      "city": "Rio de Janeiro",
-      "format": "presencial",
-      "cost": {
-        "type": "pago",
-        "text": "R$ 15 (inteira) · R$ 7,50 (meia) · R$ 10,50 (comerciário)"
-      },
-      "registration": "ingresso",
-      "url": "https://www.sescrio.org.br/programacao/cultura/sesc-teresopolis-fausto-fawcett/#show-sesc-tijuca-2026-12-15",
-      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/07/Fausto-Fawcett-Em-Animakina-scaled.jpg",
-      "organizer": "Sesc RJ",
-      "description": {
-        "pt": "Show no Sesc Tijuca."
-      },
-      "tags": [
-        "shows",
-        "intimo"
-      ],
-      "categoria": "shows",
-      "status": "confirmado",
-      "bairro": "Tijuca",
-      "source": "Sesc RJ (município do Rio)",
-      "fonte": "sesc:rio",
-      "via": "feed",
-      "id": "2026-12-15-fausto-fawcett-apresenta-o-show-animakina",
-      "added": "2026-12-04",
-      "vistos": [
-        {
-          "fonte": "sesc:rio",
-          "via": "feed",
-          "data": "2026-12-04"
-        }
-      ],
-      "capacidade": 400
-    },
-    {
-      "title": "Apresentação da Turma de Canto e Coral de 2026",
-      "start": "2026-12-16T11:00:00-03:00",
-      "time_known": true,
-      "venue": "Sesc Botafogo – Biblioteca Machado de Assis",
-      "address": null,
-      "city": "Rio de Janeiro",
-      "format": "presencial",
-      "cost": {
-        "type": "gratis",
-        "text": "Grátis"
-      },
-      "registration": "livre",
-      "url": "https://www.sescrio.org.br/programacao/cultura/apresentacao-da-turma-de-canto-e-coral-de-2026/#show-sesc-botafogo-biblioteca-machado-de-assis-2026-12-16",
-      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/11/coral-corais-canto-scaled.jpeg",
-      "organizer": "Sesc RJ",
-      "description": {
-        "pt": "Show no Sesc Botafogo – Biblioteca Machado de Assis."
-      },
-      "tags": [
-        "shows"
-      ],
-      "categoria": "shows",
-      "status": "confirmado",
-      "bairro": "Botafogo",
-      "source": "Sesc RJ (município do Rio)",
-      "fonte": "sesc:rio",
-      "via": "feed",
-      "id": "2026-12-16-apresentacao-da-turma-de-canto-e-coral-de-2026",
-      "added": "2026-12-04",
-      "vistos": [
-        {
-          "fonte": "sesc:rio",
-          "via": "feed",
-          "data": "2026-12-04"
-        }
-      ]
-    },
-    {
-      "title": "Conversas com a Terra",
-      "start": "2027-02-14T19:00:00-03:00",
-      "time_known": true,
-      "venue": "Sesc Madureira",
-      "address": null,
-      "city": "Rio de Janeiro",
-      "format": "presencial",
-      "cost": {
-        "type": "gratis",
-        "text": "Grátis"
-      },
-      "registration": "livre",
-      "url": "https://www.sescrio.org.br/programacao/cultura/conversas-com-a-terra/#show-sesc-madureira-2027-02-14",
-      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/10/Maos-que-Cultivam-Transformacao-scaled.jpeg",
-      "organizer": "Sesc RJ",
-      "description": {
-        "pt": "Exposição no Sesc Madureira."
-      },
-      "tags": [
-        "exposicoes"
-      ],
-      "categoria": "cultura",
-      "status": "confirmado",
-      "bairro": "Madureira",
-      "idade_minima": 18,
-      "source": "Sesc RJ (município do Rio)",
-      "fonte": "sesc:rio",
-      "via": "feed",
-      "id": "2027-02-14-conversas-com-a-terra",
-      "added": "2026-12-04",
-      "vistos": [
-        {
-          "fonte": "sesc:rio",
-          "via": "feed",
-          "data": "2026-12-04"
-        }
-      ]
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "events": [
     {
       "title": "Meu Caminho: Paulo Kaetano apresenta show de música e poesia em São Paulo",
@@ -205,6 +205,38 @@
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-05",
           "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-06",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-06",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-06",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-06",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-06",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-06",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-06",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-06",
+          "aplicado": false
         }
       ]
     },
@@ -325,6 +357,22 @@
           "depois": "2026-12-05",
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-05",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-06",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-06",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-06",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-06",
           "aplicado": false
         }
       ]
@@ -824,6 +872,38 @@
           "depois": "2026-12-06",
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-05",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-05",
+          "depois": "2026-12-07",
+          "fonte": "agendacultural:sp-gratuitos",
+          "data": "2026-12-06",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-05",
+          "depois": "2026-12-07",
+          "fonte": "agendacultural:sp-gratuitos",
+          "data": "2026-12-06",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-05",
+          "depois": "2026-12-07",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-06",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-05",
+          "depois": "2026-12-07",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-06",
           "aplicado": false
         }
       ]
@@ -3081,6 +3161,11 @@
           "fonte": "agendacultural:sp-gratuitos",
           "via": "feed",
           "data": "2026-12-05"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-06"
         }
       ],
       "resumo": {
@@ -3127,6 +3212,11 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-03"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-06"
         }
       ]
     },
@@ -3167,6 +3257,11 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-03"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-06"
         }
       ],
       "capacidade": 4500,
@@ -3213,6 +3308,11 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-04"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-06"
         }
       ],
       "resumo": {
@@ -3260,6 +3360,11 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-04"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-06"
         }
       ]
     },
@@ -3443,6 +3548,11 @@
           "fonte": "agendacultural:sp-gratuitos",
           "via": "feed",
           "data": "2026-12-05"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-06"
         }
       ]
     },
@@ -3683,6 +3793,11 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-04"
+        },
+        {
+          "fonte": "agendacultural:sp-gratuitos",
+          "via": "feed",
+          "data": "2026-12-06"
         }
       ]
     },
@@ -4154,7 +4269,12 @@
           "via": "feed",
           "data": "2026-12-05"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Luna Di apresenta um tributo à chanson francesa em homenagem a Édith Piaf no Blue Note São Paulo, na noite de 18/12/2026, às 22h30. O espetáculo destaca a interpretação vocal e a narrativa das canções.",
+        "en": "Luna Di performs a tribute to French chanson in honor of Édith Piaf at Blue Note São Paulo on the night of 12/18/2026, at 10:30 PM. The show highlights vocal interpretation and the storytelling of the songs.",
+        "es": "Luna Di presenta un homenaje a la chanson francesa en honor a Édith Piaf en Blue Note São Paulo, la noche del 18/12/2026, a las 22:30. El espectáculo destaca la interpretación vocal y la narrativa de las canciones."
+      }
     },
     {
       "title": "Candlelight: Clássicos de Natal",
@@ -4234,6 +4354,11 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-03"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-06"
         }
       ],
       "capacidade": 26000
@@ -4325,6 +4450,173 @@
         }
       ],
       "capacidade": 4500
+    },
+    {
+      "title": "Paulinho Moska toca violões feitos com madeira resgatada do incêndio do Museu Nacional",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time_known": false,
+      "venue": "Blue Note São Paulo, Conjunto Nacional, Avenida Paulista, 2073, 2º andar, Consolação, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/paulinho-moska-toca-violoes-feitos-com-madeira-resgatada-do-incendio-do-museu-nacional",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/08-Site-Blue-Note-SP-400x480px_Moska.webp",
+      "organizer": "",
+      "description": {
+        "pt": "Paulinho Moska apresenta Os Violões Fênix do Museu Nacional, espetáculo que transforma a memória do incêndio de 2018 em uma experiência musical. Os instrumentos foram construídos pelo bombeiro e luthier Davi Lopes…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Paulinho Moska apresenta Os Violões Fênix do Museu Nacional, espetáculo que transforma a memória do incêndio de 2018 em uma experiência musical. Os instrumentos foram construídos pelo bombeiro e luthier Davi Lopes utilizando madeira recuperada do museu. A história também é tema do documentário Fênix: o Voo de Davi, do qual serão exibidos trechos no começo do show. Com os violões, Moska revisita músicas de sua trajetória, incluindo A Seta e o Alvo, Pensando em Você e A Idade do Céu. O projeto aproxima o patrimônio cultural brasileiro da criação artística contemporânea, em duas sessões no Blue Note. SERVIÇO Data e horário: 19/12/2026, às 20h e 22h30; ingressos separados por sessão. Local: Blue Note São Paulo, Conjunto Nacional, Avenida Paulista, 2073, 2º andar, Consolação, São Paulo, SP, Brasil Informações e ingressos: https://bluenotesp.com/shows/paulinho-moska/ Imagem: divulgação da programação oficial. Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Consolação",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-19-paulinho-moska-toca-violoes-feitos-com-madeira-r",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "title": "Tonanni celebra o Natal com tributo a Michael Bublé em São Paulo",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time_known": false,
+      "venue": "Blue Note São Paulo, Conjunto Nacional, Avenida Paulista, 2073, 2º andar, Consolação, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/tonanni-celebra-o-natal-com-tributo-a-michael-buble-em-sao-paulo",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/08-Site-Blue-Note-SP-400x480px_Tonanni.webp",
+      "organizer": "",
+      "description": {
+        "pt": "O especial de Natal de Tonanni no Blue Note homenageia o repertório associado a Michael Bublé. O cantor canadense tornou-se uma referência nas programações de fim de ano ao aproximar a tradição dos standards e dos…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O especial de Natal de Tonanni no Blue Note homenageia o repertório associado a Michael Bublé. O cantor canadense tornou-se uma referência nas programações de fim de ano ao aproximar a tradição dos standards e dos clássicos natalinos de diferentes gerações de ouvintes. O tributo oferece uma opção de música ao vivo no último sábado antes do Natal, no Conjunto Nacional. A seleção exata das canções não está discriminada na programação consultada, mas a proposta anunciada é dedicada ao universo musical do artista. SERVIÇO Data e horário: 19/12/2026, às 20h Local: Blue Note São Paulo, Conjunto Nacional, Avenida Paulista, 2073, 2º andar, Consolação, São Paulo, SP, Brasil Informações e ingressos: https://bluenotesp.com/shows/tonanni-canta-michael-buble/ Imagem: divulgação da programação oficial. Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Consolação",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-19-tonanni-celebra-o-natal-com-tributo-a-michael-bu",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "title": "Chico Chico encerra a turnê Deixa Arder com show na Audio em São Paulo",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time_known": false,
+      "venue": "Audio, Avenida Francisco Matarazzo, 694, Barra Funda, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "Valores divulgados entre R$ 75 e R$ 250; sujeitos a disponibilidade. Informações e ingressos:"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/chico-chico-encerra-a-turne-deixa-arder-com-show-na-audio-em-sao-paulo",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/1467a.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Chico Chico escolhe São Paulo para encerrar a circulação de Deixa Arder, também apresentada como Let It Burn. A turnê atravessou palcos de festivais e apresentações na Europa, e chega à Audio para uma última noite…"
+      },
+      "tags": [
+        "shows",
+        "rock",
+        "medio"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Chico Chico escolhe São Paulo para encerrar a circulação de Deixa Arder, também apresentada como Let It Burn. A turnê atravessou palcos de festivais e apresentações na Europa, e chega à Audio para uma última noite dedicada ao projeto. O trabalho do cantor e compositor combina uma escrita pessoal com referências da música brasileira e do folk e rock internacionais. Canções como Tanto Pra Dizer e Tempo de Louças fazem parte de sua trajetória, que também inclui releituras de artistas como Bob Dylan e Zé Ramalho. A apresentação de encerramento permite ao público acompanhar o resultado de uma temporada de circulação do espetáculo antes que o artista inicie uma nova etapa de sua produção musical. SERVIÇO Data: 19/12/2026 Horário e informações: Abertura às 20h; horário do show a consultar. Classificação: 18 anos. Local: Audio, Avenida Francisco Matarazzo, 694, Barra Funda, São Paulo, SP, Brasil Ingressos: Valores divulgados entre R$ 75 e R$ 250; sujeitos a disponibilidade. Informações e ingressos: https://www.ticket360.com.br/evento/34178/ingressos-para-deixa-arder-let-it-burn-chico-chico-show-de-encerramento Imagem: divulgação da programação oficial. Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Barra Funda",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-19-chico-chico-encerra-a-turne-deixa-arder-com-show",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ],
+      "capacidade": 3000,
+      "resumo": {
+        "pt": "Chico Chico faz o show de encerramento da turnê Deixa Arder (Let It Burn) na Audio, em São Paulo, em 19/12/2026, com abertura às 20h e classificação de 18 anos. Ingressos entre R$ 75 e R$ 250, sujeitos a disponibilidade.",
+        "en": "Chico Chico closes the Deixa Arder (Let It Burn) tour with a final show at Audio in São Paulo on 19/12/2026. Doors open at 8 pm, age rating 18+, and tickets cost R$ 75 to R$ 250, subject to availability.",
+        "es": "Chico Chico cierra la gira Deixa Arder (Let It Burn) con un show final en Audio, São Paulo, el 19/12/2026. Apertura a las 20h, clasificación de 18 años y entradas de R$ 75 a R$ 250, sujetas a disponibilidad."
+      }
+    },
+    {
+      "title": "Museu da Imigração promove encontro gratuito sobre acolhimento e direitos de migrantes",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time_known": false,
+      "venue": "Museu da Imigração, Rua Visconde de Parnaíba, 1316, Mooca, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalsaopaulo.com/eventos/museu-da-imigracao-promove-encontro-gratuito-sobre-acolhimento-e-direitos-de-migrantes",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/arqueologia-metro-27-11-2026-11-02.png",
+      "organizer": "",
+      "description": {
+        "pt": "Cuidado sem Fronteiras é o tema de um encontro no Museu da Imigração realizado em parceria com Aldeias Infantis SOS. A programação aborda caminhos de acolhimento, proteção e integração das pessoas migrantes, com…"
+      },
+      "tags": [
+        "exposicoes"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Cuidado sem Fronteiras é o tema de um encontro no Museu da Imigração realizado em parceria com Aldeias Infantis SOS. A programação aborda caminhos de acolhimento, proteção e integração das pessoas migrantes, com atenção ao direito à migração. A roda de conversa prevista para as 10h45 integra uma manhã voltada ao diálogo sobre a experiência de quem precisa reconstruir vínculos e acessar direitos em um novo contexto. O museu oferece um cenário significativo para essa discussão, relacionando a memória das migrações às questões contemporâneas. A imagem de divulgação mostra o patrimônio arquitetônico da instituição. SERVIÇO Data e horário: 19/12, 9h30 às 12h; roda de conversa às 10h45 Local: Museu da Imigração, Rua Visconde de Parnaíba, 1316, Mooca, São Paulo, SP, Brasil Ingressos: Gratuito, sem inscrição, sujeito à lotação Informações oficiais: https://museudaimigracao.org.br/eventos/presencial/dia-do-imigrante-cuidado-sem-fronteiras-caminhos-para-acolher-proteger-e-integrar-o-direito-a-migracao Imagem: Divulgação / Museu da Imigração Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "cultura",
+      "source": "Agenda Cultural SP — Fim de semana",
+      "fonte": "agendacultural:sp-fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-19-museu-da-imigracao-promove-encontro-gratuito-sob",
+      "added": "2026-12-06",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-06"
+        }
+      ]
     },
     {
       "title": "Lionel Richie no Nubank Parque",
@@ -4618,7 +4910,12 @@
           "via": "feed",
           "data": "2026-12-03"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Festa de Réveillon com música ao vivo, DJs, contagem regressiva e fogos à meia-noite, no Varanda Estaiada, em São Paulo, com a Ponte Estaiada como cenário. Destinada a maiores de 18 anos, com ingresso e início às 19h.",
+        "en": "New Year's Eve party with live music, DJs, a countdown and midnight fireworks at Varanda Estaiada in São Paulo, with the Estaiada Bridge as backdrop. For people over 18; tickets required, start at 7 pm.",
+        "es": "Fiesta de Nochevieja con música en vivo, DJs, cuenta regresiva y fuegos artificiales a medianoche en Varanda Estaiada, en São Paulo, con el Puente Estaiada de fondo. Para mayores de 18 años; con entrada, comienza a las 19h."
+      }
     },
     {
       "title": "Réveillon La Nuit 2027 terá Chemical Surf, Dre Guazzelli e nove horas de festa em São Paulo",
@@ -4749,7 +5046,12 @@
           "data": "2026-12-03"
         }
       ],
-      "capacidade": 400
+      "capacidade": 400,
+      "resumo": {
+        "pt": "Réveillon com música ao vivo no Bourbon Street Music Club, em Moema (São Paulo), com show a partir das 21h, banda Junkie Box com sucessos dos anos 70 e 80 e Jackie Carlini Trio. Inclui jantar em bufê internacional, bebidas e café da manhã.",
+        "en": "New Year's Eve with live music at Bourbon Street Music Club in Moema (São Paulo): the show starts at 9 pm, with Junkie Box playing 1970s and 1980s hits and Jackie Carlini Trio. Includes an international buffet dinner, drinks and breakfast.",
+        "es": "Fin de año con música en vivo en Bourbon Street Music Club, en Moema (São Paulo): el show empieza a las 21 h, con Junkie Box tocando éxitos de los años 70 y 80 y Jackie Carlini Trio. Incluye cena en bufé internacional, bebidas y desayuno."
+      }
     },
     {
       "title": "Réveillon com pé na areia, música ao vivo e área infantil na Praia da Radial",
