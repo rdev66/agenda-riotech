@@ -11,16 +11,16 @@ jobs:
   ping:
     runs-on: ubuntu-latest
     steps:
-      - name: Ping Supabase (anti-pause)
-        # Mesma chave publishable de index.html (SUPABASE_KEY).
+      - name: O endpoint de feedback responde?
+        # Antes aqui havia um ping ao Supabase para evitar a pausa do plano
+        # gratuito. Devolvia 200 mesmo com o projeto pausado, ou seja, não
+        # media nada. O feedback agora vai para a função da Vercel.
         run: |
           set -e
-          code=$(curl -sS -o /tmp/supabase-ping-body -w "%{http_code}" \
-            -X POST "https://oiqnfcrmhodkecdncwkr.supabase.co/rest/v1/rpc/ping" \
-            -H "apikey: sb_publishable_yhQxJ3-1aE6FjLx3ctL25w_qLWuOvb4" \
-            -H "Content-Type: application/json")
+          code=$(curl -sS -o /tmp/fb-body -w "%{http_code}" \
+            "https://agenda-riotech.vercel.app/api/feedback")
           echo "HTTP $code"
-          cat /tmp/supabase-ping-body || true
+          cat /tmp/fb-body || true
           echo
           test "$code" = "200"
   saude:
