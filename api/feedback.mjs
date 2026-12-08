@@ -101,6 +101,16 @@ function corsHeaders(origem) {
   return h;
 }
 
+function log(evento, campos = {}) {
+  // Sem token nem corpo do feedback — só o necessário para depurar.
+  console.log(JSON.stringify({
+    src: "api/feedback",
+    event: evento,
+    ...campos,
+    has_token: Boolean(process.env.GH_TOKEN),
+  }));
+}
+
 async function gh(caminho, opcoes = {}) {
   const r = await fetch(`https://api.github.com${caminho}`, {
     ...opcoes,
@@ -112,78 +122,137 @@ async function gh(caminho, opcoes = {}) {
       ...(opcoes.headers || {}),
     },
   });
-  if (!r.ok) throw new Error(`GitHub ${r.status} em ${caminho}`);
+  if (!r.ok) {
+    const detalhe = await r.text().catch(() => "");
+    throw new Error(`GitHub ${r.status} em ${caminho}${detalhe ? `: ${detalhe.slice(0, 200)}` : ""}`);
+  }
   return r.status === 204 ? null : r.json();
+}
+
+async function acharIssuePorTitulo(titulo) {
+  // Preferência: etiqueta feedback-web (se existir). Sem ela, a API
+  // devolve lista vazia — aí buscamos por título nos issues abertos.
+  try {
+    const rotulados = await gh(
+      `/repos/${REPO}/issues?labels=${encodeURIComponent(LABEL)}&state=open&per_page=20`
+    );
+    const achado = rotulados.find((i) => i.title === titulo);
+    if (achado) return achado;
+  } catch (e) {
+    log("label_search_failed", { err: String(e.message || e) });
+  }
+
+  const abertos = await gh(`/repos/${REPO}/issues?state=open&per_page=50`);
+  return abertos.find((i) => i.title === titulo) || null;
+}
+
+async function criarIssue(titulo, dia) {
+  const corpo = {
+    title: titulo,
+    body: `Feedback enviado pelo widget da agenda em ${dia} (America/Sao_Paulo).\nCada comentário abaixo é um envio.`,
+  };
+  try {
+    return await gh(`/repos/${REPO}/issues`, {
+      method: "POST",
+      body: JSON.stringify({ ...corpo, labels: [LABEL] }),
+    });
+  } catch (e) {
+    // Label ausente → 422. Cria sem etiqueta para não perder o feedback.
+    log("issue_create_without_label", { err: String(e.message || e) });
+    return gh(`/repos/${REPO}/issues`, {
+      method: "POST",
+      body: JSON.stringify(corpo),
+    });
+  }
 }
 
 // Um issue por dia; cada feedback vira um comentário dentro dele.
 async function issueDoDia(dia) {
   const titulo = `Feedback da web — ${dia}`;
-  const abertos = await gh(
-    `/repos/${REPO}/issues?labels=${LABEL}&state=open&per_page=20`
-  );
-  const achado = abertos.find((i) => i.title === titulo);
+  const achado = await acharIssuePorTitulo(titulo);
   if (achado) return achado;
-  return gh(`/repos/${REPO}/issues`, {
-    method: "POST",
-    body: JSON.stringify({
-      title: titulo,
-      labels: [LABEL],
-      body: `Feedback enviado pelo widget da agenda em ${dia} (America/Sao_Paulo).\nCada comentário abaixo é um envio.`,
-    }),
-  });
+  return criarIssue(titulo, dia);
 }
 
 export default {
   async fetch(request) {
     const origem = request.headers.get("origin") || "";
     const headers = corsHeaders(origem);
+    const method = request.method;
 
-    if (request.method === "OPTIONS") {
+    if (method === "OPTIONS") {
+      log("options", { origin: origem, result: "ok" });
       return new Response(null, { status: 204, headers });
     }
 
     // GET serve de health check para o workflow de saúde.
-    if (request.method === "GET") {
+    if (method === "GET") {
+      log("get", { origin: origem || "(none)", result: "ok" });
       return json({ ok: true, repo: REPO }, 200, headers);
     }
-    if (request.method !== "POST") {
+    if (method !== "POST") {
+      log("reject", { method, origin: origem, result: "method_not_allowed" });
       return json({ erro: "método não permitido" }, 405, headers);
     }
     if (!process.env.GH_TOKEN) {
+      log("post", { origin: origem, result: "missing_gh_token" });
       return json({ erro: "GH_TOKEN não configurado" }, 500, headers);
     }
     if (!ORIGENS.includes(origem)) {
+      log("post", { origin: origem || "(none)", result: "forbidden_origin" });
       return json({ erro: "origem não permitida" }, 403, headers);
     }
 
     const raw = await request.text();
     if (raw.length > MAX_BODY) {
+      log("post", { origin: origem, result: "body_too_large", bytes: raw.length });
       return new Response(null, { status: 413, headers });
     }
     let corpo;
     try {
       corpo = raw ? JSON.parse(raw) : null;
     } catch {
+      log("post", { origin: origem, result: "invalid_json" });
       return new Response(null, { status: 400, headers });
     }
 
     const o = limpar(corpo);
-    if (!o) return json({ erro: "corpo inválido" }, 400, headers);
+    if (!o) {
+      log("post", { origin: origem, result: "invalid_body" });
+      return json({ erro: "corpo inválido" }, 400, headers);
+    }
 
     try {
       const issue = await issueDoDia(diaRio());
       // Trava: se o dia já estourou o limite, descarta em silêncio.
       if ((issue.comments || 0) >= MAX_COMENTARIOS) {
+        log("post", {
+          origin: origem,
+          result: "day_cap",
+          issue: issue.number,
+          etapa: o.etapa,
+        });
         return new Response(null, { status: 204, headers });
       }
       await gh(`/repos/${REPO}/issues/${issue.number}/comments`, {
         method: "POST",
         body: JSON.stringify({ body: markdown(o) }),
       });
+      log("post", {
+        origin: origem,
+        result: "comment_ok",
+        issue: issue.number,
+        etapa: o.etapa,
+      });
       return new Response(null, { status: 204, headers });
     } catch (e) {
       // O widget já tem fila offline: um 5xx faz ele tentar de novo depois.
+      log("post", {
+        origin: origem,
+        result: "github_error",
+        err: String(e.message || e).slice(0, 300),
+        etapa: o.etapa,
+      });
       return json({ erro: String(e.message || e) }, 502, headers);
     }
   },
