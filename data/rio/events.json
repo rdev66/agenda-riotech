@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "events": [
     {
       "title": "III Ciclo do programa SandBox.Rio",
@@ -7330,8 +7330,8 @@
     },
     {
       "title": "Celebração de Final de Ano Maravalley",
-      "start": "2026-12-17T17:00:00-03:00",
-      "end": "2026-12-17T21:00:00-03:00",
+      "start": "2026-12-17T18:00:00-03:00",
+      "end": "2026-12-17T22:00:00-03:00",
       "time_known": true,
       "venue": "Av. Prof. Pereira Reis, 76 - Santo Cristo, Rio de Janeiro - RJ, 20220-800, Brasil",
       "address": null,
@@ -7360,6 +7360,24 @@
           "fonte": "luma:maravalley",
           "via": "feed",
           "data": "2026-12-04"
+        }
+      ],
+      "historico": [
+        {
+          "campo": "start",
+          "antes": "2026-12-17T17:00:00-03:00",
+          "depois": "2026-12-17T18:00:00-03:00",
+          "fonte": "luma:maravalley",
+          "data": "2026-12-08",
+          "aplicado": true
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-17T21:00:00-03:00",
+          "depois": "2026-12-17T22:00:00-03:00",
+          "fonte": "luma:maravalley",
+          "data": "2026-12-08",
+          "aplicado": true
         }
       ]
     },

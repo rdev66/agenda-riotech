@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "events": [
     {
       "title": "Cloud Sessions #4 - Gestão de Nuvem e IA [Exclusivo para CTOs]",
@@ -414,6 +414,46 @@
       ]
     },
     {
+      "title": "PythonLab @ Garoa Hacker Clube",
+      "start": "2026-12-14T19:00:00-03:00",
+      "end": "2026-12-14T21:30:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/grupy-sp/events/317748181",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Grupy-SP As PyLadies-SP, junto com o GruPy-SP e o Garoa Hacker Clube convidam a comunidade para o último PythonLab de 2026! O encontro será uma oportunidade para colocar a mão na massa com código, experimentar com…"
+      },
+      "tags": [
+        "python",
+        "comunidade",
+        "diversidade"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Grupy-SP\nAs PyLadies-SP, junto com o GruPy-SP e o Garoa Hacker Clube convidam a comunidade para o último PythonLab de 2026!\nO encontro será uma oportunidade para colocar a mão na massa com código, experimentar com MicroPython com ESP32 e trocar ideias com outras pessoas da comunidade.\n\nEm vez de palestras, o objetivo será experimentar e programar juntos.\nTodas as pessoas devem respeitar o código de conduta da comunidade Python Brasil: [https://apyb.python.org.br/pythonbrasil/cdc/](https://apyb.python.org.br/pythonbrasil/cdc/)\n\n**Local:** Garoa Hacker Clube\nR. Pascoal Bianco, 48 - Pinheiros, São Paulo - SP, 05425-050\n[https://maps.app.goo.gl/cz5tqTfat42buGXg9](https://maps.app.goo.gl/cz5tqTfat42buGXg9)\n(próximo a estação Pinheiros da Linha 4 Amarela e Linha 9 Esmeralda)\n\nTodas as pessoas são bem vindas. Mas em caso de lotação do espaço, será dada preferência às mulheres.",
+      "source": "Grupy-SP (Meetup)",
+      "fonte": "meetup:grupy-sp",
+      "via": "feed",
+      "id": "2026-12-14-pythonlab-garoa-hacker-clube",
+      "added": "2026-12-08",
+      "vistos": [
+        {
+          "fonte": "meetup:grupy-sp",
+          "via": "feed",
+          "data": "2026-12-08"
+        }
+      ]
+    },
+    {
       "title": "124º AWS UG SP: Community Recap: O que aprendemos no AWS re:Invent 2026",
       "start": "2026-12-16T18:00:00-03:00",
       "end": "2026-12-16T21:30:00-03:00",
@@ -544,8 +584,8 @@
       "start": "2026-12-19T16:00:00-03:00",
       "end": "2026-12-19T22:00:00-03:00",
       "time_known": true,
-      "venue": "São Paulo, SP",
-      "address": null,
+      "venue": "R. Umburanas, 912",
+      "address": "R. Umburanas, 912",
       "city": "São Paulo",
       "format": "presencial",
       "cost": {
@@ -575,7 +615,22 @@
           "via": "feed",
           "data": "2026-12-05"
         }
-      ]
+      ],
+      "historico": [
+        {
+          "campo": "venue",
+          "antes": "São Paulo, SP",
+          "depois": "R. Umburanas, 912",
+          "fonte": "luma:sp",
+          "data": "2026-12-08",
+          "aplicado": true
+        }
+      ],
+      "resumo": {
+        "pt": "Festa de fim de ano da comunidade de startups de São Paulo, organizada pela ZeroOnze desde 2017, sem palco nem painéis. Voltada a founders, times, mentores, investidores, aceleradoras e parceiros, com combos de ingresso para levar o time.",
+        "en": "The end-of-year party for São Paulo's startup community, organized by ZeroOnze since 2017, with no stage or panels. It is for founders, teams, mentors, investors, accelerators and partners, with group ticket bundles for startups.",
+        "es": "La fiesta de fin de año de la comunidad de startups de São Paulo, organizada por ZeroOnze desde 2017, sin escenario ni paneles. Es para fundadores, equipos, mentores, inversores, aceleradoras y socios, con combos de entradas para startups."
+      }
     },
     {
       "title": "PHPSP Pub",
@@ -663,7 +718,12 @@
           "via": "feed",
           "data": "2026-12-05"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Encontro presencial e gratuito do AWS User Group São Paulo em 30/01/2027, das 8h30 às 12h, para conhecer Linux e instalar uma distribuição no próprio notebook com ajuda de voluntários. Também recebe notebooks parados para doação.",
+        "en": "Free in-person event by AWS User Group São Paulo on 30/01/2027, 8:30 to 12:00, to learn about Linux and install a distribution on your own laptop with volunteer help. Unused laptops are also accepted for donation.",
+        "es": "Evento presencial y gratuito del AWS User Group São Paulo el 30/01/2027, de 8:30 a 12:00, para conocer Linux e instalar una distribución en tu propio portátil con ayuda de voluntarios. También se reciben portátiles en desuso para donación."
+      }
     },
     {
       "title": "PHPSP Pub",
