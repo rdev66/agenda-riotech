@@ -6,6 +6,10 @@
 //   GH_REPO   — "rdev66/agenda-riotech" (opcional; este é o padrão)
 //
 // O token nunca chega ao navegador: só existe aqui, no servidor.
+//
+// Assinatura: Web Handler (`export default { fetch }`), o formato que a
+// Vercel espera em projetos sem framework. O estilo antigo (req, res)
+// deixava /api/feedback com 404 NOT_FOUND (função não registrada).
 
 const ORIGENS = [
   "https://rdev66.github.io",
@@ -74,6 +78,29 @@ function markdown(o) {
   return L.join("\n");
 }
 
+function json(obj, status = 200, extraHeaders = {}) {
+  return new Response(JSON.stringify(obj), {
+    status,
+    headers: {
+      "Content-Type": "application/json; charset=utf-8",
+      ...extraHeaders,
+    },
+  });
+}
+
+function corsHeaders(origem) {
+  const h = {
+    Vary: "Origin",
+    "Access-Control-Allow-Methods": "POST, OPTIONS, GET",
+    "Access-Control-Allow-Headers": "Content-Type",
+    "Access-Control-Max-Age": "86400",
+  };
+  if (ORIGENS.includes(origem)) {
+    h["Access-Control-Allow-Origin"] = origem;
+  }
+  return h;
+}
+
 async function gh(caminho, opcoes = {}) {
   const r = await fetch(`https://api.github.com${caminho}`, {
     ...opcoes,
@@ -107,52 +134,57 @@ async function issueDoDia(dia) {
   });
 }
 
-export default async function handler(req, res) {
-  const origem = req.headers.origin || "";
-  if (ORIGENS.includes(origem)) {
-    res.setHeader("Access-Control-Allow-Origin", origem);
-  }
-  res.setHeader("Vary", "Origin");
-  res.setHeader("Access-Control-Allow-Methods", "POST, OPTIONS");
-  res.setHeader("Access-Control-Allow-Headers", "Content-Type");
-  res.setHeader("Access-Control-Max-Age", "86400");
+export default {
+  async fetch(request) {
+    const origem = request.headers.get("origin") || "";
+    const headers = corsHeaders(origem);
 
-  if (req.method === "OPTIONS") return res.status(204).end();
+    if (request.method === "OPTIONS") {
+      return new Response(null, { status: 204, headers });
+    }
 
-  // GET serve de health check para o workflow de saúde.
-  if (req.method === "GET") {
-    return res.status(200).json({ ok: true, repo: REPO });
-  }
-  if (req.method !== "POST") {
-    return res.status(405).json({ erro: "método não permitido" });
-  }
-  if (!process.env.GH_TOKEN) {
-    return res.status(500).json({ erro: "GH_TOKEN não configurado" });
-  }
-  if (!ORIGENS.includes(origem)) {
-    return res.status(403).json({ erro: "origem não permitida" });
-  }
+    // GET serve de health check para o workflow de saúde.
+    if (request.method === "GET") {
+      return json({ ok: true, repo: REPO }, 200, headers);
+    }
+    if (request.method !== "POST") {
+      return json({ erro: "método não permitido" }, 405, headers);
+    }
+    if (!process.env.GH_TOKEN) {
+      return json({ erro: "GH_TOKEN não configurado" }, 500, headers);
+    }
+    if (!ORIGENS.includes(origem)) {
+      return json({ erro: "origem não permitida" }, 403, headers);
+    }
 
-  let corpo = req.body;
-  if (typeof corpo === "string") {
-    if (corpo.length > MAX_BODY) return res.status(413).end();
-    try { corpo = JSON.parse(corpo); } catch { return res.status(400).end(); }
-  }
+    const raw = await request.text();
+    if (raw.length > MAX_BODY) {
+      return new Response(null, { status: 413, headers });
+    }
+    let corpo;
+    try {
+      corpo = raw ? JSON.parse(raw) : null;
+    } catch {
+      return new Response(null, { status: 400, headers });
+    }
 
-  const o = limpar(corpo);
-  if (!o) return res.status(400).json({ erro: "corpo inválido" });
+    const o = limpar(corpo);
+    if (!o) return json({ erro: "corpo inválido" }, 400, headers);
 
-  try {
-    const issue = await issueDoDia(diaRio());
-    // Trava: se o dia já estourou o limite, descarta em silêncio.
-    if ((issue.comments || 0) >= MAX_COMENTARIOS) return res.status(204).end();
-    await gh(`/repos/${REPO}/issues/${issue.number}/comments`, {
-      method: "POST",
-      body: JSON.stringify({ body: markdown(o) }),
-    });
-    return res.status(204).end();
-  } catch (e) {
-    // O widget já tem fila offline: um 5xx faz ele tentar de novo depois.
-    return res.status(502).json({ erro: String(e.message || e) });
-  }
-}
+    try {
+      const issue = await issueDoDia(diaRio());
+      // Trava: se o dia já estourou o limite, descarta em silêncio.
+      if ((issue.comments || 0) >= MAX_COMENTARIOS) {
+        return new Response(null, { status: 204, headers });
+      }
+      await gh(`/repos/${REPO}/issues/${issue.number}/comments`, {
+        method: "POST",
+        body: JSON.stringify({ body: markdown(o) }),
+      });
+      return new Response(null, { status: 204, headers });
+    } catch (e) {
+      // O widget já tem fila offline: um 5xx faz ele tentar de novo depois.
+      return json({ erro: String(e.message || e) }, 502, headers);
+    }
+  },
+};

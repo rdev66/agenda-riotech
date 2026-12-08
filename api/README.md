@@ -32,11 +32,19 @@ Erro 5xx não perde nada: o widget tem fila offline no navegador e tenta de novo
    Settings → Environment Variables, adicionar:
    - `GH_TOKEN` = o token do passo 1
    - `GH_REPO` = `rdev66/agenda-riotech` (opcional)
+   Build & Deployment: Framework **Other**, Root Directory **`.`** (vazio),
+   Output Directory **`public`** (já no `vercel.json`). No deployment,
+   o resumo tem de listar **Serverless Functions** → `api/feedback`.
 4. **Conferir o domínio.** Se a Vercel der outro domínio que não
    `agenda-riotech.vercel.app`, trocar em dois lugares:
    - `FEEDBACK_URL` no `index.html`
    - a URL do curl em `.github/workflows/saude.yml`
-5. **Testar.**
+5. **Deploy (CLI, a partir da raiz do repo na branch com o fix):**
+   ```bash
+   npx vercel link   # projeto agenda-riotech, se ainda não estiver linkado
+   npx vercel --prod --yes
+   ```
+6. **Testar.**
    ```bash
    curl https://agenda-riotech.vercel.app/api/feedback
    # {"ok":true,"repo":"rdev66/agenda-riotech"}
