@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "events": [
     {
       "title": "Entrada Oficial para o Estádio do Maracanã",
@@ -1235,6 +1235,22 @@
           "depois": "2026-12-07",
           "fonte": "agendacultural:fim-de-semana",
           "data": "2026-12-06",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-08T16:00:00-03:00",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-07",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-08",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-07",
           "aplicado": false
         }
       ],
@@ -4139,7 +4155,17 @@
         "en": "Samba series featuring Pretinho da Serrinha and guests at Brava Arena Jockey in Rio de Janeiro, on December 3, 10, 17 and 25, 2026, at 7 pm. Rated 16+; each date is sold separately.",
         "es": "Serie de encuentros de samba con Pretinho da Serrinha e invitados en Brava Arena Jockey, en Río de Janeiro, los días 3, 10, 17 y 25 de diciembre de 2026, a las 19 h. Clasificación 16 años; cada fecha se vende por separado."
       },
-      "capacidade": 7000
+      "capacidade": 7000,
+      "historico": [
+        {
+          "campo": "start",
+          "antes": "2026-12-03T19:00:00-03:00",
+          "depois": "2026-12-17T16:00:00-03:00",
+          "fonte": "agendacultural:shows",
+          "data": "2026-12-07",
+          "aplicado": false
+        }
+      ]
     },
     {
       "title": "Rio Speaks English",
@@ -4992,7 +5018,12 @@
           "via": "feed",
           "data": "2026-12-01"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "A companhia mineira Ponto de Partida apresenta no CCBB Rio de Janeiro um espetáculo musical sobre a obra de Fernando Brant, com canções como \"Travessia\" e \"Nos Bailes da Vida\", em temporada de 4 a 7 de dezembro de 2026.",
+        "en": "The Minas Gerais company Ponto de Partida presents a musical show at CCBB Rio de Janeiro honoring the work of Fernando Brant, with songs such as \"Travessia\" and \"Nos Bailes da Vida\", running December 4–7, 2026.",
+        "es": "La compañía mineira Ponto de Partida presenta en el CCBB Río de Janeiro un espectáculo musical sobre la obra de Fernando Brant, con canciones como \"Travessia\" y \"Nos Bailes da Vida\", del 4 al 7 de diciembre de 2026."
+      }
     },
     {
       "title": "UERJ recebe show gratuito com música, poesia e Libras dedicado à MPB experimental",
@@ -10516,6 +10547,51 @@
       ]
     },
     {
+      "title": "Pietra Canle abre novo ciclo de exposição da Galeria L com “Decidi sonhar para não sucumbir",
+      "start": "2026-12-07T18:00:00-03:00",
+      "end": "2026-12-07",
+      "time_known": true,
+      "venue": "Arena Carioca Dicró",
+      "address": "Parque Ari Barroso - Entrada pela - Rua Flora Lôbo, s/n - Penha Circular, Rio de Janeiro - RJ, Brasil",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/events/pietra-canle-opens-a-new-series-of-exhibitions-at-the-gallery-and-i-decided-to-dream-so-as-not-to-succumb",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-02-at-17.37.31.jpeg",
+      "organizer": "",
+      "description": {
+        "pt": "Mostra inaugura na sexta-feira, 4 de setembro, e aborda o sonho a partir das experiências de mulheres negras periféricas A Galeria L, espaço expositivo da Arena Cultural Dicró, na Penha, inaugura um novo ciclo de…"
+      },
+      "tags": [
+        "exposicoes"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Mostra inaugura na sexta-feira, 4 de setembro, e aborda o sonho a partir das experiências de mulheres negras periféricas A Galeria L, espaço expositivo da Arena Cultural Dicró, na Penha, inaugura um novo ciclo de exposições com “Decidi sonhar para não sucumbir”, de Pietra Canle. Equipamento cultural da Prefeitura do Rio, cogestionado pela Secretaria Municipal de Cultura e pelo Observatório de Favelas, a Arena recebe a mostra, que aborda as experiências de mulheres negras periféricas e o lugar do sonho em meio às demandas da vida cotidiana. A exposição reúne trabalhos em diferentes técnicas, entre pinturas, giz pastel oleoso e uma instalação com lambe. A abertura acontece na sexta-feira, 4 de setembro, às 18h. A abertura contará com uma visita guiada e uma atividade aberta ao público conduzida pela própria. Na mostra, Pietra parte de experiências negras e situações do cotidiano para abordar a rotina de mulheres que dividem o tempo entre o trabalho, os cuidados e outras responsabilidades. Natural de Nova Iguaçu, na Baixada Fluminense, a artista também traz para sua produção a relação com o território onde vive e atua, explorando as brechas que surgem no dia a dia para imaginar outros caminhos e pensar sobre os próprios desejos. A artista reflete sobre como o sonho se insere na rotina, entre tarefas domésticas, deslocamentos, cuidados com os filhos e trabalho. A exposição também questiona o custo de realizar um desejo, que pode significar abrir mão de horas de descanso, sono e tempo artista. SERVIÇO “Decidi sonhar para não sucumbir” | Pietra Canle Inauguração: sexta-feira, 04/09, às 18h Local: Arena Cultural Dicró – Palco Externo Endereço: Rua Flora Lobo, s/n, Parque Ary Barroso, Penha Circular – Rio de Janeiro – RJ Visitação: Terça a sexta, de 10h às 21h Sábados, domingos e feriados, a partir das 10h Classificação: Livre Entrada: Gratuita   Sobre a Galeria L A Galeria L é o espaço expositivo da Arena Cultural Dicró, localizado na Praça de Convivência do equipamento, na Penha. O espaço foi desenvolvido para otimizar as instalações físicas da Arena e, ao mesmo tempo, ampliar a visibilidade de trabalhos de artes visuais. Desde 2019, a Galeria L já recebeu mais de 20 projetos expográficos, entre exposições individuais e coletivas, realizados dentro do Programa de Residências Artísticas Arena Dicró. Sobre o Observatório de Favelas O Observatório de Favelas, criado em 2001, é uma organização da sociedade civil sediada no Conjunto de Favelas da Maré, com atuação nacional. Dedica-se à produção de conhecimento e metodologias visando incidir em políticas públicas sobre as favelas e promover o direito à cidade. Fundado por pesquisadores e profissionais oriundos de espaços populares, tem como missão construir experiências que contribuam para a superação das desigualdades e o fortalecimento da democracia a partir da afirmação das favelas e periferias como territórios de potências e direitos. Atualmente, desenvolve programas e projetos em cinco áreas: Arte e Território, Comunicação, Direito à Vida e Segurança Pública, Educação e Políticas Urbanas.",
+      "categoria": "cultura",
+      "bairro": "Penha",
+      "source": "Agenda Cultural RJ — Grátis",
+      "fonte": "agendacultural:gratuitos",
+      "via": "feed",
+      "id": "2026-12-07-pietra-canle-abre-novo-ciclo-de-exposicao-da-gal",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-12-07"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ]
+    },
+    {
       "title": "Liturgy faz duas noites de metal experimental na Audio Rebel em Botafogo",
       "start": "2026-12-07T20:00:00-03:00",
       "end": "2026-12-07T23:00:00-03:00",
@@ -12398,7 +12474,10 @@
         "pt": "A Burburinho volta ao Edifício Touring, na Saúde (Rio de Janeiro), com nova edição em 11 de dezembro de 2026, das 23h às 01h. A programação completa ainda não foi divulgada, e os ingressos estão em pré-inscrição.",
         "en": "Burburinho returns to Edifício Touring in Saúde, Rio de Janeiro, with a new edition on December 11, 2026, from 11 PM to 1 AM. The full lineup has not been announced yet, and tickets are at pre-registration stage.",
         "es": "Burburinho regresa al Edifício Touring, en Saúde (Río de Janeiro), con una nueva edición el 11 de diciembre de 2026, de 23h a 01h. La programación completa aún no se ha anunciado y las entradas están en fase de preinscripción."
-      }
+      },
+      "urls": [
+        "https://agendaculturalriodejaneiro.com/events/buzz-returns-to-the-touring-building-with-new-edition-in-december"
+      ]
     },
     {
       "title": "Candlelight transforma hinos do rock dos anos 80 em concerto no Museu do Amanhã",
@@ -13557,7 +13636,12 @@
           "via": "feed",
           "data": "2026-12-06"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Encontro de Arpak & Vici e Caio Ocean no Acervo Bar, na região da Praça Mauá (Rio de Janeiro), com lançamentos da cena independente e DJs convidados, em programação de música urbana das 23h às 5h, de 12 a 13/12/2026.",
+        "en": "Arpak & Vici and Caio Ocean meet at Acervo Bar near Praça Mauá in Rio de Janeiro, featuring independent-scene releases and guest DJs in an urban music night from 11pm to 5am, 12–13 Dec 2026.",
+        "es": "Encuentro de Arpak & Vici y Caio Ocean en el Acervo Bar, cerca de la Praça Mauá en Río de Janeiro, con lanzamientos de la escena independiente y DJs invitados en una noche de música urbana de 23h a 5h, del 12 al 13 de diciembre de 2026."
+      }
     },
     {
       "title": "Corrida de Natal 2026 — MUSAL",
@@ -13996,6 +14080,51 @@
       "capacidade": 400
     },
     {
+      "title": "Baile da Renata — Pagode 90 no Teatro Rival Petrobras",
+      "start": "2026-12-15T19:30:00-03:00",
+      "end": "2026-12-15T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Teatro Rival Petrobras, Rua Álvaro Alvim, 33/37, Centro, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/baile-da-renata-pagode-90-no-teatro-rival-petrobras",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/12-15-26-Renato-Santiago-ROUANET-2-feed-720x720.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Renata Santiago estreia no palco do Teatro Rival Petrobras com um baile dedicado ao pagode dos anos 1990. A cantora revisita a produção de grupos que marcaram as rádios e as rodas de samba brasileiras, como…"
+      },
+      "tags": [
+        "shows",
+        "samba-roda",
+        "pagode",
+        "festa-popular",
+        "intimo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Renata Santiago estreia no palco do Teatro Rival Petrobras com um baile dedicado ao pagode dos anos 1990. A cantora revisita a produção de grupos que marcaram as rádios e as rodas de samba brasileiras, como Exaltasamba, Só Pra Contrariar e Art Popular. A apresentação recebe Andrezinho, do Molejo, em uma participação que também presta homenagem à memória de Anderson Leonardo. O encontro aproxima gerações de ouvintes e celebra um repertório que continua presente nas festas e nos encontros musicais do Rio. Data: 15/12/2026 Horário: 19:30 Local: Teatro Rival Petrobras, Rua Álvaro Alvim, 33/37, Centro, Rio de Janeiro - RJ Ingressos: Consulte os valores na bilheteria oficial. Classificação indicativa: 18 anos. Ingressos e informações: https://bileto.sympla.com.br/event/128063 Imagem: divulgação / Teatro Rival Petrobras Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-15-baile-da-renata-pagode-90-no-teatro-rival-petrob",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ],
+      "capacidade": 400
+    },
+    {
       "title": "Apresentação da Turma de Canto e Coral de 2026",
       "start": "2026-12-16T11:00:00-03:00",
       "time_known": true,
@@ -14030,6 +14159,48 @@
           "fonte": "sesc:rio",
           "via": "feed",
           "data": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "title": "Leila Pinheiro celebra 45 anos de carreira com show de samba no Teatro Nelson Rodrigues",
+      "start": "2026-12-16T19:00:00-03:00",
+      "end": "2026-12-16T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Teatro Nelson Rodrigues - CAIXA Cultural, Avenida República do Paraguai, 230, Centro, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "balcão R$ 30 (inteira) e R$ 15 (meia); plateia R$ 40 (inteira) e R$ 20 (meia) Classificação indicativa: livre"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/leila-pinheiro-celebra-45-anos-de-carreira-com-show-de-samba-no-teatro-nelson-rodrigues",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/71955a-1.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Leila Pinheiro apresenta Viva Meu Samba no Teatro Nelson Rodrigues, no Centro do Rio de Janeiro, em 16 de dezembro de 2026, às 19h. A apresentação celebra os 45 anos de carreira da cantora e pianista e integra as…"
+      },
+      "tags": [
+        "shows",
+        "samba-roda",
+        "pagode"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Leila Pinheiro apresenta Viva Meu Samba no Teatro Nelson Rodrigues, no Centro do Rio de Janeiro, em 16 de dezembro de 2026, às 19h. A apresentação celebra os 45 anos de carreira da cantora e pianista e integra as comemorações pelos 50 anos do teatro. O repertório é dedicado ao samba e reúne obras de compositores de diferentes gerações da música brasileira. Conhecida por sua atuação como intérprete, Leila Pinheiro propõe um encontro com a tradição do samba por meio de canções assinadas por nomes como Dona Ivone Lara, João Bosco, Aldir Blanc, Nei Lopes e Jorge Aragão. A seleção também passa pela produção de compositores ligados ao pagode e à renovação do gênero, como Arlindo Cruz, Sombrinha e Xande de Pilares. A apresentação oferece ao público a possibilidade de acompanhar esse repertório em um teatro de menor porte, na região central da cidade. O espetáculo tem duração prevista de uma hora e classificação livre. A bilheteria informa que há lugares reservados para pessoas que utilizam cadeira de rodas. Serviço Data: 16 de dezembro de 2026 Horário: 19h Duração: 60 minutos Local: Teatro Nelson Rodrigues, CAIXA Cultural Rio de Janeiro Endereço: Avenida República do Paraguai, 230, Centro Ingressos: balcão R$ 30 (inteira) e R$ 15 (meia); plateia R$ 40 (inteira) e R$ 20 (meia) Classificação indicativa: livre Bilheteria oficial: https://www.bilheteriadigital.com/leila-pinheiro-viva-meu-samba-16-de-dezembro",
+      "categoria": "shows",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-16-leila-pinheiro-celebra-45-anos-de-carreira-com-s",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-07"
         }
       ]
     },
@@ -14172,6 +14343,178 @@
       ]
     },
     {
+      "title": "Vidal Assis — Tributo a Emílio Santiago, 80 anos no Teatro Rival Petrobras",
+      "start": "2026-12-17T19:30:00-03:00",
+      "end": "2026-12-17T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Teatro Rival Petrobras, Rua Álvaro Alvim, 33/37, Centro, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/vidal-assis-tributo-a-emilio-santiago-80-anos-no-teatro-rival-petrobras",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/12-17-26-Emilio-Santiago-ROUANET-2-feed-720x720.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Vidal Assis presta homenagem a Emílio Santiago no mês em que o cantor completaria 80 anos. O músico e violonista conduz uma apresentação centrada no legado interpretativo de uma das vozes mais reconhecidas da música…"
+      },
+      "tags": [
+        "shows",
+        "intimo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Vidal Assis presta homenagem a Emílio Santiago no mês em que o cantor completaria 80 anos. O músico e violonista conduz uma apresentação centrada no legado interpretativo de uma das vozes mais reconhecidas da música brasileira. O roteiro anunciado inclui referências como Saigon, Verdade Chinesa e Canto de Ossanha. Theo Bial e Antônio Baldini são os convidados especiais da noite. O espetáculo estabelece um diálogo entre gerações de intérpretes e recupera canções que fazem parte da memória musical do país. Data: 17/12/2026 Horário: 19:30 Local: Teatro Rival Petrobras, Rua Álvaro Alvim, 33/37, Centro, Rio de Janeiro - RJ Ingressos: Consulte os valores na bilheteria oficial. Classificação indicativa: 18 anos. Ingressos e informações: https://bileto.sympla.com.br/event/129320 Imagem: divulgação / Teatro Rival Petrobras Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-17-vidal-assis-tributo-a-emilio-santiago-80-anos-no",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ],
+      "capacidade": 400
+    },
+    {
+      "title": "Samba Independente dos Bons Costumes na Fundição",
+      "start": "2026-12-17T21:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Fundição Progresso, Rua dos Arcos, 24, Lapa, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 30"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/samba-independente-dos-bons-costumes-na-fundicao",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/1920x1080_SIBC_SHOT_GUN_ev8ci6.png",
+      "organizer": "",
+      "description": {
+        "pt": "O Samba Independente dos Bons Costumes ocupa a Fundição Progresso com mais uma edição de sua roda. A proposta valoriza o samba como prática de convivência e encontro entre músicos e público, em um ambiente…"
+      },
+      "tags": [
+        "samba-roda",
+        "grande"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Samba Independente dos Bons Costumes ocupa a Fundição Progresso com mais uma edição de sua roda. A proposta valoriza o samba como prática de convivência e encontro entre músicos e público, em um ambiente tradicionalmente associado à vida cultural da Lapa. A edição de dezembro acontece na quinta-feira à noite, com programação prevista para avançar pela madrugada. Data: 17/12/2026 Horário: A partir das 21h; confirme o horário de encerramento na organização. Local: Fundição Progresso, Rua dos Arcos, 24, Lapa, Rio de Janeiro - RJ Ingressos: A partir de R$ 30, conforme lote. Informações e ingressos: https://shotgun.live/pt-br/events/samba-independente-dos-bons-costumes-17-12 Imagem: Cartaz oficial / Shotgun Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Lapa",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-17-samba-independente-dos-bons-costumes-na-fundicao",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ],
+      "capacidade": 5000
+    },
+    {
+      "title": "Mombojó — turnê Solar no Rio de Janeiro",
+      "start": "2026-12-18T19:00:00-03:00",
+      "end": "2026-12-18T23:00:00-03:00",
+      "time_known": true,
+      "venue": "Galpão Ladeira das Artes, Rua Conselheiro Lampreia, 225, Cosme Velho, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 40"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/mombojo-turne-solar-no-rio-de-janeiro",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/RIO_DE_JANEIRO_1920_x_1080_px_tphxdq.png",
+      "organizer": "",
+      "description": {
+        "pt": "A banda pernambucana Mombojó apresenta a turnê Solar no Galpão Ladeira das Artes. O projeto acompanha a celebração de 25 anos do grupo, cuja trajetória atravessa o rock independente e a experimentação na música…"
+      },
+      "tags": [
+        "shows",
+        "rock"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A banda pernambucana Mombojó apresenta a turnê Solar no Galpão Ladeira das Artes. O projeto acompanha a celebração de 25 anos do grupo, cuja trajetória atravessa o rock independente e a experimentação na música brasileira. O show no Cosme Velho aproxima o repertório desenvolvido ao longo da carreira de um espaço cultural dedicado a apresentações ao vivo. Data: 18/12/2026 Horário: Abertura às 19h; show anunciado para 20h30; programação até 23h. Local: Galpão Ladeira das Artes, Rua Conselheiro Lampreia, 225, Cosme Velho, Rio de Janeiro - RJ Ingressos: A partir de R$ 40, conforme lote. Informações e ingressos: https://shotgun.live/pt-br/events/mombojo-no-rio-de-janeiro Imagem: Cartaz oficial / Shotgun Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Cosme Velho",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-18-mombojo-turne-solar-no-rio-de-janeiro",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ],
+      "resumo": {
+        "pt": "A banda pernambucana Mombojó apresenta a turnê Solar no Galpão Ladeira das Artes, no Cosme Velho, Rio de Janeiro, em 18/12/2026, com abertura às 19h e show às 20h30. O evento celebra os 25 anos do grupo; ingressos a partir de R$ 40.",
+        "en": "Pernambuco band Mombojó presents its Solar tour at Galpão Ladeira das Artes in Cosme Velho, Rio de Janeiro, on 12/18/2026, with doors at 7pm and the show at 8:30pm. It celebrates the group's 25 years; tickets from R$ 40.",
+        "es": "La banda pernambucana Mombojó presenta su gira Solar en el Galpão Ladeira das Artes, en Cosme Velho, Río de Janeiro, el 18/12/2026, con apertura a las 19h y show a las 20h30. Celebra los 25 años del grupo; entradas desde R$ 40."
+      }
+    },
+    {
+      "title": "Thalita Pertuzatti — Whitney Forever no Teatro Rival Petrobras",
+      "start": "2026-12-18T19:30:00-03:00",
+      "end": "2026-12-18T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Teatro Rival Petrobras, Rua Álvaro Alvim, 33/37, Centro, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/thalita-pertuzatti-whitney-forever-no-teatro-rival-petrobras",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/12-18-26-Thalita-Pertuzatti-defeso-eleitoral-feed-720x720.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Thalita Pertuzatti apresenta Whitney Forever, espetáculo dedicado à obra de Whitney Houston. A cantora brasileira revisita o universo musical da intérprete norte-americana, cuja produção atravessou o pop, o soul e o…"
+      },
+      "tags": [
+        "shows",
+        "intimo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Thalita Pertuzatti apresenta Whitney Forever, espetáculo dedicado à obra de Whitney Houston. A cantora brasileira revisita o universo musical da intérprete norte-americana, cuja produção atravessou o pop, o soul e o rhythm and blues. A homenagem concentra a atenção no canto e na dimensão emocional das músicas que marcaram diferentes gerações de ouvintes. O espetáculo chega à programação de fim de ano do Teatro Rival Petrobras, oferecendo uma noite de música internacional ao vivo no Centro do Rio de Janeiro. Data: 18/12/2026 Horário: 19:30 Local: Teatro Rival Petrobras, Rua Álvaro Alvim, 33/37, Centro, Rio de Janeiro - RJ Ingressos: Consulte os valores na bilheteria oficial. Classificação indicativa: 18 anos. Ingressos e informações: https://bileto.sympla.com.br/event/126962 Imagem: divulgação / Teatro Rival Petrobras Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-18-thalita-pertuzatti-whitney-forever-no-teatro-riv",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ],
+      "capacidade": 400
+    },
+    {
       "title": "Mariroots — Só Pedrada na Fundição Progresso",
       "start": "2026-12-18T20:00:00-03:00",
       "end": "2026-12-19T02:00:00-03:00",
@@ -14213,6 +14556,89 @@
         }
       ],
       "capacidade": 5000
+    },
+    {
+      "title": "Lenine — Turnê Eita na Brava Arena Jockey",
+      "start": "2026-12-18T20:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Brava Arena Jockey, Praça Santos Dumont, 31, Lagoa, Rio de Janeiro - RJ, 22470-060",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/lenine-turne-eita-na-brava-arena-jockey",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/63b784ae-0df1-46d4-afd5-4090ecc1cf3c-baj26lenineticketmaster1026-1.png",
+      "organizer": "",
+      "description": {
+        "pt": "Lenine leva a turnê Eita ao Rio de Janeiro em 18 de dezembro, com apresentação na Brava Arena Jockey. O show integra a temporada de fim de ano dedicada a diferentes vertentes da música brasileira. O cantor e compositor…"
+      },
+      "tags": [
+        "shows",
+        "grande"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Lenine leva a turnê Eita ao Rio de Janeiro em 18 de dezembro, com apresentação na Brava Arena Jockey. O show integra a temporada de fim de ano dedicada a diferentes vertentes da música brasileira. O cantor e compositor pernambucano construiu uma linguagem que aproxima ritmos nordestinos, experimentação sonora e a tradição da canção popular. Ao longo de sua carreira, suas composições ganharam espaço em discos, trilhas e interpretações de outros artistas. O encontro no Jockey oferece ao público uma oportunidade de acompanhar essa produção em um ambiente de música ao vivo. O repertório detalhado não foi divulgado na página oficial de ingressos. O espetáculo está marcado para as 20h, com abertura dos portões às 18h. Data: 18/12/2026 Horário: 20h (abertura dos portões às 18h) Classificação indicativa: 16 anos Local: Brava Arena Jockey, Praça Santos Dumont, 31, Lagoa, Rio de Janeiro - RJ, 22470-060 Organização: Brava Arena Jockey Ingressos e informações: https://www.ticketmaster.com.br/event/lenine-brava-arena-jockey Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Lagoa",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-18-lenine-turne-eita-na-brava-arena-jockey",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ],
+      "capacidade": 7000
+    },
+    {
+      "title": "Lobão — Luau Indoor",
+      "start": "2026-12-18T20:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Teatro Clara Nunes, Rua Marquês de São Vicente, 52, loja 370, Gávea, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/lobao-luau-indoor",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2021/11/gabriel-rissi-JoJuM-n20zo-unsplash-e1636655168259.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Lobão leva o projeto Luau Indoor ao Teatro Clara Nunes, na Gávea. A apresentação propõe um encontro musical voltado para a proximidade entre artista e plateia, com a dimensão narrativa e a interpretação das canções em…"
+      },
+      "tags": [
+        "shows",
+        "rock"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Lobão leva o projeto Luau Indoor ao Teatro Clara Nunes, na Gávea. A apresentação propõe um encontro musical voltado para a proximidade entre artista e plateia, com a dimensão narrativa e a interpretação das canções em primeiro plano. Conhecido pela participação na história do rock brasileiro, o músico ocupa um espaço de teatro para uma noite que privilegia a escuta e a relação com o público. O show integra a agenda cultural da Zona Sul do Rio na semana anterior ao Natal. Data: 18/12/2026 Horário: 20:00 Local: Teatro Clara Nunes, Rua Marquês de São Vicente, 52, loja 370, Gávea, Rio de Janeiro - RJ Ingressos e informações: https://bileto.sympla.com.br/event/129364 Imagem: divulgação / Teatro Clara Nunes / Bileto (imagem via Agenda Rio) Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Gávea",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-18-lobao-luau-indoor",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ]
     },
     {
       "title": "In Da Club com Victor Ruiz",
@@ -14802,6 +15228,349 @@
           "data": "2026-12-06"
         }
       ]
+    },
+    {
+      "title": "Yup Star Run — corrida e caminhada no Porto Maravilha",
+      "start": "2026-12-20T07:00:00-03:00",
+      "end": "2026-12-20T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Yup Star, Porto Maravilha, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/yup-star-run-corrida-e-caminhada-no-porto-maravilha",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/2026.796-Corrida-Yup-Star-Run-2026.png",
+      "organizer": "",
+      "description": {
+        "pt": "A Yup Star Run estreia com um percurso que tem como ponto de partida e chegada a região da roda-gigante do Rio, próxima ao AquaRio. A programação oferece uma corrida de 5 quilômetros e uma caminhada participativa de 3…"
+      },
+      "tags": [
+        "corrida"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Yup Star Run estreia com um percurso que tem como ponto de partida e chegada a região da roda-gigante do Rio, próxima ao AquaRio. A programação oferece uma corrida de 5 quilômetros e uma caminhada participativa de 3 quilômetros. Além das provas, a organização prevê aquecimento coletivo e atividades de integração entre os participantes. Os concluintes recebem medalha e a corrida conta com cronometragem. A experiência aproxima o esporte de uma das áreas turísticas da região portuária. Data: 20/12/2026 Horário: Programação matinal; confira a hora de concentração e largada de cada modalidade na inscrição. Local: Yup Star, Porto Maravilha, Rio de Janeiro - RJ Informações e ingressos: https://visitrio.com.br/evento/corrida-yup-star-run-2026/ Imagem: Visit Rio / divulgação do evento Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "ao-ar-livre",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-20-yup-star-run-corrida-e-caminhada-no-porto-maravi",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "title": "Corrida e Caminhada Contos Clássicos — Peter Pan",
+      "start": "2026-12-20T08:00:00-03:00",
+      "end": "2026-12-20T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Parque Madureira, Arcos Olímpicos, Madureira, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/corrida-e-caminhada-contos-classicos-peter-pan",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/2026.800-Corrida-Nostalgia-Peter-Pan-1.png",
+      "organizer": "",
+      "description": {
+        "pt": "O Circuito Carioca realiza no Parque Madureira uma corrida e caminhada temática inspirada na história de Peter Pan. O percurso de 4 quilômetros permite a participação de famílias e pessoas interessadas em atividades…"
+      },
+      "tags": [
+        "corrida"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Circuito Carioca realiza no Parque Madureira uma corrida e caminhada temática inspirada na história de Peter Pan. O percurso de 4 quilômetros permite a participação de famílias e pessoas interessadas em atividades esportivas de lazer. A iniciativa inclui arrecadação solidária para projetos sociais e prevê medalhas para os concluintes. A programação também contempla premiações em diferentes categorias, conforme as regras divulgadas pela organização. Data: 20/12/2026 Horário: 08h00 Local: Parque Madureira, Arcos Olímpicos, Madureira, Rio de Janeiro - RJ Informações e ingressos: https://visitrio.com.br/evento/corrida-e-caminhada-contos-classicos-peter-pan-2026/ Imagem: Visit Rio / divulgação do evento Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "ao-ar-livre",
+      "bairro": "Madureira",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-20-corrida-e-caminhada-contos-classicos-peter-pan",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "title": "Natal do Bita com Orquestra Petrobras Sinfônica",
+      "start": "2026-12-20T15:00:00-03:00",
+      "end": "2026-12-20T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Vivo Rio, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/natal-do-bita-com-orquestra-petrobras-sinfonica",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/2026.784-Natal-do-Bita-com-Orquestra-Petrobras-Sinfonica.png",
+      "organizer": "",
+      "description": {
+        "pt": "O Mundo Bita se reúne à Orquestra Petrobras Sinfônica para um concerto de Natal dedicado a crianças e famílias. A apresentação combina músicas conhecidas do universo infantil com repertório natalino em arranjos…"
+      },
+      "tags": [
+        "shows",
+        "palestras",
+        "medio"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Mundo Bita se reúne à Orquestra Petrobras Sinfônica para um concerto de Natal dedicado a crianças e famílias. A apresentação combina músicas conhecidas do universo infantil com repertório natalino em arranjos orquestrais. A programação inclui canções como Fazendinha e Fundo do Mar, além de Noite Feliz e referências ao balé O Quebra-Nozes. O concerto também está associado ao lançamento do álbum Natal do Bita. O cartaz anuncia interpretação de Chaps e regência de Felipe Prazeres, aproximando o público infantil da experiência de ouvir uma orquestra ao vivo. Data: 20/12/2026 Horário: 15:00 Local: Vivo Rio, Rio de Janeiro - RJ Abertura: 14h. Início: 15h. Ingressos e informações: https://www.ticket360.com.br/evento/34237/ingressos-para-natal-do-bita-com-orquestra-petrobras-sinfonica Imagem: divulgação / Visit Rio / Vivo Rio Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-20-natal-do-bita-com-orquestra-petrobras-sinfonica",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ],
+      "capacidade": 4000
+    },
+    {
+      "title": "An Idiot’s Guide to Wine: Uma Comédia sobre Vinho",
+      "start": "2026-12-20T15:30:00-03:00",
+      "end": "2026-12-20",
+      "time_known": true,
+      "venue": "Teatro Rival Petrobras, Rua Álvaro Alvim, 33 - Cinelândia, Rio de Janeiro - RJ, 20031-010, Brasil",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 95,00"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/an-idiots-guide-to-wine-uma-comedia-sobre-vinho",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/08/ae7b34c0-794c-11f1-9162-f6ecba384b1c.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "An Idiot's Guide to Wine: Uma Comédia sobre Vinho chega ao Teatro Rival Petrobras, na Cinelândia, com uma combinação pouco convencional de stand-up comedy e degustação. A experiência mistura humor e vinho em um…"
+      },
+      "tags": [
+        "stand-up"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "An Idiot's Guide to Wine: Uma Comédia sobre Vinho chega ao Teatro Rival Petrobras, na Cinelândia, com uma combinação pouco convencional de stand-up comedy e degustação. A experiência mistura humor e vinho em um espetáculo de aproximadamente 70 minutos no qual o público prova cinco rótulos enquanto acompanha uma apresentação criada para aproximar o universo do vinho de forma leve, acessível e divertida. O formato nasceu a partir do trabalho do comediante australiano Merrick Watts e do projeto Grapes of Mirth. No Rio de Janeiro, a experiência é conduzida em português por um comediante local. Em vez de uma degustação formal, a proposta usa o humor para falar sobre aromas, sabores, hábitos e curiosidades ligados ao vinho, criando uma noite que funciona tanto para quem já aprecia a bebida como para quem ainda está começando a conhecer esse universo. O Teatro Rival Petrobras é um dos espaços tradicionais da cena cultural carioca e está localizado na Rua Álvaro Alvim, no coração da Cinelândia, região cercada por teatros, cinemas, centros culturais e edifícios históricos. A programação oferece sessões em diferentes datas entre setembro e dezembro de 2026, tornando a experiência uma alternativa diferente para quem procura comédia, gastronomia e programação cultural no Rio de Janeiro. A abertura das portas acontece 30 minutos antes da sessão. 📅 Data: 20 e 27 de setembro, 23 de outubro, 15 de novembro e 20 de dezembro de 2026 ⏰ Horário: 15h30 e 18h30, conforme a sessão escolhida 📍 Local: Teatro Rival Petrobras, Rua Álvaro Alvim, 33 - Cinelândia, Rio de Janeiro - RJ, 20031-010, Brasil 💸 Ingressos: A partir de R$ 95,00, conforme a categoria de ingresso -- Bilheteria: https://fever.pxf.io/vDm34j",
+      "categoria": "cultura",
+      "bairro": "Cinelândia",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-20-an-idiots-guide-to-wine-uma-comedia-sobre-vinho",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ],
+      "resumo": {
+        "pt": "Espetáculo de stand-up comedy com degustação de cinco vinhos, em português, no Teatro Rival Petrobras (Cinelândia, Rio de Janeiro), com duração de cerca de 70 minutos. Sessões em 20 e 27/09, 23/10, 15/11 e 20/12/2026, às 15h30 ou 18h30.",
+        "en": "Stand-up comedy show with a five-wine tasting, performed in Portuguese at Teatro Rival Petrobras in Rio de Janeiro's Cinelândia, lasting about 70 minutes. Sessions on Sept 20 and 27, Oct 23, Nov 15 and Dec 20, 2026, at 3:30 pm or 6:30 pm.",
+        "es": "Espectáculo de stand-up comedy con cata de cinco vinos, en portugués, en el Teatro Rival Petrobras de Cinelândia, Río de Janeiro, de unos 70 minutos. Funciones el 20 y 27/9, 23/10, 15/11 y 20/12/2026, a las 15:30 o 18:30."
+      }
+    },
+    {
+      "title": "Awurê Veste Branco na Fundição Progresso",
+      "start": "2026-12-20T16:00:00-03:00",
+      "end": "2026-12-20T21:00:00-03:00",
+      "time_known": true,
+      "venue": "Fundição Progresso, Rua dos Arcos, 24, Lapa, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 30"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/awure-veste-branco-na-fundicao-progresso",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/capa_awure_veste_branco_2026_bxd8zd.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O grupo Awurê apresenta a edição Veste Branco pela primeira vez na Fundição Progresso. O encontro celebra as raízes afro-brasileiras por meio da música, do canto e da convivência coletiva, em uma programação de fim de…"
+      },
+      "tags": [
+        "shows",
+        "grande"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O grupo Awurê apresenta a edição Veste Branco pela primeira vez na Fundição Progresso. O encontro celebra as raízes afro-brasileiras por meio da música, do canto e da convivência coletiva, em uma programação de fim de ano. A proposta convida o público a vestir branco e valoriza a tradição cultural que marca a identidade artística do grupo. A apresentação ocorre durante a tarde e o início da noite de domingo. Data: 20/12/2026 Horário: 16h às 21h. Local: Fundição Progresso, Rua dos Arcos, 24, Lapa, Rio de Janeiro - RJ Ingressos: A partir de R$ 30, conforme lote. Classificação indicativa: 16 anos. Informações e ingressos: https://shotgun.live/pt-br/events/awure-veste-branco-na-fundicao Imagem: Cartaz oficial / Shotgun Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Lapa",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-20-awure-veste-branco-na-fundicao-progresso",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ],
+      "capacidade": 5000
+    },
+    {
+      "title": "DJAVANEIO e Divino Maravilhoso — Domingo Divino",
+      "start": "2026-12-20T18:00:00-03:00",
+      "end": "2026-12-20T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Brava Arena Jockey, Praça Santos Dumont, 31, Lagoa, Rio de Janeiro - RJ, 22470-060",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/djavaneio-e-divino-maravilhoso-domingo-divino",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/4c27e876-8b88-4451-8e4d-aead368de27b-baj26djavaneioticketmaster.gif",
+      "organizer": "",
+      "description": {
+        "pt": "O Domingo Divino reúne DJAVANEIO e Divino Maravilhoso no dia 20 de dezembro, na Brava Arena Jockey, conforme a programação oficial da temporada. A festa acontece no domingo anterior ao Natal, com abertura e início…"
+      },
+      "tags": [
+        "shows",
+        "samba-roda",
+        "festa-popular",
+        "grande"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Domingo Divino reúne DJAVANEIO e Divino Maravilhoso no dia 20 de dezembro, na Brava Arena Jockey, conforme a programação oficial da temporada. A festa acontece no domingo anterior ao Natal, com abertura e início previstos para as 18h. O encontro faz parte de uma agenda que combina shows, rodas de samba e festas no Jockey Club Brasileiro. A proposta é voltada ao público adulto interessado em música brasileira e experiências de pista, oferecendo uma alternativa de lazer para o fim de semana no Rio de Janeiro. O nome da festa na bilheteria é Domingo Divino; no calendário do espaço, aparecem as duas atrações que compõem a edição. Confira a disponibilidade de ingressos e as condições de acesso antes de sair de casa. Data: 20/12/2026 Horário: 18h (abertura dos portões às 18h) Classificação indicativa: 18 anos Local: Brava Arena Jockey, Praça Santos Dumont, 31, Lagoa, Rio de Janeiro - RJ, 22470-060 Organização: Brava Arena Jockey Ingressos e informações: https://www.ticketmaster.com.br/event/domingo-divino-brava-arena-jockey Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Lagoa",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-20-djavaneio-e-divino-maravilhoso-domingo-divino",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ],
+      "capacidade": 7000,
+      "resumo": {
+        "pt": "Domingo Divino reúne DJAVANEIO e Divino Maravilhoso na Brava Arena Jockey, no Rio de Janeiro, em 20/12/2026, com abertura às 18h. Voltado ao público adulto (18 anos) interessado em música brasileira e experiências de pista.",
+        "en": "Domingo Divino brings DJAVANEIO and Divino Maravilhoso to Brava Arena Jockey in Rio de Janeiro on December 20, 2026, with gates and start at 6 pm. Aimed at adults (18+) interested in Brazilian music and dance-floor experiences.",
+        "es": "Domingo Divino reúne a DJAVANEIO y Divino Maravilhoso en Brava Arena Jockey, en Río de Janeiro, el 20/12/2026, con apertura y inicio a las 18h. Dirigido a público adulto (18 años) interesado en música brasileña y experiencias de pista."
+      }
+    },
+    {
+      "title": "Night Grooves — Trilhas dos maiores clássicos do cinema em jazz",
+      "start": "2026-12-20T18:00:00-03:00",
+      "end": "2026-12-20T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Teatro Vanucci, Shopping da Gávea, Rua Marquês de São Vicente, 52, loja 371, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/night-grooves-trilhas-dos-maiores-classicos-do-cinema-em-jazz",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2021/11/gabriel-rissi-JoJuM-n20zo-unsplash-e1636655168259.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A banda Night Grooves apresenta um espetáculo que aproxima a música instrumental e a memória cinematográfica. O projeto leva ao Teatro Vanucci releituras em jazz de trilhas associadas a grandes filmes, colocando os…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A banda Night Grooves apresenta um espetáculo que aproxima a música instrumental e a memória cinematográfica. O projeto leva ao Teatro Vanucci releituras em jazz de trilhas associadas a grandes filmes, colocando os temas musicais em destaque fora das telas. A proposta oferece uma alternativa para quem gosta tanto de cinema quanto de música ao vivo. A apresentação de domingo acontece no Shopping da Gávea, com produção anunciada pela Multiply Produções. Data: 20/12/2026 Horário: 18:00 Local: Teatro Vanucci, Shopping da Gávea, Rua Marquês de São Vicente, 52, loja 371, Rio de Janeiro - RJ Ingressos e informações: https://bileto.sympla.com.br/event/129533 Imagem: divulgação / Multiply Produções / Bileto (imagem via Agenda Rio) Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Gávea",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-20-night-grooves-trilhas-dos-maiores-classicos-do-c",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "title": "Terreiro de Crioulo na Casa Savana",
+      "start": "2026-12-20T18:00:00-03:00",
+      "end": "2026-12-21T01:00:00-03:00",
+      "time_known": true,
+      "venue": "Casa Savana, Rua Camerino, 162, Centro, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 20"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/terreiro-de-crioulo-na-casa-savana",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/capa_terreiro_crioulo_dezembro_bmtncv.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Terreiro de Crioulo apresenta uma edição de sua roda de samba na Casa Savana. A proposta destaca o encontro coletivo em torno das tradições musicais afro-brasileiras e da cultura do samba. A programação de domingo…"
+      },
+      "tags": [
+        "shows",
+        "samba-roda"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Terreiro de Crioulo apresenta uma edição de sua roda de samba na Casa Savana. A proposta destaca o encontro coletivo em torno das tradições musicais afro-brasileiras e da cultura do samba. A programação de domingo oferece uma opção de música ao vivo na região central do Rio de Janeiro, na semana que antecede o Natal. Data: 20/12/2026 a 21/12/2026 Horário: 18h à 1h. Local: Casa Savana, Rua Camerino, 162, Centro, Rio de Janeiro - RJ Ingressos: A partir de R$ 20, conforme lote. Informações e ingressos: https://shotgun.live/pt-br/events/terreiro-de-crioulo-na-savana Imagem: Cartaz oficial / Shotgun Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-20-terreiro-de-crioulo-na-casa-savana",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ],
+      "resumo": {
+        "pt": "Roda de samba do Terreiro de Crioulo na Casa Savana, no Centro do Rio de Janeiro, com música ao vivo em torno das tradições afro-brasileiras e do samba. Das 18h à 1h, em 20 e 21/12/2026; ingressos a partir de R$ 20, conforme lote.",
+        "en": "Samba circle by Terreiro de Crioulo at Casa Savana, in downtown Rio de Janeiro, with live music focused on Afro-Brazilian traditions and samba. Runs 6pm to 1am on 20–21/12/2026; tickets from R$ 20, depending on the batch.",
+        "es": "Rueda de samba de Terreiro de Crioulo en Casa Savana, en el centro de Río de Janeiro, con música en vivo centrada en las tradiciones afrobrasileñas y el samba. De 18h a 1h, el 20 y 21/12/2026; entradas desde R$ 20, según el lote."
+      }
     },
     {
       "title": "Rodrigo Teaser - Tributo ao Rei do Pop - Data Extra 2",
@@ -17429,9 +18198,27 @@
           "fonte": "agendacultural:qualistage",
           "via": "feed",
           "data": "2026-11-25"
+        },
+        {
+          "fonte": "artigo:billboard-2027-rio",
+          "via": "feed",
+          "data": "2026-12-07"
         }
       ],
-      "capacidade": 8000
+      "capacidade": 8000,
+      "urls": [
+        "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-jack-johnson-rio"
+      ],
+      "historico": [
+        {
+          "campo": "start",
+          "antes": "2027-02-16T21:00:00-03:00",
+          "depois": "2027-02-16T20:00:00-03:00",
+          "fonte": "artigo:billboard-2027-rio",
+          "data": "2026-12-07",
+          "aplicado": false
+        }
+      ]
     },
     {
       "title": "Vivo Social Clube",
@@ -17673,6 +18460,48 @@
       }
     },
     {
+      "title": "Slash e Myles Kennedy & The Conspirators",
+      "start": "2027-04-13T20:00:00-03:00",
+      "time_known": false,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-slash-e-myles-kennedy-the-conspirators-rio",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Show internacional anunciado: Slash e Myles Kennedy & The Conspirators, Rio de Janeiro. Horário e preço a confirmar."
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "categoria": "shows",
+      "source": "Billboard Brasil — shows internacionais 2027 (Rio)",
+      "fonte": "artigo:billboard-2027-rio",
+      "via": "feed",
+      "id": "2027-04-13-slash-e-myles-kennedy-the-conspirators",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "artigo:billboard-2027-rio",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ],
+      "resumo": {
+        "pt": "Show internacional de Slash e Myles Kennedy & The Conspirators no Rio de Janeiro. Horário e preço ainda serão confirmados.",
+        "en": "International concert by Slash and Myles Kennedy & The Conspirators in Rio de Janeiro. Time and ticket price are yet to be confirmed.",
+        "es": "Concierto internacional de Slash y Myles Kennedy & The Conspirators en Río de Janeiro. El horario y el precio de las entradas aún están por confirmarse."
+      }
+    },
+    {
       "title": "God Save the Queen homenageia Freddie Mercury e Queen no Vivo Rio",
       "start": "2027-04-21T19:00:00-03:00",
       "end": "2027-04-21T21:00:00-03:00",
@@ -17724,6 +18553,43 @@
         "es": "Un tributo a la obra de Freddie Mercury y Queen, con clásicos del rock, en el Vivo Rio de Río de Janeiro. Será el miércoles 21 de abril de 2027, a las 19:00."
       },
       "capacidade": 4000
+    },
+    {
+      "title": "The Wanted 2.0",
+      "start": "2027-04-23T20:00:00-03:00",
+      "time_known": false,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-the-wanted-2-0-rio",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Show internacional anunciado: The Wanted 2.0, Rio de Janeiro. Horário e preço a confirmar."
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "categoria": "shows",
+      "source": "Billboard Brasil — shows internacionais 2027 (Rio)",
+      "fonte": "artigo:billboard-2027-rio",
+      "via": "feed",
+      "id": "2027-04-23-the-wanted-2-0",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "artigo:billboard-2027-rio",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ]
     },
     {
       "title": "Dynalectric Orchestra apresenta Begin Transmission Tour no Vivo Rio",
@@ -17823,6 +18689,50 @@
       "descricao_completa": "English & Portuguese In COPACABANA\n**May 13, 2027, is our next meeting**"
     },
     {
+      "title": "Simple Plan",
+      "start": "2027-05-13T20:00:00-03:00",
+      "time_known": false,
+      "venue": "Qualistage",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-simple-plan-rio",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Show internacional anunciado: Simple Plan, Qualistage, Rio de Janeiro. Horário e preço a confirmar."
+      },
+      "tags": [
+        "shows",
+        "grande"
+      ],
+      "status": "confirmado",
+      "categoria": "shows",
+      "capacidade": 8000,
+      "source": "Billboard Brasil — shows internacionais 2027 (Rio)",
+      "fonte": "artigo:billboard-2027-rio",
+      "via": "feed",
+      "id": "2027-05-13-simple-plan",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "artigo:billboard-2027-rio",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ],
+      "resumo": {
+        "pt": "Show internacional da banda Simple Plan no Qualistage, no Rio de Janeiro. Horário e preço ainda a confirmar.",
+        "en": "International concert by Simple Plan at Qualistage, in Rio de Janeiro. Time and ticket price still to be confirmed.",
+        "es": "Concierto internacional de Simple Plan en el Qualistage, en Río de Janeiro. Horario y precio aún por confirmar."
+      }
+    },
+    {
       "title": "A-Front: Love Songs leva clima de Dia dos Namorados ao Baiúca DJBar",
       "start": "2027-06-12T18:00:00-03:00",
       "end": "2027-06-13T01:00:00-03:00",
@@ -17874,6 +18784,43 @@
         "en": "A-Front: Love Songs is a Valentine's Day-themed party at Baiúca DJBar in Santo Cristo, Rio de Janeiro, on Saturday, June 12, 2027, starting at 6 PM. It mixes R&B, hip hop and pop, with EFFY on the lineup.",
         "es": "A-Front: Love Songs es una fiesta con ambiente de Día de los Enamorados en el Baiúca DJBar, en Santo Cristo, Río de Janeiro, el sábado 12 de junio de 2027, a las 18 h. Mezcla R&B, hip hop y pop, con EFFY en el lineup."
       }
+    },
+    {
+      "title": "Seun Kuti",
+      "start": "2027-09-10T20:00:00-03:00",
+      "time_known": false,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-seun-kuti-rio",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Show internacional anunciado: Seun Kuti, Rio de Janeiro. Horário e preço a confirmar."
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "categoria": "shows",
+      "source": "Billboard Brasil — shows internacionais 2027 (Rio)",
+      "fonte": "artigo:billboard-2027-rio",
+      "via": "feed",
+      "id": "2027-09-10-seun-kuti",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "artigo:billboard-2027-rio",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ]
     }
   ]
 }

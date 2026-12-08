@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "events": [
     {
       "title": "Meu Caminho: Paulo Kaetano apresenta show de música e poesia em São Paulo",
@@ -237,6 +237,38 @@
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-06",
           "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-08",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-07",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-08",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-07",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-08",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-07",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-08",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-07",
+          "aplicado": false
         }
       ]
     },
@@ -373,6 +405,22 @@
           "depois": "2026-12-06",
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-06",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-08",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-07",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-08",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-07",
           "aplicado": false
         }
       ]
@@ -904,6 +952,38 @@
           "depois": "2026-12-07",
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-06",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-05",
+          "depois": "2026-12-08",
+          "fonte": "agendacultural:sp-gratuitos",
+          "data": "2026-12-07",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-05",
+          "depois": "2026-12-08",
+          "fonte": "agendacultural:sp-gratuitos",
+          "data": "2026-12-07",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-05",
+          "depois": "2026-12-08",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-07",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-05",
+          "depois": "2026-12-08",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-07",
           "aplicado": false
         }
       ]
@@ -3804,7 +3884,12 @@
           "via": "feed",
           "data": "2026-12-06"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Show gratuito do Cordel do Fogo Encantado no Centro Cultural FIESP, na Avenida Paulista, em 16/12/2026, às 20h, celebrando os 25 anos do álbum de estreia, com homenagem a Naná Vasconcelos. Reserva pela página oficial do SESI-SP.",
+        "en": "Free Cordel do Fogo Encantado show at Centro Cultural FIESP on Avenida Paulista, December 16, 2026, at 8 pm, marking 25 years of their debut album and honoring Naná Vasconcelos. Reservations via the official SESI-SP page.",
+        "es": "Concierto gratuito de Cordel do Fogo Encantado en el Centro Cultural FIESP, en la Avenida Paulista, el 16/12/2026 a las 20:00, por los 25 años de su álbum debut, con homenaje a Naná Vasconcelos. Reserva en la página oficial del SESI-SP."
+      }
     },
     {
       "title": "Slayer volta a São Paulo para celebrar os 40 anos de Reign in Blood com show no Nubank Parque",
@@ -4185,8 +4270,18 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-05"
+        },
+        {
+          "fonte": "agendacultural:sp-gratuitos",
+          "via": "feed",
+          "data": "2026-12-07"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Show gratuito em que Tássia Reis convida Bebé para um encontro entre rap, jazz, R&B e indie, no Centro Cultural SESI Itaquera, zona leste de São Paulo, em 18/12/2026, às 20h. A reserva é feita pela página oficial do SESI-SP.",
+        "en": "Free concert where rapper Tássia Reis invites Bebé to blend rap, jazz, R&B and indie at Centro Cultural SESI Itaquera in São Paulo's east zone, on 12/18/2026 at 8 pm. Reservations are made through the official SESI-SP page.",
+        "es": "Concierto gratuito en el que Tássia Reis invita a Bebé a mezclar rap, jazz, R&B e indie en el Centro Cultural SESI Itaquera, zona este de São Paulo, el 18/12/2026 a las 20 h. La reserva se hace en la página oficial de SESI-SP."
+      }
     },
     {
       "title": "Don L se apresenta no Centro de São Paulo em noite dedicada ao rap e à cultura urbana",
@@ -4318,6 +4413,11 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-11-30"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-07"
         }
       ]
     },
@@ -4405,6 +4505,11 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-03"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-07"
         }
       ],
       "resumo": {
@@ -4620,6 +4725,11 @@
           "fonte": "agendacultural:sp-fim-de-semana",
           "via": "feed",
           "data": "2026-12-06"
+        },
+        {
+          "fonte": "agendacultural:sp-gratuitos",
+          "via": "feed",
+          "data": "2026-12-07"
         }
       ]
     },
@@ -4654,7 +4764,7 @@
       "idioma": "pt",
       "added": "2026-12-01",
       "urls": [
-        "https://www.cnnbrasil.com.br/pop/musica/agenda-2026-veja-a-lista-completa-de-shows-internacionais-no-brasil/"
+        "https://billboard.com.br/agenda-shows-internacionais-brasil-2026/#show-lionel-richie-sp"
       ],
       "fonte": "manual",
       "via": "manual",
@@ -4663,6 +4773,11 @@
           "fonte": "manual",
           "via": "manual",
           "data": "2026-12-01"
+        },
+        {
+          "fonte": "artigo:billboard-2026-sp",
+          "via": "feed",
+          "data": "2026-12-07"
         }
       ],
       "id": "2026-12-19-lionel-richie-no-nubank-parque",
@@ -4671,7 +4786,17 @@
         "pt": "Show de Lionel Richie no Nubank Parque, poucos dias antes do Natal. Os ingressos são vendidos pela Eventim.",
         "en": "Lionel Richie concert at Nubank Parque, a few days before Christmas. Tickets are sold through Eventim.",
         "es": "Concierto de Lionel Richie en el Nubank Parque, pocos días antes de Navidad. Las entradas se venden a través de Eventim."
-      }
+      },
+      "historico": [
+        {
+          "campo": "venue",
+          "antes": "Nubank Parque (Allianz Parque)",
+          "depois": "Nubank Parque",
+          "fonte": "artigo:billboard-2026-sp",
+          "data": "2026-12-07",
+          "aplicado": false
+        }
+      ]
     },
     {
       "title": "Mundo Psicodélico Festival",
@@ -4796,6 +4921,90 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "title": "Carol Biazin leva No Escuro Quem É Você? ao Espaço Unimed em show com ingressos esgotados",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "time_known": false,
+      "venue": "Espaço Unimed, Rua Tagipuru, 795, Barra Funda, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/carol-biazin-leva-no-escuro-quem-e-voce-ao-espaco-unimed-em-show-com-ingressos-esgotados",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/509fa440-e9db-42e0-bf2f-bd71dae80145-r1.webp",
+      "organizer": "",
+      "description": {
+        "pt": "Carol Biazin apresenta o universo de No Escuro Quem É Você? no Espaço Unimed, em São Paulo. A cantora e compositora desenvolve uma linguagem que aproxima a música pop do R&B e incorpora referências de gêneros…"
+      },
+      "tags": [
+        "shows",
+        "eletronica",
+        "grande"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Carol Biazin apresenta o universo de No Escuro Quem É Você? no Espaço Unimed, em São Paulo. A cantora e compositora desenvolve uma linguagem que aproxima a música pop do R&B e incorpora referências de gêneros eletrônicos, como house e UK garage. O projeto representa uma etapa de sua construção artística, com atenção tanto às composições quanto à identidade sonora e visual. A apresentação integra a programação musical de dezembro da Barra Funda e permite acompanhar a dimensão de palco desse trabalho. Na consulta à página da casa, a sessão estava marcada como esgotada. A informação é relevante para quem acompanha a agenda da artista, mas o público sem ingresso deve consultar exclusivamente os canais oficiais para verificar se existe eventual nova disponibilidade. SERVIÇO Data: 20/12/2026 Horário e informações: Abertura às 18h; show às 20h. Ingressos esgotados na consulta. Local: Espaço Unimed, Rua Tagipuru, 795, Barra Funda, São Paulo, SP, Brasil Ingressos: Esgotado Informações e ingressos: https://www.espacounimed.com.br/show/carol-biazin/ Imagem: material de divulgação, via 2SP. Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Barra Funda",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-20-carol-biazin-leva-no-escuro-quem-e-voce-ao-espac",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ],
+      "capacidade": 8000
+    },
+    {
+      "title": "Léo Foguete é atração da Festa do Branco no Villa Country em São Paulo",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "time_known": false,
+      "venue": "Villa Country, Avenida Francisco Matarazzo, 774, Barra Funda, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "Valores divulgados entre R$ 60 e R$ 900; sujeitos a disponibilidade. Informações e ingressos:"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/leo-foguete-e-atracao-da-festa-do-branco-no-villa-country-em-sao-paulo",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/6803c822-1f2b-4939-b1a6-5c42cbd2ba61-r1.webp",
+      "organizer": "",
+      "description": {
+        "pt": "A Festa do Branco recebe Léo Foguete no Villa Country, em uma noite dedicada à música popular brasileira e ao ambiente festivo que marca o fim de dezembro. O cantor pernambucano faz parte de uma geração de artistas que…"
+      },
+      "tags": [
+        "shows",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Festa do Branco recebe Léo Foguete no Villa Country, em uma noite dedicada à música popular brasileira e ao ambiente festivo que marca o fim de dezembro. O cantor pernambucano faz parte de uma geração de artistas que ampliou a presença das sonoridades nordestinas nas plataformas digitais e nos palcos de diferentes regiões do país. Sua participação leva esse universo musical a uma casa paulistana tradicionalmente associada ao sertanejo. O evento acontece no domingo à noite, com diferentes setores de acesso anunciados na bilheteria, entre eles frontstage e camarotes. A programação é uma alternativa para quem procura um show de fim de semana antes do Natal e deseja acompanhar artistas que vêm conquistando novos públicos na cena musical brasileira. SERVIÇO Data: 20/12/2026 Horário e informações: Evento anunciado para as 22h. Classificação: 18 anos. Local: Villa Country, Avenida Francisco Matarazzo, 774, Barra Funda, São Paulo, SP, Brasil Ingressos: Valores divulgados entre R$ 60 e R$ 900; sujeitos a disponibilidade. Informações e ingressos: https://www.ticket360.com.br/evento/34367/ingressos-para-festa-do-branco-com-leo-foguete Imagem: material de divulgação, via 2SP. Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Barra Funda",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-20-leo-foguete-e-atracao-da-festa-do-branco-no-vill",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-07"
         }
       ]
     },
@@ -5624,7 +5833,7 @@
       "idioma": "pt",
       "added": "2026-12-01",
       "urls": [
-        "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/"
+        "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-ms-lauryn-hill-e-wyclef-jean-sp"
       ],
       "fonte": "manual",
       "via": "manual",
@@ -5633,10 +5842,30 @@
           "fonte": "manual",
           "via": "manual",
           "data": "2026-12-01"
+        },
+        {
+          "fonte": "artigo:billboard-2027-sp",
+          "via": "feed",
+          "data": "2026-12-07"
         }
       ],
       "id": "2027-01-16-lauryn-hill-e-wyclef-jean-30-years-of-the-score",
-      "capacidade": 45000
+      "capacidade": 45000,
+      "historico": [
+        {
+          "campo": "venue",
+          "antes": "Nubank Parque (Allianz Parque)",
+          "depois": "Nubank Parque",
+          "fonte": "artigo:billboard-2027-sp",
+          "data": "2026-12-07",
+          "aplicado": false
+        }
+      ],
+      "resumo": {
+        "pt": "Lauryn Hill e Wyclef Jean celebram os 30 anos de «The Score», álbum dos Fugees. O evento marca o aniversário do disco com os dois artistas.",
+        "en": "Lauryn Hill and Wyclef Jean celebrate 30 years of the Fugees' album «The Score». The event marks the album's anniversary with both artists.",
+        "es": "Lauryn Hill y Wyclef Jean celebran los 30 años de «The Score», el álbum de los Fugees. El evento marca el aniversario del disco con ambos artistas."
+      }
     },
     {
       "title": "Turnê Dominguinho — São Paulo",
@@ -5735,6 +5964,93 @@
       }
     },
     {
+      "title": "Saint Levant",
+      "start": "2027-01-24T20:00:00-03:00",
+      "time_known": false,
+      "venue": "Cine Joia",
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-saint-levant-sp",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Show internacional anunciado: Saint Levant, Cine Joia, São Paulo. Horário e preço a confirmar."
+      },
+      "tags": [
+        "shows",
+        "medio"
+      ],
+      "status": "confirmado",
+      "categoria": "shows",
+      "capacidade": 1000,
+      "source": "Billboard Brasil — shows internacionais 2027 (São Paulo)",
+      "fonte": "artigo:billboard-2027-sp",
+      "via": "feed",
+      "id": "2027-01-24-saint-levant",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "artigo:billboard-2027-sp",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ],
+      "resumo": {
+        "pt": "Show internacional do artista Saint Levant no Cine Joia, em São Paulo. Horário e preço ainda não foram confirmados.",
+        "en": "International concert by Saint Levant at Cine Joia, São Paulo. Time and ticket price have not been confirmed yet.",
+        "es": "Concierto internacional de Saint Levant en Cine Joia, São Paulo. El horario y el precio aún no están confirmados."
+      }
+    },
+    {
+      "title": "Freya Skye",
+      "start": "2027-01-27T20:00:00-03:00",
+      "end": "2027-01-28T23:59:00-03:00",
+      "time_known": false,
+      "venue": "Audio",
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://www.ticketmaster.com.br/event/freya-skye",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Show internacional anunciado: Freya Skye, Audio, São Paulo. Horário e preço a confirmar."
+      },
+      "tags": [
+        "shows",
+        "medio"
+      ],
+      "status": "confirmado",
+      "categoria": "shows",
+      "urls": [
+        "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-freya-skye-sp"
+      ],
+      "capacidade": 3000,
+      "source": "Billboard Brasil — shows internacionais 2027 (São Paulo)",
+      "fonte": "artigo:billboard-2027-sp",
+      "via": "feed",
+      "id": "2027-01-27-freya-skye",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "artigo:billboard-2027-sp",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ]
+    },
+    {
       "title": "Pitbull no Nubank Parque (part. Pedro Sampaio)",
       "start": "2027-01-31T20:00:00-03:00",
       "time_known": false,
@@ -5765,7 +6081,7 @@
       "idioma": "pt",
       "added": "2026-12-01",
       "urls": [
-        "https://ingressomais.com.br/shows-internacionais-brasil-ingressos/"
+        "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-pitbull-sp"
       ],
       "fonte": "manual",
       "via": "manual",
@@ -5774,6 +6090,11 @@
           "fonte": "manual",
           "via": "manual",
           "data": "2026-12-01"
+        },
+        {
+          "fonte": "artigo:billboard-2027-sp",
+          "via": "feed",
+          "data": "2026-12-07"
         }
       ],
       "id": "2027-01-31-pitbull-no-nubank-parque-part-pedro-sampaio",
@@ -5782,7 +6103,17 @@
         "pt": "Show do Pitbull no Nubank Parque, com participação especial de Pedro Sampaio. A descrição não informa data, horário nem preço.",
         "en": "Pitbull concert at Nubank Parque, with a special appearance by Pedro Sampaio. The description gives no date, time or price.",
         "es": "Concierto de Pitbull en el Nubank Parque, con la participación especial de Pedro Sampaio. La descripción no indica fecha, horario ni precio."
-      }
+      },
+      "historico": [
+        {
+          "campo": "venue",
+          "antes": "Nubank Parque (Allianz Parque)",
+          "depois": "Nubank Parque",
+          "fonte": "artigo:billboard-2027-sp",
+          "data": "2026-12-07",
+          "aplicado": false
+        }
+      ]
     },
     {
       "title": "Carnaval na Cidade",
@@ -5858,7 +6189,7 @@
       "idioma": "pt",
       "added": "2026-12-01",
       "urls": [
-        "https://diariodorn.com.br/de-u2-a-foo-fighters-veja-a-agenda-de-shows-internacionais-confirmados-no-brasil-em-2027/"
+        "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-karol-g-sp"
       ],
       "fonte": "manual",
       "via": "manual",
@@ -5867,6 +6198,11 @@
           "fonte": "manual",
           "via": "manual",
           "data": "2026-12-01"
+        },
+        {
+          "fonte": "artigo:billboard-2027-sp",
+          "via": "feed",
+          "data": "2026-12-07"
         }
       ],
       "id": "2027-02-12-karol-g-tropitour-no-pacaembu",
@@ -5875,6 +6211,191 @@
         "pt": "Show da cantora Karol G com a turnê «Viajando Por El Mundo – Tropitour», no Pacaembu. É o único show dela no Brasil.",
         "en": "Karol G performs her «Viajando Por El Mundo – Tropitour» tour at the Pacaembu, in Brazil. It is her only show in the country.",
         "es": "Karol G presenta su gira «Viajando Por El Mundo – Tropitour» en el Pacaembu, en Brasil. Es su único show en el país."
+      },
+      "historico": [
+        {
+          "campo": "venue",
+          "antes": "Mercado Livre Arena Pacaembu",
+          "depois": "Pacaembu",
+          "fonte": "artigo:billboard-2027-sp",
+          "data": "2026-12-07",
+          "aplicado": false
+        }
+      ]
+    },
+    {
+      "title": "Jack Johnson",
+      "start": "2027-02-20T20:00:00-03:00",
+      "time_known": false,
+      "venue": "Nubank Parque",
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-jack-johnson-sp",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Show internacional anunciado: Jack Johnson, Nubank Parque, São Paulo. Horário e preço a confirmar."
+      },
+      "tags": [
+        "shows",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "categoria": "shows",
+      "capacidade": 45000,
+      "source": "Billboard Brasil — shows internacionais 2027 (São Paulo)",
+      "fonte": "artigo:billboard-2027-sp",
+      "via": "feed",
+      "id": "2027-02-20-jack-johnson",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "artigo:billboard-2027-sp",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ],
+      "resumo": {
+        "pt": "Show internacional do cantor Jack Johnson no Nubank Parque, em São Paulo. Horário e preço ainda a confirmar.",
+        "en": "International concert by Jack Johnson at Nubank Parque, São Paulo. Time and ticket price still to be confirmed.",
+        "es": "Concierto internacional de Jack Johnson en el Nubank Parque, São Paulo. Horario y precio aún por confirmar."
+      }
+    },
+    {
+      "title": "Rhapsody",
+      "start": "2027-02-27T20:00:00-03:00",
+      "time_known": false,
+      "venue": "Carioca Club Pinheiros",
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-rhapsody-sp",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Show internacional anunciado: Rhapsody, Carioca Club Pinheiros, São Paulo. Horário e preço a confirmar."
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "categoria": "shows",
+      "bairro": "Pinheiros",
+      "source": "Billboard Brasil — shows internacionais 2027 (São Paulo)",
+      "fonte": "artigo:billboard-2027-sp",
+      "via": "feed",
+      "id": "2027-02-27-rhapsody",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "artigo:billboard-2027-sp",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ],
+      "resumo": {
+        "pt": "Show internacional da banda Rhapsody no Carioca Club Pinheiros, em São Paulo. Horário e preço ainda a confirmar.",
+        "en": "International concert by Rhapsody at Carioca Club Pinheiros, São Paulo. Time and ticket price still to be confirmed.",
+        "es": "Concierto internacional de Rhapsody en el Carioca Club Pinheiros, São Paulo. Horario y precio aún por confirmar."
+      }
+    },
+    {
+      "title": "Laura Pausini",
+      "start": "2027-02-27T20:00:00-03:00",
+      "time_known": false,
+      "venue": "Pacaembu",
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-laura-pausini-sp",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Show internacional anunciado: Laura Pausini, Pacaembu, São Paulo. Horário e preço a confirmar."
+      },
+      "tags": [
+        "shows",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "categoria": "shows",
+      "capacidade": 26000,
+      "source": "Billboard Brasil — shows internacionais 2027 (São Paulo)",
+      "fonte": "artigo:billboard-2027-sp",
+      "via": "feed",
+      "id": "2027-02-27-laura-pausini",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "artigo:billboard-2027-sp",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ],
+      "resumo": {
+        "pt": "Show internacional de Laura Pausini no Pacaembu, em São Paulo. Horário e preço ainda a confirmar.",
+        "en": "International concert by Laura Pausini at Pacaembu, in São Paulo. Time and ticket price still to be confirmed.",
+        "es": "Concierto internacional de Laura Pausini en el Pacaembu, en São Paulo. Horario y precio por confirmar."
+      }
+    },
+    {
+      "title": "Motionless in White",
+      "start": "2027-03-05T20:00:00-03:00",
+      "time_known": false,
+      "venue": "Espaço Unimed",
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-motionless-in-white-sp",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Show internacional anunciado: Motionless in White, Espaço Unimed, São Paulo. Horário e preço a confirmar."
+      },
+      "tags": [
+        "shows",
+        "grande"
+      ],
+      "status": "confirmado",
+      "categoria": "shows",
+      "capacidade": 8000,
+      "source": "Billboard Brasil — shows internacionais 2027 (São Paulo)",
+      "fonte": "artigo:billboard-2027-sp",
+      "via": "feed",
+      "id": "2027-03-05-motionless-in-white",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "artigo:billboard-2027-sp",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ],
+      "resumo": {
+        "pt": "Show internacional da banda Motionless in White no Espaço Unimed, em São Paulo. Horário e preço ainda a confirmar.",
+        "en": "International concert by Motionless in White at Espaço Unimed, in São Paulo. Time and ticket price still to be confirmed.",
+        "es": "Concierto internacional de Motionless in White en el Espaço Unimed, en São Paulo. Horario y precio aún por confirmar."
       }
     },
     {
@@ -5957,7 +6478,7 @@
       "idioma": "pt",
       "added": "2026-12-01",
       "urls": [
-        "https://portalpopline.com.br/agenda-shows-internacionais-brasil/"
+        "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-u2-sp"
       ],
       "fonte": "manual",
       "via": "manual",
@@ -5966,6 +6487,11 @@
           "fonte": "manual",
           "via": "manual",
           "data": "2026-12-01"
+        },
+        {
+          "fonte": "artigo:billboard-2027-sp",
+          "via": "feed",
+          "data": "2026-12-07"
         }
       ],
       "id": "2027-03-10-u2-the-greatest-show-on-earth-10-12-14-e-16-3",
@@ -5974,6 +6500,107 @@
         "pt": "Quatro shows da banda U2 no MorumBIS nos dias 10, 12, 14 e 16 de março, com abertura de Beck. Os ingressos são vendidos pela Ticketmaster.",
         "en": "Four U2 concerts at MorumBIS on March 10, 12, 14 and 16, with Beck opening. Tickets are sold through Ticketmaster.",
         "es": "Cuatro conciertos de U2 en el MorumBIS los días 10, 12, 14 y 16 de marzo, con Beck como telonero. Las entradas se venden a través de Ticketmaster."
+      },
+      "historico": [
+        {
+          "campo": "venue",
+          "antes": "Estádio MorumBIS",
+          "depois": "Estádio do MorumBIS",
+          "fonte": "artigo:billboard-2027-sp",
+          "data": "2026-12-07",
+          "aplicado": false
+        }
+      ]
+    },
+    {
+      "title": "Gang of Four",
+      "start": "2027-03-13T20:00:00-03:00",
+      "time_known": false,
+      "venue": "Cine Joia",
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://fastix.com.br/events/gang-of-four-em-sao-paulo",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Show internacional anunciado: Gang of Four, Cine Joia, São Paulo. Horário e preço a confirmar."
+      },
+      "tags": [
+        "shows",
+        "medio"
+      ],
+      "status": "confirmado",
+      "categoria": "shows",
+      "urls": [
+        "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-gang-of-four-sp"
+      ],
+      "capacidade": 1000,
+      "source": "Billboard Brasil — shows internacionais 2027 (São Paulo)",
+      "fonte": "artigo:billboard-2027-sp",
+      "via": "feed",
+      "id": "2027-03-13-gang-of-four",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "artigo:billboard-2027-sp",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ],
+      "resumo": {
+        "pt": "Show internacional da banda Gang of Four no Cine Joia, em São Paulo. Horário e preço ainda a confirmar.",
+        "en": "International concert by Gang of Four at Cine Joia, in São Paulo. Time and ticket price are yet to be confirmed.",
+        "es": "Concierto internacional de Gang of Four en el Cine Joia, en São Paulo. El horario y el precio aún están por confirmarse."
+      }
+    },
+    {
+      "title": "BABYMONSTER",
+      "start": "2027-03-18T20:00:00-03:00",
+      "time_known": false,
+      "venue": "Suhai Music Hall",
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-babymonster-sp",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Show internacional anunciado: BABYMONSTER, Suhai Music Hall, São Paulo. Horário e preço a confirmar."
+      },
+      "tags": [
+        "shows",
+        "medio"
+      ],
+      "status": "confirmado",
+      "categoria": "shows",
+      "capacidade": 4500,
+      "source": "Billboard Brasil — shows internacionais 2027 (São Paulo)",
+      "fonte": "artigo:billboard-2027-sp",
+      "via": "feed",
+      "id": "2027-03-18-babymonster",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "artigo:billboard-2027-sp",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ],
+      "resumo": {
+        "pt": "Show internacional do BABYMONSTER no Suhai Music Hall, em São Paulo. Horário e preço ainda serão confirmados.",
+        "en": "International concert by BABYMONSTER at Suhai Music Hall, São Paulo. Time and ticket price are still to be confirmed.",
+        "es": "Concierto internacional de BABYMONSTER en Suhai Music Hall, São Paulo. El horario y el precio aún están por confirmarse."
       }
     },
     {
@@ -6009,7 +6636,7 @@
       "idioma": "pt",
       "added": "2026-12-01",
       "urls": [
-        "https://melevaproshow.com.br/blog/shows-internacionais-brasil-2027"
+        "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-lollapalooza-brasil-sp"
       ],
       "fonte": "manual",
       "via": "manual",
@@ -6018,6 +6645,11 @@
           "fonte": "manual",
           "via": "manual",
           "data": "2026-12-01"
+        },
+        {
+          "fonte": "artigo:billboard-2027-sp",
+          "via": "feed",
+          "data": "2026-12-07"
         }
       ],
       "id": "2027-03-19-lollapalooza-brasil-2027",
@@ -6026,6 +6658,51 @@
         "pt": "Festival Lollapalooza Brasil 2027, de três dias, em Interlagos, nos dias 19, 20 e 21 de março. A descrição não informa atrações, preços nem público-alvo.",
         "en": "Lollapalooza Brasil 2027, a three-day festival at Interlagos on March 19–21. The description gives no lineup, prices or target audience.",
         "es": "Festival Lollapalooza Brasil 2027, de tres días, en Interlagos, los días 19 a 21 de marzo. La descripción no indica el cartel, los precios ni el público objetivo."
+      }
+    },
+    {
+      "title": "Louis Tomlinson",
+      "start": "2027-04-06T20:00:00-03:00",
+      "end": "2027-04-07T23:59:00-03:00",
+      "time_known": false,
+      "venue": "Suhai Music Hall",
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-louis-tomlinson-sp",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Show internacional anunciado: Louis Tomlinson, Suhai Music Hall, São Paulo. Horário e preço a confirmar."
+      },
+      "tags": [
+        "shows",
+        "medio"
+      ],
+      "status": "confirmado",
+      "categoria": "shows",
+      "capacidade": 4500,
+      "source": "Billboard Brasil — shows internacionais 2027 (São Paulo)",
+      "fonte": "artigo:billboard-2027-sp",
+      "via": "feed",
+      "id": "2027-04-06-louis-tomlinson",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "artigo:billboard-2027-sp",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ],
+      "resumo": {
+        "pt": "Show internacional de Louis Tomlinson no Suhai Music Hall, em São Paulo. Horário e preço ainda a confirmar.",
+        "en": "International concert by Louis Tomlinson at Suhai Music Hall, in São Paulo. Time and ticket price still to be confirmed.",
+        "es": "Concierto internacional de Louis Tomlinson en Suhai Music Hall, en São Paulo. Horario y precio por confirmar."
       }
     },
     {
@@ -6073,6 +6750,640 @@
       ],
       "id": "2027-04-09-gop-tun-festival-2027",
       "capacidade": 26000
+    },
+    {
+      "title": "Pixies",
+      "start": "2027-04-09T20:00:00-03:00",
+      "time_known": false,
+      "venue": "Espaço Unimed",
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-pixies-sp",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Show internacional anunciado: Pixies, Espaço Unimed, São Paulo. Horário e preço a confirmar."
+      },
+      "tags": [
+        "shows",
+        "grande"
+      ],
+      "status": "confirmado",
+      "categoria": "shows",
+      "capacidade": 8000,
+      "source": "Billboard Brasil — shows internacionais 2027 (São Paulo)",
+      "fonte": "artigo:billboard-2027-sp",
+      "via": "feed",
+      "id": "2027-04-09-pixies",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "artigo:billboard-2027-sp",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ],
+      "resumo": {
+        "pt": "Show internacional da banda Pixies no Espaço Unimed, em São Paulo. Horário e preço ainda não foram confirmados.",
+        "en": "International concert by the band Pixies at Espaço Unimed, in São Paulo. Time and ticket price are yet to be confirmed.",
+        "es": "Concierto internacional de la banda Pixies en el Espaço Unimed, en São Paulo. El horario y el precio aún no están confirmados."
+      }
+    },
+    {
+      "title": "Europe",
+      "start": "2027-04-10T20:00:00-03:00",
+      "time_known": false,
+      "venue": "Suhai Music Hall",
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-europe-sp",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Show internacional anunciado: Europe, Suhai Music Hall, São Paulo. Horário e preço a confirmar."
+      },
+      "tags": [
+        "shows",
+        "medio"
+      ],
+      "status": "confirmado",
+      "categoria": "shows",
+      "capacidade": 4500,
+      "source": "Billboard Brasil — shows internacionais 2027 (São Paulo)",
+      "fonte": "artigo:billboard-2027-sp",
+      "via": "feed",
+      "id": "2027-04-10-europe",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "artigo:billboard-2027-sp",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ],
+      "resumo": {
+        "pt": "Show internacional da banda Europe no Suhai Music Hall, em São Paulo. Horário e preço ainda não foram confirmados.",
+        "en": "International concert by Europe at Suhai Music Hall, in São Paulo. Time and ticket price are yet to be confirmed.",
+        "es": "Concierto internacional de Europe en el Suhai Music Hall, en São Paulo. El horario y el precio aún no están confirmados."
+      }
+    },
+    {
+      "title": "Slash e Myles Kennedy & The Conspirators",
+      "start": "2027-04-14T20:00:00-03:00",
+      "time_known": false,
+      "venue": null,
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-slash-e-myles-kennedy-the-conspirators-sp",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Show internacional anunciado: Slash e Myles Kennedy & The Conspirators, São Paulo. Horário e preço a confirmar."
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "categoria": "shows",
+      "source": "Billboard Brasil — shows internacionais 2027 (São Paulo)",
+      "fonte": "artigo:billboard-2027-sp",
+      "via": "feed",
+      "id": "2027-04-14-slash-e-myles-kennedy-the-conspirators",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "artigo:billboard-2027-sp",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ],
+      "resumo": {
+        "pt": "Show internacional de Slash e Myles Kennedy & The Conspirators em São Paulo. Horário e preço ainda a confirmar.",
+        "en": "International concert by Slash and Myles Kennedy & The Conspirators in São Paulo. Time and ticket price still to be confirmed.",
+        "es": "Concierto internacional de Slash y Myles Kennedy & The Conspirators en São Paulo. Horario y precio aún por confirmar."
+      }
+    },
+    {
+      "title": "Till Lindemann",
+      "start": "2027-04-16T20:00:00-03:00",
+      "time_known": false,
+      "venue": "Tokio Marine Hall",
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-till-lindemann-sp",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Show internacional anunciado: Till Lindemann, Tokio Marine Hall, São Paulo. Horário e preço a confirmar."
+      },
+      "tags": [
+        "shows",
+        "medio"
+      ],
+      "status": "confirmado",
+      "categoria": "shows",
+      "capacidade": 4000,
+      "source": "Billboard Brasil — shows internacionais 2027 (São Paulo)",
+      "fonte": "artigo:billboard-2027-sp",
+      "via": "feed",
+      "id": "2027-04-16-till-lindemann",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "artigo:billboard-2027-sp",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ],
+      "resumo": {
+        "pt": "Show internacional de Till Lindemann no Tokio Marine Hall, em São Paulo. Horário e preço ainda a confirmar.",
+        "en": "International show by Till Lindemann at Tokio Marine Hall, São Paulo. Time and ticket price to be confirmed.",
+        "es": "Show internacional de Till Lindemann en el Tokio Marine Hall, São Paulo. Horario y precio por confirmar."
+      }
+    },
+    {
+      "title": "Wildhearts",
+      "start": "2027-04-17T20:00:00-03:00",
+      "time_known": false,
+      "venue": null,
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-wildhearts-sp",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Show internacional anunciado: Wildhearts, São Paulo. Horário e preço a confirmar."
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "categoria": "shows",
+      "source": "Billboard Brasil — shows internacionais 2027 (São Paulo)",
+      "fonte": "artigo:billboard-2027-sp",
+      "via": "feed",
+      "id": "2027-04-17-wildhearts",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "artigo:billboard-2027-sp",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "title": "Architects",
+      "start": "2027-04-18T20:00:00-03:00",
+      "time_known": false,
+      "venue": "Vibra",
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-architects-sp",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Show internacional anunciado: Architects, Vibra, São Paulo. Horário e preço a confirmar."
+      },
+      "tags": [
+        "shows",
+        "grande"
+      ],
+      "status": "confirmado",
+      "categoria": "shows",
+      "capacidade": 7000,
+      "source": "Billboard Brasil — shows internacionais 2027 (São Paulo)",
+      "fonte": "artigo:billboard-2027-sp",
+      "via": "feed",
+      "id": "2027-04-18-architects",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "artigo:billboard-2027-sp",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ],
+      "resumo": {
+        "pt": "Show internacional da banda Architects no Vibra, em São Paulo. Horário e preço ainda a confirmar.",
+        "en": "International concert by Architects at Vibra, São Paulo. Time and ticket price still to be confirmed.",
+        "es": "Concierto internacional de Architects en Vibra, São Paulo. Horario y precio aún por confirmar."
+      }
+    },
+    {
+      "title": "JET",
+      "start": "2027-04-18T20:00:00-03:00",
+      "time_known": false,
+      "venue": "Audio",
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-jet-sp",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Show internacional anunciado: JET, Audio, São Paulo. Horário e preço a confirmar."
+      },
+      "tags": [
+        "shows",
+        "medio"
+      ],
+      "status": "confirmado",
+      "categoria": "shows",
+      "capacidade": 3000,
+      "source": "Billboard Brasil — shows internacionais 2027 (São Paulo)",
+      "fonte": "artigo:billboard-2027-sp",
+      "via": "feed",
+      "id": "2027-04-18-jet",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "artigo:billboard-2027-sp",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ],
+      "resumo": {
+        "pt": "Show internacional da banda JET, anunciado para a casa Audio, em São Paulo. Horário e preço ainda serão confirmados.",
+        "en": "International concert by JET, announced for Audio in São Paulo. Time and ticket price are still to be confirmed.",
+        "es": "Concierto internacional de JET, anunciado en Audio, en São Paulo. El horario y el precio aún están por confirmarse."
+      }
+    },
+    {
+      "title": "The Wanted 2.0",
+      "start": "2027-04-30T20:00:00-03:00",
+      "time_known": false,
+      "venue": null,
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-the-wanted-2-0-sp",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Show internacional anunciado: The Wanted 2.0, São Paulo. Horário e preço a confirmar."
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "categoria": "shows",
+      "source": "Billboard Brasil — shows internacionais 2027 (São Paulo)",
+      "fonte": "artigo:billboard-2027-sp",
+      "via": "feed",
+      "id": "2027-04-30-the-wanted-2-0",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "artigo:billboard-2027-sp",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "title": "Centimillimental",
+      "start": "2027-05-12T20:00:00-03:00",
+      "time_known": false,
+      "venue": "Terra SP",
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-centimillimental-sp",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Show internacional anunciado: Centimillimental, Terra SP, São Paulo. Horário e preço a confirmar."
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "categoria": "shows",
+      "source": "Billboard Brasil — shows internacionais 2027 (São Paulo)",
+      "fonte": "artigo:billboard-2027-sp",
+      "via": "feed",
+      "id": "2027-05-12-centimillimental",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "artigo:billboard-2027-sp",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "title": "Simple Plan",
+      "start": "2027-05-16T20:00:00-03:00",
+      "time_known": false,
+      "venue": "Nubank Parque",
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-simple-plan-sp",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Show internacional anunciado: Simple Plan, Nubank Parque, São Paulo. Horário e preço a confirmar."
+      },
+      "tags": [
+        "shows",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "categoria": "shows",
+      "capacidade": 45000,
+      "source": "Billboard Brasil — shows internacionais 2027 (São Paulo)",
+      "fonte": "artigo:billboard-2027-sp",
+      "via": "feed",
+      "id": "2027-05-16-simple-plan",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "artigo:billboard-2027-sp",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ],
+      "resumo": {
+        "pt": "Show internacional da banda Simple Plan no Nubank Parque, em São Paulo. Horário e preço ainda a confirmar.",
+        "en": "International concert by Simple Plan at Nubank Parque, in São Paulo. Time and ticket price still to be confirmed.",
+        "es": "Concierto internacional de Simple Plan en el Nubank Parque, en São Paulo. Horario y precio aún por confirmar."
+      }
+    },
+    {
+      "title": "Só Track Boa",
+      "start": "2027-05-28T20:00:00-03:00",
+      "end": "2027-05-29T23:59:00-03:00",
+      "time_known": false,
+      "venue": null,
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://www.ingresse.com/so-track-boa-2027",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Show internacional anunciado: Só Track Boa, São Paulo. Horário e preço a confirmar."
+      },
+      "tags": [
+        "festival-musica",
+        "shows"
+      ],
+      "status": "confirmado",
+      "categoria": "shows",
+      "urls": [
+        "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-so-track-boa-sp"
+      ],
+      "source": "Billboard Brasil — shows internacionais 2027 (São Paulo)",
+      "fonte": "artigo:billboard-2027-sp",
+      "via": "feed",
+      "id": "2027-05-28-so-track-boa",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "artigo:billboard-2027-sp",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "title": "Tarja Turunen",
+      "start": "2027-05-29T20:00:00-03:00",
+      "time_known": false,
+      "venue": "Tokio Marine Hall",
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-tarja-turunen-sp",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Show internacional anunciado: Tarja Turunen, Tokio Marine Hall, São Paulo. Horário e preço a confirmar."
+      },
+      "tags": [
+        "shows",
+        "medio"
+      ],
+      "status": "confirmado",
+      "categoria": "shows",
+      "capacidade": 4000,
+      "source": "Billboard Brasil — shows internacionais 2027 (São Paulo)",
+      "fonte": "artigo:billboard-2027-sp",
+      "via": "feed",
+      "id": "2027-05-29-tarja-turunen",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "artigo:billboard-2027-sp",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ],
+      "resumo": {
+        "pt": "Show internacional de Tarja Turunen no Tokio Marine Hall, em São Paulo. Horário e preço ainda a confirmar.",
+        "en": "International concert by Tarja Turunen at Tokio Marine Hall, São Paulo. Time and ticket price still to be confirmed.",
+        "es": "Concierto internacional de Tarja Turunen en el Tokio Marine Hall, São Paulo. Horario y precio aún por confirmar."
+      }
+    },
+    {
+      "title": "Hilary Duff",
+      "start": "2027-08-13T20:00:00-03:00",
+      "end": "2027-08-14T23:59:00-03:00",
+      "time_known": false,
+      "venue": "Espaço Unimed",
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-hilary-duff-sp",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Show internacional anunciado: Hilary Duff, Espaço Unimed, São Paulo. Horário e preço a confirmar."
+      },
+      "tags": [
+        "shows",
+        "grande"
+      ],
+      "status": "confirmado",
+      "categoria": "shows",
+      "capacidade": 8000,
+      "source": "Billboard Brasil — shows internacionais 2027 (São Paulo)",
+      "fonte": "artigo:billboard-2027-sp",
+      "via": "feed",
+      "id": "2027-08-13-hilary-duff",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "artigo:billboard-2027-sp",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ],
+      "resumo": {
+        "pt": "Show internacional de Hilary Duff no Espaço Unimed, em São Paulo. Horário e preço ainda a confirmar.",
+        "en": "International concert by Hilary Duff at Espaço Unimed, in São Paulo. Time and ticket price still to be confirmed.",
+        "es": "Concierto internacional de Hilary Duff en el Espaço Unimed, en São Paulo. Horario y precio por confirmar."
+      }
+    },
+    {
+      "title": "The Town 2027 (4, 5, 6, 11 e 12/9)",
+      "start": "2027-09-04T20:00:00-03:00",
+      "end": "2027-09-12T23:59:00-03:00",
+      "time_known": false,
+      "venue": "Autódromo de Interlagos",
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-the-town-2027-sp",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Show internacional anunciado: The Town 2027, Autódromo de Interlagos, São Paulo. Horário e preço a confirmar."
+      },
+      "tags": [
+        "festival-musica",
+        "shows",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "categoria": "shows",
+      "bairro": "Interlagos",
+      "capacidade": 100000,
+      "source": "Billboard Brasil — shows internacionais 2027 (São Paulo)",
+      "fonte": "artigo:billboard-2027-sp",
+      "via": "feed",
+      "id": "2027-09-04-the-town-2027-4-5-6-11-e-12-9",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "artigo:billboard-2027-sp",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "title": "Faith No More",
+      "start": "2027-10-29T20:00:00-03:00",
+      "time_known": false,
+      "venue": "Nubank Parque",
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-faith-no-more-sp",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Show internacional anunciado: Faith No More, Nubank Parque, São Paulo. Horário e preço a confirmar."
+      },
+      "tags": [
+        "shows",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "categoria": "shows",
+      "capacidade": 45000,
+      "source": "Billboard Brasil — shows internacionais 2027 (São Paulo)",
+      "fonte": "artigo:billboard-2027-sp",
+      "via": "feed",
+      "id": "2027-10-29-faith-no-more",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "artigo:billboard-2027-sp",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ],
+      "resumo": {
+        "pt": "Show internacional da banda Faith No More no Nubank Parque, em São Paulo. Horário e preço ainda a confirmar.",
+        "en": "International concert by Faith No More at Nubank Parque, in São Paulo. Time and ticket price still to be confirmed.",
+        "es": "Concierto internacional de Faith No More en el Nubank Parque, en São Paulo. Horario y precio aún por confirmar."
+      }
     }
   ]
 }
