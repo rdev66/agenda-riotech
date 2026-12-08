@@ -11086,7 +11086,12 @@
           "via": "feed",
           "data": "2026-12-06"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "O Coralito comemora 25 anos com o espetáculo único \"Nossa História Dá um Show\", regido por Ignez Perdigão, no Teatro Cesgranrio, no Rio de Janeiro, em 8 de dezembro às 20h. Classificação livre; ingressos pela Sympla.",
+        "en": "The Coralito choir celebrates 25 years with the one-time concert \"Nossa História Dá um Show\", conducted by Ignez Perdigão, at Teatro Cesgranrio in Rio de Janeiro on December 8 at 8 pm. Free age rating; tickets via Sympla.",
+        "es": "El coro Coralito celebra 25 años con el concierto único \"Nossa História Dá um Show\", dirigido por Ignez Perdigão, en el Teatro Cesgranrio de Río de Janeiro, el 8 de diciembre a las 20h. Clasificación libre; entradas en Sympla."
+      }
     },
     {
       "title": "Celso Fonseca canta Clube da Esquina no projeto Terças no Ipanema",
@@ -11268,6 +11273,48 @@
           "data": "2026-11-28"
         }
       ]
+    },
+    {
+      "title": "Abertura da exposição Gordon Parks - A América sou eu",
+      "start": "2026-12-09T09:00:00-03:00",
+      "end": null,
+      "venue": "Centro Cultural Banco do Brasil Rio de Janeiro (CCBB RJ)",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://ccbb.com.br/rio-de-janeiro/programacao/gordon-parks-a-america-sou-eu",
+      "description": {
+        "pt": "Abertura da exposição Gordon Parks - A América sou eu, com cerca de 200 fotografias, no segundo andar do CCBB RJ. Visitação gratuita até março de 2027. CCBB funciona das 9h às 20h, de quarta a segunda."
+      },
+      "tags": [
+        "exposicoes"
+      ],
+      "status": "confirmado",
+      "time_known": true,
+      "source": "ccbb.com.br",
+      "fonte": "correio:ccbb",
+      "via": "correio",
+      "vistos": [
+        {
+          "fonte": "correio:ccbb",
+          "via": "correio",
+          "data": "2026-12-08"
+        }
+      ],
+      "categoria": "cultura",
+      "bairro": "Centro",
+      "id": "2026-12-09-abertura-da-exposicao-gordon-parks-a-america-sou",
+      "added": "2026-12-08",
+      "resumo": {
+        "pt": "Abertura da exposição \"Gordon Parks - A América sou eu\", com cerca de 200 fotografias, no segundo andar do CCBB RJ. Visitação gratuita até março de 2027, de quarta a segunda, das 9h às 20h.",
+        "en": "Opening of the exhibition \"Gordon Parks - A América sou eu,\" with about 200 photographs, on the second floor of CCBB RJ. Free admission until March 2027, Wednesday to Monday, 9am to 8pm.",
+        "es": "Inauguración de la exposición \"Gordon Parks - A América sou eu\", con unas 200 fotografías, en el segundo piso del CCBB RJ. Entrada gratuita hasta marzo de 2027, de miércoles a lunes, de 9 a 20 h."
+      }
     },
     {
       "title": "UERJ recebe debate gratuito sobre futebol e sociedade no cenário contemporâneo",
@@ -11701,7 +11748,53 @@
           "via": "feed",
           "data": "2026-12-06"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Sinedades faz a estreia carioca da turnê De par en par na Audio Rebel, em Botafogo, no dia 9 de dezembro, das 20h às 23h. O duo apresenta canção autoral com voz e violão, unindo referências mediterrâneas e latino-americanas.",
+        "en": "Sinedades makes its Rio debut with the De par en par tour at Audio Rebel in Botafogo on December 9, from 8 pm to 11 pm. The duo performs original songs with voice and guitar, blending Mediterranean and Latin American influences.",
+        "es": "Sinedades presenta en Río el estreno de su gira De par en par en Audio Rebel, en Botafogo, el 9 de diciembre, de 20 h a 23 h. El dúo interpreta canciones propias con voz y guitarra, combinando influencias mediterráneas y latinoamericanas."
+      }
+    },
+    {
+      "title": "Em torno d'O Lustre - Encontro sobre Clarice Lispector (Fundação Casa de Rui Barbosa)",
+      "start": "2026-12-10T10:30:00-03:00",
+      "end": "2026-12-10T18:00:00-03:00",
+      "venue": "Fundação Casa de Rui Barbosa",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://ims.com.br/eventos/em-torno-do-lustre-clarice-lispector-2026",
+      "description": {
+        "pt": "Encontro com pesquisadores da USP e UFRJ sobre o romance O Lustre, de Clarice Lispector, realizado em parceria do IMS, FCRB, USP e UFRJ. Entrada gratuita por ordem de chegada; credenciamento 30 minutos antes."
+      },
+      "tags": [
+        "palestras"
+      ],
+      "status": "confirmado",
+      "time_known": true,
+      "source": "ims.com.br",
+      "fonte": "correio:ims",
+      "via": "correio",
+      "vistos": [
+        {
+          "fonte": "correio:ims",
+          "via": "correio",
+          "data": "2026-12-08"
+        }
+      ],
+      "categoria": "cultura",
+      "id": "2026-12-10-em-torno-d-o-lustre-encontro-sobre-clarice-lispe",
+      "added": "2026-12-08",
+      "resumo": {
+        "pt": "Encontro com pesquisadores da USP e UFRJ sobre o romance O Lustre, de Clarice Lispector, realizado em parceria entre IMS, FCRB, USP e UFRJ. Entrada gratuita por ordem de chegada, com credenciamento 30 minutos antes.",
+        "en": "A meeting with researchers from USP and UFRJ on Clarice Lispector's novel O Lustre, held in partnership by IMS, FCRB, USP and UFRJ. Free entry on a first-come, first-served basis; registration opens 30 minutes before.",
+        "es": "Encuentro con investigadores de la USP y la UFRJ sobre la novela O Lustre, de Clarice Lispector, realizado en colaboración entre IMS, FCRB, USP y UFRJ. Entrada gratuita por orden de llegada; acreditación 30 minutos antes."
+      }
     },
     {
       "title": "Premiado na Mostra de Cinema de Tiradentes, filme-diário é exibido de graça em Bangu",
@@ -14628,7 +14721,12 @@
           "data": "2026-12-07"
         }
       ],
-      "capacidade": 400
+      "capacidade": 400,
+      "resumo": {
+        "pt": "Thalita Pertuzatti apresenta Whitney Forever, homenagem ao canto e às músicas de Whitney Houston, no Teatro Rival Petrobras, no Centro do Rio de Janeiro, em 18/12/2026, às 19h30. Classificação indicativa de 18 anos.",
+        "en": "Thalita Pertuzatti presents Whitney Forever, a tribute to Whitney Houston's music and voice, at Teatro Rival Petrobras in downtown Rio de Janeiro on 18/12/2026 at 7:30 PM. Rated 18+.",
+        "es": "Thalita Pertuzatti presenta Whitney Forever, un homenaje a la música y la voz de Whitney Houston, en el Teatro Rival Petrobras, en el centro de Río de Janeiro, el 18/12/2026 a las 19:30. Clasificación: 18 años."
+      }
     },
     {
       "title": "Mariroots — Só Pedrada na Fundição Progresso",
@@ -15387,7 +15485,12 @@
           "via": "feed",
           "data": "2026-12-07"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Corrida de 5 km e caminhada participativa de 3 km no Porto Maravilha, Rio de Janeiro, em 20/12/2026, com largada e chegada perto da roda-gigante, aquecimento coletivo e medalha para quem concluir. A corrida tem cronometragem.",
+        "en": "A 5 km run and a 3 km participatory walk in Porto Maravilha, Rio de Janeiro, on 20/12/2026, starting and finishing near the Ferris wheel, with group warm-up and a medal for finishers. The run is timed.",
+        "es": "Carrera de 5 km y caminata participativa de 3 km en Porto Maravilha, Río de Janeiro, el 20/12/2026, con salida y llegada cerca de la noria, calentamiento colectivo y medalla para quienes terminen. La carrera tiene cronometraje."
+      }
     },
     {
       "title": "Corrida e Caminhada Contos Clássicos — Peter Pan",

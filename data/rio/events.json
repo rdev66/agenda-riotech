@@ -7157,7 +7157,7 @@
       "end": "2026-12-10T21:00:00-03:00",
       "time_known": true,
       "venue": "Av. Prof. Pereira Reis, 76 - Santo Cristo, Rio de Janeiro - RJ, 20220-800, Brasil",
-      "address": null,
+      "address": "Av. Prof. Pereira Reis, 76",
       "city": "Rio de Janeiro",
       "format": "presencial",
       "cost": {
@@ -7166,8 +7166,8 @@
       },
       "registration": "inscricao",
       "url": "https://luma.com/wdjtmtzx",
-      "image": null,
-      "organizer": null,
+      "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/qx/7d4d6247-cce7-4e3d-9f78-1e91e79bd540.png",
+      "organizer": "Maravalley",
       "description": {
         "pt": "HAPPY HOUR + TALK: DATA CENTERS Por trás de praticamente toda tecnologia que usamos hoje existe uma infraestrutura que torna tudo possível. Dos serviços em nuvem à inteligência artificial, os data centers desempenham…"
       },
@@ -7185,6 +7185,11 @@
           "fonte": "luma:maravalley",
           "via": "feed",
           "data": "2026-11-03"
+        },
+        {
+          "fonte": "correio:luma",
+          "via": "correio",
+          "data": "2026-12-08"
         }
       ],
       "historico": [
@@ -7203,6 +7208,14 @@
           "fonte": "luma:maravalley",
           "data": "2026-11-30",
           "aplicado": true
+        },
+        {
+          "campo": "venue",
+          "antes": "Av. Prof. Pereira Reis, 76 - Santo Cristo, Rio de Janeiro - RJ, 20220-800, Brasil",
+          "depois": "Av. Prof. Pereira Reis, 76",
+          "fonte": "correio:luma",
+          "data": "2026-12-08",
+          "aplicado": false
         }
       ],
       "descricao_completa": "HAPPY HOUR + TALK: DATA CENTERS\nPor trás de praticamente toda tecnologia que usamos hoje existe uma infraestrutura que torna tudo possível. Dos serviços em nuvem à inteligência artificial, os data centers desempenham um papel cada vez mais estratégico na transformação digital.\nNesse Happy Hour, receberemos a Startups.com para uma conversa sobre o presente e o futuro desse setor, explorando tendências, desafios e oportunidades em um mercado que cresce junto com a demanda por dados, conectividade e inovação.\n📅 Data: 10/12\n🕔 Horário: A partir das 17h\n📍 Local: Porto Maravalley – Av. Professor Pereira Reis, 76 – Santo Cristo\nEsperamos você para mais uma noite de boas conversas, novas conexões e muito conteúdo no Maravalley!"

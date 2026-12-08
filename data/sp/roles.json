@@ -2281,6 +2281,48 @@
       ]
     },
     {
+      "title": "Em torno d'O Lustre - Encontro sobre Clarice Lispector (IMS Paulista)",
+      "start": "2026-12-08T10:30:00-03:00",
+      "end": "2026-12-08T18:00:00-03:00",
+      "venue": "IMS Paulista",
+      "address": "Av Paulista, 2424",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://ims.com.br/eventos/em-torno-do-lustre-clarice-lispector-2026",
+      "description": {
+        "pt": "Encontro com pesquisadores da USP e UFRJ sobre o romance O Lustre, de Clarice Lispector, em comemoração ao aniversário da autora. Entrada gratuita por ordem de chegada; credenciamento 30 minutos antes."
+      },
+      "tags": [
+        "palestras"
+      ],
+      "status": "confirmado",
+      "time_known": true,
+      "source": "ims.com.br",
+      "fonte": "correio:ims",
+      "via": "correio",
+      "vistos": [
+        {
+          "fonte": "correio:ims",
+          "via": "correio",
+          "data": "2026-12-08"
+        }
+      ],
+      "categoria": "cultura",
+      "bairro": "Paulista",
+      "id": "2026-12-08-em-torno-d-o-lustre-encontro-sobre-clarice-lispe",
+      "added": "2026-12-08",
+      "resumo": {
+        "pt": "Encontro com pesquisadores da USP e UFRJ sobre o romance O Lustre, de Clarice Lispector, em comemoração ao aniversário da autora. Entrada gratuita por ordem de chegada, com credenciamento 30 minutos antes.",
+        "en": "A meeting with researchers from USP and UFRJ on Clarice Lispector's novel O Lustre, held to mark the author's birthday. Free admission on a first-come, first-served basis; registration opens 30 minutes before.",
+        "es": "Encuentro con investigadores de la USP y la UFRJ sobre la novela O Lustre, de Clarice Lispector, en conmemoración del cumpleaños de la autora. Entrada gratuita por orden de llegada; la acreditación comienza 30 minutos antes."
+      }
+    },
+    {
       "title": "Pianista italiana Francesca Tandoi estreia turnê brasileira com clássicos de Tom Jobim",
       "start": "2026-12-09",
       "end": "2026-12-09",
@@ -3727,6 +3769,187 @@
       ]
     },
     {
+      "title": "Paulista Cultural - Roda de choro: A cronologia feminina do choro",
+      "start": "2026-12-13T11:00:00-03:00",
+      "end": null,
+      "venue": "Centro Cultural Fiesp",
+      "address": "Av Paulista, 2424",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://ims.com.br/eventos/paulista-cultural-2026",
+      "description": {
+        "pt": "Show do IMS Paulista com Camila Silva Quinteto, percorrendo a história do choro por meio de mulheres que contribuíram para o gênero. Entrada gratuita com senhas por ordem de chegada. Parte da Paulista Cultural no domingo (13/12)."
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "time_known": true,
+      "source": "ims.com.br",
+      "fonte": "correio:ims",
+      "via": "correio",
+      "vistos": [
+        {
+          "fonte": "correio:ims",
+          "via": "correio",
+          "data": "2026-12-08"
+        }
+      ],
+      "categoria": "cultura",
+      "bairro": "Paulista",
+      "id": "2026-12-13-paulista-cultural-roda-de-choro-a-cronologia-fem",
+      "added": "2026-12-08",
+      "historico": [
+        {
+          "campo": "start",
+          "antes": "2026-12-13T11:00:00-03:00",
+          "depois": "2026-12-13T16:00:00-03:00",
+          "fonte": "correio:ims",
+          "data": "2026-12-08",
+          "aplicado": false
+        },
+        {
+          "campo": "venue",
+          "antes": "Centro Cultural Fiesp",
+          "depois": "IMS Paulista, 9º andar",
+          "fonte": "correio:ims",
+          "data": "2026-12-08",
+          "aplicado": false
+        }
+      ]
+    },
+    {
+      "title": "Paulista Cultural - Sessão de cinema: Naza",
+      "start": "2026-12-13T14:50:00-03:00",
+      "end": null,
+      "venue": "Cinema do IMS Paulista",
+      "address": "Av Paulista, 2424",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://ims.com.br/filme/naza",
+      "description": {
+        "pt": "Exibição do documentário Naza, de Rachel Szor e Yuval Abraham, com depoimentos de militares israelenses sobre sistemas usados nos ataques em Gaza. Sessão gratuita no domingo da Paulista Cultural."
+      },
+      "tags": [
+        "palestras"
+      ],
+      "status": "confirmado",
+      "time_known": true,
+      "source": "ims.com.br",
+      "fonte": "correio:ims",
+      "via": "correio",
+      "vistos": [
+        {
+          "fonte": "correio:ims",
+          "via": "correio",
+          "data": "2026-12-08"
+        }
+      ],
+      "categoria": "cultura",
+      "bairro": "Paulista",
+      "id": "2026-12-13-paulista-cultural-sessao-de-cinema-naza",
+      "added": "2026-12-08",
+      "resumo": {
+        "pt": "Sessão gratuita de cinema da Paulista Cultural, no domingo, com a exibição do documentário \"Naza\", de Rachel Szor e Yuval Abraham. O filme reúne depoimentos de militares israelenses sobre sistemas usados nos ataques em Gaza.",
+        "en": "Free film screening at Paulista Cultural on Sunday, showing the documentary \"Naza\" by Rachel Szor and Yuval Abraham. It features testimony from Israeli military personnel about systems used in attacks in Gaza.",
+        "es": "Proyección gratuita de cine en Paulista Cultural el domingo, con el documental \"Naza\", de Rachel Szor y Yuval Abraham. Incluye testimonios de militares israelíes sobre sistemas usados en los ataques en Gaza."
+      }
+    },
+    {
+      "title": "Paulista Cultural - Sessão de cinema: Alvorada de Glória",
+      "start": "2026-12-13T16:30:00-03:00",
+      "end": null,
+      "venue": "Cinema do IMS Paulista",
+      "address": "Av Paulista, 2424",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://ims.com.br/filme/alvorada-de-gloria",
+      "description": {
+        "pt": "Exibição de Alvorada de Glória, de Luiz de Barros e Victor del Picchia (1931), em reconstituição digital 4K com trilha sonora recuperada. Sessão gratuita no domingo da Paulista Cultural."
+      },
+      "tags": [
+        "trilha"
+      ],
+      "status": "confirmado",
+      "time_known": true,
+      "source": "ims.com.br",
+      "fonte": "correio:ims",
+      "via": "correio",
+      "vistos": [
+        {
+          "fonte": "correio:ims",
+          "via": "correio",
+          "data": "2026-12-08"
+        }
+      ],
+      "categoria": "cultura",
+      "bairro": "Paulista",
+      "id": "2026-12-13-paulista-cultural-sessao-de-cinema-alvorada-de-g",
+      "added": "2026-12-08",
+      "resumo": {
+        "pt": "Sessão gratuita de cinema do Paulista Cultural, no domingo, com a exibição do filme Alvorada de Glória (1931), de Luiz de Barros e Victor del Picchia, em reconstituição digital 4K com trilha sonora recuperada.",
+        "en": "Free film screening at Paulista Cultural on Sunday of Alvorada de Glória (1931), directed by Luiz de Barros and Victor del Picchia, in a 4K digital restoration with a recovered soundtrack.",
+        "es": "Proyección gratuita de cine en Paulista Cultural, el domingo, de Alvorada de Glória (1931), de Luiz de Barros y Victor del Picchia, en restauración digital 4K con banda sonora recuperada."
+      }
+    },
+    {
+      "title": "Paulista Cultural - Sessão de cinema: Nosso segredo",
+      "start": "2026-12-13T20:00:00-03:00",
+      "end": null,
+      "venue": "Cinema do IMS Paulista",
+      "address": "Av Paulista, 2424",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://ims.com.br/filme/nosso-segredo",
+      "description": {
+        "pt": "Exibição de Nosso segredo, primeiro longa-metragem de Grace Passô, sobre uma família que tenta reconstruir a rotina após uma perda. Sessão gratuita no domingo da Paulista Cultural."
+      },
+      "tags": [
+        "palestras"
+      ],
+      "status": "confirmado",
+      "time_known": true,
+      "source": "ims.com.br",
+      "fonte": "correio:ims",
+      "via": "correio",
+      "vistos": [
+        {
+          "fonte": "correio:ims",
+          "via": "correio",
+          "data": "2026-12-08"
+        }
+      ],
+      "categoria": "cultura",
+      "bairro": "Paulista",
+      "id": "2026-12-13-paulista-cultural-sessao-de-cinema-nosso-segredo",
+      "added": "2026-12-08",
+      "resumo": {
+        "pt": "Sessão de cinema gratuita de \"Nosso segredo\", primeiro longa-metragem de Grace Passô, no domingo da Paulista Cultural. O filme acompanha uma família que tenta reconstruir a rotina após uma perda.",
+        "en": "Free film screening of \"Nosso segredo,\" the first feature film by Grace Passô, on Sunday at Paulista Cultural. The film follows a family trying to rebuild its routine after a loss.",
+        "es": "Proyección gratuita de \"Nosso segredo\", el primer largometraje de Grace Passô, el domingo en Paulista Cultural. La película sigue a una familia que intenta reconstruir su rutina tras una pérdida."
+      }
+    },
+    {
       "title": "Kika reúne canções autorais e releituras de João Donato, Zé Ramalho e The Clash em show na capital",
       "start": "2026-12-14",
       "end": "2026-12-14",
@@ -5106,7 +5329,12 @@
           "via": "feed",
           "data": "2026-12-07"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Festa do Branco com o cantor pernambucano Léo Foguete, no Villa Country (Barra Funda, São Paulo), no domingo, 20/12/2026, às 22h. Noite de música popular brasileira, com ingressos entre R$ 60 e R$ 900 e classificação de 18 anos.",
+        "en": "Festa do Branco with Pernambuco singer Léo Foguete at Villa Country (Barra Funda, São Paulo) on Sunday, 12/20/2026, at 10 pm. A night of Brazilian popular music; tickets R$60–R$900, ages 18+.",
+        "es": "Festa do Branco con el cantante pernambucano Léo Foguete en el Villa Country (Barra Funda, São Paulo), el domingo 20/12/2026 a las 22h. Noche de música popular brasileña; entradas de R$60 a R$900, solo mayores de 18."
+      }
     },
     {
       "title": "Show de Anyma que estreou no Coachella chega a São Paulo com música eletrônica e arte digital",
