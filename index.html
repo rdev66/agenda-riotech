@@ -1689,7 +1689,9 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
     if (!Array.isArray(q) || !q.length) return;
     store("agenda-feedback-fila", "[]");
     q.forEach(function (body) {
-      try { postFeedback(body).then(function () {}, function () {}); } catch (e) {}
+      try {
+        postFeedback(body).then(function () {}, function () { enqueue(body); });
+      } catch (e) { enqueue(body); }
     });
   }
   function bumpVisits() {
