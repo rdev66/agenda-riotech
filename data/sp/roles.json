@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "events": [
     {
       "title": "Meu Caminho: Paulo Kaetano apresenta show de música e poesia em São Paulo",
@@ -269,6 +269,38 @@
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-07",
           "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-09",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-08",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-09",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-08",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-09",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-08",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-09",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-08",
+          "aplicado": false
         }
       ]
     },
@@ -421,6 +453,22 @@
           "depois": "2026-12-08",
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-07",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-09",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-08",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-09",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-08",
           "aplicado": false
         }
       ]
@@ -984,6 +1032,38 @@
           "depois": "2026-12-08",
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-07",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-05",
+          "depois": "2026-12-09",
+          "fonte": "agendacultural:sp-gratuitos",
+          "data": "2026-12-08",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-05",
+          "depois": "2026-12-09",
+          "fonte": "agendacultural:sp-gratuitos",
+          "data": "2026-12-08",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-05",
+          "depois": "2026-12-09",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-08",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-05",
+          "depois": "2026-12-09",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-08",
           "aplicado": false
         }
       ]
@@ -3003,7 +3083,12 @@
           "via": "feed",
           "data": "2026-12-05"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Claudia Leitte apresenta o projeto Reimaginário na Varanda Estaiada, em São Paulo, no dia 12/12/2026, com abertura às 14h (horário do show a consultar). Voltado a fãs de axé e de música popular brasileira; classificação 18 anos.",
+        "en": "Claudia Leitte performs her project Reimaginário at Varanda Estaiada in São Paulo on 12/12/2026, with doors at 2pm (showtime to be confirmed). Aimed at axé and Brazilian popular music fans; 18+ rating.",
+        "es": "Claudia Leitte presenta su proyecto Reimaginário en Varanda Estaiada, en São Paulo, el 12/12/2026, con apertura a las 14 h (horario del show por confirmar). Dirigido a fans del axé y la música popular brasileña; clasificación 18 años."
+      }
     },
     {
       "title": "Pollo anuncia O Retorno em apresentação na Central 1926 em São Paulo",
@@ -4063,7 +4148,12 @@
           "via": "feed",
           "data": "2026-12-04"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Show da dupla sertaneja Matheus & Kauan no Villa Country, na Barra Funda (São Paulo), em 17/12/2026. Abertura às 20h e show às 23h30; classificação 18 anos; ingressos entre R$ 70 e R$ 650, sujeitos a disponibilidade.",
+        "en": "Matheus & Kauan perform sertanejo music at Villa Country in Barra Funda, São Paulo, on 12/17/2026. Doors open at 8 pm, show at 11:30 pm; 18+; tickets R$ 70 to R$ 650, subject to availability.",
+        "es": "Show de la dupla sertaneja Matheus & Kauan en Villa Country, en Barra Funda (São Paulo), el 17/12/2026. Apertura a las 20 h y show a las 23:30; solo mayores de 18; entradas de R$ 70 a R$ 650, según disponibilidad."
+      }
     },
     {
       "title": "Slayer + Kreator no Allianz Parque",
@@ -4510,6 +4600,11 @@
           "fonte": "agendacultural:sp-fim-de-semana",
           "via": "feed",
           "data": "2026-12-07"
+        },
+        {
+          "fonte": "agendacultural:sp-gratuitos",
+          "via": "feed",
+          "data": "2026-12-08"
         }
       ],
       "resumo": {
@@ -4680,6 +4775,11 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-06"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-08"
         }
       ],
       "capacidade": 3000,
@@ -6965,7 +7065,12 @@
           "via": "feed",
           "data": "2026-12-07"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Show internacional da banda Wildhearts em São Paulo, ainda sem horário nem preço confirmados. Para quem curte rock e quer acompanhar a apresentação.",
+        "en": "International concert by Wildhearts in São Paulo, with time and ticket price still to be confirmed. For fans who want to catch the band's live performance.",
+        "es": "Concierto internacional de Wildhearts en São Paulo, con horario y precio aún por confirmar. Para aficionados que quieran ver a la banda en vivo."
+      }
     },
     {
       "title": "Architects",
@@ -7344,7 +7449,12 @@
           "via": "feed",
           "data": "2026-12-07"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "The Town 2027 é um show internacional anunciado para as datas de 4, 5, 6, 11 e 12 de setembro no Autódromo de Interlagos, em São Paulo. Horário e preço ainda serão confirmados.",
+        "en": "The Town 2027 is an announced international show on September 4, 5, 6, 11 and 12 at Autódromo de Interlagos in São Paulo. Times and ticket prices are still to be confirmed.",
+        "es": "The Town 2027 es un show internacional anunciado para los días 4, 5, 6, 11 y 12 de septiembre en el Autódromo de Interlagos, en São Paulo. Horarios y precios aún por confirmar."
+      }
     },
     {
       "title": "Faith No More",

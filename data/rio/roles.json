@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "events": [
     {
       "title": "Entrada Oficial para o Estádio do Maracanã",
@@ -1251,6 +1251,22 @@
           "depois": "2026-12-08",
           "fonte": "agendacultural:fim-de-semana",
           "data": "2026-12-07",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-09T16:00:00-03:00",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-08",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-09",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-08",
           "aplicado": false
         }
       ],
@@ -10678,6 +10694,47 @@
       ]
     },
     {
+      "title": "Casa da Tia Ciata realiza oficina de leitura sobre cultura afro-brasileira",
+      "start": "2026-12-08T15:00:00-03:00",
+      "end": "2026-12-08T17:00:00-03:00",
+      "time_known": true,
+      "venue": "Casa da Tia Ciata, Rua Camerino, 32, Rio de Janeiro - RJ",
+      "address": "Av. Infante Dom Henrique, 85 - Parque do Flamengo, Rio de Janeiro - RJ, 20021-140, Brasil",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/events/casa-da-tia-ciata-realiza-oficina-de-leitura-sobre-cultura-afro-brasileira",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/6b099f27e1ccc.png",
+      "organizer": "",
+      "description": {
+        "pt": "A Casa da Tia Ciata promove no dia 8 de dezembro uma Oficina de Leitura e Vivências, com duração de duas horas. A atividade propõe a leitura de textos e a troca de experiências relacionadas à história, à ancestralidade…"
+      },
+      "tags": [
+        "shows",
+        "rock"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Casa da Tia Ciata promove no dia 8 de dezembro uma Oficina de Leitura e Vivências, com duração de duas horas. A atividade propõe a leitura de textos e a troca de experiências relacionadas à história, à ancestralidade e à produção literária afro-brasileira. O encontro utiliza a literatura como ponto de partida para refletir sobre a participação da população negra na formação cultural do Brasil. O contato com obras de autores afro-brasileiros permite abordar a relação entre a memória coletiva e as experiências individuais dos participantes. A organização responsável pela Casa da Tia Ciata foi fundada em 2007 por descendentes de Hilária Batista de Almeida, figura central da memória cultural carioca. Seu trabalho está ligado à valorização das tradições afrodescendentes. A oficina integra esse propósito e será realizada na Rua Camerino. A organização orienta os inscritos a acompanhar o e-mail na véspera, caso haja alterações. SERVIÇO 8 de dezembro, das 15h às 17h. Atividade gratuita. Indicada para maiores de 10 anos. Local: Casa da Tia Ciata, Rua Camerino, 32, Rio de Janeiro - RJ Ingressos / página oficial: https://www.sympla.com.br/evento/oficina-de-leitura-e-vivencias/3668802",
+      "categoria": "shows",
+      "bairro": "Flamengo",
+      "source": "Agenda Cultural RJ — Vivo Rio",
+      "fonte": "agendacultural:vivo-rio",
+      "via": "feed",
+      "id": "2026-12-08-casa-da-tia-ciata-realiza-oficina-de-leitura-sob",
+      "added": "2026-12-08",
+      "vistos": [
+        {
+          "fonte": "agendacultural:vivo-rio",
+          "via": "feed",
+          "data": "2026-12-08"
+        }
+      ]
+    },
+    {
       "title": "Show: Padre Omar e Convidado",
       "start": "2026-12-08T17:00:00-03:00",
       "end": "2026-12-08T18:10:00-03:00",
@@ -13654,6 +13711,45 @@
       }
     },
     {
+      "title": "AVIV RUNNING DAY",
+      "start": "2026-12-13T07:00:00-03:00",
+      "end": "2026-12-13T10:00:00-03:00",
+      "time_known": true,
+      "venue": "Rio de Janeiro, RJ",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://luma.com/nzvuc9eq",
+      "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/0y/c25ee7a4-ff4f-452a-98b2-f06be4983159.jpg",
+      "organizer": "Karine Mansour",
+      "description": {
+        "pt": "AVIV CLAN | Treino, corrida e comunidade. A Aviv Clan é uma comunidade de treino híbrido e corrida do Rio de Janeiro, que une o melhor dos dois mundos: corrida e treinamento de força. Nascemos da união de um grupo de…"
+      },
+      "tags": [
+        "corrida"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "AVIV CLAN | Treino, corrida e comunidade.\nA Aviv Clan é uma comunidade de treino híbrido e corrida do Rio de Janeiro, que une o melhor dos dois mundos: corrida e treinamento de força.\nNascemos da união de um grupo de amigos que compartilham a paixão pelo esporte e acreditam que treinar vai muito além de buscar resultados. Acreditamos que o treino não precisa ser chato, que a diversão faz parte do processo e que uma boa resenha nunca pode ficar de fora!\nAgora, queremos levar essa energia para mais pessoas.\nNosso primeiro evento oficial será uma corrida de 5 km na Praia do Recreio, em parceria com a academia W16.\n📍 INFORMAÇÕES DO EVENTO\nLargada: 7h\nLocal: Quiosque Sardinha com Limão\nChegada: Quiosque Sardinha com Limão\n🔥 O QUE TE ESPERA?\nCafé da manhã para os participantes;\nMassagista;\nDesafio valendo brinde;\nSorteio de brindes;\nAções especiais durante o evento;\nFotógrafo para registrar os melhores momentos.\nRecovery com gelo\nMais do que uma corrida, queremos proporcionar uma experiência de movimento, conexão e comunidade.\nJunte-se à Aviv Clan. Aqui, o treino é sério, mas a diversão também!",
+      "categoria": "ao-ar-livre",
+      "source": "Luma (Rio)",
+      "fonte": "luma:rio",
+      "via": "feed",
+      "id": "2026-12-13-aviv-running-day",
+      "added": "2026-12-08",
+      "vistos": [
+        {
+          "fonte": "luma:rio",
+          "via": "feed",
+          "data": "2026-12-08"
+        }
+      ]
+    },
+    {
       "title": "Corrida de Natal 2026 — MUSAL",
       "start": "2026-12-13T07:30:00-03:00",
       "end": "2026-12-13T20:00:00-03:00",
@@ -14170,7 +14266,12 @@
           "via": "feed",
           "data": "2026-12-04"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Apresentação da Turma de Canto e Coral de 2026, um show no Sesc Botafogo – Biblioteca Machado de Assis. Não há mais detalhes sobre programa, horário ou público.",
+        "en": "Performance by the 2026 Singing and Choir Class at Sesc Botafogo – Biblioteca Machado de Assis. No further details are given about the program, schedule or audience.",
+        "es": "Presentación de la Clase de Canto y Coro de 2026, un espectáculo en Sesc Botafogo – Biblioteca Machado de Assis. No hay más detalles sobre el programa, el horario ni el público."
+      }
     },
     {
       "title": "Leila Pinheiro celebra 45 anos de carreira com show de samba no Teatro Nelson Rodrigues",
@@ -15544,7 +15645,12 @@
           "via": "feed",
           "data": "2026-12-07"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Show da banda Night Grooves com releituras em jazz de trilhas de grandes clássicos do cinema, no Teatro Vanucci, Shopping da Gávea (Rio de Janeiro), em 20/12/2026 às 18h. Indicado para quem gosta de cinema e de música ao vivo.",
+        "en": "Night Grooves band performs jazz reinterpretations of classic film soundtracks at Teatro Vanucci, Shopping da Gávea (Rio de Janeiro), on 12/20/2026 at 6 PM. Suited to fans of both cinema and live music.",
+        "es": "La banda Night Grooves presenta versiones de jazz de bandas sonoras de grandes clásicos del cine en el Teatro Vanucci, Shopping da Gávea (Río de Janeiro), el 20/12/2026 a las 18:00. Para quienes disfrutan del cine y la música en vivo."
+      }
     },
     {
       "title": "Terreiro de Crioulo na Casa Savana",
@@ -16486,6 +16592,51 @@
         "pt": "Encontro semanal do Mundo Lingo no Rio de Janeiro (Botafogo), para socializar e praticar idiomas com pessoas de vários países e idades. É gratuito, aberto a todos os níveis, com recepção das 19h às 22h e promoções de bebidas.",
         "en": "Weekly Mundo Lingo meetup in Rio de Janeiro (Botafogo) where people from many countries socialise and practise languages, all ages and levels welcome. It is free, with a reception from 7 to 10pm and drink specials.",
         "es": "Encuentro semanal de Mundo Lingo en Río de Janeiro (Botafogo) para socializar y practicar idiomas con personas de muchos países y edades, abierto a todos los niveles. Es gratis, con recepción de 19:00 a 22:00 y ofertas en bebidas."
+      }
+    },
+    {
+      "title": " corrida no Maracanã ",
+      "start": "2026-12-31T19:00:00-03:00",
+      "end": "2026-12-31T20:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/ptvbbpyjcqbpc",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Meetup de Corrida Rio de Janeiro pessoal correremos todas as terças e quintas as 19:30. corrida tranquila, pois a ideia eh tornar isso um hábito, que posso garantir que eh muito bom. pace entre 5:30 e 6:30, dependendo…"
+      },
+      "tags": [
+        "corrida"
+      ],
+      "status": "confirmado",
+      "categoria": "ao-ar-livre",
+      "bairro": "Maracanã",
+      "descricao_completa": "Meetup de Corrida Rio de Janeiro\npessoal correremos todas as terças e quintas as 19:30. corrida tranquila, pois a ideia eh tornar isso um hábito, que posso garantir que eh muito bom. pace entre 5:30 e 6:30, dependendo do grupo que aparecer para correr no dia, já que a ideia eh um incentivar o outro. Grande abraço.",
+      "source": "Meetup · Corrida Rio de Janeiro",
+      "fonte": "meetup:meetup-de-corrida-rio-de-janeiro",
+      "via": "feed",
+      "id": "2026-12-31-corrida-no-maracana",
+      "added": "2026-12-08",
+      "vistos": [
+        {
+          "fonte": "meetup:meetup-de-corrida-rio-de-janeiro",
+          "via": "feed",
+          "data": "2026-12-08"
+        }
+      ],
+      "resumo": {
+        "pt": "Encontro de corrida no Rio de Janeiro, com foco em criar o hábito de correr. Acontece às terças e quintas, às 19:30, em ritmo tranquilo, entre 5:30 e 6:30 min/km conforme o grupo que aparecer.",
+        "en": "Running meetup in Rio de Janeiro aimed at building a regular habit. It takes place on Tuesdays and Thursdays at 19:30, at an easy pace between 5:30 and 6:30 min/km depending on who shows up.",
+        "es": "Encuentro de running en Río de Janeiro para crear el hábito de correr. Se realiza los martes y jueves a las 19:30, a un ritmo tranquilo de entre 5:30 y 6:30 min/km según el grupo que asista."
       }
     },
     {
@@ -17956,7 +18107,10 @@
         "en": "Concert by the Buena Vista Orchestra, a big band with original Buena Vista Social Club members, playing Cuban music classics at Circo Voador in Rio de Janeiro. Argentine band Onda Vaga opens the night.",
         "es": "Concierto de la Buena Vista Orchestra, una big band con integrantes originales del Buena Vista Social Club, con clásicos de la música cubana en el Circo Voador de Río de Janeiro. La banda argentina Onda Vaga abre la noche."
       },
-      "capacidade": 2500
+      "capacidade": 2500,
+      "urls": [
+        "https://agendaculturalriodejaneiro.com/events/good-view-at-circo-voando-rj"
+      ]
     },
     {
       "title": "Primeiro encontro de apresentação ",
@@ -18609,7 +18763,12 @@
           "via": "feed",
           "data": "2026-12-07"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Show internacional do The Wanted 2.0 no Rio de Janeiro, ainda sem horário nem preço confirmados.",
+        "en": "International concert by The Wanted 2.0 in Rio de Janeiro, with time and ticket price still to be confirmed.",
+        "es": "Concierto internacional de The Wanted 2.0 en Río de Janeiro, con horario y precio por confirmar."
+      }
     },
     {
       "title": "Dynalectric Orchestra apresenta Begin Transmission Tour no Vivo Rio",
