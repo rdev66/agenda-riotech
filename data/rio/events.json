@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-07",
   "events": [
     {
       "title": "III Ciclo do programa SandBox.Rio",
@@ -7206,6 +7206,46 @@
         }
       ],
       "descricao_completa": "HAPPY HOUR + TALK: DATA CENTERS\nPor trás de praticamente toda tecnologia que usamos hoje existe uma infraestrutura que torna tudo possível. Dos serviços em nuvem à inteligência artificial, os data centers desempenham um papel cada vez mais estratégico na transformação digital.\nNesse Happy Hour, receberemos a Startups.com para uma conversa sobre o presente e o futuro desse setor, explorando tendências, desafios e oportunidades em um mercado que cresce junto com a demanda por dados, conectividade e inovação.\n📅 Data: 10/12\n🕔 Horário: A partir das 17h\n📍 Local: Porto Maravalley – Av. Professor Pereira Reis, 76 – Santo Cristo\nEsperamos você para mais uma noite de boas conversas, novas conexões e muito conteúdo no Maravalley!"
+    },
+    {
+      "title": "Rio de Janeiro | Claude Code for Experienced Developers",
+      "start": "2026-12-10T18:00:00-03:00",
+      "end": "2026-12-10T22:00:00-03:00",
+      "time_known": true,
+      "venue": "Rio de Janeiro, RJ",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "inscricao",
+      "url": "https://luma.com/claude-opxy",
+      "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/api-uploads/cm/0a723ac1-7732-47a4-be3e-ca074cd0393b.png",
+      "organizer": "Claude Community Events",
+      "description": {
+        "pt": "Join a Claude Community Event, organized by local enthusiasts for everyone who loves building with Claude! Mesa redonda do Claude Code para devs experientes Esta será uma edição técnica do evento, para desenvolvedores…"
+      },
+      "tags": [
+        "ia",
+        "carreira",
+        "comunidade"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Join a Claude Community Event, organized by local enthusiasts for everyone who loves building with Claude!\n\nMesa redonda do Claude Code para devs experientes\nEsta será uma edição técnica do evento, para desenvolvedores sêniores e profissionais de tecnologia. Vamos reunir quem programa com o Claude Code no dia a dia e deseja trocar experiências técnicas avançadas com outros profissionais.\nFormato\nSerá uma mesa redonda intimista, com apenas 30 vagas. Os participantes compartilharão seus casos de uso, experiências e aprendizados, promovendo uma discussão aberta e rica em trocas.\nAs vagas são limitadas. No formulário de inscrição, inclua seu LinkedIn e GitHub, e conte-nos um pouco sobre o que você gostaria de trazer para a mesa.\nAs vagas serão confirmadas até o dia 08 de dezembro, terça-feira.\nSobre o anfitrião\nJoão Lisboa, cofundador da Taicor e Claude Community Ambassador.",
+      "source": "luma.com",
+      "fonte": "correio:luma",
+      "via": "correio",
+      "vistos": [
+        {
+          "fonte": "correio:luma",
+          "via": "correio",
+          "data": "2026-12-07"
+        }
+      ],
+      "id": "2026-12-10-rio-de-janeiro-claude-code-for-experienced-devel",
+      "added": "2026-12-07"
     },
     {
       "id": "2026-12-12-cafe-em-codigo-experience",

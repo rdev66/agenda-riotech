@@ -13104,7 +13104,12 @@
           "via": "feed",
           "data": "2026-12-06"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "O cantor jamaicano Eek-A-Mouse se apresenta no Glorioso Cultural, no Catete, Rio de Janeiro, em 12 e 13 de dezembro de 2026, das 19h às 3h. A noite é dedicada à cultura reggae, com ingressos a partir de R$ 130.",
+        "en": "Jamaican singer Eek-A-Mouse performs at Glorioso Cultural in Catete, Rio de Janeiro, on December 12–13, 2026, from 7pm to 3am. The night is dedicated to reggae culture; tickets start at R$ 130.",
+        "es": "El cantante jamaicano Eek-A-Mouse se presenta en Glorioso Cultural, en Catete, Río de Janeiro, del 12 al 13 de diciembre de 2026, de 19h a 3h. La noche está dedicada a la cultura reggae; las entradas cuestan desde R$ 130."
+      }
     },
     {
       "title": "Jota Quest — Segue o Baile na Brava Arena Jockey",
@@ -13152,7 +13157,12 @@
           "data": "2026-12-06"
         }
       ],
-      "capacidade": 7000
+      "capacidade": 7000,
+      "resumo": {
+        "pt": "Show da banda Jota Quest, com a turnê Segue o Baile, no sábado, 12/12/2026, às 20h, na Brava Arena Jockey, no Rio de Janeiro. Os portões abrem às 18h; ingressos a partir de R$ 120 (meia) ou R$ 240 (inteira), conforme lote.",
+        "en": "Jota Quest performs its Segue o Baile tour at Brava Arena Jockey in Rio de Janeiro on Saturday, December 12, 2026, at 8 pm; gates open at 6 pm. Tickets start at R$ 120 (half price) or R$ 240 (full), depending on the batch.",
+        "es": "Jota Quest presenta su gira Segue o Baile en la Brava Arena Jockey de Río de Janeiro el sábado 12 de diciembre de 2026, a las 20h; las puertas abren a las 18h. Entradas desde R$ 120 (medio precio) o R$ 240 (entera), según el lote."
+      }
     },
     {
       "title": "Matheus Ceará — Desculpa eu ter vindo!",
@@ -14424,7 +14434,12 @@
           "data": "2026-12-07"
         }
       ],
-      "capacidade": 5000
+      "capacidade": 5000,
+      "resumo": {
+        "pt": "Roda de samba do Samba Independente dos Bons Costumes na Fundição Progresso (Lapa, Rio de Janeiro), na quinta-feira, 17/12/2026, a partir das 21h, com programação que deve avançar pela madrugada. Ingressos a partir de R$ 30, conforme lote.",
+        "en": "Samba roda by Samba Independente dos Bons Costumes at Fundição Progresso (Lapa, Rio de Janeiro) on Thursday, 17/12/2026, from 9 pm, with the program expected to run into the early hours. Tickets from R$ 30, depending on the batch.",
+        "es": "Rueda de samba de Samba Independente dos Bons Costumes en Fundição Progresso (Lapa, Río de Janeiro) el jueves 17/12/2026, desde las 21h, con programa que se prevé hasta la madrugada. Entradas desde R$ 30, según el lote."
+      }
     },
     {
       "title": "Mombojó — turnê Solar no Rio de Janeiro",
@@ -14957,7 +14972,12 @@
           "data": "2026-12-06"
         }
       ],
-      "capacidade": 400
+      "capacidade": 400,
+      "resumo": {
+        "pt": "Identidade é um espetáculo de dança e música flamenca apresentado pela Casa Flamenca Brasil, com alunos da escola, no Teatro Rival Petrobras (Rio de Janeiro), em 19/12/2026, às 19h. Classificação indicativa de 18 anos.",
+        "en": "Identidade is a flamenco dance and music show presented by Casa Flamenca Brasil, performed by the school's students, at Teatro Rival Petrobras in Rio de Janeiro on 19/12/2026 at 7 pm. Age rating: 18+.",
+        "es": "Identidade es un espectáculo de baile y música flamenca presentado por Casa Flamenca Brasil, con alumnos de la escuela, en el Teatro Rival Petrobras de Río de Janeiro, el 19/12/2026 a las 19:00. Clasificación: 18 años."
+      }
     },
     {
       "title": "Festa PLOC — Anos 80 na Brava Arena Jockey",
