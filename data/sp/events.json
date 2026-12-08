@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-07",
   "events": [
     {
       "title": "Cloud Sessions #4 - Gestão de Nuvem e IA [Exclusivo para CTOs]",
@@ -376,6 +376,44 @@
       ]
     },
     {
+      "title": "Jovens AmigUX - Duas Comunidades. Um encontro.",
+      "start": "2026-12-12T14:00:00-03:00",
+      "end": "2026-12-12T21:00:00-03:00",
+      "time_known": true,
+      "venue": "São Paulo, SP",
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 50,00"
+      },
+      "registration": "ingresso",
+      "url": "https://luma.com/9pa5rq7r",
+      "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/qz/14ec1859-3234-4489-8a6e-b34dd810b052.png",
+      "organizer": "Comunidade AmigUX",
+      "description": {
+        "pt": "🚀 JOVENS AMIGUX — DUAS COMUNIDADES, UM ENCONTRO E MUITAS TROCAS! Chegou a hora de sair dos grupos virtuais, das telas e dos comentários para finalmente nos encontrarmos pessoalmente! No dia 12 de Dezembro, a *AmigUX e…"
+      },
+      "tags": [
+        "comunidade"
+      ],
+      "status": "confirmado",
+      "source": "Luma São Paulo (Luma)",
+      "fonte": "luma:sp",
+      "via": "feed",
+      "descricao_completa": "🚀 JOVENS AMIGUX — DUAS COMUNIDADES, UM ENCONTRO E MUITAS TROCAS!\nChegou a hora de sair dos grupos virtuais, das telas e dos comentários para finalmente nos encontrarmos pessoalmente!\nNo dia 12 de Dezembro, a *AmigUX e a Jovens UX & UI Designers* se juntam pela primeira vez para um encontro presencial\nE a proposta é simples: reunir pessoas, compartilhar experiências, aprender umas com as outras, fazer novas amizades e fortalecer nossa comunidade para além das bolhas de UX.\nNada de evento engessado, cheio de formalidades ou sempre com as mesmas pessoas no palco. Queremos conhecer novas histórias, descobrir novos talentos e abrir espaço para quem tem algo a compartilhar, mas nem sempre encontra oportunidade.\n📍 Onde: Pompeia, São Paulo/SP\n(o endereço completo a gente manda depois da aquisição do ingresso)\n📅 Quando: Sábado, 12/12/2026\n🕑 Horário: Das 14h às 18h\n🍻 Happy hour: Depois das 18h, para quem quiser continuar o papo!\n🎟️ Ingresso: R$ 50,00\n🍕 Com direito a comes, bebes, brindes e muita troca boa!\n⚠️ SÃO APENAS 50 VAGAS!\n💜 A comunidade só cresce de verdade quando mais pessoas encontram espaço para participar e compartilhar. Não é sobre protagonismo, é sobre coletividade!\nBora fazer esse encontro acontecer?\nPROGRAMAÇÃO\n14h30 | Design sistêmico\nTecnologia da informação, além da computação.\nTaiane Cris Campos\nSenior Product Designer\n15h | Design & Periferia\nQuestionamentos e perspectivas de um designer periférico.\nMatheus Sales\nProduct Designer\n15h30 | Recomeçar na carreira não é começar do zero\nUm papo sobre transição e repertório.\nPoliana Muniz\nProduct Designer\n16h | Criando conexões através de produtos digitais\nDesign Emocional para criar o inesquecível.\nBruna Assis\nUX Designer\n16h30 | Nem só de Figma vive um designer\nO que acontece quando o design encontra a realidade técnica e as regras do negócio.\nMarina Forastiere\nProduct Designer\n17h | Além dos prompts\nComo a IA está transformando a forma de projetar.\nAna Caroline\nUX Designer\n17h30 | E se o próximo usuário da sua interface não for humano\nQuando agentes se tornam usuários.\nMarcelo Vignola Coelho\nUI/UX & Product Designer\n18h | Happy Hour! 🍻\nAfinal, todo bom encontro entre jovens e amigos não termina antes da saideira!",
+      "id": "2026-12-12-jovens-amigux-duas-comunidades-um-encontro",
+      "added": "2026-12-07",
+      "vistos": [
+        {
+          "fonte": "luma:sp",
+          "via": "feed",
+          "data": "2026-12-07"
+        }
+      ]
+    },
+    {
       "title": "124º AWS UG SP: Community Recap: O que aprendemos no AWS re:Invent 2026",
       "start": "2026-12-16T18:00:00-03:00",
       "end": "2026-12-16T21:30:00-03:00",
@@ -415,7 +453,12 @@
           "via": "feed",
           "data": "2026-12-04"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Encontro do AWS User Group São Paulo para fechar 2026, em 16/12, às 19h, no AWS Builder Loft (Vila Madalena), com recap do re:Invent 2026, apresentações, roda de conversa e happy hour. A inscrição vale só pelo AWS Builder Center.",
+        "en": "AWS User Group São Paulo year-end meetup on Dec 16 at 7pm at the AWS Builder Loft in Vila Madalena, with an AWS re:Invent 2026 recap, talks, a community discussion and happy hour. Registration is only valid on AWS Builder Center.",
+        "es": "Encuentro de cierre de año del AWS User Group São Paulo el 16/12 a las 19h en el AWS Builder Loft (Vila Madalena), con resumen del re:Invent 2026, charlas, conversatorio y happy hour. La inscripción solo es válida en AWS Builder Center."
+      }
     },
     {
       "title": "Enterpoint Meetup (feat OpenAI) #4",
