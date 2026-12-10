@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "events": [
     {
       "title": "Meu Caminho: Paulo Kaetano apresenta show de música e poesia em São Paulo",
@@ -301,6 +301,38 @@
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-08",
           "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-10",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-09",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-10",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-09",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-10",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-09",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-10",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-09",
+          "aplicado": false
         }
       ]
     },
@@ -469,6 +501,22 @@
           "depois": "2026-12-09",
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-08",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-10",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-09",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-10",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-09",
           "aplicado": false
         }
       ]
@@ -1064,6 +1112,38 @@
           "depois": "2026-12-09",
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-08",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-05",
+          "depois": "2026-12-10",
+          "fonte": "agendacultural:sp-gratuitos",
+          "data": "2026-12-09",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-05",
+          "depois": "2026-12-10",
+          "fonte": "agendacultural:sp-gratuitos",
+          "data": "2026-12-09",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-05",
+          "depois": "2026-12-10",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-09",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-05",
+          "depois": "2026-12-10",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-09",
           "aplicado": false
         }
       ]
@@ -3821,7 +3901,12 @@
           "data": "2026-12-08",
           "aplicado": false
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Show do IMS Paulista com Camila Silva Quinteto, que percorre a história do choro através de mulheres que contribuíram para o gênero. Entrada gratuita, com senhas por ordem de chegada, no domingo (13/12), na Paulista Cultural.",
+        "en": "A concert by IMS Paulista with Camila Silva Quinteto, tracing the history of choro through the women who contributed to the genre. Free admission with tickets given first come, first served, on Sunday (12/13), as part of Paulista Cultural.",
+        "es": "Concierto del IMS Paulista con Camila Silva Quinteto, que recorre la historia del choro a través de las mujeres que contribuyeron al género. Entrada gratuita con fichas por orden de llegada, el domingo 13/12, dentro de Paulista Cultural."
+      }
     },
     {
       "title": "Paulista Cultural - Sessão de cinema: Naza",
@@ -4875,6 +4960,11 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-03"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-09"
         }
       ],
       "capacidade": 4500
@@ -5378,6 +5468,49 @@
         }
       ],
       "capacidade": 45000
+    },
+    {
+      "title": "MC Livinho anuncia show de despedida antes de pausa na carreira no Espaço Unimed",
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "time_known": false,
+      "venue": "Espaço Unimed, Rua Tagipuru, 795, Barra Funda, São Paulo, SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/mc-livinho-anuncia-show-de-despedida-antes-de-pausa-na-carreira-no-espaco-unimed",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/9b323b5a-73dc-4773-9997-26897e22f808-r1.webp",
+      "organizer": "",
+      "description": {
+        "pt": "MC Livinho sobe ao palco do Espaço Unimed na véspera da véspera de Natal para uma apresentação anunciada como despedida antes de uma pausa na carreira. O artista se tornou conhecido por aproximar o funk paulista de…"
+      },
+      "tags": [
+        "shows",
+        "funk",
+        "grande"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "MC Livinho sobe ao palco do Espaço Unimed na véspera da véspera de Natal para uma apresentação anunciada como despedida antes de uma pausa na carreira. O artista se tornou conhecido por aproximar o funk paulista de outras referências da música pop, com sucessos como Cheia de Marra, Vidrado em Você, Fazer Falta e Na Imaginação. A data reúne fãs que acompanharam diferentes momentos de sua produção musical e ganha significado adicional pelo anúncio de interrupção das atividades artísticas. A apresentação prevê uma estrutura de show voltada ao repertório e à identidade visual do cantor. Como a programação ocorre em um período de grande movimento na cidade, vale conferir a disponibilidade de ingressos e as orientações de acesso diretamente na página do Espaço Unimed. SERVIÇO Data: 23/12/2026 Horário e informações: Abertura às 19h; show às 21h. Classificação anunciada: 16 anos. A casa indicava últimos ingressos na consulta. Local: Espaço Unimed, Rua Tagipuru, 795, Barra Funda, São Paulo, SP, Brasil Informações e ingressos: https://www.espacounimed.com.br/show/livinho/ Imagem: material de divulgação, via 2SP. Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Barra Funda",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-23-mc-livinho-anuncia-show-de-despedida-antes-de-pa",
+      "added": "2026-12-09",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-09"
+        }
+      ],
+      "capacidade": 8000
     },
     {
       "title": "Camarote na Avenida Paulista terá mirantes de frente para o palco do Réveillon 2027",

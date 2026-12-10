@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "events": [
     {
       "title": "Entrada Oficial para o Estádio do Maracanã",
@@ -1267,6 +1267,22 @@
           "depois": "2026-12-09",
           "fonte": "agendacultural:fim-de-semana",
           "data": "2026-12-08",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-10T16:00:00-03:00",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-09",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-10",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-09",
           "aplicado": false
         }
       ],
@@ -11756,6 +11772,61 @@
       }
     },
     {
+      "title": "Porão da Comédia – Stand-up em Copacabana",
+      "start": "2026-12-10T08:00:00-03:00",
+      "end": "2026-12-10T22:00:00-03:00",
+      "time_known": true,
+      "venue": "Espaço Muniz Fiaux · Joia Cultural",
+      "address": "Av. Nossa Senhora de Copacabana, 680 (subsolo), Copacabana, Rio de Janeiro - RJ, 22050-001",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 30 (individual), R$ 50 (para 2 pessoas) e R$ 60 (para 3 pessoas) pelo Sympla:"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/porao-da-comedia-stand-up-em-copacabana",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/1-flyer10.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Porão da Comédia chega a Copacabana para uma noite de stand-up no Espaço Muniz Fiaux · Joia Cultural! Na quinta-feira, 10 de dezembro, o grupo carioca apresenta seu show de comédia stand-up no subsolo da Avenida…"
+      },
+      "tags": [
+        "stand-up"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Porão da Comédia chega a Copacabana para uma noite de stand-up no Espaço Muniz Fiaux · Joia Cultural! Na quinta-feira, 10 de dezembro, o grupo carioca apresenta seu show de comédia stand-up no subsolo da Avenida Nossa Senhora de Copacabana, 680, com início às 20h34 e término às 22h. Com: Pierre Rosa, Márcio Ramalho, Myka e Biano de Souza. E quanto mais gente, melhor: os ingressos para 2 ou 3 pessoas saem mais baratos por pessoa. Chame os amigos e venha rir com a gente! Ingressos: R$ 30 (individual), R$ 50 (para 2 pessoas) e R$ 60 (para 3 pessoas) pelo Sympla: https://www.sympla.com.br/evento/porao-da-comedia---stand-up-em-copacabana/3670273 Local: Espaço Muniz Fiaux · Joia Cultural — Av. Nossa Senhora de Copacabana, 680 (subsolo), Copacabana, Rio de Janeiro.",
+      "categoria": "cultura",
+      "bairro": "Copacabana",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-10-porao-da-comedia-stand-up-em-copacabana",
+      "added": "2026-12-09",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-09"
+        },
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-12-09"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-09"
+        },
+        {
+          "fonte": "agendacultural:vivo-rio",
+          "via": "feed",
+          "data": "2026-12-09"
+        }
+      ]
+    },
+    {
       "title": "Em torno d'O Lustre - Encontro sobre Clarice Lispector (Fundação Casa de Rui Barbosa)",
       "start": "2026-12-10T10:30:00-03:00",
       "end": "2026-12-10T18:00:00-03:00",
@@ -14409,6 +14480,51 @@
       ]
     },
     {
+      "title": "Conversação no Instituto Movimento em São Gonçalo",
+      "start": "2026-12-16T19:00:00-03:00",
+      "end": "2026-12-16T21:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/clubepoliglotarj/events/hdptxtyjcqbvb",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Clube Poliglota Rio de Janeiro O Clube Poliglota Rio de Janeiro agora vai organizar seus encontros de conversação com lugar fixo em São Gonçalo. Venha praticar idiomas com a gente!"
+      },
+      "tags": [
+        "idiomas"
+      ],
+      "status": "confirmado",
+      "categoria": "comunidades",
+      "idioma": "multi",
+      "descricao_completa": "Clube Poliglota Rio de Janeiro\nO Clube Poliglota Rio de Janeiro agora vai organizar seus encontros de conversação com lugar fixo em São Gonçalo. Venha praticar idiomas com a gente!",
+      "source": "Meetup · Clube Poliglota RJ",
+      "fonte": "meetup:clubepoliglotarj",
+      "via": "feed",
+      "id": "2026-12-16-conversacao-no-instituto-movimento-em-sao-goncal",
+      "added": "2026-12-09",
+      "vistos": [
+        {
+          "fonte": "meetup:clubepoliglotarj",
+          "via": "feed",
+          "data": "2026-12-09"
+        }
+      ],
+      "resumo": {
+        "pt": "O Clube Poliglota Rio de Janeiro passa a realizar encontros de conversação em idiomas em um local fixo em São Gonçalo. O evento é para quem quer praticar idiomas.",
+        "en": "The Clube Poliglota Rio de Janeiro will hold language conversation meetups at a fixed venue in São Gonçalo. It is for people who want to practice languages.",
+        "es": "El Clube Poliglota Rio de Janeiro organizará encuentros de conversación en idiomas en un lugar fijo de São Gonçalo. Es para quienes quieren practicar idiomas."
+      }
+    },
+    {
       "title": "Mundo Lingo Rio - Botafogo",
       "start": "2026-12-17T19:00:00-03:00",
       "end": "2026-12-18T05:00:00-03:00",
@@ -14767,6 +14883,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-12-06"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-09"
         }
       ],
       "capacidade": 5000
@@ -14811,7 +14932,12 @@
           "data": "2026-12-07"
         }
       ],
-      "capacidade": 7000
+      "capacidade": 7000,
+      "resumo": {
+        "pt": "Lenine apresenta a turnê Eita na Brava Arena Jockey, no Rio de Janeiro, em 18/12/2026, às 20h (portões às 18h). Show de música ao vivo para maiores de 16 anos, com repertório não divulgado.",
+        "en": "Lenine performs his Eita tour at Brava Arena Jockey in Rio de Janeiro on 18/12/2026 at 8pm (gates open at 6pm). A live music show for ages 16 and up; the setlist has not been announced.",
+        "es": "Lenine presenta su gira Eita en la Brava Arena Jockey de Río de Janeiro el 18/12/2026 a las 20h (puertas a las 18h). Espectáculo de música en vivo para mayores de 16 años; el repertorio no se ha divulgado."
+      }
     },
     {
       "title": "Lobão — Luau Indoor",
@@ -14853,6 +14979,50 @@
           "data": "2026-12-07"
         }
       ]
+    },
+    {
+      "title": "Matanza Ritual Fest no Circo Voador",
+      "start": "2026-12-18T20:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Circo Voador, Rua dos Arcos, s/n, Lapa, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/matanza-ritual-fest-no-circo-voador",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/matanza-circovoador-profile-eventim.jpeg",
+      "organizer": "",
+      "description": {
+        "pt": "O Matanza Ritual Fest chega à programação de dezembro do Circo Voador com uma noite voltada ao rock pesado. O cartaz do festival destaca Matanza Ritual, Gangrena Gasosa e Laceria, reunindo diferentes propostas da cena…"
+      },
+      "tags": [
+        "shows",
+        "rock",
+        "festival-musica",
+        "medio"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Matanza Ritual Fest chega à programação de dezembro do Circo Voador com uma noite voltada ao rock pesado. O cartaz do festival destaca Matanza Ritual, Gangrena Gasosa e Laceria, reunindo diferentes propostas da cena musical alternativa. O encontro acontece na Lapa e oferece uma programação para o público que acompanha o metal e as vertentes mais intensas do rock brasileiro. A bilheteria oficial disponibiliza as modalidades de ingresso e as regras de acesso ao evento. Data: 18/12/2026 Horário: 20h (horário anunciado pela bilheteria; abertura dos portões, quando aplicável). Local: Circo Voador, Rua dos Arcos, s/n, Lapa, Rio de Janeiro - RJ Ingressos: Consulte a bilheteria oficial. Informações e ingressos: https://www.eventim.com.br/event/matanza-ritual-fest-no-circo-voador-circo-voador-22149418/ Imagem: Eventim / Circo Voador Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Lapa",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-18-matanza-ritual-fest-no-circo-voador",
+      "added": "2026-12-09",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-09"
+        }
+      ],
+      "capacidade": 2500
     },
     {
       "title": "In Da Club com Victor Ruiz",
@@ -15169,6 +15339,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-12-06"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-09"
         }
       ],
       "capacidade": 400,
@@ -15216,6 +15391,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-12-06"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-09"
         }
       ],
       "capacidade": 7000,
@@ -15264,6 +15444,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-12-06"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-09"
         }
       ],
       "capacidade": 2500
@@ -15357,6 +15542,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-12-06"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-09"
         }
       ],
       "capacidade": 5000
@@ -15399,6 +15589,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-12-06"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-09"
         }
       ],
       "resumo": {
@@ -15570,6 +15765,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-12-07"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-09"
         }
       ],
       "capacidade": 4000
@@ -15657,6 +15857,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-12-07"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-09"
         }
       ],
       "capacidade": 5000
@@ -15701,6 +15906,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-12-07"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-09"
         }
       ],
       "capacidade": 7000,
@@ -15747,6 +15957,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-12-07"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-09"
         }
       ],
       "resumo": {
@@ -15854,6 +16069,48 @@
       "capacidade": 8000
     },
     {
+      "title": "Xuxa — O Último Voo da Nave no Maracanã",
+      "start": "2026-12-20T19:00:00-03:00",
+      "end": "2026-12-20T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Estádio Maracanã, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/xuxa-o-ultimo-voo-da-nave-no-maracana",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/2026.261-Xuxa-O-Ultimo-Voo-da-Nave-1.png",
+      "organizer": "",
+      "description": {
+        "pt": "Xuxa Meneghel leva ao Maracanã a turnê O Último Voo da Nave, concebida como despedida dos grandes palcos no formato de show. A apresentação de 20 de dezembro celebra a trajetória musical da artista e o vínculo…"
+      },
+      "tags": [
+        "shows",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Xuxa Meneghel leva ao Maracanã a turnê O Último Voo da Nave, concebida como despedida dos grandes palcos no formato de show. A apresentação de 20 de dezembro celebra a trajetória musical da artista e o vínculo construído com diferentes gerações de brasileiros. A proposta recupera o imaginário da nave e o repertório que acompanhou a infância de muitos espectadores. O espetáculo combina memória afetiva e produção visual em um dos espaços mais conhecidos do Rio de Janeiro. A bilheteria informa regras específicas de acesso para crianças e adolescentes e disponibiliza os detalhes dos setores e ingressos. Data: 20/12/2026 Horário: 19:00 Local: Estádio Maracanã, Rio de Janeiro - RJ Ingressos: Consulte os valores e setores na Eventim. Ingressos e informações: https://www.eventim.com.br/event/xuxa-o-ultimo-voo-da-nave-estadio-maracana-21438854/ Imagem: divulgação / Visit Rio / Eventim Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Maracanã",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-20-xuxa-o-ultimo-voo-da-nave-no-maracana",
+      "added": "2026-12-09",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-09"
+        }
+      ],
+      "capacidade": 78000
+    },
+    {
       "title": "Suco da Luz do Sol - Oficina Sabores&Saberes Livre",
       "start": "2026-12-22T09:00:00-03:00",
       "end": "2026-12-22T11:00:00-03:00",
@@ -15897,6 +16154,45 @@
         "en": "Hands-on workshop by Arte Viva Atelier where participants learn a quick, practical way to prepare the Suco da Luz do Sol, a juice presented as part of a healthier diet. The text gives no date, venue, price or specific audience.",
         "es": "Taller práctico del Arte Viva Atelier para aprender a preparar el Suco da Luz do Sol, presentado como una forma rápida de hacer este jugo para una alimentación más saludable. El texto no indica fecha, lugar, precio ni público específico."
       }
+    },
+    {
+      "title": "O Papai Noel Sumiu?! — Teatro Miguel Falabella",
+      "start": "2026-12-22T17:00:00-03:00",
+      "end": "2026-12-27T17:00:00-03:00",
+      "time_known": true,
+      "venue": "Teatro Miguel Falabella, NorteShopping, Avenida Dom Hélder Câmara, 5474, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/o-papai-noel-sumiu-teatro-miguel-falabella",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2021/11/gabriel-rissi-JoJuM-n20zo-unsplash-e1636655168259.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Papai Noel Sumiu?! chega ao Teatro Miguel Falabella com uma aventura infantil ambientada no universo do Natal. A produção de RR Produções e Ellos Produções apresenta personagens e elementos da tradição natalina em um…"
+      },
+      "tags": [
+        "teatro"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Papai Noel Sumiu?! chega ao Teatro Miguel Falabella com uma aventura infantil ambientada no universo do Natal. A produção de RR Produções e Ellos Produções apresenta personagens e elementos da tradição natalina em um espetáculo voltado para crianças e famílias. O cartaz anuncia três apresentações, antes e depois do dia de Natal, todas no fim da tarde. A classificação livre permite a participação de diferentes faixas etárias. É uma opção de programação infantil no NorteShopping durante as férias escolares. Data: 22/12/2026 a 27/12/2026 Horário: 17:00 a 17:00 Local: Teatro Miguel Falabella, NorteShopping, Avenida Dom Hélder Câmara, 5474, Rio de Janeiro - RJ Sessões: 22, 26 e 27/12, às 17h. Classificação livre. Não há sessões anunciadas nos demais dias. Ingressos e informações: https://bileto.sympla.com.br/event/128547 Imagem: divulgação / RR Produções / Ellos Produções / Bileto (imagem via Agenda Rio) Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "cultura",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-22-o-papai-noel-sumiu-teatro-miguel-falabella",
+      "added": "2026-12-09",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-09"
+        }
+      ]
     },
     {
       "title": "Mundo Lingo Botafogo/Humaitá",
@@ -16171,6 +16467,11 @@
           "fonte": "agendacultural:gratuitos",
           "via": "feed",
           "data": "2026-11-29"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-09"
         }
       ],
       "capacidade": 1000000
@@ -16598,7 +16899,10 @@
         "pt": "Encontro de corrida no Rio de Janeiro, no Maracanã, às terças e quintas, às 19:30. É uma corrida tranquila, com pace entre 5:30 e 6:30 min/km, pensada para criar o hábito e incentivar uns aos outros.",
         "en": "Casual running meetup in Rio de Janeiro, at Maracanã, every Tuesday and Thursday at 19:30. It is a relaxed run at a pace of 5:30 to 6:30 min/km, meant to build a habit and encourage one another.",
         "es": "Encuentro de running casual en Río de Janeiro, en el Maracanã, todos los martes y jueves a las 19:30. Es una carrera tranquila, con un ritmo de 5:30 a 6:30 min/km, pensada para crear el hábito y motivarse entre todos."
-      }
+      },
+      "urls": [
+        "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/317766868"
+      ]
     },
     {
       "title": "Somewhere com Artbat — pré-Réveillon",
@@ -17454,6 +17758,47 @@
         "es": "Barko - Primeiro Mergulho es una tarde de música house en BR Marinas, Marina da Glória, en Río de Janeiro, con KBRAL en el lineup. Será el domingo 10 de enero de 2027, a las 14:00."
       },
       "capacidade": 10000
+    },
+    {
+      "title": "Mundo Lingo Botafogo/Humaitá",
+      "start": "2027-01-12T19:00:00-03:00",
+      "end": "2027-01-13T13:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://www.meetup.com/mundo-lingo-rio/events/317588671",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Mundo Lingo Rio de Janeiro 100s of people from around the 🌎 meet weekly to socialise, have a drink, and meet foreign/local people of all ages. It's chilled, fun and free. 🟢 The Flags Place flags on your chest from top…"
+      },
+      "tags": [
+        "idiomas"
+      ],
+      "status": "confirmado",
+      "categoria": "comunidades",
+      "idioma": "multi",
+      "bairro": "Botafogo",
+      "descricao_completa": "Mundo Lingo Rio de Janeiro\n100s of people from around the 🌎 meet weekly to socialise, have a drink, and meet foreign/local people of all ages. It's chilled, fun and free.\n\n🟢 The Flags\nPlace flags on your chest from top to bottom according to fluency. We offer flags from 200+ places.\n\n🟢 Stand to mingle, sit to dwindle!\n\n🗣 Talk about anything you like. You don't have to be an advanced speaker - it's open to everyone!\n\n🛎 Reception 7 - 10pm\nNot obligatory, but arrive at this time if you’re new or want those drinks specials.\n\nConnect with us 👉 mundolingo.org",
+      "source": "Meetup · Mundo Lingo Rio",
+      "fonte": "meetup:mundo-lingo-rio",
+      "via": "feed",
+      "id": "2027-01-12-mundo-lingo-botafogo-humaita",
+      "added": "2026-12-09",
+      "vistos": [
+        {
+          "fonte": "meetup:mundo-lingo-rio",
+          "via": "feed",
+          "data": "2026-12-09"
+        }
+      ]
     },
     {
       "title": "Rio Speaks English",
