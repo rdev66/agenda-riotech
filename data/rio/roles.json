@@ -524,7 +524,12 @@
           "data": "2026-12-01"
         }
       ],
-      "capacidade": 5000
+      "capacidade": 5000,
+      "resumo": {
+        "pt": "Monólogo inédito do Grupo Nós Destinos de Teatro sobre a trajetória de Madame Satã, com Sidcley Batista. Estreia em 16/11/2026, às 18h, na Fundição Progresso (Lapa, Rio de Janeiro), em curta temporada até 29/12/2026.",
+        "en": "Unveiling monologue by Grupo Nós Destinos de Teatro about the life of Madame Satã, starring Sidcley Batista. It premieres November 16, 2026, at 6pm at Fundição Progresso (Lapa, Rio de Janeiro), with a short run until December 29, 2026.",
+        "es": "Monólogo inédito del Grupo Nós Destinos de Teatro sobre la trayectoria de Madame Satã, con Sidcley Batista. Estreno el 16/11/2026, a las 18h, en Fundição Progresso (Lapa, Río de Janeiro), temporada corta hasta el 29/12/2026."
+      }
     },
     {
       "title": "Mundo Lingo Botafogo/Humaitá",
@@ -14043,7 +14048,12 @@
           "data": "2026-12-06"
         }
       ],
-      "capacidade": 400
+      "capacidade": 400,
+      "resumo": {
+        "pt": "Feijoada do Rival com Ito Melodia no Teatro Rival Petrobras, no Centro do Rio, em 13/12/2026, das 13h às 17h30. Tarde de feijoada e samba ao vivo, com roda conduzida por Ito Melodia, para maiores de 18 anos.",
+        "en": "Feijoada do Rival with Ito Melodia at Teatro Rival Petrobras in downtown Rio de Janeiro, on 13/12/2026, 1 pm to 5:30 pm. An afternoon of feijoada and live samba led by Ito Melodia; age rating 18+.",
+        "es": "Feijoada do Rival con Ito Melodia en el Teatro Rival Petrobras, en el centro de Río de Janeiro, el 13/12/2026, de 13:00 a 17:30. Tarde de feijoada y samba en vivo dirigida por Ito Melodia; clasificación de 18 años."
+      }
     },
     {
       "title": "Piquenique Poliglota na Quinta da Boa Vista",
