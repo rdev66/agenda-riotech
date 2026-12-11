@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "events": [
     {
       "title": "Meu Caminho: Paulo Kaetano apresenta show de música e poesia em São Paulo",
@@ -333,6 +333,38 @@
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-09",
           "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-11",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-11",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-11",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-11",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-11",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-11",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-11",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-11",
+          "aplicado": false
         }
       ]
     },
@@ -517,6 +549,22 @@
           "depois": "2026-12-10",
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-09",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-11",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-11",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-11",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-11",
           "aplicado": false
         }
       ]
@@ -1144,6 +1192,38 @@
           "depois": "2026-12-10",
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-09",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-05",
+          "depois": "2026-12-11",
+          "fonte": "agendacultural:sp-gratuitos",
+          "data": "2026-12-11",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-05",
+          "depois": "2026-12-11",
+          "fonte": "agendacultural:sp-gratuitos",
+          "data": "2026-12-11",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-05",
+          "depois": "2026-12-11",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-11",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-05",
+          "depois": "2026-12-11",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-11",
           "aplicado": false
         }
       ]
@@ -3115,7 +3195,12 @@
           "via": "feed",
           "data": "2026-12-03"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Summit Leveza Feminina com a cantora e musicoterapeuta Ziza Fernandes, na Unibes Cultural (São Paulo), em 12/12: conversas sobre leveza feminina das 13h30 às 17h30 e show às 19h, com ingressos separados por atividade.",
+        "en": "Summit Leveza Feminina with singer and music therapist Ziza Fernandes at Unibes Cultural in São Paulo on 12/12: talks on female lightness from 1:30 to 5:30 pm and a concert at 7 pm, with separate tickets for each.",
+        "es": "Summit Leveza Feminina con la cantante y musicoterapeuta Ziza Fernandes en Unibes Cultural, São Paulo, el 12/12: charlas sobre la leveza femenina de 13:30 a 17:30 y un show a las 19:00, con entradas separadas por actividad."
+      }
     },
     {
       "title": "Visita gratuita revela a história compartilhada do Museu da Imigração e do Arsenal da Esperança",
@@ -5427,6 +5512,46 @@
       }
     },
     {
+      "title": "Preta Frequência — 1ª edição",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "time_known": false,
+      "venue": "Andrômeda Club",
+      "address": "Rua Augusta, 765, Consolação São Paulo, SP",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 25,00 + R$ 3,00 de taxa da plataforma. Vendas:"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/preta-frequencia-1a-edicao",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-15.17.24.jpeg",
+      "organizer": "",
+      "description": {
+        "pt": "Musicalidade negra, cultura, ancestralidade e feira de afroempreendedorismo em São Miguel Paulista. São Miguel Paulista recebe, no dia 20 de dezembro, a primeira edição do Preta Frequência, projeto idealizado por…"
+      },
+      "tags": [
+        "samba-roda"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Musicalidade negra, cultura, ancestralidade e feira de afroempreendedorismo em São Miguel Paulista.   São Miguel Paulista recebe, no dia 20 de dezembro, a primeira edição do Preta Frequência, projeto idealizado por Rafael Batista Martins (Rafinha), que reúne musicalidade negra, cultura, economia criativa e afroempreendedorismo. A programação contará com Carica Sensação, Comunidade Samba Jorge, DJ Nando Sabino e uma feira com 12 empreendimentos de diferentes segmentos, incluindo moda, gastronomia, arte, literatura, artesanato e cosméticos. A iniciativa busca fortalecer a cultura negra, estimular a circulação de recursos entre afroempreendedores e promover experiências de pertencimento e valorização da ancestralidade. Ingressos: R$ 25,00 + R$ 3,00 de taxa da plataforma. Vendas: https://www.clubedoingresso.com/evento/pretafrequencia-primeiraedicao Instagram: @pretafrequencia e @rafinha.sj",
+      "categoria": "festas",
+      "bairro": "Consolação",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-20-preta-frequencia-1a-edicao",
+      "added": "2026-12-11",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-11"
+        }
+      ]
+    },
+    {
       "title": "Show de Anyma que estreou no Coachella chega a São Paulo com música eletrônica e arte digital",
       "start": "2026-12-23",
       "end": "2026-12-24",
@@ -5510,7 +5635,12 @@
           "data": "2026-12-09"
         }
       ],
-      "capacidade": 8000
+      "capacidade": 8000,
+      "resumo": {
+        "pt": "MC Livinho faz show de despedida antes de uma pausa na carreira no Espaço Unimed, em São Paulo, em 23/12/2026, com abertura às 19h e show às 21h. Classificação indicativa de 16 anos.",
+        "en": "MC Livinho performs a farewell show before a career break at Espaço Unimed in São Paulo on 12/23/2026, with doors at 7pm and the show at 9pm. Rated 16+.",
+        "es": "MC Livinho ofrece un show de despedida antes de una pausa en su carrera en el Espacio Unimed de São Paulo, el 23/12/2026, con apertura a las 19h y show a las 21h. Clasificación de 16 años."
+      }
     },
     {
       "title": "Camarote na Avenida Paulista terá mirantes de frente para o palco do Réveillon 2027",
@@ -6514,7 +6644,12 @@
           "via": "feed",
           "data": "2026-12-07"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Show internacional de Freya Skye no Audio, em São Paulo. Horário e preço ainda não foram confirmados.",
+        "en": "International concert by Freya Skye at Audio, in São Paulo. Time and ticket price have not been confirmed yet.",
+        "es": "Concierto internacional de Freya Skye en Audio, en São Paulo. El horario y el precio aún no están confirmados."
+      }
     },
     {
       "title": "Pitbull no Nubank Parque (part. Pedro Sampaio)",

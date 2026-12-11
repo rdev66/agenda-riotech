@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "events": [
     {
       "title": "Entrada Oficial para o Estádio do Maracanã",
@@ -318,7 +318,10 @@
           "data": "2026-12-01"
         }
       ],
-      "capacidade": 10000
+      "capacidade": 10000,
+      "urls": [
+        "https://agendaculturalriodejaneiro.com/events/sunset-sailing-trip-in-rio-de-janeiro"
+      ]
     },
     {
       "title": "Centro Cultural Candido Mendes inaugura exposição da artista Fernanda Leme",
@@ -1288,6 +1291,54 @@
           "depois": "2026-12-10",
           "fonte": "agendacultural:fim-de-semana",
           "data": "2026-12-09",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-11T16:00:00-03:00",
+          "fonte": "agendacultural:shows",
+          "data": "2026-12-11",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-11",
+          "fonte": "agendacultural:shows",
+          "data": "2026-12-11",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-11T16:00:00-03:00",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-11",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-11",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-11",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-11T16:00:00-03:00",
+          "fonte": "agendacultural:vivo-rio",
+          "data": "2026-12-11",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-11",
+          "fonte": "agendacultural:vivo-rio",
+          "data": "2026-12-11",
           "aplicado": false
         }
       ],
@@ -12184,6 +12235,47 @@
       }
     },
     {
+      "title": "Barra da Tijuca Food and Drinks Tour!",
+      "start": "2026-12-11T13:30:00-03:00",
+      "end": "2026-12-11T16:30:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/rio-de-janeiro-food-and-history/events/317772043",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Rio de Janeiro Food and History Welcome to the beautiful neighborhood of Barra da Tijuca, one of Rio de Janeiro's best zones for beaches, bars, and restaurants. In this tour we will explore some of the most iconic…"
+      },
+      "tags": [
+        "passeios",
+        "gastronomia"
+      ],
+      "status": "confirmado",
+      "bairro": "Barra da Tijuca",
+      "descricao_completa": "Rio de Janeiro Food and History\nWelcome to the beautiful neighborhood of Barra da Tijuca, one of Rio de Janeiro's best zones for beaches, bars, and restaurants. In this tour we will explore some of the most iconic parts of Barra, such as Jardim Oceânico (or Oceanic Garden, and you will soon realize why it is called like this) and the Gigóia Islands, a hidden treasure, considered as Rio de Janeiro's very own Pantanal, where you might get the chance to spot capybaras and crocodiles. All this while exploring the bars for food and drinks around the area!\nAs we walk around the beach front, we will cross into Olegário Maciel Avenue, a bohemian, gastronomic hub in Barra. There, customers will be able to indulge from a plethora of dishes according to different regions of Brazil and historical periods, such as feijoada, picanha (rump steak), medalhão com arroz à piamontese, galinha à caipira, carne de sol com aipim na manteiga (sun-dried meat with yucca soaked in butter); or, for the more adventurous, chicken hearts skewers, alongside popular snacks such as queijo coalho and coxinha de galinha, besides much more depending on one´s hunger.\nFrom Olegário Maciel, we continue our march to the ferries and visit the Gigóia Islands, a picturesque part of Rio de Janeiro, often known as the Pantanal (swamps) of the south. The islands also feature many bars and restaurants, where the customers can finish the tour with a refreshing caipirinha or two.\nImportant notice: there is a small fee for crossing the island (4 reais each way, to be paid exclusively in cash). Food and drinks costs are also extra!\nThe tour is NOT suitable for vegetarians or vegans (if you want to do the tour but your friend is a vegetarian - vegan, he or she is welcome to tag along and order whatever pleases, but none of those dishes are related to a historical background). The standard tour contains beef, pork and alcohol!\nThe average lenght of the tour is 3 hours, but be aware that during the peak summer months the restaurants can be quite busy. I do have an agreement with them to serve my group as quickly as possible, but it is beyond my powers when they are very busy during the weekends or holidays. Expect some tours to last 3:30 hours in high season months.\nNO HAY TOUR EN ESPAÑOL! Sorry, the tour is already over 3 hours long. There is no remote possibility for me to translate everything I say. Cheers.",
+      "source": "Meetup · Rio Food and History",
+      "fonte": "meetup:rio-de-janeiro-food-and-history",
+      "via": "feed",
+      "categoria": "cultura",
+      "id": "2026-12-11-barra-da-tijuca-food-and-drinks-tour",
+      "added": "2026-12-11",
+      "vistos": [
+        {
+          "fonte": "meetup:rio-de-janeiro-food-and-history",
+          "via": "feed",
+          "data": "2026-12-11"
+        }
+      ]
+    },
+    {
       "title": "Reunião & Palestra — Cruz Vermelha Brasileira (Nova Iguaçu - RJ)",
       "start": "2026-12-11T14:00:00-03:00",
       "end": "2026-12-11T18:00:00-03:00",
@@ -12478,6 +12570,46 @@
       ]
     },
     {
+      "title": "Espetáculo “À[e]spera”",
+      "start": "2026-12-11T19:00:00-03:00",
+      "end": "2026-12-13T17:50:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Copacabana",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 40 (inteira) · R$ 20 (meia) · R$ 28 (comerciário)"
+      },
+      "registration": "ingresso",
+      "url": "https://www.sescrio.org.br/programacao/cultura/espetaculo-aespera/#show-sesc-copacabana-2026-12-11",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/11/Aespera-scaled.webp",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Espetáculo de dança no Sesc Copacabana."
+      },
+      "tags": [
+        "arte"
+      ],
+      "categoria": "cultura",
+      "status": "confirmado",
+      "bairro": "Copacabana",
+      "idade_minima": 18,
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-11-espetaculo-a-e-spera",
+      "added": "2026-12-11",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-11"
+        }
+      ]
+    },
+    {
       "title": "Capim Limão apresenta novo disco em show na Audio Rebel",
       "start": "2026-12-11T20:00:00-03:00",
       "end": "2026-12-11T23:00:00-03:00",
@@ -12747,6 +12879,144 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "title": "Afonso Tostes retorna ao Paço Imperial com instalação que conecta arte e memória",
+      "start": "2026-12-12",
+      "end": "2027-02-28",
+      "time_known": false,
+      "venue": "Centro Cultural do Patrimônio Paço Imperial",
+      "address": "Praça XV de Novembro, 48 – Centro – Rio de Janeiro – RJ",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/events/afonso-tostes-retorna-ao-paco-imperial-com-instalacao-que-conecta-arte-e-memoria",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/image-1150-ce2300f0aa0a029213a2096bb9f7aada.png",
+      "organizer": "",
+      "description": {
+        "pt": "Afonso Tostes apresenta a exposição A linha e o tempo no Paço Imperial, no Centro do Rio de Janeiro, a partir de 12 de dezembro de 2026. A individual marca o reencontro do artista com o espaço cultural, onde já…"
+      },
+      "tags": [
+        "exposicoes"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Afonso Tostes apresenta a exposição A linha e o tempo no Paço Imperial, no Centro do Rio de Janeiro, a partir de 12 de dezembro de 2026. A individual marca o reencontro do artista com o espaço cultural, onde já realizou duas mostras no início dos anos 2000. Sob curadoria de Ulisses Carrilho, o projeto ocupa três ambientes e transforma a disposição de objetos em parte da experiência artística. Remos, postes, barras e cordas compõem uma instalação que atravessa as salas e convida o visitante a observar como os materiais se relacionam entre si e com a arquitetura. A montagem também incorpora elementos encontrados nas proximidades do edifício, entre eles areia e água da Baía de Guanabara. A presença desses materiais aproxima a obra da paisagem carioca e introduz uma dimensão local em uma pesquisa que o artista desenvolve há anos. A mostra integra a programação de fim de ano do Paço Imperial e permanece aberta ao público até fevereiro. Serviço Período: 12 de dezembro de 2026 a 28 de fevereiro de 2027. Abertura: 12 de dezembro, das 14h às 19h, conforme o Iphan. Visitação: terça a domingo e feriados, das 12h às 18h. Local: Centro Cultural do Patrimônio Paço Imperial Endereço: Praça XV de Novembro, 48 - Centro - Rio de Janeiro - RJ Entrada: gratuita. Informações oficiais: https://www.gov.br/iphan/pt-br/assuntos/noticias/paco-imperial-rj-inaugura-ultima-programacao-de-exposicoes-do-ano-no-dia-12-de-dezembro Imagem: Divulgação/Iphan.",
+      "categoria": "cultura",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Grátis",
+      "fonte": "agendacultural:gratuitos",
+      "via": "feed",
+      "id": "2026-12-12-afonso-tostes-retorna-ao-paco-imperial-com-insta",
+      "added": "2026-12-11",
+      "vistos": [
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-12-11"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-11"
+        }
+      ],
+      "urls": [
+        "https://agendaculturalriodejaneiro.com/events/helena-trindade-transforma-letras-em-arte-na-exposicao-lalangue-no-paco-imperial"
+      ]
+    },
+    {
+      "title": "Duas geometrias aproxima pinturas de Marcelo Valls e Zalinda Cartaxo no Rio",
+      "start": "2026-12-12",
+      "end": "2027-02-28",
+      "time_known": false,
+      "venue": "Centro Cultural do Patrimônio Paço Imperial",
+      "address": "Praça XV de Novembro, 48 – Centro – Rio de Janeiro – RJ",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/events/duas-geometrias-aproxima-pinturas-de-marcelo-valls-e-zalinda-cartaxo-no-rio",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/image-2234-ab8304ffef74f94c97c3ec2804ee1313.jpeg",
+      "organizer": "",
+      "description": {
+        "pt": "A exposição Duas geometrias chega ao Paço Imperial em 12 de dezembro de 2026, reunindo trabalhos de Marcelo Valls e Zalinda Cartaxo. A mostra propõe um encontro entre duas maneiras de investigar a pintura por meio de…"
+      },
+      "tags": [
+        "exposicoes"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A exposição Duas geometrias chega ao Paço Imperial em 12 de dezembro de 2026, reunindo trabalhos de Marcelo Valls e Zalinda Cartaxo. A mostra propõe um encontro entre duas maneiras de investigar a pintura por meio de formas geométricas. Com curadoria de Sonia Salcedo del Castillo, a seleção aproxima pesquisas que não se confundem: enquanto um dos percursos explora a instabilidade das estruturas, o outro investiga a organização formal da imagem. O diálogo entre as obras permite perceber diferentes maneiras de construir relações entre cor, superfície e espaço. A disposição das pinturas no edifício histórico também participa da proposta expositiva. A arquitetura oferece um contexto para observar contrastes e aproximações entre os trabalhos, ampliando a leitura de cada produção individual. A mostra faz parte da programação de dezembro do Paço Imperial e pode ser visitada até 28 de fevereiro de 2027, no Centro do Rio de Janeiro. Serviço Período: 12 de dezembro de 2026 a 28 de fevereiro de 2027. Abertura: 12 de dezembro, das 14h às 19h, conforme o Iphan. Visitação: terça a domingo e feriados, das 12h às 18h. Local: Centro Cultural do Patrimônio Paço Imperial Endereço: Praça XV de Novembro, 48 - Centro - Rio de Janeiro - RJ Entrada: gratuita. Informações oficiais: https://www.gov.br/iphan/pt-br/assuntos/noticias/paco-imperial-rj-inaugura-ultima-programacao-de-exposicoes-do-ano-no-dia-12-de-dezembro Imagem: Divulgação/Iphan.",
+      "categoria": "cultura",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Grátis",
+      "fonte": "agendacultural:gratuitos",
+      "via": "feed",
+      "id": "2026-12-12-duas-geometrias-aproxima-pinturas-de-marcelo-val",
+      "added": "2026-12-11",
+      "vistos": [
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-12-11"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "title": "Irmãs Gelli discutem saúde mental e vida digital na exposição Fôlego no Rio",
+      "start": "2026-12-12",
+      "end": "2027-02-28",
+      "time_known": false,
+      "venue": "Centro Cultural do Patrimônio Paço Imperial",
+      "address": "Praça XV de Novembro, 48 – Centro – Rio de Janeiro – RJ",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/events/irmas-gelli-discutem-saude-mental-e-vida-digital-na-exposicao-folego-no-rio",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/Captura-de-tela-2026-12-05-112647.png",
+      "organizer": "",
+      "description": {
+        "pt": "As artistas Alice e Gabi, conhecidas como Irmãs Gelli, apresentam Fôlego no Paço Imperial a partir de 12 de dezembro de 2026. A exposição propõe uma reflexão sobre os ritmos da vida contemporânea e a relação entre o…"
+      },
+      "tags": [
+        "exposicoes"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "As artistas Alice e Gabi, conhecidas como Irmãs Gelli, apresentam Fôlego no Paço Imperial a partir de 12 de dezembro de 2026. A exposição propõe uma reflexão sobre os ritmos da vida contemporânea e a relação entre o tempo, a respiração e o bem-estar. Com curadoria de Rafael Peixoto, a mostra reúne trabalhos em diferentes suportes, incluindo instalações, vídeos e objetos. A pesquisa das artistas parte da experimentação material para abordar questões como o excesso de estímulos digitais e as formas de conexão entre as pessoas. A cera é um dos materiais utilizados pela dupla, ao lado de outros elementos presentes em seu processo criativo. A transformação física desses materiais contribui para aproximar pintura e escultura, oferecendo ao público diferentes maneiras de perceber as obras. A exposição integra a temporada do Paço Imperial e permanece em cartaz até o final de fevereiro de 2027. Serviço Período: 12 de dezembro de 2026 a 28 de fevereiro de 2027. Abertura: 12 de dezembro, das 14h às 19h, conforme o Iphan. Visitação: terça a domingo e feriados, das 12h às 18h. Local: Centro Cultural do Patrimônio Paço Imperial Endereço: Praça XV de Novembro, 48 - Centro - Rio de Janeiro - RJ Entrada: gratuita. Informações oficiais: https://www.gov.br/iphan/pt-br/assuntos/noticias/paco-imperial-rj-inaugura-ultima-programacao-de-exposicoes-do-ano-no-dia-12-de-dezembro Imagem: Divulgação via ArtRio.",
+      "categoria": "cultura",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Grátis",
+      "fonte": "agendacultural:gratuitos",
+      "via": "feed",
+      "id": "2026-12-12-irmas-gelli-discutem-saude-mental-e-vida-digital",
+      "added": "2026-12-11",
+      "vistos": [
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-12-11"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-11"
         }
       ]
     },
@@ -14808,6 +15078,46 @@
       }
     },
     {
+      "title": "Prática de conversação ",
+      "start": "2026-12-18T19:00:00-03:00",
+      "end": "2026-12-18T21:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/clubepoliglotarj/events/vxklttyjcqbxb",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Clube Poliglota Rio de Janeiro Prática de conversação em diferentes idiomas. Todos os idiomas são bem vindos! Venha praticar inglês, espanhol, italiano, francês... Se duas pessoas falarem, você pode praticar! Nos…"
+      },
+      "tags": [
+        "idiomas"
+      ],
+      "status": "confirmado",
+      "categoria": "comunidades",
+      "idioma": "multi",
+      "descricao_completa": "Clube Poliglota Rio de Janeiro\nPrática de conversação em diferentes idiomas. Todos os idiomas são bem vindos! Venha praticar inglês, espanhol, italiano, francês... Se duas pessoas falarem, você pode praticar!\n\nNos encontramos no segundo andar e geralmente ficamos no espaço externo, onde ficam as mesas e cadeiras.\n\nNão tem nível específico também, temos membros do inciante ao avançado!\n\nEste é um evento do Clube Poliglota Rio de Janeiro.\n\nAll languages are welcome.\n\nWe meet on the second floor and normally stay in the outdoor space, where the tables and chairs are.\n\nThere is no specific level either, we have members from beginner to advanced!\n\nThis event is organized by the Rio de Janeiro's Polyglot Club.",
+      "source": "Meetup · Clube Poliglota RJ",
+      "fonte": "meetup:clubepoliglotarj",
+      "via": "feed",
+      "id": "2026-12-18-pratica-de-conversacao",
+      "added": "2026-12-11",
+      "vistos": [
+        {
+          "fonte": "meetup:clubepoliglotarj",
+          "via": "feed",
+          "data": "2026-12-11"
+        }
+      ]
+    },
+    {
       "title": "Thalita Pertuzatti — Whitney Forever no Teatro Rival Petrobras",
       "start": "2026-12-18T19:30:00-03:00",
       "end": "2026-12-18T20:00:00-03:00",
@@ -16018,6 +16328,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-12-07"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-11"
         }
       ],
       "resumo": {
@@ -17311,6 +17626,51 @@
       "capacidade": 1500
     },
     {
+      "title": "Corrida na Quinta da Boa Vista",
+      "start": "2027-01-02T08:30:00-03:00",
+      "end": "2027-01-02T09:30:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/lwvbbpykccbdb",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Meetup de Corrida Rio de Janeiro vamos correr na quinta da boa vista. costumo sempre correr por lá nos fins de semanas. o local eh bem movimentado e com policiais no parque, nunca tendo visto nada anormal. o lugar eh…"
+      },
+      "tags": [
+        "corrida"
+      ],
+      "status": "confirmado",
+      "categoria": "ao-ar-livre",
+      "bairro": "Maracanã",
+      "descricao_completa": "Meetup de Corrida Rio de Janeiro\nvamos correr na quinta da boa vista. costumo sempre correr por lá nos fins de semanas. o local eh bem movimentado e com policiais no parque, nunca tendo visto nada anormal. o lugar eh super agradável para correr, bem arborizado e com variações interessantes de inclinação do terreno. Corrida de 7 km por 2 cartões postais da cidade (Quinta da Boa Vista e Maracanã)",
+      "source": "Meetup · Corrida Rio de Janeiro",
+      "fonte": "meetup:meetup-de-corrida-rio-de-janeiro",
+      "via": "feed",
+      "id": "2027-01-02-corrida-na-quinta-da-boa-vista",
+      "added": "2026-12-11",
+      "vistos": [
+        {
+          "fonte": "meetup:meetup-de-corrida-rio-de-janeiro",
+          "via": "feed",
+          "data": "2026-12-11"
+        }
+      ],
+      "resumo": {
+        "pt": "Corrida de 7 km organizada pelo Meetup de Corrida Rio de Janeiro na Quinta da Boa Vista, com passagem também pelo Maracanã. O local é arborizado, tem variações de inclinação e movimento constante, segundo o organizador.",
+        "en": "A 7 km run organized by Meetup de Corrida Rio de Janeiro at Quinta da Boa Vista, also passing by Maracanã. The organizer describes the wooded route with varied slopes and steady foot traffic.",
+        "es": "Carrera de 7 km organizada por Meetup de Corrida Rio de Janeiro en la Quinta da Boa Vista, con paso también por el Maracanã. Según el organizador, el recorrido es arbolado, con pendientes variadas y mucho movimiento."
+      }
+    },
+    {
       "title": "Rio Speaks English",
       "start": "2027-01-02T10:30:00-03:00",
       "end": "2027-01-02T12:00:00-03:00",
@@ -17808,7 +18168,12 @@
           "via": "feed",
           "data": "2026-12-09"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Encontro semanal do Mundo Lingo no Botafogo/Humaitá, Rio de Janeiro, para socializar e praticar idiomas com pessoas de diversas nacionalidades e idades. Gratuito; recepção das 19h às 22h, com bebidas em promoção.",
+        "en": "Weekly Mundo Lingo meetup in Botafogo/Humaitá, Rio de Janeiro, to socialise and practise languages with people from many countries and ages. Free; reception 7–10pm, with drink specials.",
+        "es": "Encuentro semanal de Mundo Lingo en Botafogo/Humaitá, Río de Janeiro, para socializar y practicar idiomas con personas de distintos países y edades. Gratis; recepción de 19:00 a 22:00, con ofertas de bebidas."
+      }
     },
     {
       "title": "Rio Speaks English",
@@ -18122,6 +18487,47 @@
         }
       ],
       "descricao_completa": "Literatura Rio de Janeiro\nEncontro literário aberto\nApresentação dos novos inscritos no grupo\nQuinzenalmente às terças.\n\nNeste encontro vamos definir dias e horários para cada estilo literário e oficinas de escrita criativa.\n\nFaremos um grupo (Zap e Telegram) para melhorar nosso contato.\n\nAguardamos vocês!"
+    },
+    {
+      "title": "Rio Speaks English",
+      "start": "2027-01-21T19:00:00-03:00",
+      "end": "2027-01-21T20:30:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/rio-de-janeiro-esl-friends-meetup-group/events/317638138",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Rio Speaks English *Em português:* Um encontro presencial e descontraído para praticar inglês de verdade, todo sábado de manhã, no coração de Botafogo. A cada semana escolhemos um tema para puxar a conversa — mas o…"
+      },
+      "tags": [
+        "idiomas"
+      ],
+      "status": "confirmado",
+      "categoria": "comunidades",
+      "idioma": "multi",
+      "bairro": "Botafogo",
+      "descricao_completa": "Rio Speaks English\n*Em português:*\nUm encontro presencial e descontraído para praticar inglês de verdade, todo sábado de manhã, no coração de Botafogo. A cada semana escolhemos um tema para puxar a conversa — mas o foco é conversar, se soltar e conhecer gente nova.\n\nTodos os níveis são bem-vindos, do avançado ao iniciante. Não tem prova, não tem pressão — é só uma mesa amigável onde todo mundo se ajuda. Se você está aprendendo inglês, aqui é o lugar para finalmente falar sem medo de errar.\n\nAnfitrião: Jader\n\n📍 Onde: Café no 2º andar da Livraria Travessa, Botafogo\n🕥 Quando: Toda quinta-feira, 19h – 20:30\n👥 Vagas: Até 16 pessoas\n☕ Valor: R25 (Pix ou dinheiro) / R30 (cartão), pago no local\nEntre no nosso grupo do WhatsApp!\n\n👉 **Link do grupo:** [https://chat.whatsapp.com/JRCxwCcTb9eFn9RSI9rCIa?s=cl&p=a&ilr=4](https://chat.whatsapp.com/JRCxwCcTb9eFn9RSI9rCIa?s=cl&p=a&ilr=4)\n\n*In English:*\nJoin us for a relaxed, in-person English conversation meetup in the heart of Botafogo. Each week we pick a theme — culture, travel, ideas, life in Rio, whatever gets us talking — and dive into a real conversation. The goal isn't a lesson; it's practice, connection, and a good excuse to meet interesting people.\n\nAll levels are welcome, from confident speakers to nervous beginners. There's no test and no pressure — just a friendly table where everyone helps each other out. We wander off-topic, we laugh, and the weekly themes are simply there to break the ice.\n\nLocals and foreigners mix equally here. If you're learning English, it's a safe space to actually speak it. If you're new to Rio, it's a great way to meet Cariocas and make friends.\n\nYour host is Jader.\n\n📍 Where: Café on the 2nd floor of Livraria Travessa, Botafogo\n🕥 When: Every Thursday, 07:00 PM – 08:30 PM\n👥 Group size: Up to 16 people\n☕ Cost: R25 (Pix or cash) / R30 (credit card), paid at the meetup\n\nJoin our WhatsApp group!\n👉 **Group link:** [https://chat.whatsapp.com/JRCxwCcTb9eFn9RSI9rCIa?s=cl&p=a&ilr=4](https://chat.whatsapp.com/JRCxwCcTb9eFn9RSI9rCIa?s=cl&p=a&ilr=4)",
+      "source": "Meetup · Rio de Janeiro ESL Friends",
+      "fonte": "meetup:rio-de-janeiro-esl-friends-meetup-group",
+      "via": "feed",
+      "id": "2027-01-21-rio-speaks-english",
+      "added": "2026-12-11",
+      "vistos": [
+        {
+          "fonte": "meetup:rio-de-janeiro-esl-friends-meetup-group",
+          "via": "feed",
+          "data": "2026-12-11"
+        }
+      ]
     },
     {
       "title": "Irma - World Tour 2027",
@@ -19457,7 +19863,12 @@
           "via": "feed",
           "data": "2026-12-07"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Show internacional de Seun Kuti no Rio de Janeiro, ainda sem horário nem preço confirmados. O texto não traz data, local específico nem programação detalhada.",
+        "en": "International concert by Seun Kuti in Rio de Janeiro, with time and ticket price still to be confirmed. The text gives no date, specific venue or detailed program.",
+        "es": "Concierto internacional de Seun Kuti en Río de Janeiro, con horario y precio por confirmar. El texto no indica fecha, lugar específico ni programa detallado."
+      }
     }
   ]
 }
