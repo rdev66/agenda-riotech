@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "events": [
     {
       "title": "Cloud Sessions #4 - Gestão de Nuvem e IA [Exclusivo para CTOs]",
@@ -1050,6 +1050,47 @@
           "fonte": "meetup:php-sp",
           "via": "feed",
           "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title": "PHPSP Pub",
+      "start": "2027-10-14T19:00:00-03:00",
+      "end": "2027-10-14T22:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/php-sp/events/jtztdtykcnbsb",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "PHPSP O **PHPSP Pub** é o *evento mais antigo* da comunidade e acontece no ***formato*** ***presencial*** há mais de 10 anos sempre na **segunda quinta-feira do mês** com a proposta de reunir a descontração de um pub e…"
+      },
+      "tags": [
+        "devops",
+        "networking",
+        "carreira",
+        "comunidade"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "PHPSP\nO **PHPSP Pub** é o *evento mais antigo* da comunidade e acontece no ***formato*** ***presencial*** há mais de 10 anos sempre na **segunda quinta-feira do mês** com a proposta de reunir a descontração de um pub e o conhecimento da comunidade.\n\nQue tal reunir PHP, bebida gelada e comida boa em um só lugar?\n\n**FORMATO**\n\nA gente bota cerveja (não alcoólica também vale), opinião e muito conhecimento na mesma roda de discussão. Agile, DevOps, mercado de TI, novidades, respeito ao próximo e obviamente muito PHP são postos para discussão, para todo mundo interagir, tirar dúvidas e espalhar conhecimento.\n\n**AGENDA**\n\n- *19h às 20h* – Networking\n- *20h às 22h* – Anúncios (eventos e vagas) e Dinâmica Sharkbowl\n- *22h às 22h15* – Encerramento oficial do evento\n- *22h15 em diante* – Papo descontraído com a galera que ainda estiver no local e/ou continuação da dinâmica caso o pessoal achar interessante.\n\n**FAÇA PARTE DA COMUNIDADE NO SLACK**\n\nNão deixe de participar da nossa comunidade no Slack em [bit.ly/vem-pro-slack-phpsp](https://bit.ly/vem-pro-slack-phpsp) que hoje conta com mais de 2.000 pessoas - espalhadas não só pelo Brasil mas pelo mundo todo - dispostas a ajudar uns aos outros!\n\n**FEEDBACK**\n\nPara nós, é muito importante saber como foi a experiência de participar do PHPSP Live. Nos esforçamos ao máximo para entregar o melhor evento para vocês, mas podemos melhorar sempre! E, para isso, contamos com o seu importante feedback.\n\n**CONTATO/DÚVIDAS**\n\nE-mail: [contato@phpsp.org.br](http://contato@phpsp.org.br/)\nTwitter: [@phpsp](https://twitter.com/phpsp)\n\nCom carinho, a comunidade! :)",
+      "source": "PHPSP (Meetup)",
+      "fonte": "meetup:php-sp",
+      "via": "feed",
+      "id": "2027-10-14-phpsp-pub",
+      "added": "2026-12-11",
+      "vistos": [
+        {
+          "fonte": "meetup:php-sp",
+          "via": "feed",
+          "data": "2026-12-11"
         }
       ]
     }
