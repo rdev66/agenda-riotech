@@ -13278,7 +13278,12 @@
           "via": "feed",
           "data": "2026-11-30"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Feijoada da Mangueira com Leci Brandão, em 12/12/2026, das 13h às 19h, no Palácio do Samba (Mangueira, Rio de Janeiro). Tarde de gastronomia e samba com show de Leci Brandão, abertura de Vitor Art e participação de Chacal do Sax.",
+        "en": "Mangueira Feijoada with Leci Brandão, on 12/12/2026, 1pm to 7pm, at Palácio do Samba (Mangueira, Rio de Janeiro). An afternoon of food and samba featuring Leci Brandão, opening act Vitor Art and guest Chacal do Sax.",
+        "es": "Feijoada da Mangueira con Leci Brandão, el 12/12/2026, de 13:00 a 19:00, en el Palácio do Samba (Mangueira, Río de Janeiro). Una tarde de gastronomía y samba con Leci Brandão, Vitor Art en la apertura e invitado Chacal do Sax."
+      }
     },
     {
       "title": "Henrique & Juliano — Manifesto Musical no Maracanã",
@@ -14225,7 +14230,12 @@
           "via": "feed",
           "data": "2026-12-06"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Corrida temática de Natal no Museu Aeroespacial, no Campo dos Afonsos (Rio de Janeiro), em 13/12/2026, às 07h30. Há percurso de 5 km para corredores e de 3 km para caminhada, abertos a diferentes objetivos esportivos.",
+        "en": "Christmas-themed run at the Aerospace Museum in Campo dos Afonsos, Rio de Janeiro, on 13 December 2026 at 7:30 am. It offers a 5 km run and a 3 km walk for participants with different sporting goals.",
+        "es": "Carrera temática de Navidad en el Museo Aeroespacial, en Campo dos Afonsos (Río de Janeiro), el 13 de diciembre de 2026 a las 7:30. Ofrece un recorrido de 5 km para correr y otro de 3 km para caminar."
+      }
     },
     {
       "title": "Corrida e Caminhada Contos Clássicos — Maui",
@@ -14672,7 +14682,12 @@
           "data": "2026-12-07"
         }
       ],
-      "capacidade": 400
+      "capacidade": 400,
+      "resumo": {
+        "pt": "Renata Santiago estreia no Teatro Rival Petrobras, no Rio, com um baile de pagode dos anos 1990 (Exaltasamba, Só Pra Contrariar, Art Popular), com participação de Andrezinho, do Molejo. Dia 15/12/2026, às 19h30.",
+        "en": "Renata Santiago makes her debut at Teatro Rival Petrobras in Rio with a 1990s pagode dance featuring songs by Exaltasamba, Só Pra Contrariar and Art Popular, with a guest appearance by Andrezinho of Molejo. December 15, 2026, at 7:30 PM.",
+        "es": "Renata Santiago debuta en el Teatro Rival Petrobras de Río con un baile de pagode de los años 90 con repertorio de Exaltasamba, Só Pra Contrariar y Art Popular, e invitado Andrezinho, de Molejo. 15/12/2026, a las 19:30."
+      }
     },
     {
       "title": "Apresentação da Turma de Canto e Coral de 2026",
