@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "events": [
     {
       "title": "Meu Caminho: Paulo Kaetano apresenta show de música e poesia em São Paulo",
@@ -365,6 +365,38 @@
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-11",
           "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-12",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-12",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-12",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-12",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-12",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-12",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-12",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-12",
+          "aplicado": false
         }
       ]
     },
@@ -565,6 +597,22 @@
           "depois": "2026-12-11",
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-11",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-12",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-12",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-12",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-12",
           "aplicado": false
         }
       ]
@@ -1224,6 +1272,38 @@
           "depois": "2026-12-11",
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-11",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-05",
+          "depois": "2026-12-12",
+          "fonte": "agendacultural:sp-gratuitos",
+          "data": "2026-12-12",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-05",
+          "depois": "2026-12-12",
+          "fonte": "agendacultural:sp-gratuitos",
+          "data": "2026-12-12",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-05",
+          "depois": "2026-12-12",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-12",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-05",
+          "depois": "2026-12-12",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-12",
           "aplicado": false
         }
       ]
@@ -3437,6 +3517,46 @@
           "fonte": "agendacultural:sp-fim-de-semana",
           "via": "feed",
           "data": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "title": "#34 CELEIRO Run | Gratuito",
+      "start": "2026-12-12T07:30:00-03:00",
+      "end": "2026-12-12T10:30:00-03:00",
+      "time_known": true,
+      "venue": "Parque Ibirapuera - Portão 5",
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://luma.com/c79o0ns8",
+      "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/gu/4b5dcbcc-0058-457a-94f1-ed690126ce09.png",
+      "organizer": "Celeiro São Paulo",
+      "description": {
+        "pt": "Nascido dentro da CELEIRO SÃO PAULO, somos um grupo que une corrida e propósito, criando um ambiente onde pessoas se conectam através do esporte. Mais do que correr, o CELEIRO Run carrega uma cultura. Com pelotões de…"
+      },
+      "tags": [
+        "corrida"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Nascido dentro da CELEIRO SÃO PAULO, somos um grupo que une corrida e propósito, criando um ambiente onde pessoas se conectam através do esporte.\nMais do que correr, o CELEIRO Run carrega uma cultura. Com pelotões de 5KM, 3KM e Walk, reúne diferentes níveis no mesmo ritmo: juntos.\nCORRENDO JUNTOS, CRESCENDO JUNTOS!\nTodo Sábado | Parque Ibirapuera - Portão 5 às 07h30.\nNossa Comunidade no Strava: https://strava.app.link/Cn4uXacqN1b",
+      "categoria": "ao-ar-livre",
+      "bairro": "Ibirapuera",
+      "source": "Luma (SP)",
+      "fonte": "luma:sp",
+      "via": "feed",
+      "id": "2026-12-12-34-celeiro-run-gratuito",
+      "added": "2026-12-12",
+      "vistos": [
+        {
+          "fonte": "luma:sp",
+          "via": "feed",
+          "data": "2026-12-12"
         }
       ]
     },

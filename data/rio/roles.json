@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "events": [
     {
       "title": "Entrada Oficial para o Estádio do Maracanã",
@@ -1339,6 +1339,22 @@
           "depois": "2026-12-11",
           "fonte": "agendacultural:vivo-rio",
           "data": "2026-12-11",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-12T16:00:00-03:00",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-12",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-12",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-12",
           "aplicado": false
         }
       ],
@@ -12795,7 +12811,7 @@
       "end": "2026-12-12T01:00:00-03:00",
       "time_known": true,
       "venue": "Edifício Touring, Saúde, Rio de Janeiro - RJ, Brasil",
-      "address": "",
+      "address": "R. dos Arcos, s/n - Jardim Iracema, Rio de Janeiro - RJ, 20230-060, Brasil",
       "city": "Rio de Janeiro",
       "format": "presencial",
       "cost": {
@@ -12826,6 +12842,21 @@
           "fonte": "agendacultural:shows",
           "via": "feed",
           "data": "2026-12-01"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-12"
+        },
+        {
+          "fonte": "agendacultural:circo-voador",
+          "via": "feed",
+          "data": "2026-12-12"
+        },
+        {
+          "fonte": "agendacultural:vivo-rio",
+          "via": "feed",
+          "data": "2026-12-12"
         }
       ],
       "resumo": {
@@ -13471,6 +13502,46 @@
         "en": "\"Vivo Social Clube\" at Arte Viva Atelier, featuring music, dance and poetry alongside flavors and knowledge from Arte Viva Gourmet. It aims to encourage play, self-discovery and fun, with multimedia content that stimulates creativity.",
         "es": "\"Vivo Social Clube\" en Arte Viva Atelier, con música, danza y poesía junto a sabores y saberes de Arte Viva Gourmet. Busca fomentar el juego, el autoconocimiento y la diversión, con contenido multimedia que estimula la creatividad."
       }
+    },
+    {
+      "title": "Espetáculo “À[e]spera”",
+      "start": "2026-12-12T17:00:00-03:00",
+      "end": "2026-12-13T17:50:00-03:00",
+      "time_known": true,
+      "venue": "Sesc Copacabana",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 40 (inteira) · R$ 20 (meia) · R$ 28 (comerciário)"
+      },
+      "registration": "ingresso",
+      "url": "https://www.sescrio.org.br/programacao/cultura/espetaculo-aespera/#show-sesc-copacabana-2026-12-12",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/11/Aespera-scaled.webp",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Espetáculo de dança no Sesc Copacabana."
+      },
+      "tags": [
+        "arte"
+      ],
+      "categoria": "cultura",
+      "status": "confirmado",
+      "bairro": "Copacabana",
+      "idade_minima": 18,
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-12-espetaculo-a-e-spera",
+      "added": "2026-12-12",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-12"
+        }
+      ]
     },
     {
       "title": "Candlelight: Coldplay vs Ed Sheeran",
@@ -16446,9 +16517,57 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-12-09"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-12"
         }
       ],
       "capacidade": 78000
+    },
+    {
+      "title": "Samba in Rio — Sons e Vozes das Damas do Samba no Teatro Rival Petrobras",
+      "start": "2026-12-21T19:30:00-03:00",
+      "end": "2026-12-21T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Teatro Rival Petrobras, Rua Álvaro Alvim, 33/37, Centro, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/samba-in-rio-sons-e-vozes-das-damas-do-samba-no-teatro-rival-petrobras",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/12-21-26-Samba-in-Rio-feed-720x720.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Dez intérpretes se reúnem em um espetáculo dedicado às mulheres e às múltiplas formas do samba. A programação reúne Ana Tozatto, Gina Teixeira, Izabel Costa, Lu Costa, Lucia Sons, Mara Soto, Mariza Sorriso, Maurah…"
+      },
+      "tags": [
+        "shows",
+        "samba-roda",
+        "intimo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Dez intérpretes se reúnem em um espetáculo dedicado às mulheres e às múltiplas formas do samba. A programação reúne Ana Tozatto, Gina Teixeira, Izabel Costa, Lu Costa, Lucia Sons, Mara Soto, Mariza Sorriso, Maurah Ramos, Neumara Coelho e Selma Rios. A apresentação percorre vertentes que vão do samba de terreiro ao samba-canção e ao samba-enredo. A Velha Guarda da Grande Rio participa como convidada especial, ampliando a ligação do encontro com a tradição musical das escolas de samba. Data: 21/12/2026 Horário: 19:30 Local: Teatro Rival Petrobras, Rua Álvaro Alvim, 33/37, Centro, Rio de Janeiro - RJ Ingressos: Consulte os valores na bilheteria oficial. Classificação indicativa: 18 anos. Ingressos e informações: https://bileto.sympla.com.br/event/127892 Imagem: divulgação / Teatro Rival Petrobras Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-21-samba-in-rio-sons-e-vozes-das-damas-do-samba-no-",
+      "added": "2026-12-12",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-12"
+        }
+      ],
+      "capacidade": 400
     },
     {
       "title": "Suco da Luz do Sol - Oficina Sabores&Saberes Livre",
@@ -16673,6 +16792,88 @@
       ]
     },
     {
+      "title": "O Quebra-Nozes — Companhia Thiago Soares no Teatro Multiplan",
+      "start": "2026-12-23T17:00:00-03:00",
+      "end": "2026-12-28T21:30:00-03:00",
+      "time_known": true,
+      "venue": "Teatro Multiplan, VillageMall, Avenida das Américas, 3900, piso SS1, Barra da Tijuca, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 50"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/o-quebra-nozes-companhia-thiago-soares-no-teatro-multiplan",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/Foto-Lucas-Viana-IMG_0192-editada.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A Companhia Thiago Soares apresenta uma nova leitura de O Quebra-Nozes, balé tradicionalmente associado ao Natal. A montagem parte da história de Clara, que recebe um boneco de madeira e embarca em uma aventura…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Companhia Thiago Soares apresenta uma nova leitura de O Quebra-Nozes, balé tradicionalmente associado ao Natal. A montagem parte da história de Clara, que recebe um boneco de madeira e embarca em uma aventura fantástica, para estabelecer uma conexão com o público contemporâneo. O coreógrafo brasileiro propõe uma atualização de personagens e situações sem abandonar o universo de fantasia do clássico. A produção também celebra o primeiro aniversário de sua companhia, criada em 2025. As sessões cariocas acontecem no Teatro Multiplan, no VillageMall, e a duração anunciada é de uma hora e meia. Data: 23/12/2026 a 28/12/2026 Horário: 17:00 a 21:30 Local: Teatro Multiplan, VillageMall, Avenida das Américas, 3900, piso SS1, Barra da Tijuca, Rio de Janeiro - RJ Ingressos: R$ 50 a R$ 360 (inteiras, conforme setor; meias quando aplicáveis). Sessões: 23/12, 17h e 20h; 25/12, 20h; 26/12, 16h e 20h; 27/12, 16h e 19h; 28/12, 17h e 20h. Classificação livre. Foto: Lucas Viana. Ingressos e informações: https://bileto.sympla.com.br/event/128228 Imagem: divulgação / Midiorama / Companhia Thiago Soares Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "bairro": "Barra da Tijuca",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "categoria": "shows",
+      "id": "2026-12-23-o-quebra-nozes-companhia-thiago-soares-no-teatro",
+      "added": "2026-12-12",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "title": "Serial Funkers — Clássicos: Especial de Natal no Teatro Rival Petrobras",
+      "start": "2026-12-23T18:30:00-03:00",
+      "end": "2026-12-23T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Teatro Rival Petrobras, Rua Álvaro Alvim, 33/37, Centro, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/serial-funkers-classicos-especial-de-natal-no-teatro-rival-petrobras",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/feed-2_-720x720.png",
+      "organizer": "",
+      "description": {
+        "pt": "A banda Serial Funkers apresenta uma edição natalina do espetáculo Clássicos no Teatro Rival Petrobras. O projeto revisita músicas que marcaram rádios, filmes e novelas, combinando referências brasileiras e…"
+      },
+      "tags": [
+        "shows",
+        "intimo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A banda Serial Funkers apresenta uma edição natalina do espetáculo Clássicos no Teatro Rival Petrobras. O projeto revisita músicas que marcaram rádios, filmes e novelas, combinando referências brasileiras e internacionais. Entre as canções anunciadas estão Você, de Tim Maia, September, do Earth, Wind & Fire, e You Make Me Feel Brand New, dos Stylistics. A programação prevê duas sessões no mesmo dia, permitindo que o público escolha o horário mais conveniente para a celebração musical antes do Natal. Data: 23/12/2026 Horário: 18:30 Local: Teatro Rival Petrobras, Rua Álvaro Alvim, 33/37, Centro, Rio de Janeiro - RJ Ingressos: Consulte os valores na bilheteria oficial. Sessões: 18h30 e 21h. Consulte a disponibilidade de cada sessão na bilheteria. Ingressos e informações: https://bileto.sympla.com.br/event/130055 Imagem: divulgação / Teatro Rival Petrobras Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-23-serial-funkers-classicos-especial-de-natal-no-te",
+      "added": "2026-12-12",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-12"
+        }
+      ],
+      "capacidade": 400
+    },
+    {
       "title": "Mundo Lingo Rio - Botafogo",
       "start": "2026-12-24T19:00:00-03:00",
       "end": "2026-12-25T05:00:00-03:00",
@@ -16812,6 +17013,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-12-09"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-12"
         }
       ],
       "capacidade": 1000000
@@ -17384,7 +17590,10 @@
         "pt": "Encontro de corrida no Rio de Janeiro, com foco em criar o hábito de correr. Acontece às terças e quintas, às 19:30, em ritmo tranquilo, entre 5:30 e 6:30 min/km conforme o grupo que aparecer.",
         "en": "Running meetup in Rio de Janeiro aimed at building a regular habit. It takes place on Tuesdays and Thursdays at 19:30, at an easy pace between 5:30 and 6:30 min/km depending on who shows up.",
         "es": "Encuentro de running en Río de Janeiro para crear el hábito de correr. Se realiza los martes y jueves a las 19:30, a un ritmo tranquilo de entre 5:30 y 6:30 min/km según el grupo que asista."
-      }
+      },
+      "urls": [
+        "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/317793465"
+      ]
     },
     {
       "title": "Réveillon de Copacabana — Djavan, Simone Mendes, Xande de Pilares + Revelação, Pedro Sampaio",
@@ -18230,6 +18439,52 @@
           "data": "2026-12-04"
         }
       ]
+    },
+    {
+      "title": "Mundo Lingo Rio - Botafogo",
+      "start": "2027-01-14T19:00:00-03:00",
+      "end": "2027-01-15T05:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://www.meetup.com/mundo-lingo-rio/events/317588676",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Mundo Lingo Rio de Janeiro 100s of people from around the 🌎 meet weekly to socialise, have a drink, and meet foreign/local people of all ages. It's chilled, fun and free. 🟢 The Flags Place flags on your chest from top…"
+      },
+      "tags": [
+        "idiomas"
+      ],
+      "status": "confirmado",
+      "categoria": "comunidades",
+      "idioma": "multi",
+      "bairro": "Botafogo",
+      "descricao_completa": "Mundo Lingo Rio de Janeiro\n100s of people from around the 🌎 meet weekly to socialise, have a drink, and meet foreign/local people of all ages. It's chilled, fun and free.\n\n🟢 The Flags\nPlace flags on your chest from top to bottom according to fluency. We offer flags from 200+ places.\n\n🟢 Stand to mingle, sit to dwindle!\n🗣 Talk about anything you like. You don't have to be an advanced speaker - it's open to everyone!\n\n🛎 Reception 7 - 10pm\nNot obligatory, but arrive at this time if you’re new or want those drinks specials.\n\nConnect with us 👉 mundolingo.org",
+      "source": "Meetup · Mundo Lingo Rio",
+      "fonte": "meetup:mundo-lingo-rio",
+      "via": "feed",
+      "id": "2027-01-14-mundo-lingo-rio-botafogo",
+      "added": "2026-12-12",
+      "vistos": [
+        {
+          "fonte": "meetup:mundo-lingo-rio",
+          "via": "feed",
+          "data": "2026-12-12"
+        }
+      ],
+      "resumo": {
+        "pt": "Encontro semanal no Rio de Janeiro (Botafogo) em que pessoas de vários países se reúnem para conversar, socializar e praticar idiomas. Aberto a todos, inclusive iniciantes, e gratuito; a recepção é das 19h às 22h.",
+        "en": "Weekly meetup in Botafogo, Rio de Janeiro, where people from many countries gather to socialise, chat and practise languages. Open to everyone, including beginners, and free; reception runs 7–10pm.",
+        "es": "Encuentro semanal en Botafogo, Río de Janeiro, donde personas de muchos países se reúnen para socializar, charlar y practicar idiomas. Abierto a todos, incluidos principiantes, y gratuito; la recepción es de 19:00 a 22:00."
+      }
     },
     {
       "title": "System of a Down + Faith No More no Maracanã",
@@ -19513,6 +19768,53 @@
       }
     },
     {
+      "title": "The Human League traz clássicos do synth-pop ao Vivo Rio em abril",
+      "start": "2027-04-09T21:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Vivo Rio",
+      "address": "Av. Infante Dom Henrique, 85 - Parque do Flamengo, Rio de Janeiro - RJ, 20021-140, Brasil",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/the-human-league-traz-classicos-do-synth-pop-ao-vivo-rio-em-abril",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/Human-League-RJ-poster-A4-724x1024.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O grupo britânico The Human League tem apresentação marcada no Vivo Rio em 9 de abril de 2027. A banda é uma das referências do synth-pop, gênero que ganhou projeção internacional com a combinação de sintetizadores e…"
+      },
+      "tags": [
+        "shows",
+        "medio"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O grupo britânico The Human League tem apresentação marcada no Vivo Rio em 9 de abril de 2027. A banda é uma das referências do synth-pop, gênero que ganhou projeção internacional com a combinação de sintetizadores e melodias pop. Músicas como Don't You Want Me e Human fazem parte da trajetória do grupo. A data carioca integra a passagem da banda pelo Brasil. O Vivo Rio anuncia abertura da casa às 19h e início do show às 21h. SERVIÇO Data: 09/04/2027 Horário: 21h00 (horário de Brasília) Local: Vivo Rio Endereço: Avenida Infante Dom Henrique, 85, Parque do Flamengo, Rio de Janeiro - RJ, 20021-140 Classificação indicativa: 18 anos. Abertura: 19h. Página oficial: https://vivorio.com.br/eventos/the-human-league/ Informações e ingressos: https://fastix.com.br/events/the-human-league-rio-de-janeiro Imagem: Divulgação oficial / Vivo Rio",
+      "categoria": "shows",
+      "bairro": "Flamengo",
+      "source": "Agenda Cultural RJ — Vivo Rio",
+      "fonte": "agendacultural:vivo-rio",
+      "via": "feed",
+      "id": "2027-04-09-the-human-league-traz-classicos-do-synth-pop-ao-",
+      "added": "2026-12-12",
+      "vistos": [
+        {
+          "fonte": "agendacultural:vivo-rio",
+          "via": "feed",
+          "data": "2026-12-12"
+        }
+      ],
+      "capacidade": 4000,
+      "resumo": {
+        "pt": "The Human League, grupo britânico de synth-pop, se apresenta no Vivo Rio em 9 de abril de 2027, com abertura da casa às 19h e show às 21h. O evento é para maiores de 18 anos e inclui clássicos como \"Don't You Want Me\" e \"Human\".",
+        "en": "British synth-pop group The Human League performs at Vivo Rio on April 9, 2027, with doors at 7pm and the show at 9pm. The event is rated 18+ and features classics such as \"Don't You Want Me\" and \"Human\".",
+        "es": "El grupo británico de synth-pop The Human League se presenta en Vivo Rio el 9 de abril de 2027, con apertura de puertas a las 19h y show a las 21h. El evento es para mayores de 18 años e incluye clásicos como \"Don't You Want Me\" y \"Human\"."
+      }
+    },
+    {
       "title": "Slash e Myles Kennedy & The Conspirators",
       "start": "2027-04-13T20:00:00-03:00",
       "time_known": false,
@@ -19553,6 +19855,48 @@
         "en": "International concert by Slash and Myles Kennedy & The Conspirators in Rio de Janeiro. Time and ticket price are yet to be confirmed.",
         "es": "Concierto internacional de Slash y Myles Kennedy & The Conspirators en Río de Janeiro. El horario y el precio de las entradas aún están por confirmarse."
       }
+    },
+    {
+      "title": "Os Paralamas do Sucesso estreiam nova turnê no Qualistage em abril",
+      "start": "2027-04-17T21:30:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Qualistage",
+      "address": "Av. Ayrton Senna, 3000, 22775-003 Rio de Janeiro",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 110"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/os-paralamas-do-sucesso-estreiam-nova-turne-no-qualistage-em-abril",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/CARD20282229.png",
+      "organizer": "",
+      "description": {
+        "pt": "Os Paralamas do Sucesso escolhem o Rio de Janeiro para a estreia de seu novo espetáculo, em 17 de abril de 2027. Herbert Vianna, Bi Ribeiro e João Barone voltam à Barra da Tijuca depois de uma turnê dedicada à história…"
+      },
+      "tags": [
+        "shows",
+        "grande"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Os Paralamas do Sucesso escolhem o Rio de Janeiro para a estreia de seu novo espetáculo, em 17 de abril de 2027. Herbert Vianna, Bi Ribeiro e João Barone voltam à Barra da Tijuca depois de uma turnê dedicada à história da banda. A nova produção apresenta mudanças na cenografia e na iluminação, além de uma seleção musical que aproxima sucessos conhecidos e faixas menos frequentes nos shows. Meu Erro, Alagados e Uma Brasileira estão entre as músicas anunciadas. João Fera, Bidu Cordeiro e Monteiro Jr. integram a formação de apoio. SERVIÇO Data: 17/04/2027 Horário: 21h30 (horário de Brasília) Local: Qualistage Endereço: Avenida Ayrton Senna, 3000, Barra da Tijuca, Rio de Janeiro - RJ, 22775-004 Classificação indicativa: 18 anos. Abertura: 19h30. Página oficial: https://qualistage.com.br/os-paralamas-do-sucesso Ingressos: A partir de R$ 110 (meia-entrada) e R$ 220 (inteira) Informações e ingressos: https://www.ticketmaster.com.br/event/paralamas-do-sucesso-qualistage Imagem: Divulgação oficial / Qualistage",
+      "categoria": "shows",
+      "bairro": "Barra da Tijuca",
+      "source": "Agenda Cultural RJ — Qualistage",
+      "fonte": "agendacultural:qualistage",
+      "via": "feed",
+      "id": "2027-04-17-os-paralamas-do-sucesso-estreiam-nova-turne-no-q",
+      "added": "2026-12-12",
+      "vistos": [
+        {
+          "fonte": "agendacultural:qualistage",
+          "via": "feed",
+          "data": "2026-12-12"
+        }
+      ],
+      "capacidade": 8000
     },
     {
       "title": "God Save the Queen homenageia Freddie Mercury e Queen no Vivo Rio",
@@ -19789,6 +20133,90 @@
         "en": "International concert by Simple Plan at Qualistage, in Rio de Janeiro. Time and ticket price still to be confirmed.",
         "es": "Concierto internacional de Simple Plan en el Qualistage, en Río de Janeiro. Horario y precio aún por confirmar."
       }
+    },
+    {
+      "title": "Vanessa da Mata apresenta Todas Elas no Vivo Rio em maio",
+      "start": "2027-05-15T21:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Vivo Rio",
+      "address": "Av. Infante Dom Henrique, 85 - Parque do Flamengo, Rio de Janeiro - RJ, 20021-140, Brasil",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 60"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/vanessa-da-mata-apresenta-todas-elas-no-vivo-rio-em-maio",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/destaque-site-1-853x1024.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Vanessa da Mata retorna ao calendário musical do Rio com o espetáculo Todas Elas, marcado para 15 de maio de 2027 no Vivo Rio. A cantora e compositora construiu uma trajetória que conecta diferentes vertentes da música…"
+      },
+      "tags": [
+        "shows",
+        "medio"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Vanessa da Mata retorna ao calendário musical do Rio com o espetáculo Todas Elas, marcado para 15 de maio de 2027 no Vivo Rio. A cantora e compositora construiu uma trajetória que conecta diferentes vertentes da música popular brasileira. A apresentação acontece no Parque do Flamengo, em um sábado à noite. O projeto integra a agenda de shows da casa para o primeiro semestre de 2027. A programação oficial confirma o título do espetáculo, a data e os valores iniciais dos ingressos. SERVIÇO Data: 15/05/2027 Horário: 21h00 (horário de Brasília) Local: Vivo Rio Endereço: Avenida Infante Dom Henrique, 85, Parque do Flamengo, Rio de Janeiro - RJ, 20021-140 Classificação indicativa: 18 anos. Abertura: 19h. Página oficial: https://vivorio.com.br/eventos/vanessa-da-mata-2027/ Ingressos: A partir de R$ 60 (meia-entrada) e R$ 120 (inteira) Organização: Modernarte Espetaculos e Eventos Ltda. Informações e ingressos: https://www.ticket360.com.br/evento/34676/ingressos-para-vanessa-da-mata Imagem: Divulgação oficial / Vivo Rio",
+      "categoria": "shows",
+      "bairro": "Flamengo",
+      "source": "Agenda Cultural RJ — Vivo Rio",
+      "fonte": "agendacultural:vivo-rio",
+      "via": "feed",
+      "id": "2027-05-15-vanessa-da-mata-apresenta-todas-elas-no-vivo-rio",
+      "added": "2026-12-12",
+      "vistos": [
+        {
+          "fonte": "agendacultural:vivo-rio",
+          "via": "feed",
+          "data": "2026-12-12"
+        }
+      ],
+      "capacidade": 4000
+    },
+    {
+      "title": "Jorge Vercillo leva o show Todo Sempre ao Vivo Rio em junho",
+      "start": "2027-06-11T21:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Vivo Rio",
+      "address": "Av. Infante Dom Henrique, 85 - Parque do Flamengo, Rio de Janeiro - RJ, 20021-140, Brasil",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 90"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/jorge-vercillo-leva-o-show-todo-sempre-ao-vivo-rio-em-junho",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/destaque-site-2-853x1024.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Jorge Vercillo apresenta Todo Sempre no Vivo Rio em 11 de junho de 2027. O cantor e compositor tem uma trajetória marcada por composições que circulam entre a MPB e outras linguagens da música popular, com presença…"
+      },
+      "tags": [
+        "shows",
+        "medio"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Jorge Vercillo apresenta Todo Sempre no Vivo Rio em 11 de junho de 2027. O cantor e compositor tem uma trajetória marcada por composições que circulam entre a MPB e outras linguagens da música popular, com presença também em trilhas de novelas. O encontro com o público carioca está anunciado na programação da casa do Parque do Flamengo. O espetáculo tem início às 21h, com abertura duas horas antes. Os ingressos são comercializados pela Ticket360. SERVIÇO Data: 11/06/2027 Horário: 21h00 (horário de Brasília) Local: Vivo Rio Endereço: Avenida Infante Dom Henrique, 85, Parque do Flamengo, Rio de Janeiro - RJ, 20021-140 Classificação indicativa: 18 anos. Abertura: 19h. Página oficial: https://vivorio.com.br/eventos/jorge-vercillo-2027/ Ingressos: A partir de R$ 90 (meia-entrada) e R$ 180 (inteira) Organização: Modernarte Espetaculos e Eventos Ltda. Informações e ingressos: https://www.ticket360.com.br/evento/34674/ingressos-para-jorge-vercillo Imagem: Divulgação oficial / Vivo Rio",
+      "categoria": "shows",
+      "bairro": "Flamengo",
+      "source": "Agenda Cultural RJ — Vivo Rio",
+      "fonte": "agendacultural:vivo-rio",
+      "via": "feed",
+      "id": "2027-06-11-jorge-vercillo-leva-o-show-todo-sempre-ao-vivo-r",
+      "added": "2026-12-12",
+      "vistos": [
+        {
+          "fonte": "agendacultural:vivo-rio",
+          "via": "feed",
+          "data": "2026-12-12"
+        }
+      ],
+      "capacidade": 4000
     },
     {
       "title": "A-Front: Love Songs leva clima de Dia dos Namorados ao Baiúca DJBar",
