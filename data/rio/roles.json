@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "events": [
     {
       "title": "Entrada Oficial para o Estádio do Maracanã",
@@ -1353,6 +1353,22 @@
           "campo": "end",
           "antes": "2026-11-25",
           "depois": "2026-12-12",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-12",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-13T16:00:00-03:00",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-12",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-13",
           "fonte": "agendacultural:fim-de-semana",
           "data": "2026-12-12",
           "aplicado": false
@@ -15857,7 +15873,12 @@
           "data": "2026-12-09"
         }
       ],
-      "capacidade": 2500
+      "capacidade": 2500,
+      "resumo": {
+        "pt": "Show do Barão Vermelho, \"Do Tamanho da Vida\", no Circo Voador (Lapa, Rio de Janeiro), em 19/12/2026 às 20h. O repertório anunciado inclui Bete Balanço, Por Você e Pro Dia Nascer Feliz, com clássicos e músicas de fases recentes.",
+        "en": "Barão Vermelho's show \"Do Tamanho da Vida\" at Circo Voador (Lapa, Rio de Janeiro) on 12/19/2026 at 8 pm. The announced setlist includes Bete Balanço, Por Você and Pro Dia Nascer Feliz, mixing classics with recent material.",
+        "es": "Show de Barão Vermelho, \"Do Tamanho da Vida\", en el Circo Voador (Lapa, Río de Janeiro), el 19/12/2026 a las 20 h. El repertorio anunciado incluye Bete Balanço, Por Você y Pro Dia Nascer Feliz, con clásicos y temas recientes."
+      }
     },
     {
       "title": "Love Sessions Festival 2026",
@@ -17209,6 +17230,106 @@
       ]
     },
     {
+      "title": "Jay Vaquer — show de fim de ano no Teatro Rival Petrobras",
+      "start": "2026-12-26T19:30:00-03:00",
+      "end": "2026-12-26T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Teatro Rival Petrobras, Rua Álvaro Alvim, 33/37, Centro, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/jay-vaquer-show-de-fim-de-ano-no-teatro-rival-petrobras",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/12-26-26-Jay-Vaquer-feed-720x720.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Jay Vaquer retorna ao Teatro Rival Petrobras para sua apresentação de encerramento do ano. O cantor e compositor mantém uma relação de longa data com o palco da Cinelândia, onde reencontra o público que acompanha sua…"
+      },
+      "tags": [
+        "shows",
+        "rock",
+        "intimo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Jay Vaquer retorna ao Teatro Rival Petrobras para sua apresentação de encerramento do ano. O cantor e compositor mantém uma relação de longa data com o palco da Cinelândia, onde reencontra o público que acompanha sua produção autoral. O repertório anunciado contempla músicas solicitadas pelos fãs e algumas surpresas. A apresentação é uma oportunidade de reencontrar a obra de um artista ligado ao pop-rock brasileiro e à composição de letras narrativas, em uma noite de música ao vivo no último sábado de dezembro. Data: 26/12/2026 Horário: 19:30 Local: Teatro Rival Petrobras, Rua Álvaro Alvim, 33/37, Centro, Rio de Janeiro - RJ Ingressos: Consulte os valores na bilheteria oficial. Classificação indicativa: 18 anos. Ingressos e informações: https://bileto.sympla.com.br/event/125961 Imagem: divulgação / Teatro Rival Petrobras Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Cinelândia",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-26-jay-vaquer-show-de-fim-de-ano-no-teatro-rival-pe",
+      "added": "2026-12-12",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-12"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-12"
+        }
+      ],
+      "capacidade": 400,
+      "resumo": {
+        "pt": "Show de fim de ano do cantor e compositor Jay Vaquer no Teatro Rival Petrobras, Cinelândia, Rio de Janeiro, em 26/12/2026, às 19h30. Classificação indicativa de 18 anos; repertório com pedidos dos fãs e surpresas.",
+        "en": "Year-end show by singer-songwriter Jay Vaquer at Teatro Rival Petrobras in Rio de Janeiro's Cinelândia, on 12/26/2026 at 7:30 PM. Age rating 18+; the setlist includes fan requests and surprises.",
+        "es": "Show de fin de año del cantautor Jay Vaquer en el Teatro Rival Petrobras, en Cinelândia, Río de Janeiro, el 26/12/2026 a las 19:30. Clasificación de 18 años; el repertorio incluye pedidos del público y sorpresas."
+      }
+    },
+    {
+      "title": "Ensaio da Bateria do Monobloco na Brava Arena Jockey",
+      "start": "2026-12-26T20:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Brava Arena Jockey, Praça Santos Dumont, 31, Lagoa, Rio de Janeiro - RJ, 22470-060",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/ensaio-da-bateria-do-monobloco-na-brava-arena-jockey",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/f6f42635-db3d-473c-b139-95ccf03bcea5-monoblocobarrasticketmaster.gif",
+      "organizer": "",
+      "description": {
+        "pt": "A bateria do Monobloco se apresenta na Brava Arena Jockey no sábado, 26 de dezembro. O ensaio integra a programação de fim de ano e antecipa a energia das manifestações carnavalescas no Rio de Janeiro. O Monobloco…"
+      },
+      "tags": [
+        "festa-popular",
+        "grande"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A bateria do Monobloco se apresenta na Brava Arena Jockey no sábado, 26 de dezembro. O ensaio integra a programação de fim de ano e antecipa a energia das manifestações carnavalescas no Rio de Janeiro. O Monobloco tornou-se conhecido por levar a sonoridade das baterias de carnaval a repertórios que transitam por diferentes gêneros da música brasileira. A percussão coletiva e o encontro com o público são elementos centrais de sua identidade artística. A apresentação acontece no dia seguinte ao Natal, em uma das últimas datas da temporada do Jockey. A página oficial anuncia abertura dos portões às 18h e início às 20h. A programação de convidados, caso exista, deve ser consultada nos canais do evento. Data: 26/12/2026 Horário: 20h (abertura dos portões às 18h) Classificação indicativa: 16 anos Local: Brava Arena Jockey, Praça Santos Dumont, 31, Lagoa, Rio de Janeiro - RJ, 22470-060 Organização: Brava Arena Jockey Ingressos e informações: https://www.ticketmaster.com.br/event/ensaio-de-bateria-do-monobloco-brava-arena-jockey Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Lagoa",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-26-ensaio-da-bateria-do-monobloco-na-brava-arena-jo",
+      "added": "2026-12-12",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-12"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-12"
+        }
+      ],
+      "capacidade": 7000
+    },
+    {
       "title": "Patrice Bäumel",
       "start": "2026-12-26T23:00:00-03:00",
       "time_known": false,
@@ -17259,6 +17380,138 @@
       "capacidade": 1500
     },
     {
+      "title": "Rio Maravilha Seasons 2026 — corrida e caminhada",
+      "start": "2026-12-27T06:00:00-03:00",
+      "end": "2026-12-27T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Aterro do Flamengo, Monumento aos Pracinhas, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/rio-maravilha-seasons-2026-corrida-e-caminhada",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/2026.803-Rio-Maravilha-Seasons-2026.png",
+      "organizer": "",
+      "description": {
+        "pt": "O Aterro do Flamengo recebe uma das últimas corridas do calendário esportivo carioca de 2026. A Rio Maravilha Seasons reúne modalidades de corrida de 5 e 10 quilômetros e caminhada, em uma programação matinal. Os…"
+      },
+      "tags": [
+        "corrida"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Aterro do Flamengo recebe uma das últimas corridas do calendário esportivo carioca de 2026. A Rio Maravilha Seasons reúne modalidades de corrida de 5 e 10 quilômetros e caminhada, em uma programação matinal. Os participantes encontram percursos junto à orla e modalidades com horários próprios de largada. O regulamento da prova informa as condições para inscrição, retirada de kits e participação. A programação é uma opção para encerrar o ano praticando atividade física. Data: 27/12/2026 Horário: Programação a partir das 6h; consulte os horários de largada por categoria. Local: Aterro do Flamengo, Monumento aos Pracinhas, Rio de Janeiro - RJ Informações e ingressos: https://stag.ticketsports.com.br/e/rio-maravilha-seasons-2026-rj-88198 Imagem: Visit Rio / divulgação do evento Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "ao-ar-livre",
+      "bairro": "Flamengo",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-27-rio-maravilha-seasons-2026-corrida-e-caminhada",
+      "added": "2026-12-12",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "title": "Fruta do Pé — última edição do ano",
+      "start": "2026-12-27T18:00:00-03:00",
+      "end": "2026-12-28T01:00:00-03:00",
+      "time_known": true,
+      "venue": "Casa Savana, Rua Camerino, 162, Centro, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 30"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/fruta-do-pe-ultima-edicao-do-ano",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/capa_fruta_dez_ws3phe.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Fruta do Pé realiza sua última edição de 2026 na Casa Savana. O projeto reúne música e dança em um encontro de fim de ano no Centro do Rio de Janeiro. A organização convida os participantes a vestir branco para…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Fruta do Pé realiza sua última edição de 2026 na Casa Savana. O projeto reúne música e dança em um encontro de fim de ano no Centro do Rio de Janeiro. A organização convida os participantes a vestir branco para celebrar o encerramento da temporada. A programação começa no fim da tarde de domingo e segue até a madrugada. Data: 27/12/2026 a 28/12/2026 Horário: 18h à 1h. Local: Casa Savana, Rua Camerino, 162, Centro, Rio de Janeiro - RJ Ingressos: A partir de R$ 30, conforme lote. Informações e ingressos: https://shotgun.live/pt-br/events/fruta-do-pe-ultima-do-ano Imagem: Cartaz oficial / Shotgun Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "categoria": "shows",
+      "id": "2026-12-27-fruta-do-pe-ultima-edicao-do-ano",
+      "added": "2026-12-12",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-12"
+        }
+      ],
+      "resumo": {
+        "pt": "Última edição de 2026 do Fruta do Pé, encontro de fim de ano com música e dança na Casa Savana, no Centro do Rio de Janeiro, em 27 e 28/12/2026, das 18h à 1h. A organização convida a vestir branco; ingressos a partir de R$ 30.",
+        "en": "Last 2026 edition of Fruta do Pé, a year-end music and dance gathering at Casa Savana in downtown Rio de Janeiro, on 27–28/12/2026, 6 pm to 1 am. Attendees are invited to dress in white; tickets from R$ 30.",
+        "es": "Última edición de 2026 de Fruta do Pé, encuentro de fin de año con música y baile en Casa Savana, en el Centro de Río de Janeiro, el 27 y 28/12/2026, de 18h a 1h. Se invita a vestir de blanco; entradas desde R$ 30."
+      }
+    },
+    {
+      "title": "Elba Ramalho e Geraldo Azevedo na Brava Arena Jockey",
+      "start": "2026-12-27T20:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Brava Arena Jockey, Praça Santos Dumont, 31, Lagoa, Rio de Janeiro - RJ, 22470-060",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/elba-ramalho-e-geraldo-azevedo-na-brava-arena-jockey",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/3cdb9e3c-1dd5-4292-838f-d7de271faba6-baj26elbageraldoticketmaster1026.png",
+      "organizer": "",
+      "description": {
+        "pt": "Elba Ramalho e Geraldo Azevedo dividem o palco da Brava Arena Jockey no domingo, 27 de dezembro. O encontro encerra um fim de semana de música brasileira no Rio de Janeiro, poucos dias antes da virada do ano. Os dois…"
+      },
+      "tags": [
+        "shows",
+        "grande"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Elba Ramalho e Geraldo Azevedo dividem o palco da Brava Arena Jockey no domingo, 27 de dezembro. O encontro encerra um fim de semana de música brasileira no Rio de Janeiro, poucos dias antes da virada do ano. Os dois artistas têm trajetórias ligadas à diversidade musical do Nordeste e à tradição da música popular brasileira. Suas carreiras aproximam ritmos regionais, poesia e canções que ganharam projeção nacional. A presença conjunta dos cantores representa uma oportunidade de acompanhar dois nomes de referência dessa produção artística no mesmo espetáculo. O repertório específico da noite não foi anunciado na página de venda. O show começa às 20h e os portões abrem às 18h, com ingressos sujeitos à disponibilidade. Data: 27/12/2026 Horário: 20h (abertura dos portões às 18h) Classificação indicativa: 16 anos Local: Brava Arena Jockey, Praça Santos Dumont, 31, Lagoa, Rio de Janeiro - RJ, 22470-060 Organização: Brava Arena Jockey Ingressos e informações: https://www.ticketmaster.com.br/event/geraldo-azevedo-e-elba-ramalho-brava-arena-jockey Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Lagoa",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-27-elba-ramalho-e-geraldo-azevedo-na-brava-arena-jo",
+      "added": "2026-12-12",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-12"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-12"
+        }
+      ],
+      "capacidade": 7000
+    },
+    {
       "title": "Rara Alto Verão",
       "start": "2026-12-27T23:00:00-03:00",
       "time_known": false,
@@ -17305,6 +17558,49 @@
         "en": "Electronic music party on top of Morro da Urca, lasting until sunrise. The text does not give the date, price or specific audience.",
         "es": "Fiesta de música electrónica en lo alto del Morro da Urca, que dura hasta el amanecer. El texto no indica fecha, precio ni público específico."
       }
+    },
+    {
+      "title": "Yayá do Cavaco — De Raiz em Flor no Teatro Rival Petrobras",
+      "start": "2026-12-28T19:30:00-03:00",
+      "end": "2026-12-28T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Teatro Rival Petrobras, Rua Álvaro Alvim, 33/37, Centro, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/yaya-do-cavaco-de-raiz-em-flor-no-teatro-rival-petrobras",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/12-28-26-Yaya-do-Cavaco-feed-1-720x720.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Yayá do Cavaco apresenta o projeto De Raiz em Flor, que reúne músicas do EP homônimo e interpretações de diferentes gerações do samba. O repertório aproxima a criação contemporânea das referências que sustentam a…"
+      },
+      "tags": [
+        "shows",
+        "samba-roda",
+        "intimo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Yayá do Cavaco apresenta o projeto De Raiz em Flor, que reúne músicas do EP homônimo e interpretações de diferentes gerações do samba. O repertório aproxima a criação contemporânea das referências que sustentam a tradição do gênero. A seleção passa pela obra de Martinho da Vila, Dona Ivone Lara, Arlindo Cruz, Leci Brandão e Beth Carvalho, entre outros nomes. O cartaz anuncia as participações de Ana Costa, Claudia Macedo e Alice Vasques. A apresentação encerra uma das últimas noites de samba do calendário de dezembro no Rival. Data: 28/12/2026 Horário: 19:30 Local: Teatro Rival Petrobras, Rua Álvaro Alvim, 33/37, Centro, Rio de Janeiro - RJ Ingressos: Consulte os valores na bilheteria oficial. Ingressos e informações: https://bileto.sympla.com.br/event/129640 Imagem: divulgação / Teatro Rival Petrobras Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-28-yaya-do-cavaco-de-raiz-em-flor-no-teatro-rival-p",
+      "added": "2026-12-12",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-12"
+        }
+      ],
+      "capacidade": 400
     },
     {
       "title": "Matuê e Leall — pré-Réveillon",
@@ -17354,6 +17650,52 @@
         "pt": "Show de Matuê, um dos nomes do trap brasileiro, com Leall, no MAM Rio, em evento de pré-Réveillon. Não há detalhes sobre data, horário ou ingressos.",
         "en": "Concert by Matuê, a leading Brazilian trap artist, with Leall at MAM Rio, as a pre-Réveillon event. No details on date, time or tickets are given.",
         "es": "Concierto de Matuê, uno de los nombres del trap brasileño, con Leall en el MAM Río, como evento previo al Réveillon. No se dan detalles de fecha, hora ni entradas."
+      }
+    },
+    {
+      "title": "Feyjão canta Jorge Aragão — segunda edição",
+      "start": "2026-12-29T18:00:00-03:00",
+      "end": "2026-12-30T02:00:00-03:00",
+      "time_known": true,
+      "venue": "Casa Savana, Rua Camerino, 162, Centro, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 40"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/feyjao-canta-jorge-aragao-segunda-edicao",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/IMG_8794_cwobhh.png",
+      "organizer": "",
+      "description": {
+        "pt": "Feyjão retorna à Casa Savana para uma segunda edição de seu tributo a Jorge Aragão. O encontro homenageia a obra de um dos principais compositores e intérpretes do samba brasileiro, em uma programação voltada ao canto…"
+      },
+      "tags": [
+        "samba-roda",
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Feyjão retorna à Casa Savana para uma segunda edição de seu tributo a Jorge Aragão. O encontro homenageia a obra de um dos principais compositores e intérpretes do samba brasileiro, em uma programação voltada ao canto coletivo. Depois de uma edição anterior com ingressos esgotados, o projeto volta ao Centro do Rio na última semana do ano. Data: 29/12/2026 a 30/12/2026 Horário: 18h às 2h. Local: Casa Savana, Rua Camerino, 162, Centro, Rio de Janeiro - RJ Ingressos: A partir de R$ 40, conforme lote. Informações e ingressos: https://shotgun.live/pt-br/events/feyjao-canta-jorge-aragao-2-edicao Imagem: Cartaz oficial / Shotgun Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-29-feyjao-canta-jorge-aragao-segunda-edicao",
+      "added": "2026-12-12",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-12"
+        }
+      ],
+      "resumo": {
+        "pt": "Segunda edição do tributo de Feyjão a Jorge Aragão, com programação voltada ao canto coletivo, na Casa Savana (Rua Camerino, 162, Centro, Rio de Janeiro), em 29 e 30/12/2026, das 18h às 2h. Ingressos a partir de R$ 40, conforme lote.",
+        "en": "Second edition of Feyjão's tribute to Jorge Aragão, focused on collective singing, at Casa Savana (Rua Camerino, 162, Centro, Rio de Janeiro) on December 29–30, 2026, from 6 pm to 2 am. Tickets from R$ 40, depending on the batch.",
+        "es": "Segunda edición del homenaje de Feyjão a Jorge Aragão, centrado en el canto colectivo, en Casa Savana (Rua Camerino, 162, Centro, Río de Janeiro) los días 29 y 30 de diciembre de 2026, de 18 h a 2 h. Entradas desde R$ 40, según el lote."
       }
     },
     {
@@ -17451,6 +17793,49 @@
       ]
     },
     {
+      "title": "Chá da Alice — 17 anos",
+      "start": "2026-12-29T22:00:00-03:00",
+      "end": "2026-12-30T05:00:00-03:00",
+      "time_known": true,
+      "venue": "Sacadura 154, Rua Sacadura Cabral, 154, Saúde, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 60"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/cha-da-alice-17-anos",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/1080_x_1920_ewbl8w.png",
+      "organizer": "",
+      "description": {
+        "pt": "O Chá da Alice comemora 17 anos com uma festa na região portuária do Rio de Janeiro. A programação anunciada inclui Thiago Pantaleão, Melody, Lexa e Pocah, artistas ligados à música pop e ao funk brasileiro. A edição…"
+      },
+      "tags": [
+        "funk",
+        "festa-popular",
+        "medio"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Chá da Alice comemora 17 anos com uma festa na região portuária do Rio de Janeiro. A programação anunciada inclui Thiago Pantaleão, Melody, Lexa e Pocah, artistas ligados à música pop e ao funk brasileiro. A edição de aniversário reúne apresentações e música de pista na Sacadura 154, durante a semana que antecede o Réveillon. Data: 29/12/2026 a 30/12/2026 Horário: 22h às 5h segundo a bilheteria; o cartaz indica 21h30, confirme a abertura com a organização. Local: Sacadura 154, Rua Sacadura Cabral, 154, Saúde, Rio de Janeiro - RJ Ingressos: A partir de R$ 60, conforme lote. Informações e ingressos: https://shotgun.live/pt-br/events/cha-da-alice-17-anos Imagem: Cartaz oficial / Shotgun Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Saúde",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-29-cha-da-alice-17-anos",
+      "added": "2026-12-12",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-12"
+        }
+      ],
+      "capacidade": 1500
+    },
+    {
       "title": "Somewhere com Artbat — pré-Réveillon",
       "start": "2026-12-29T23:00:00-03:00",
       "time_known": false,
@@ -17500,6 +17885,94 @@
         "en": "Somewhere with Artbat, a pre-New Year's Eve event with DJs Artbat (Ukraine), Carmeen, Departamento, Kevin Brauer and Zac, at MAM Rio in Flamengo Park.",
         "es": "Somewhere con Artbat, un evento previo a Nochevieja con los DJs Artbat (Ucrania), Carmeen, Departamento, Kevin Brauer y Zac, en el MAM Río, en el Parque do Flamengo."
       }
+    },
+    {
+      "title": "Terraço do Amor — Fica Comigo",
+      "start": "2026-12-30T15:00:00-03:00",
+      "end": "2026-12-31T04:00:00-03:00",
+      "time_known": true,
+      "venue": "Jardins do Jockey, Praça Santos Dumont, 31, Gávea, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 70"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/terraco-do-amor-fica-comigo",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/terracodoamor26_H_fvv0um.png",
+      "organizer": "",
+      "description": {
+        "pt": "O Fica Comigo promove o Terraço do Amor nos Jardins do Jockey, na véspera do último dia do ano. A festa reúne o repertório de pagode e a atmosfera de celebração associados ao projeto, com uma programação que começa…"
+      },
+      "tags": [
+        "pagode",
+        "festa-popular",
+        "grande"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Fica Comigo promove o Terraço do Amor nos Jardins do Jockey, na véspera do último dia do ano. A festa reúne o repertório de pagode e a atmosfera de celebração associados ao projeto, com uma programação que começa durante a tarde. A edição de dezembro oferece uma opção de encontro musical antes do Réveillon, com atividades que avançam até a madrugada. Data: 30/12/2026 a 31/12/2026 Horário: 15h às 4h. Local: Jardins do Jockey, Praça Santos Dumont, 31, Gávea, Rio de Janeiro - RJ Ingressos: A partir de R$ 70, conforme lote. Informações e ingressos: https://shotgun.live/pt-br/events/terraco-do-amor-2026-by-fica-comigo Imagem: Cartaz oficial / Shotgun Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Gávea",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-30-terraco-do-amor-fica-comigo",
+      "added": "2026-12-12",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-12"
+        }
+      ],
+      "capacidade": 7000,
+      "resumo": {
+        "pt": "Terraço do Amor, festa do Fica Comigo com repertório de pagode nos Jardins do Jockey (Gávea, Rio de Janeiro), de 30 a 31/12/2026, das 15h às 4h. Ingressos a partir de R$ 70, conforme lote.",
+        "en": "Terraço do Amor, a party by Fica Comigo with pagode music at Jardins do Jockey (Gávea, Rio de Janeiro), from 30 to 31/12/2026, 3 pm to 4 am. Tickets from R$ 70, depending on the batch.",
+        "es": "Terraço do Amor, fiesta de Fica Comigo con repertorio de pagode en los Jardines do Jockey (Gávea, Río de Janeiro), del 30 al 31/12/2026, de 15h a 4h. Entradas desde R$ 70, según el lote."
+      }
+    },
+    {
+      "title": "Samba do Velho Preto — segunda edição com a Mangueira",
+      "start": "2026-12-30T17:00:00-03:00",
+      "end": "2026-12-31T00:00:00-03:00",
+      "time_known": true,
+      "venue": "Casa Savana, Rua Camerino, 162, Centro, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 25"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/samba-do-velho-preto-segunda-edicao-com-a-mangueira",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/capa_samba_velho_preto_y0h8t1.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Thiago Thomé apresenta a segunda edição do Samba do Velho Preto na Casa Savana, com mediação de Bárbara Carine. A programação tem participação especial da Estação Primeira de Mangueira. O encontro combina música e…"
+      },
+      "tags": [
+        "samba-roda"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Thiago Thomé apresenta a segunda edição do Samba do Velho Preto na Casa Savana, com mediação de Bárbara Carine. A programação tem participação especial da Estação Primeira de Mangueira. O encontro combina música e valorização da memória cultural do samba, reunindo o público no Centro do Rio na tarde que antecede a virada de ano. Data: 30/12/2026 a 31/12/2026 Horário: 17h à meia-noite. Local: Casa Savana, Rua Camerino, 162, Centro, Rio de Janeiro - RJ Ingressos: A partir de R$ 25, conforme lote. Informações e ingressos: https://shotgun.live/pt-br/events/samba-do-velho-preto-2-edicao Imagem: Cartaz oficial / Shotgun Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-30-samba-do-velho-preto-segunda-edicao-com-a-mangue",
+      "added": "2026-12-12",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-12"
+        }
+      ]
     },
     {
       "title": "Mundo Lingo Rio - Botafogo",
@@ -17644,6 +18117,11 @@
           "fonte": "agendacultural:gratuitos",
           "via": "feed",
           "data": "2026-12-01"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-12"
         }
       ],
       "resumo": {
@@ -17668,6 +18146,22 @@
           "depois": "Praia de Copacabana, Avenida Atlântica, Copacabana, Rio de Janeiro, RJ",
           "fonte": "agendacultural:gratuitos",
           "data": "2026-12-01",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-31T20:00:00-03:00",
+          "depois": "2026-12-31T18:00:00-03:00",
+          "fonte": "agendacultural:shows",
+          "data": "2026-12-12",
+          "aplicado": false
+        },
+        {
+          "campo": "venue",
+          "antes": "Praia de Copacabana — Palco Rio",
+          "depois": "Praia de Copacabana, Avenida Atlântica, Copacabana, Rio de Janeiro, RJ",
+          "fonte": "agendacultural:shows",
+          "data": "2026-12-12",
           "aplicado": false
         }
       ]
@@ -17941,6 +18435,48 @@
       }
     },
     {
+      "title": "Deixa Clarear — Musical sobre Clara Nunes com Clara Santhana",
+      "start": "2027-01-02T19:30:00-03:00",
+      "end": "2027-01-02T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Teatro Rival Petrobras, Rua Álvaro Alvim, 33, subsolo, Cinelândia, Centro, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/deixa-clarear-musical-sobre-clara-nunes-com-clara-santhana",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/1-2-27-Deixa-Clarear-feed-720x720.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Teatro Rival Petrobras abre o ano com uma homenagem à cantora Clara Nunes. Clara Santhana protagoniza o musical Deixa Clarear, uma produção que percorre a vida e o legado artístico da intérprete mineira. O texto é de…"
+      },
+      "tags": [
+        "samba-roda",
+        "intimo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Teatro Rival Petrobras abre o ano com uma homenagem à cantora Clara Nunes. Clara Santhana protagoniza o musical Deixa Clarear, uma produção que percorre a vida e o legado artístico da intérprete mineira. O texto é de Marcia Zanelatto e a direção é de Isaac Bernat. A montagem conta com João Bittencourt no violão, Michel Nascimento na percussão, João Gabriel Gomes nos sopros e Marcus Garret no cavaquinho e na percussão. A apresentação aproxima o público da história do samba e da música popular brasileira, em um dos palcos tradicionais da Cinelândia. Classificação indicativa: 18 anos. Data: 02/01/2027 Horário: 19:30 (horário de Brasília; consulte a programação) Local: Teatro Rival Petrobras, Rua Álvaro Alvim, 33, subsolo, Cinelândia, Centro, Rio de Janeiro - RJ Informações e ingressos: https://bileto.sympla.com.br/event/129468 Imagem: Cartaz do Teatro Rival Petrobras Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Cinelândia",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2027-01-02-deixa-clarear-musical-sobre-clara-nunes-com-clar",
+      "added": "2026-12-12",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-12"
+        }
+      ],
+      "capacidade": 400
+    },
+    {
       "title": "Vetor Club: A Bordo — Boat Party",
       "start": "2027-01-02T23:00:00-03:00",
       "time_known": false,
@@ -18076,6 +18612,51 @@
         "pt": "Encontro semanal no Rio de Janeiro (Botafogo/Humaitá) para conversar em idiomas e socializar, aberto a todos os níveis e idades, com pessoas de vários países. A recepção é das 19h às 22h, com promoções de bebidas, e a entrada é gratuita.",
         "en": "Weekly meetup in Rio de Janeiro (Botafogo/Humaitá) where people from many countries socialise and chat in languages, open to all levels and ages. Reception runs 7–10pm, with drink specials; it's free.",
         "es": "Encuentro semanal en Río de Janeiro (Botafogo/Humaitá) para socializar y conversar en idiomas, abierto a todos los niveles y edades, con personas de varios países. La recepción es de 19:00 a 22:00, con ofertas de bebidas, y es gratuito."
+      }
+    },
+    {
+      "title": " corrida no Maracanã ",
+      "start": "2027-01-05T19:00:00-03:00",
+      "end": "2027-01-05T20:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/ptvbbpykccbhb",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Meetup de Corrida Rio de Janeiro pessoal correremos todas as terças e quintas as 19:30. corrida tranquila, pois a ideia eh tornar isso um hábito, que posso garantir que eh muito bom. pace entre 5:30 e 6:30, dependendo…"
+      },
+      "tags": [
+        "corrida"
+      ],
+      "status": "confirmado",
+      "categoria": "ao-ar-livre",
+      "bairro": "Maracanã",
+      "descricao_completa": "Meetup de Corrida Rio de Janeiro\npessoal correremos todas as terças e quintas as 19:30. corrida tranquila, pois a ideia eh tornar isso um hábito, que posso garantir que eh muito bom. pace entre 5:30 e 6:30, dependendo do grupo que aparecer para correr no dia, já que a ideia eh um incentivar o outro. Grande abraço.",
+      "source": "Meetup · Corrida Rio de Janeiro",
+      "fonte": "meetup:meetup-de-corrida-rio-de-janeiro",
+      "via": "feed",
+      "id": "2027-01-05-corrida-no-maracana",
+      "added": "2026-12-12",
+      "vistos": [
+        {
+          "fonte": "meetup:meetup-de-corrida-rio-de-janeiro",
+          "via": "feed",
+          "data": "2026-12-12"
+        }
+      ],
+      "resumo": {
+        "pt": "Encontro de corrida no Rio de Janeiro, no Maracanã, toda terça e quinta às 19:30. Corrida tranquila, com pace entre 5:30 e 6:30 min/km, para criar o hábito de correr em grupo.",
+        "en": "Group running meetup in Rio de Janeiro, at the Maracanã, every Tuesday and Thursday at 7:30 PM. Relaxed runs at a 5:30 to 6:30 min/km pace, aimed at building a regular running habit together.",
+        "es": "Encuentro de running en Río de Janeiro, en el Maracanã, todos los martes y jueves a las 19:30. Carreras tranquilas, con ritmo de 5:30 a 6:30 min/km, para crear el hábito de correr en grupo."
       }
     },
     {
@@ -18252,6 +18833,51 @@
       }
     },
     {
+      "title": "Templo — Bob Moses, Fahlberg e Carol Fávero",
+      "start": "2027-01-09T13:00:00-03:00",
+      "end": "2027-01-10T01:00:00-03:00",
+      "time_known": true,
+      "venue": "Templo, Estrada das Furnas, próximo ao nº 2711, Itanhangá, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/templo-bob-moses-fahlberg-e-carol-favero",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/templo_0901_shotgun_3_l9xi5n.png",
+      "organizer": "",
+      "description": {
+        "pt": "O Templo recebe Bob Moses, Fahlberg e Carol Fávero em uma edição dedicada à música eletrônica no Itanhangá. A programação começa à tarde e se estende pela madrugada, reunindo artistas com diferentes abordagens da…"
+      },
+      "tags": [
+        "eletronica"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Templo recebe Bob Moses, Fahlberg e Carol Fávero em uma edição dedicada à música eletrônica no Itanhangá. A programação começa à tarde e se estende pela madrugada, reunindo artistas com diferentes abordagens da música de pista. A organização anuncia início às 13h e encerramento à 1h do dia seguinte. Os ingressos e detalhes de acesso ao espaço estão disponíveis na Shotgun. Data: 09/01/2027 a 10/01/2027 Horário: 13:00 (horário de Brasília; consulte a programação) Local: Templo, Estrada das Furnas, próximo ao nº 2711, Itanhangá, Rio de Janeiro - RJ Informações e ingressos: https://shotgun.live/pt-br/events/templo-bob-moses-special-guest Imagem: Cartaz oficial publicado na Shotgun Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Itanhangá",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2027-01-09-templo-bob-moses-fahlberg-e-carol-favero",
+      "added": "2026-12-12",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-12"
+        }
+      ],
+      "resumo": {
+        "pt": "Festa de música eletrônica no Templo, no Itanhangá (Rio de Janeiro), com Bob Moses, Fahlberg e Carol Fávero. A programação vai da tarde até a madrugada, de 9 a 10 de janeiro de 2027, com início às 13h e encerramento à 1h.",
+        "en": "Electronic music event at Templo, in Itanhangá (Rio de Janeiro), featuring Bob Moses, Fahlberg and Carol Fávero. The programme runs from afternoon into the early hours, 9–10 January 2027, starting at 13:00 and ending at 01:00.",
+        "es": "Evento de música electrónica en Templo, en Itanhangá (Río de Janeiro), con Bob Moses, Fahlberg y Carol Fávero. La programación va de la tarde a la madrugada, del 9 al 10 de enero de 2027, desde las 13:00 hasta la 1:00."
+      }
+    },
+    {
       "title": "Vivo Social Clube",
       "start": "2027-01-09T17:00:00-03:00",
       "end": "2027-01-09T21:00:00-03:00",
@@ -18295,6 +18921,134 @@
         "en": "\"Vivo Social Clube\" at Arte Viva Atelier: an event combining music, dance and poetry with flavors and knowledge from Arte Viva Gourmet. It aims to encourage play, self-discovery and fun, with multimedia content that stimulates creativity.",
         "es": "\"Vivo Social Clube\" en Arte Viva Atelier: evento con música, danza y poesía, junto a sabores y saberes de Arte Viva Gourmet. Busca fomentar el juego, el autodescubrimiento y la diversión, con contenido multimedia creativo."
       }
+    },
+    {
+      "title": "Moyseis Marques homenageia Luiz Carlos da Vila no show Sambaluz",
+      "start": "2027-01-09T19:30:00-03:00",
+      "end": "2027-01-09T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Teatro Rival Petrobras",
+      "address": "Rua Álvaro Alvim ,33 - Subsolo, Rio de Janeiro - Rio de Janeiro",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/moyseis-marques-homenageia-luiz-carlos-da-vila-no-show-sambaluz",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/pos-1-9-27-Moyseis-Marques-IG-576x720.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O cantor Moyseis Marques leva Sambaluz ao Teatro Rival Petrobras, dedicando a noite à obra de Luiz Carlos da Vila. O encontro aproxima duas gerações de artistas ligados à Vila da Penha e à tradição do samba carioca. O…"
+      },
+      "tags": [
+        "shows",
+        "samba-roda",
+        "intimo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O cantor Moyseis Marques leva Sambaluz ao Teatro Rival Petrobras, dedicando a noite à obra de Luiz Carlos da Vila. O encontro aproxima duas gerações de artistas ligados à Vila da Penha e à tradição do samba carioca. O espetáculo reúne músicos de cordas, percussão e sopros, com direção musical de Rafael Mallmith e Alessandro Cardozo. A apresentação propõe revisitar a poesia e a musicalidade de um compositor importante para a história do gênero. SERVIÇO Data: 09/01/2027 Horário: 19h30 (horário de Brasília) Local: Teatro Rival Petrobras Endereço: Rua Álvaro Alvim, 33, subsolo, Cinelândia, Centro, Rio de Janeiro - RJ Classificação indicativa: 18 anos. Informações e ingressos: https://bileto.sympla.com.br/event/131310 Imagem: Divulgação oficial / Teatro Rival Petrobras",
+      "categoria": "shows",
+      "bairro": "Cinelândia",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2027-01-09-moyseis-marques-homenageia-luiz-carlos-da-vila-n",
+      "added": "2026-12-12",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-12"
+        }
+      ],
+      "capacidade": 400
+    },
+    {
+      "title": "Violeta de Outono — 40 anos do álbum de estreia",
+      "start": "2027-01-09T20:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Circo Voador, Rua dos Arcos, s/n, Lapa, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/violeta-de-outono-40-anos-do-album-de-estreia",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/violetadeoutono_circo_eventim_profilev2.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Violeta de Outono celebra os 40 anos do álbum de estreia com um encontro no Circo Voador. A banda paulista é reconhecida pela combinação de rock psicodélico, pós-punk e referências progressivas. A apresentação…"
+      },
+      "tags": [
+        "rock",
+        "medio"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Violeta de Outono celebra os 40 anos do álbum de estreia com um encontro no Circo Voador. A banda paulista é reconhecida pela combinação de rock psicodélico, pós-punk e referências progressivas. A apresentação comemorativa reúne a formação original anunciada para revisitar uma etapa fundamental da discografia do grupo. O horário é o indicado pela bilheteria; confira a programação da noite. Data: 09/01/2027 Horário: 20:00 (horário de Brasília; consulte a programação) Local: Circo Voador, Rua dos Arcos, s/n, Lapa, Rio de Janeiro - RJ Informações e ingressos: https://www.eventim.com.br/event/violeta-de-outono-no-circo-voador-circo-voador-22405378/ Imagem: Material de divulgação da Eventim Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Lapa",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2027-01-09-violeta-de-outono-40-anos-do-album-de-estreia",
+      "added": "2026-12-12",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-12"
+        }
+      ],
+      "capacidade": 2500
+    },
+    {
+      "title": "Bloco do Silva na Fundição Progresso",
+      "start": "2027-01-09T21:00:00-03:00",
+      "end": "2027-01-10T01:00:00-03:00",
+      "time_known": true,
+      "venue": "Fundição Progresso, Rua dos Arcos, 24, Lapa, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/bloco-do-silva-na-fundicao-progresso",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/shotgun_1920x1080_yeoell.png",
+      "organizer": "",
+      "description": {
+        "pt": "O Bloco do Silva chega à Fundição Progresso para uma noite de pré-Carnaval. O projeto revisita a música brasileira dos anos 1990, com referências ao axé de Daniela Mercury, Timbalada e Olodum, em diálogo com a MPB. A…"
+      },
+      "tags": [
+        "shows",
+        "festa-popular",
+        "grande"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Bloco do Silva chega à Fundição Progresso para uma noite de pré-Carnaval. O projeto revisita a música brasileira dos anos 1990, com referências ao axé de Daniela Mercury, Timbalada e Olodum, em diálogo com a MPB. A abertura é às 21h e o show está previsto para as 23h. A programação se estende até a 1h do dia seguinte. Consulte a opção de ingresso solidário e as condições de doação. Classificação indicativa: 18 anos. Data: 09/01/2027 a 10/01/2027 Horário: 21:00 (horário de Brasília; consulte a programação) Local: Fundição Progresso, Rua dos Arcos, 24, Lapa, Rio de Janeiro - RJ Informações e ingressos: https://shotgun.live/pt-br/events/bloco-do-silva-na-fundicao Imagem: Cartaz oficial publicado na Shotgun Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Lapa",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2027-01-09-bloco-do-silva-na-fundicao-progresso",
+      "added": "2026-12-12",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-12"
+        }
+      ],
+      "capacidade": 5000
     },
     {
       "title": "Barko - Primeiro Mergulho abre 2027 com house na Marina da Glória",
@@ -18352,6 +19106,48 @@
         "es": "Barko - Primeiro Mergulho es una tarde de música house en BR Marinas, Marina da Glória, en Río de Janeiro, con KBRAL en el lineup. Será el domingo 10 de enero de 2027, a las 14:00."
       },
       "capacidade": 10000
+    },
+    {
+      "title": "Festival Baile das Antigas na Arena Bangu",
+      "start": "2027-01-10T15:00:00-03:00",
+      "end": "2027-01-10T23:59:00-03:00",
+      "time_known": true,
+      "venue": "Arena Bangu, estacionamento do Bangu Shopping, Rua Fonseca, 240, Bangu, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/festival-baile-das-antigas-na-arena-bangu",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2021/11/gabriel-rissi-JoJuM-n20zo-unsplash-e1636655168259.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A Arena Bangu recebe o Festival Baile das Antigas em 10 de janeiro, com uma programação voltada à memória dos bailes funk e das equipes de som do Rio de Janeiro. O cartaz reúne nomes como Pipo's, Super Cash Box, A Coça…"
+      },
+      "tags": [
+        "funk",
+        "festa-popular",
+        "festival-musica"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Arena Bangu recebe o Festival Baile das Antigas em 10 de janeiro, com uma programação voltada à memória dos bailes funk e das equipes de som do Rio de Janeiro. O cartaz reúne nomes como Pipo's, Super Cash Box, A Coça Impiedosa, Castelo das Pedras e Baile Charme da Madureira. Além das apresentações de DJs e MCs, a programação anuncia gastronomia e passinho, expressão de dança ligada à cultura dos bailes cariocas. O evento começa às 15h. A venda de ingressos ocorre pela Sympla. Data: 10/01/2027 Horário: 15:00 (horário de Brasília; consulte a programação) Local: Arena Bangu, estacionamento do Bangu Shopping, Rua Fonseca, 240, Bangu, Rio de Janeiro - RJ Organização: Beto Ventura Produções Artísticas Informações e ingressos: https://www.sympla.com.br/evento/festival-baile-das-antigas-10jan-dom-arena-bangu-bangu-shopping/3629623 Imagem: Cartaz da organização, via Agenda Rio Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Madureira",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2027-01-10-festival-baile-das-antigas-na-arena-bangu",
+      "added": "2026-12-12",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-12"
+        }
+      ]
     },
     {
       "title": "Mundo Lingo Botafogo/Humaitá",
@@ -18485,6 +19281,46 @@
         "en": "Weekly meetup in Botafogo, Rio de Janeiro, where people from many countries gather to socialise, chat and practise languages. Open to everyone, including beginners, and free; reception runs 7–10pm.",
         "es": "Encuentro semanal en Botafogo, Río de Janeiro, donde personas de muchos países se reúnen para socializar, charlar y practicar idiomas. Abierto a todos, incluidos principiantes, y gratuito; la recepción es de 19:00 a 22:00."
       }
+    },
+    {
+      "title": "Percy Jackson — O Ladrão de Raios: O Musical",
+      "start": "2027-01-14T20:00:00-03:00",
+      "end": "2027-02-14T23:59:00-03:00",
+      "time_known": true,
+      "venue": "Teatro Multiplan, Avenida das Américas, 3900, piso SS1, Barra da Tijuca, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/percy-jackson-o-ladrao-de-raios-o-musical",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2021/11/gabriel-rissi-JoJuM-n20zo-unsplash-e1636655168259.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O universo de Percy Jackson chega ao Teatro Multiplan, no VillageMall, em uma adaptação musical de O Ladrão de Raios. A aventura, inspirada na obra de Rick Riordan, combina mitologia grega e os desafios da…"
+      },
+      "tags": [
+        "teatro"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O universo de Percy Jackson chega ao Teatro Multiplan, no VillageMall, em uma adaptação musical de O Ladrão de Raios. A aventura, inspirada na obra de Rick Riordan, combina mitologia grega e os desafios da adolescência, acompanhando um jovem que descobre sua ligação com os deuses do Olimpo. A temporada está anunciada de 14 de janeiro a 14 de fevereiro. O espetáculo integra a programação de férias do Rio de Janeiro. Consulte as sessões e os valores na bilheteria, pois os horários variam ao longo da temporada. Data: 14/01/2027 a 14/02/2027 Horário: 20:00 (horário de Brasília; consulte a programação) Local: Teatro Multiplan, Avenida das Américas, 3900, piso SS1, Barra da Tijuca, Rio de Janeiro - RJ Informações e ingressos: https://bileto.sympla.com.br/event/130298 Imagem: Cartaz da Bileto, acessado via Agenda Rio Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "cultura",
+      "bairro": "Barra da Tijuca",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2027-01-14-percy-jackson-o-ladrao-de-raios-o-musical",
+      "added": "2026-12-12",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-12"
+        }
+      ]
     },
     {
       "title": "System of a Down + Faith No More no Maracanã",
@@ -19768,6 +20604,51 @@
       }
     },
     {
+      "title": "Vivo Social Clube",
+      "start": "2027-03-20T17:00:00-03:00",
+      "end": "2027-03-20T21:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/arte-viva-atelier/events/trtshmykcfbbc",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Arte Viva Atelier Este é um Evento para um momento de Música, Dança e Poesia aos Sabores&Saberes do Arte Viva Gourmet. ​ Brincar, conhecer e se reconhecer é o nosso desejo aqui. Vivo e Alcalino é estar se divertindo. ​…"
+      },
+      "tags": [
+        "arte",
+        "oficinas"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Arte Viva Atelier\nEste é um Evento para um momento de Música, Dança e Poesia aos Sabores&Saberes do Arte Viva Gourmet.\n\n​ Brincar, conhecer e se reconhecer é o nosso desejo aqui.\n\nVivo e Alcalino é estar se divertindo.\n\n​ Com uma Multimídia de conteúdos atrativos que promovam e estimulem a nossa inocência e criatividade.",
+      "source": "Meetup · Arte Viva Atelier",
+      "fonte": "meetup:arte-viva-atelier",
+      "via": "feed",
+      "categoria": "cultura",
+      "id": "2027-03-20-vivo-social-clube",
+      "added": "2026-12-12",
+      "vistos": [
+        {
+          "fonte": "meetup:arte-viva-atelier",
+          "via": "feed",
+          "data": "2026-12-12"
+        }
+      ],
+      "resumo": {
+        "pt": "Evento \"Vivo Social Clube\" no Arte Viva Atelier, com música, dança e poesia junto aos sabores e saberes do Arte Viva Gourmet. A descrição fala em brincar, se divertir e estimular criatividade, com conteúdos multimídia.",
+        "en": "\"Vivo Social Clube\" at Arte Viva Atelier, a gathering with music, dance and poetry alongside the flavors and knowledge of Arte Viva Gourmet. The description focuses on play, fun and sparking creativity through multimedia content.",
+        "es": "\"Vivo Social Clube\" en Arte Viva Atelier, un encuentro con música, danza y poesía junto a los sabores y saberes de Arte Viva Gourmet. La descripción destaca el juego, la diversión y la creatividad con contenidos multimedia."
+      }
+    },
+    {
       "title": "The Human League traz clássicos do synth-pop ao Vivo Rio em abril",
       "start": "2027-04-09T21:00:00-03:00",
       "end": null,
@@ -20174,7 +21055,12 @@
           "data": "2026-12-12"
         }
       ],
-      "capacidade": 4000
+      "capacidade": 4000,
+      "resumo": {
+        "pt": "Vanessa da Mata apresenta o espetáculo Todas Elas no Vivo Rio, no Rio de Janeiro, em 15 de maio de 2027, às 21h (abertura às 19h). Classificação indicativa de 18 anos; ingressos a partir de R$ 60 (meia) e R$ 120 (inteira).",
+        "en": "Vanessa da Mata presents the show Todas Elas at Vivo Rio in Rio de Janeiro on May 15, 2027, at 9 pm (doors at 7 pm). Rated 18+; tickets from R$ 60 (half price) and R$ 120 (full price).",
+        "es": "Vanessa da Mata presenta el espectáculo Todas Elas en el Vivo Rio, en Río de Janeiro, el 15 de mayo de 2027, a las 21h (apertura a las 19h). Clasificación de 18 años; entradas desde R$ 60 (media entrada) y R$ 120 (entera)."
+      }
     },
     {
       "title": "Jorge Vercillo leva o show Todo Sempre ao Vivo Rio em junho",
