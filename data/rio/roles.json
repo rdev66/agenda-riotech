@@ -9380,7 +9380,12 @@
           "data": "2026-11-28"
         }
       ],
-      "capacidade": 5000
+      "capacidade": 5000,
+      "resumo": {
+        "pt": "Ensaios abertos ao público do bloco Céu na Terra, com repertório de Tim Maia, na Fundição Progresso (Lapa, Rio de Janeiro), nos domingos 6 e 13 de dezembro de 2026, das 11h às 15h30. Ingressos a partir de R$ 30 por sessão.",
+        "en": "Open rehearsals by the Céu na Terra carnival bloc, with Tim Maia repertoire, at Fundição Progresso in Lapa, Rio de Janeiro, on Sundays December 6 and 13, 2026, 11am to 3:30pm. Tickets from R$30 per session.",
+        "es": "Ensayos abiertos al público del bloque Céu na Terra, con repertorio de Tim Maia, en Fundição Progresso (Lapa, Río de Janeiro), los domingos 6 y 13 de diciembre de 2026, de 11:00 a 15:30. Entradas desde R$ 30 por sesión."
+      }
     },
     {
       "title": "Encontro de violonistas compositores reúne quatro músicos na Tijuca",
@@ -15976,7 +15981,12 @@
           "data": "2026-12-09"
         }
       ],
-      "capacidade": 5000
+      "capacidade": 5000,
+      "resumo": {
+        "pt": "Show comemorativo de 20 anos da ConeCrewDiretoria, grupo carioca de rap independente, na Fundição Progresso, na Lapa (Rio de Janeiro), em 19 e 20/12/2026, das 21h às 2h. Ingressos a partir de R$ 140; classificação 18 anos.",
+        "en": "20th-anniversary show by ConeCrewDiretoria, a Rio de Janeiro independent rap group, at Fundição Progresso in Lapa, Rio, on Dec 19–20, 2026, 9 pm to 2 am. Tickets from R$ 140; age rating 18+.",
+        "es": "Show por los 20 años de ConeCrewDiretoria, grupo carioca de rap independiente, en Fundição Progresso, en Lapa (Río de Janeiro), los días 19 y 20/12/2026, de 21 h a 2 h. Entradas desde R$ 140; clasificación 18 años."
+      }
     },
     {
       "title": "Noise Democracy — Dina Summer e Local Suicide",
@@ -17417,7 +17427,12 @@
           "via": "feed",
           "data": "2026-12-12"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Corrida e caminhada de 5 km, 10 km e caminhada no Aterro do Flamengo, Rio de Janeiro, em 27/12/2026, com programação a partir das 6h e largadas por categoria. Indicada para quem quer encerrar o ano praticando atividade física.",
+        "en": "A 5 km and 10 km run and a walking event on Aterro do Flamengo in Rio de Janeiro on 27/12/2026, with a morning program starting at 6 am and staggered start times by category. Suited to those who want to close the year being active.",
+        "es": "Carrera de 5 km y 10 km y caminata en el Aterro do Flamengo, Río de Janeiro, el 27/12/2026, con programa matutino desde las 6 h y salidas por categoría. Para quienes quieran cerrar el año practicando actividad física."
+      }
     },
     {
       "title": "Fruta do Pé — última edição do ano",
@@ -18474,7 +18489,12 @@
           "data": "2026-12-12"
         }
       ],
-      "capacidade": 400
+      "capacidade": 400,
+      "resumo": {
+        "pt": "Musical sobre a vida e o legado da cantora Clara Nunes, protagonizado por Clara Santhana, com texto de Marcia Zanelatto e direção de Isaac Bernat, no Teatro Rival Petrobras, no Rio de Janeiro. Classificação indicativa de 18 anos.",
+        "en": "Musical about the life and artistic legacy of singer Clara Nunes, starring Clara Santhana, with text by Marcia Zanelatto and direction by Isaac Bernat, at Teatro Rival Petrobras in Rio de Janeiro. Age rating: 18.",
+        "es": "Musical sobre la vida y el legado artístico de la cantante Clara Nunes, protagonizado por Clara Santhana, con texto de Marcia Zanelatto y dirección de Isaac Bernat, en el Teatro Rival Petrobras de Río de Janeiro. Clasificación: 18 años."
+      }
     },
     {
       "title": "Vetor Club: A Bordo — Boat Party",
