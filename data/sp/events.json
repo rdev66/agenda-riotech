@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "events": [
     {
       "title": "Cloud Sessions #4 - Gestão de Nuvem e IA [Exclusivo para CTOs]",
@@ -576,6 +576,45 @@
           "fonte": "meetup:aidev-saopaulo",
           "via": "feed",
           "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title": "Claude for HR · São Paulo Community",
+      "start": "2026-12-18T09:00:00-03:00",
+      "end": "2026-12-18T12:00:00-03:00",
+      "time_known": true,
+      "venue": "Av. Paulista, 2300 - 14o andar",
+      "address": "Av. Paulista, 2300 - 14o andar",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "inscricao",
+      "url": "https://luma.com/qi99azhn",
+      "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/wl/f639fae4-7af1-49a4-836a-8a0fa0a02870.png",
+      "organizer": "Du Migliano",
+      "description": {
+        "pt": "A fase do prompt bonito já passou. Este encontro é para quem quer ver como o Claude funciona por dentro quando entra de verdade na operação de RH. Ninguém vai mostrar slide motivacional nem discutir se a IA vai…"
+      },
+      "tags": [
+        "ia",
+        "comunidade"
+      ],
+      "status": "confirmado",
+      "source": "Luma São Paulo (Luma)",
+      "fonte": "luma:sp",
+      "via": "feed",
+      "descricao_completa": "A fase do prompt bonito já passou.\nEste encontro é para quem quer ver como o Claude funciona por dentro quando entra de verdade na operação de RH. Ninguém vai mostrar slide motivacional nem discutir se a IA vai substituir o recrutador. A conversa é sobre arquitetura, fluxos e o que já funciona em produção.\nAssistentes pessoais com o Claude Duet: o agente acompanha seu e-mail, sua agenda e as ferramentas do RH, prepara o trabalho e te chama quando algo precisa de decisão. O processo seletivo travado, o gestor que não deu retorno e a admissão com pendência deixam de depender da sua memória.\nSkills: como transformar o conhecimento do seu time (régua de competências, política de cargos e salários, tom de voz da marca empregadora) em instruções que o Claude segue sempre do mesmo jeito, em qualquer conversa.\nConectores e MCP: o Claude lendo e escrevendo direto no ATS, no HRIS, na planilha de headcount e na agenda, sem copia e cola.\nAgentes: triagem, agendamento de entrevistas e onboarding rodando em várias etapas, com uma pessoa entrando só nos pontos em que é preciso decidir.\n\nEm parceria com: 99jobs + Por Exemplo + TotalPass",
+      "id": "2026-12-18-claude-for-hr-sao-paulo-community",
+      "added": "2026-12-12",
+      "vistos": [
+        {
+          "fonte": "luma:sp",
+          "via": "feed",
+          "data": "2026-12-12"
         }
       ]
     },
