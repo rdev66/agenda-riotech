@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "events": [
     {
       "title": "Cloud Sessions #4 - Gestão de Nuvem e IA [Exclusivo para CTOs]",
@@ -499,6 +499,45 @@
         "en": "AWS User Group São Paulo year-end meetup on Dec 16 at 7pm at the AWS Builder Loft in Vila Madalena, with an AWS re:Invent 2026 recap, talks, a community discussion and happy hour. Registration is only valid on AWS Builder Center.",
         "es": "Encuentro de cierre de año del AWS User Group São Paulo el 16/12 a las 19h en el AWS Builder Loft (Vila Madalena), con resumen del re:Invent 2026, charlas, conversatorio y happy hour. La inscripción solo es válida en AWS Builder Center."
       }
+    },
+    {
+      "title": "Meetup OpenAI Codex | Quarta na AI House nº 067",
+      "start": "2026-12-16T18:00:00-03:00",
+      "end": "2026-12-16T19:30:00-03:00",
+      "time_known": true,
+      "venue": "AI House Brasil",
+      "address": "AI House Brasil",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "inscricao",
+      "url": "https://luma.com/ju2iqtpa",
+      "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/71/d4dda975-67f5-4897-8058-05a0555b3ea9.png",
+      "organizer": "NewHack",
+      "description": {
+        "pt": "Nesta quarta, a Quarta na AI House recebe um meetup sobre o OpenAI Codex com três Codex Ambassadors da OpenAI: Rodrigo Terron, Marcelo Okano e Laura Napoles. Uma open class para quem quer entender, na prática, como…"
+      },
+      "tags": [
+        "ia",
+        "meetup"
+      ],
+      "status": "confirmado",
+      "source": "Luma São Paulo (Luma)",
+      "fonte": "luma:sp",
+      "via": "feed",
+      "descricao_completa": "Nesta quarta, a Quarta na AI House recebe um meetup sobre o OpenAI Codex com três Codex Ambassadors da OpenAI: Rodrigo Terron, Marcelo Okano e Laura Napoles.\nUma open class para quem quer entender, na prática, como construir com agentes de código: o que já dá para fazer hoje, como encaixar o Codex no seu fluxo de desenvolvimento e o que eles têm aprendido usando a ferramenta no dia a dia.\nTraga suas dúvidas e o seu notebook.\n🗓 Quarta, 16.12 · 18h\n📍 AI House Brasil · Av. Brig. Luís Antônio, 4917 · São Paulo\nVagas limitadas. As inscrições passam por aprovação.",
+      "id": "2026-12-16-meetup-openai-codex-quarta-na-ai-house-no-067",
+      "added": "2026-12-13",
+      "vistos": [
+        {
+          "fonte": "luma:sp",
+          "via": "feed",
+          "data": "2026-12-13"
+        }
+      ]
     },
     {
       "title": "Enterpoint Meetup (feat OpenAI) #4",
