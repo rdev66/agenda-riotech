@@ -429,6 +429,38 @@
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-13",
           "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-14",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-13",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-14",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-13",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-14",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-13",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-14",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-13",
+          "aplicado": false
         }
       ]
     },
@@ -659,6 +691,22 @@
           "campo": "end",
           "antes": "2026-11-30",
           "depois": "2026-12-13",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-13",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-14",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-13",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-14",
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-13",
           "aplicado": false
@@ -1382,6 +1430,38 @@
           "campo": "end",
           "antes": "2026-12-05",
           "depois": "2026-12-13",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-13",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-05",
+          "depois": "2026-12-14",
+          "fonte": "agendacultural:sp-gratuitos",
+          "data": "2026-12-13",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-05",
+          "depois": "2026-12-14",
+          "fonte": "agendacultural:sp-gratuitos",
+          "data": "2026-12-13",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-05",
+          "depois": "2026-12-14",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-13",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-05",
+          "depois": "2026-12-14",
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-13",
           "aplicado": false
@@ -5904,6 +5984,11 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-03"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-13"
         }
       ]
     },
@@ -5944,6 +6029,11 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-03"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-13"
         }
       ],
       "resumo": {
@@ -6079,6 +6169,11 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-03"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-13"
         }
       ],
       "capacidade": 400,
@@ -6125,6 +6220,11 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-03"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-13"
         }
       ]
     },
@@ -6165,6 +6265,11 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-03"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-13"
         }
       ],
       "resumo": {
@@ -6299,6 +6404,11 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-03"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-13"
         }
       ],
       "resumo": {
@@ -6347,6 +6457,11 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-03"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-13"
         }
       ]
     },
@@ -6388,6 +6503,11 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-03"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-13"
         }
       ],
       "resumo": {
@@ -6622,6 +6742,90 @@
         "en": "Samba circle for New Year's Eve by Samba do Sol at Coringa Mada in Vila Madalena, São Paulo, featuring Fabiana Bombom and DJs through the night. Individual and table tickets are offered; the dance floor is the focus for singing and dancing.",
         "es": "Rueda de samba de Nochevieja del proyecto Samba do Sol en Coringa Mada, en Vila Madalena (São Paulo), con Fabiana Bombom y DJs durante la madrugada. Hay entradas individuales y con mesas; la pista es el centro para cantar y bailar."
       }
+    },
+    {
+      "title": "Sheraton WTC anuncia Réveillon com bandas, DJs e fogos em São Paulo",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "time_known": false,
+      "venue": "Sheraton WTC, Av. das Nações Unidas, 12559, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/sheraton-wtc-anuncia-reveillon-com-bandas-djs-e-fogos-em-sao-paulo",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/d379485e718b3ecba5144d98f84c557f96d5fa23f5fd2de253420b9064af1ea4.webp",
+      "organizer": "",
+      "description": {
+        "pt": "O Sheraton WTC recebe mais uma edição da festa de Réveillon SP, que começa às 21h de 31 de dezembro. A produção anuncia bandas ao vivo, DJs, fogos e serviço de alimentação e bebidas durante a celebração. Há previsão de…"
+      },
+      "tags": [
+        "festa-popular",
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Sheraton WTC recebe mais uma edição da festa de Réveillon SP, que começa às 21h de 31 de dezembro. A produção anuncia bandas ao vivo, DJs, fogos e serviço de alimentação e bebidas durante a celebração. Há previsão de capacidade limitada e de uma área específica para mesas. O ingresso comercializado pela Ticket360 dá acesso exclusivamente à festa. A hospedagem é oferecida separadamente no pacote Premium Experience, que inclui café da manhã, condições especiais de entrada e saída do hotel e uma celebração à beira da piscina destinada aos hóspedes. Quem deseja apenas participar da noite da virada deve consultar as modalidades de ingresso da festa, sem presumir que a diária esteja incluída. A classificação informada é de 18 anos. O horário final não foi confirmado. SERVIÇO Data: 31 de dezembro de 2026 e 1º de janeiro de 2027 Horário: 21h00 (encerramento não confirmado) Local: Sheraton WTC Endereço: Av. das Nações Unidas, 12559, São Paulo - SP, Brasil Ingressos: Consulte os lotes na Ticket360. Informações e ingressos: https://www.ticket360.com.br/evento/33265/ingressos-para-reveillon-hotel-sheraton-sp",
+      "categoria": "festas",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-31-sheraton-wtc-anuncia-reveillon-com-bandas-djs-e-",
+      "added": "2026-12-13",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-13"
+        }
+      ],
+      "resumo": {
+        "pt": "Festa de Réveillon no Sheraton WTC, em São Paulo, a partir das 21h de 31 de dezembro de 2026, com bandas ao vivo, DJs, fogos e serviço de alimentação e bebidas. Classificação 18 anos; ingressos pela Ticket360, com capacidade limitada.",
+        "en": "New Year's Eve party at Sheraton WTC in São Paulo, starting 9 pm on December 31, 2026, with live bands, DJs, fireworks, and food and drinks. For ages 18+; tickets via Ticket360, with limited capacity.",
+        "es": "Fiesta de Nochevieja en el Sheraton WTC de São Paulo, desde las 21 h del 31 de diciembre de 2026, con bandas en vivo, DJs, fuegos artificiales y comida y bebidas. Solo mayores de 18; entradas en Ticket360, con aforo limitado."
+      }
+    },
+    {
+      "title": "Restaurante Reserva Rooftop terá festa de Réveillon até as 5h na Água Branca",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "time_known": false,
+      "venue": "Reserva Rooftop, Rua Marc Chagall, s/n, Água Branca, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "2º lote anunciado: R$ 750 + taxa; 6 a 10 anos R$ 375 + taxa; até 5 anos grátis. Informações e ingressos:"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/restaurante-reserva-rooftop-tera-festa-de-reveillon-ate-as-5h-na-agua-branca",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/c13717c88f15178ff16a3da22362a3d13bb3c6cc9a0729bf8d9ec916db677ee9.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O restaurante Reserva Rooftop realiza a quarta edição de sua festa de Ano Novo na Água Branca. A programação começa às 21h do último dia de 2026 e se estende até as 5h da manhã seguinte, oferecendo uma alternativa para…"
+      },
+      "tags": [
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O restaurante Reserva Rooftop realiza a quarta edição de sua festa de Ano Novo na Água Branca. A programação começa às 21h do último dia de 2026 e se estende até as 5h da manhã seguinte, oferecendo uma alternativa para quem pretende celebrar a virada em um restaurante da capital. O ingresso inclui alimentação e bebidas conforme as condições divulgadas. O cardápio de comidas ainda estava em elaboração na página consultada, enquanto a organização já apresentava as opções de bebidas. Há ingressos infantis, com gratuidade para crianças de até cinco anos e valor reduzido dos seis aos dez. A disposição das mesas é definida pela produção, de acordo com a acomodação dos grupos. Os valores podem mudar conforme o lote; consulte também a política de acesso para crianças. SERVIÇO Data: 31 de dezembro de 2026 e 1º de janeiro de 2027 Horário: 21h00 às 05h00 de 1º de janeiro Local: Reserva Rooftop Endereço: Rua Marc Chagall, s/n, Água Branca, São Paulo - SP, Brasil Ingressos: 2º lote anunciado: R$ 750 + taxa; 6 a 10 anos R$ 375 + taxa; até 5 anos grátis. Informações e ingressos: https://zig.tickets/evento/reveillon-2027-reserva-rooftop",
+      "categoria": "festas",
+      "source": "Agenda Cultural SP — Fim de semana",
+      "fonte": "agendacultural:sp-fim-de-semana",
+      "via": "feed",
+      "id": "2026-12-31-restaurante-reserva-rooftop-tera-festa-de-reveil",
+      "added": "2026-12-13",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-13"
+        }
+      ]
     },
     {
       "title": "Lauryn Hill e Wyclef Jean — 30 Years of The Score",

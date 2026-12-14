@@ -236,7 +236,12 @@
           "via": "feed",
           "data": "2026-11-25"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Segunda individual de Ana Calzavara, \"Desenredo\", com pinturas a óleo inéditas sobre imagens fragmentadas e efêmeras, na Maneco Müller: Multiplo Galeria, no Leblon, Rio de Janeiro, de 8 de outubro a 21 de dezembro. Entrada gratuita.",
+        "en": "Ana Calzavara's second solo show, \"Desenredo\", features new oil paintings on fragmented, fleeting images at Maneco Müller: Multiplo Galeria in Leblon, Rio de Janeiro, from October 8 to December 21. Free admission.",
+        "es": "Segunda individual de Ana Calzavara, \"Desenredo\", con pinturas al óleo inéditas sobre imágenes fragmentadas y efímeras, en Maneco Müller: Multiplo Galeria, en Leblon, Río de Janeiro, del 8 de octubre al 21 de diciembre. Entrada gratuita."
+      }
     },
     {
       "title": "Andréa Hygino — Projeto parquinho no MAM Rio",
@@ -1371,6 +1376,70 @@
           "depois": "2026-12-13",
           "fonte": "agendacultural:fim-de-semana",
           "data": "2026-12-12",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-14T16:00:00-03:00",
+          "fonte": "agendacultural:shows",
+          "data": "2026-12-13",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-14",
+          "fonte": "agendacultural:shows",
+          "data": "2026-12-13",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-14T16:00:00-03:00",
+          "fonte": "agendacultural:gratuitos",
+          "data": "2026-12-13",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-14",
+          "fonte": "agendacultural:gratuitos",
+          "data": "2026-12-13",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-14T16:00:00-03:00",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-13",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-14",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-13",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-14T16:00:00-03:00",
+          "fonte": "agendacultural:vivo-rio",
+          "data": "2026-12-13",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-14",
+          "fonte": "agendacultural:vivo-rio",
+          "data": "2026-12-13",
           "aplicado": false
         }
       ],
@@ -13025,7 +13094,12 @@
           "via": "feed",
           "data": "2026-12-11"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Exposição \"Duas geometrias\", com pinturas de Marcelo Valls e Zalinda Cartaxo, curadoria de Sonia Salcedo del Castillo, no Paço Imperial, Rio de Janeiro. Abertura em 12/12/2026; visitação até 28/02/2027, com entrada gratuita.",
+        "en": "\"Duas geometrias\" brings together paintings by Marcelo Valls and Zalinda Cartaxo, curated by Sonia Salcedo del Castillo, at the Paço Imperial in Rio de Janeiro. It opens 12 Dec 2026 and runs until 28 Feb 2027, with free admission.",
+        "es": "\"Duas geometrias\" reúne pinturas de Marcelo Valls y Zalinda Cartaxo, con curaduría de Sonia Salcedo del Castillo, en el Paço Imperial de Río de Janeiro. Inaugura el 12/12/2026 y puede visitarse hasta el 28/02/2027, con entrada gratuita."
+      }
     },
     {
       "title": "Irmãs Gelli discutem saúde mental e vida digital na exposição Fôlego no Rio",
@@ -17991,8 +18065,8 @@
     },
     {
       "title": "Mundo Lingo Rio - Botafogo",
-      "start": "2026-12-31T19:00:00-03:00",
-      "end": "2027-01-01T05:00:00-03:00",
+      "start": "2026-12-30T21:00:00-03:00",
+      "end": "2026-12-31T07:00:00-03:00",
       "time_known": true,
       "venue": null,
       "address": null,
@@ -18033,7 +18107,66 @@
         "pt": "Encontro semanal do Mundo Lingo no Rio de Janeiro (Botafogo), para socializar e praticar idiomas com pessoas de vários países e idades. É gratuito, aberto a todos os níveis, com recepção das 19h às 22h e promoções de bebidas.",
         "en": "Weekly Mundo Lingo meetup in Rio de Janeiro (Botafogo) where people from many countries socialise and practise languages, all ages and levels welcome. It is free, with a reception from 7 to 10pm and drink specials.",
         "es": "Encuentro semanal de Mundo Lingo en Río de Janeiro (Botafogo) para socializar y practicar idiomas con personas de muchos países y edades, abierto a todos los niveles. Es gratis, con recepción de 19:00 a 22:00 y ofertas en bebidas."
-      }
+      },
+      "historico": [
+        {
+          "campo": "start",
+          "antes": "2026-12-31T19:00:00-03:00",
+          "depois": "2026-12-30T21:00:00-03:00",
+          "fonte": "meetup:mundo-lingo-rio",
+          "data": "2026-12-13",
+          "aplicado": true
+        },
+        {
+          "campo": "end",
+          "antes": "2027-01-01T05:00:00-03:00",
+          "depois": "2026-12-31T07:00:00-03:00",
+          "fonte": "meetup:mundo-lingo-rio",
+          "data": "2026-12-13",
+          "aplicado": true
+        }
+      ]
+    },
+    {
+      "title": "Réveillon 2027 — Marambaia Beach Club",
+      "start": "2026-12-31T18:00:00-03:00",
+      "end": "2026-12-31T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Marambaia Beach Club, Estrada Roberto Burle Marx, 9338, Barra de Guaratiba, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 500 individual; pacote de ingresso e hospedagem para casal R$ 1.500, conforme cartaz. A"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-2027-marambaia-beach-club",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/805e8c628e5f7b4a919ea8242b919d3c0d1b9191dd4d41a5f16c70eb2a1c3699.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Marambaia Beach Club celebra a chegada de 2027 com DJ Gabriel e grupo Arrepia Samba. A música começa às 18h e o show do grupo está previsto para 22h. O evento inclui churrasco e outras opções de alimentação, com…"
+      },
+      "tags": [
+        "shows",
+        "samba-roda",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Marambaia Beach Club celebra a chegada de 2027 com DJ Gabriel e grupo Arrepia Samba. A música começa às 18h e o show do grupo está previsto para 22h. O evento inclui churrasco e outras opções de alimentação, com possibilidade de ingresso associado à hospedagem. Data: 31 de dezembro de 2026 -- virada para 2027 Horário: 18:00 (encerramento a confirmar) Local: Marambaia Beach Club, Estrada Roberto Burle Marx, 9338, Barra de Guaratiba, Rio de Janeiro - RJ Ingressos: R$ 500 individual; pacote de ingresso e hospedagem para casal R$ 1.500, conforme cartaz. A bilheteria indica término em 1º de janeiro às 18h; confirme o horário de encerramento da festa, distinto da hospedagem. Informações e ingressos: https://www.sympla.com.br/evento/reveillon-marambaia-beach-club-2027/3662114 Imagem: Material de divulgação do evento, reproduzido no iHoje Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-2027-marambaia-beach-club",
+      "added": "2026-12-13",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-13"
+        }
+      ]
     },
     {
       "title": " corrida no Maracanã ",
@@ -18270,6 +18403,339 @@
       ]
     },
     {
+      "title": "Réveillon 2027 Flutuante Rio",
+      "start": "2026-12-31T20:00:00-03:00",
+      "end": "2027-01-01T03:00:00-03:00",
+      "time_known": true,
+      "venue": "Flutuante Rio - embarque na Av. João Luiz Alves, em frente ao nº 338, Urca, Rio de Janeiro, RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-2027-flutuante-rio",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/6ac644f6314ae-lg.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O restaurante Flutuante Rio, na Urca, prepara uma celebração de Réveillon sobre as águas da Baía de Guanabara. A festa acontece entre as 20h de 31 de dezembro e as 3h da madrugada do dia 1º de janeiro, reunindo…"
+      },
+      "tags": [
+        "festa-popular",
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O restaurante Flutuante Rio, na Urca, prepara uma celebração de Réveillon sobre as águas da Baía de Guanabara. A festa acontece entre as 20h de 31 de dezembro e as 3h da madrugada do dia 1º de janeiro, reunindo gastronomia e música em um cenário diferente das tradicionais festas na orla. A programação anunciada inclui DJ e saxofone ao vivo, buffet e serviço de bebidas. A localização proporciona vista para a queima de fogos da Praia do Flamengo. A travessia de balsa até o restaurante está incluída na experiência, de acordo com a organização. O embarque acontece no píer da Urca. A festa também possui condições específicas para famílias: crianças de até quatro anos são isentas, de cinco a nove anos pagam metade do valor e, a partir de dez anos, aplica-se o preço integral. É necessário apresentar documento que comprove a idade. Os preços e a disponibilidade dos ingressos devem ser consultados na bilheteria antes da compra. 📅 Data e horário: 31 de dezembro de 2026, das 20h às 3h de 1º de janeiro de 2027 📍 Local: Flutuante Rio - embarque na Av. João Luiz Alves, em frente ao nº 338, Urca, Rio de Janeiro, RJ 💸 Ingressos: Ingressos pagos; consultar valores na bilheteria 🎟️ Bilheteria: https://www.sympla.com.br/evento/reveillon-2027-flutuante-rio/3610420 Organização: Flutuante Rio Crédito da imagem: Flutuante Rio/Divulgação Confira mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/o-que-fazer-no-rio-de-janeiro-a-noite/ https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Flamengo",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-2027-flutuante-rio",
+      "added": "2026-12-13",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "title": "Réveillon SAL 2027 na Tribuna Social do Hipódromo da Gávea",
+      "start": "2026-12-31T20:00:00-03:00",
+      "end": "2027-01-01T06:00:00-03:00",
+      "time_known": true,
+      "venue": "Tribuna Social do Hipódromo da Gávea, Praça Santos Dumont, 31, Gávea, Rio de Janeiro, RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-sal-2027-na-tribuna-social-do-hipodromo-da-gavea",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2021/11/gabriel-rissi-JoJuM-n20zo-unsplash-e1636655168259.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Réveillon SAL chega à oitava edição na Tribuna Social do Hipódromo da Gávea, no Rio de Janeiro. A festa começa às 20h do dia 31 de dezembro e segue até as 6h da manhã seguinte, com uma programação que combina música,…"
+      },
+      "tags": [
+        "funk",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Réveillon SAL chega à oitava edição na Tribuna Social do Hipódromo da Gávea, no Rio de Janeiro. A festa começa às 20h do dia 31 de dezembro e segue até as 6h da manhã seguinte, com uma programação que combina música, gastronomia e serviços de lazer. Entre as atrações divulgadas estão +5521, Mixed Squad, Rio Funk Club e DJ Felipe Menezes. A programação musical reúne propostas ligadas à pista de dança e à cultura das festas cariocas. O serviço gastronômico, assinado pela Joá Gastronomia, inclui entradas, jantar, sobremesa e café da manhã, além do serviço de bebidas anunciado pela produção. A estrutura prevê ainda uma área de descanso com serviços de massagem, beleza e tatuagem. Localizado próximo à Lagoa Rodrigo de Freitas, o Hipódromo da Gávea oferece uma alternativa às comemorações na praia. Os interessados devem consultar os lotes disponíveis e as condições de acesso na bilheteria oficial. 📅 Data e horário: 31 de dezembro de 2026, das 20h às 6h de 1º de janeiro de 2027 📍 Local: Tribuna Social do Hipódromo da Gávea, Praça Santos Dumont, 31, Gávea, Rio de Janeiro, RJ 💸 Ingressos: Ingressos pagos; consultar valores na bilheteria 🎟️ Bilheteria: https://www.sympla.com.br/evento/reveillon-sal/3543836 Organização: Agência Levels Crédito da imagem: Agência Levels/Divulgação Confira mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/o-que-fazer-no-rio-de-janeiro-a-noite/ https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Gávea",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-sal-2027-na-tribuna-social-do-hipodrom",
+      "added": "2026-12-13",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "title": "Réveillon Tropical 2027 com João Gomes na Brava Arena Jockey",
+      "start": "2026-12-31T20:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Brava Arena Jockey, Jockey Club Brasileiro, Gávea, Rio de Janeiro, RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-tropical-2027-com-joao-gomes-na-brava-arena-jockey",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/joao-gomes.webp",
+      "organizer": "",
+      "description": {
+        "pt": "João Gomes é a principal atração do Réveillon Tropical 2027, marcado para a noite de 31 de dezembro na Brava Arena Jockey, na Gávea. A terceira edição da festa reúne shows e DJs em dois palcos, com serviço gastronômico…"
+      },
+      "tags": [
+        "shows",
+        "forro",
+        "eletronica",
+        "festa-popular",
+        "grande"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "João Gomes é a principal atração do Réveillon Tropical 2027, marcado para a noite de 31 de dezembro na Brava Arena Jockey, na Gávea. A terceira edição da festa reúne shows e DJs em dois palcos, com serviço gastronômico e estrutura para receber o público durante a virada do ano. O cantor, associado à renovação do forró e do piseiro, integra uma programação que também tem Arca de Noé DJ Set, Edmilson dos Teclados, Sambinha do Bosque e DJ Tucho. A organização anunciou outras atrações a divulgar. Nas edições anteriores, o evento contou com nomes como Ludmilla, Ferrugem e Anitta. A arena dispõe de espaços climatizados, áreas externas cobertas e ambientes ao ar livre. Os ingressos são divididos entre Pista, Mezanino e Pista Premium, com diferenças de acesso e serviços. Todos os setores incluem alimentação e bebidas durante a festa, segundo a produção. Os valores atualizados e o mapa de setores podem ser consultados na página oficial de ingressos. 📅 Data e horário: 31 de dezembro de 2026, a partir das 20h 📍 Local: Brava Arena Jockey, Jockey Club Brasileiro, Gávea, Rio de Janeiro, RJ 💸 Ingressos: Ingressos pagos; consultar setores e valores na Ingresse 🎟️ Bilheteria: https://www.ingresse.com/reveillon-tropical/ Organização: Vibra, Grupo Onda, Kappamakki e New Quality Eventos Crédito da imagem: Réveillon Tropical/Divulgação Confira mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/shows-rio-de-janeiro-musica-concertos/ https://agendaculturalriodejaneiro.com/o-que-fazer-no-rio-de-janeiro-a-noite/ https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Gávea",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-tropical-2027-com-joao-gomes-na-brava-",
+      "added": "2026-12-13",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-13"
+        }
+      ],
+      "capacidade": 7000
+    },
+    {
+      "title": "Altar de Copa — Réveillon 2027",
+      "start": "2026-12-31T20:00:00-03:00",
+      "end": "2027-01-01T06:00:00-03:00",
+      "time_known": true,
+      "venue": "Alma Copacabana, Avenida Princesa Isabel, 7, Copacabana, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 990"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/altar-de-copa-reveillon-2027",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/Altar-de-Copa-NYE-2027-shotgun_oid21j-scaled.png",
+      "organizer": "",
+      "description": {
+        "pt": "O Altar de Copa celebra a chegada de 2027 em um rooftop de Copacabana, com programação musical, gastronomia e serviços de bar. Entre as atrações divulgadas estão bateria da Mangueira, LiveSax, Jazzy Joe e Rock n House.…"
+      },
+      "tags": [
+        "eletronica",
+        "rock",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Altar de Copa celebra a chegada de 2027 em um rooftop de Copacabana, com programação musical, gastronomia e serviços de bar. Entre as atrações divulgadas estão bateria da Mangueira, LiveSax, Jazzy Joe e Rock n House. A festa prevê programação durante toda a virada, até a manhã de 1º de janeiro. As condições dos serviços incluídos e de acesso dependem da modalidade de ingresso. Data: 31/12/2026 a 01/01/2027 Horário: 20h às 6h. Local: Alma Copacabana, Avenida Princesa Isabel, 7, Copacabana, Rio de Janeiro - RJ Ingressos: A partir de R$ 990, conforme lote. Informações e ingressos: https://shotgun.live/pt-br/events/altar-de-copa-reveillon2027 Imagem: Cartaz oficial / Shotgun Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Copacabana",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-altar-de-copa-reveillon-2027",
+      "added": "2026-12-13",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "title": "White Rooftop 2027 — Santa Teresa Collection",
+      "start": "2026-12-31T20:00:00-03:00",
+      "end": "2027-01-01T06:00:00-03:00",
+      "time_known": true,
+      "venue": "Santa Teresa, Rio de Janeiro - RJ (endereço a divulgar pela organização)",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 690"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/white-rooftop-2027-santa-teresa-collection",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/WR27-SantaTeresa-Shotgun_pre-location_vve8to.png",
+      "organizer": "",
+      "description": {
+        "pt": "O White Rooftop anuncia uma edição de Réveillon em Santa Teresa, com programação musical durante a noite de 31 de dezembro e a madrugada de 1º de janeiro. A proposta integra a oferta de festas de virada de ano na…"
+      },
+      "tags": [
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O White Rooftop anuncia uma edição de Réveillon em Santa Teresa, com programação musical durante a noite de 31 de dezembro e a madrugada de 1º de janeiro. A proposta integra a oferta de festas de virada de ano na cidade. A organização ainda não divulgou publicamente o endereço exato do evento. Quem pretende participar deve confirmar o local e as condições de acesso nos canais oficiais antes de adquirir o ingresso. Data: 31/12/2026 a 01/01/2027 Horário: 20h às 6h. Local: Santa Teresa, Rio de Janeiro - RJ (endereço a divulgar pela organização) Ingressos: A partir de R$ 690, conforme lote. Informações e ingressos: https://shotgun.live/pt-br/events/white-rooftop-2027-santa-teresa-collection Imagem: Cartaz oficial / Shotgun Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Santa Teresa",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-white-rooftop-2027-santa-teresa-collection",
+      "added": "2026-12-13",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "title": "Réveillon 2027 — Clubinho com MAZ no EXC",
+      "start": "2026-12-31T20:00:00-03:00",
+      "end": "2027-01-01T07:00:00-03:00",
+      "time_known": true,
+      "venue": "EXC, Rua Jardim Botânico, 1011, Jockey Club, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-2027-clubinho-com-maz-no-exc",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/9c1ff40481039917a7689e6534578d46d35c44d4275db1eb09ba76c407f786aa.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Clubinho e o Grupo Privilège realizam uma virada dedicada à música eletrônica no Jockey Club. MAZ lidera a programação, que inclui Lolu Menayed, Coppola, bewav, Ciribelli com emekatê, Reiko com All Of Me e Clubinho…"
+      },
+      "tags": [
+        "eletronica",
+        "festa-popular",
+        "grande"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Clubinho e o Grupo Privilège realizam uma virada dedicada à música eletrônica no Jockey Club. MAZ lidera a programação, que inclui Lolu Menayed, Coppola, bewav, Ciribelli com emekatê, Reiko com All Of Me e Clubinho Crew. A festa terá pista climatizada, área externa e serviço de bebidas incluído. A alimentação será vendida separadamente. Data: 31 de dezembro de 2026 -- virada para 2027 Horário: 20:00 a 07:00 de 01/01 Local: EXC, Rua Jardim Botânico, 1011, Jockey Club, Rio de Janeiro - RJ Classificação: 18 anos. Informações e ingressos: https://www.ingresse.com/reveillon-clubinho-powered-by-privilege/ Imagem: Material de divulgação do evento, reproduzido no iHoje Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Jardim Botânico",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-2027-clubinho-com-maz-no-exc",
+      "added": "2026-12-13",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-13"
+        }
+      ],
+      "capacidade": 7000
+    },
+    {
+      "title": "Réveillon 2027 — Maguje no Jardim Botânico",
+      "start": "2026-12-31T20:00:00-03:00",
+      "end": "2027-01-01T05:00:00-03:00",
+      "time_known": true,
+      "venue": "Maguje, Rua Jardim Botânico, 1003, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-2027-maguje-no-jardim-botanico",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/059d681d72d79fd198a8cb9966458343e6b18ce9452d84a807261108f15f492d.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A sexta edição da festa ocupa o restaurante Maguje e o Vista Bar, reunindo gastronomia e música no entorno do Jockey Club. Gui Valença e banda, a Estação Primeira de Mangueira e DJ Maurício Baía estão entre as atrações…"
+      },
+      "tags": [
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A sexta edição da festa ocupa o restaurante Maguje e o Vista Bar, reunindo gastronomia e música no entorno do Jockey Club. Gui Valença e banda, a Estação Primeira de Mangueira e DJ Maurício Baía estão entre as atrações anunciadas. A programação prevê ceia, mesas reservadas, pista de dança e espaço infantil. Data: 31 de dezembro de 2026 -- virada para 2027 Horário: 20:00 a 05:00 de 01/01 Local: Maguje, Rua Jardim Botânico, 1003, Rio de Janeiro - RJ A consulta à plataforma de divulgação indicava ingressos esgotados; confirme a situação com o organizador. Informações e ingressos: https://www.ingresse.com/reveillon-maguje-2027/ Imagem: Material de divulgação do evento, reproduzido no iHoje Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Jardim Botânico",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-2027-maguje-no-jardim-botanico",
+      "added": "2026-12-13",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "title": "Réveillon 2027 — Pink Flamingo em Copacabana",
+      "start": "2026-12-31T20:00:00-03:00",
+      "end": "2027-01-01T06:00:00-03:00",
+      "time_known": true,
+      "venue": "Pink Flamingo, Rua Raul Pompéia, 102, Copacabana, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-2027-pink-flamingo-em-copacabana",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/24987cbc971eca34d6d7e5797eacd265d036a948d451c647c8181d6684f9e9b3.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Pink Flamingo prepara dez horas de festa com DJs, performances drag e dança. A programação inclui alimentação e bebidas, com saída permitida para acompanhar os fogos na praia de Copacabana, conforme as regras da…"
+      },
+      "tags": [
+        "lgbtqia",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Pink Flamingo prepara dez horas de festa com DJs, performances drag e dança. A programação inclui alimentação e bebidas, com saída permitida para acompanhar os fogos na praia de Copacabana, conforme as regras da organização. O evento integra o circuito LGBTQIA+ da vida noturna carioca. Data: 31 de dezembro de 2026 -- virada para 2027 Horário: 20:00 a 06:00 de 01/01 Local: Pink Flamingo, Rua Raul Pompéia, 102, Copacabana, Rio de Janeiro - RJ Ingressos: Consulte os lotes disponíveis. Informações e ingressos: https://www.sympla.com.br/evento/pink-flamingo-reveillon-2027/3602082 Imagem: Material de divulgação do evento, reproduzido no iHoje Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Copacabana",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-2027-pink-flamingo-em-copacabana",
+      "added": "2026-12-13",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-13"
+        }
+      ]
+    },
+    {
       "title": "☮️Let's Meditate New Year Eve. Celebrate within ❤️",
       "start": "2026-12-31T22:45:00-03:00",
       "end": "2026-12-31T23:45:00-03:00",
@@ -18401,7 +18867,10 @@
         "pt": "Corrida de 7 km organizada pelo Meetup de Corrida Rio de Janeiro na Quinta da Boa Vista, com passagem também pelo Maracanã. O local é arborizado, tem variações de inclinação e movimento constante, segundo o organizador.",
         "en": "A 7 km run organized by Meetup de Corrida Rio de Janeiro at Quinta da Boa Vista, also passing by Maracanã. The organizer describes the wooded route with varied slopes and steady foot traffic.",
         "es": "Carrera de 7 km organizada por Meetup de Corrida Rio de Janeiro en la Quinta da Boa Vista, con paso también por el Maracanã. Según el organizador, el recorrido es arbolado, con pendientes variadas y mucho movimiento."
-      }
+      },
+      "urls": [
+        "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/317808666"
+      ]
     },
     {
       "title": "Rio Speaks English",
@@ -19068,7 +19537,12 @@
           "data": "2026-12-12"
         }
       ],
-      "capacidade": 5000
+      "capacidade": 5000,
+      "resumo": {
+        "pt": "Show do Bloco do Silva na Fundição Progresso, no Rio de Janeiro, em noite de pré-Carnaval, com releitura da música brasileira dos anos 1990 (axé e MPB). Abertura às 21h, show previsto para as 23h, classificação 18 anos.",
+        "en": "Bloco do Silva show at Fundição Progresso in Rio de Janeiro, a pre-Carnival night revisiting 1990s Brazilian music (axé and MPB). Doors at 9 pm, show scheduled for 11 pm, age rating 18+.",
+        "es": "Show de Bloco do Silva en Fundição Progresso, en Río de Janeiro, una noche de pre-Carnaval que revisita la música brasileña de los años 1990 (axé y MPB). Apertura a las 21 h, show previsto a las 23 h, clasificación 18 años."
+      }
     },
     {
       "title": "Barko - Primeiro Mergulho abre 2027 com house na Marina da Glória",
@@ -19343,6 +19817,89 @@
       ]
     },
     {
+      "title": "CasaBloco — É Festa do Norte ao Nordeste",
+      "start": "2027-01-15T16:00:00-03:00",
+      "end": "2027-01-16T01:00:00-03:00",
+      "time_known": true,
+      "venue": "Jockey Club Brasileiro, Praça Santos Dumont, 31, Gávea, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/casabloco-e-festa-do-norte-ao-nordeste",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/CasaBloco___Shotgun_-_C389_FESTA_DO_NORTE_AO_NORDESTE_clatyh.png",
+      "organizer": "",
+      "description": {
+        "pt": "O CasaBloco dedica uma noite à diversidade musical do Norte e do Nordeste brasileiro. Fafá de Belém, Sidney Magal com o Baile Cigano, Sinfônica Ambulante e Xêpa estão entre as atrações anunciadas. A programação…"
+      },
+      "tags": [
+        "festa-popular",
+        "shows",
+        "grande"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O CasaBloco dedica uma noite à diversidade musical do Norte e do Nordeste brasileiro. Fafá de Belém, Sidney Magal com o Baile Cigano, Sinfônica Ambulante e Xêpa estão entre as atrações anunciadas. A programação aproxima diferentes tradições festivas no Jockey Club Brasileiro e integra o calendário de pré-Carnaval do Rio. O evento tem início às 16h e encerramento previsto à 1h do dia seguinte. Data: 15/01/2027 a 16/01/2027 Horário: 16:00 (horário de Brasília; consulte a programação) Local: Jockey Club Brasileiro, Praça Santos Dumont, 31, Gávea, Rio de Janeiro - RJ Informações e ingressos: https://shotgun.live/pt-br/festivals/casa-bloco-e-festa-do-norte-ao-nordeste Imagem: Cartaz oficial publicado na Shotgun Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Gávea",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2027-01-15-casabloco-e-festa-do-norte-ao-nordeste",
+      "added": "2026-12-13",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-13"
+        }
+      ],
+      "capacidade": 7000
+    },
+    {
+      "title": "Miraculous — O Show Oficial da Ladybug",
+      "start": "2027-01-15T16:00:00-03:00",
+      "end": "2027-01-31T23:59:00-03:00",
+      "time_known": true,
+      "venue": "Teatro Axia Casa Grande, Leblon, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/miraculous-o-show-oficial-da-ladybug",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/miracolous-casagrande-eventim-profile.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O universo da série Miraculous ganha uma versão oficial para os palcos no Teatro Axia Casa Grande, no Leblon. A produção apresenta ao público infantil as aventuras ligadas à personagem Ladybug e integra a programação…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O universo da série Miraculous ganha uma versão oficial para os palcos no Teatro Axia Casa Grande, no Leblon. A produção apresenta ao público infantil as aventuras ligadas à personagem Ladybug e integra a programação de férias escolares. A temporada está anunciada de 15 a 31 de janeiro, com diferentes sessões. O horário indicado corresponde à primeira sessão; consulte a bilheteria para os demais horários. O encerramento às 23h59 é apenas uma referência técnica de calendário, não o horário de uma sessão. Data: 15/01/2027 a 31/01/2027 Horário: 16:00 (horário de Brasília; consulte a programação) Local: Teatro Axia Casa Grande, Leblon, Rio de Janeiro - RJ Informações e ingressos: https://www.eventim.com.br/artist/teatro-axia-casa-grande/miraculous-o-show-oficial-da-ladybug-4265576/ Imagem: Material de divulgação da Eventim Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Leblon",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2027-01-15-miraculous-o-show-oficial-da-ladybug",
+      "added": "2026-12-13",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-13"
+        }
+      ]
+    },
+    {
       "title": "System of a Down + Faith No More no Maracanã",
       "start": "2027-01-15T20:00:00-03:00",
       "time_known": false,
@@ -19430,6 +19987,11 @@
           "fonte": "agendacultural:gratuitos",
           "via": "feed",
           "data": "2026-11-30"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-13"
         }
       ],
       "capacidade": 70000
@@ -19481,6 +20043,95 @@
       }
     },
     {
+      "title": "CasaBloco — Noite dos Tambores",
+      "start": "2027-01-16T15:00:00-03:00",
+      "end": "2027-01-16T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Jockey Club Brasileiro, Praça Santos Dumont, 31, Gávea, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/casabloco-noite-dos-tambores",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/CasaBloco___Shotgun_-_NOITE_DOS_TAMBORES_-_HORIZONTAL_wgw2n8.png",
+      "organizer": "",
+      "description": {
+        "pt": "A Noite dos Tambores reúne no CasaBloco atrações que destacam a percussão e as culturas afro-brasileiras. BaianaSystem, Cortejo Afro com Larissa Luz, Tambores de Olokun e Imperatriz Leopoldinense integram a programação…"
+      },
+      "tags": [
+        "festa-popular",
+        "grande"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Noite dos Tambores reúne no CasaBloco atrações que destacam a percussão e as culturas afro-brasileiras. BaianaSystem, Cortejo Afro com Larissa Luz, Tambores de Olokun e Imperatriz Leopoldinense integram a programação anunciada. O encontro acontece no Jockey Club Brasileiro, com início às 15h, e reúne diferentes expressões musicais ligadas ao Carnaval e às festas populares. Consulte os horários individuais das atrações na bilheteria. Data: 16/01/2027 Horário: 15:00 (horário de Brasília; consulte a programação) Local: Jockey Club Brasileiro, Praça Santos Dumont, 31, Gávea, Rio de Janeiro - RJ Informações e ingressos: https://shotgun.live/pt-br/festivals/casa-bloco-noite-dos-tambores Imagem: Cartaz oficial publicado na Shotgun Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Gávea",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2027-01-16-casabloco-noite-dos-tambores",
+      "added": "2026-12-13",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-13"
+        }
+      ],
+      "capacidade": 7000
+    },
+    {
+      "title": "BK’ — Castelos & Ruínas: 10 anos",
+      "start": "2027-01-16T19:30:00-03:00",
+      "end": "2027-01-16T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Estádio Maracanã, Avenida Presidente Castelo Branco, s/n, Maracanã, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/bk-castelos-ruinas-10-anos",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/BKTour_PacoteEventim-222x222.png",
+      "organizer": "",
+      "description": {
+        "pt": "BK' comemora dez anos de Castelos & Ruínas com um espetáculo no Maracanã. O álbum de estreia do rapper carioca tornou-se uma referência de sua trajetória e do rap brasileiro contemporâneo, reunindo reflexões sobre a…"
+      },
+      "tags": [
+        "hiphop",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "BK' comemora dez anos de Castelos & Ruínas com um espetáculo no Maracanã. O álbum de estreia do rapper carioca tornou-se uma referência de sua trajetória e do rap brasileiro contemporâneo, reunindo reflexões sobre a cidade, identidade e experiências pessoais. A celebração ganha dimensão de estádio em janeiro de 2027. Consulte a Eventim para os setores disponíveis e os horários detalhados da apresentação. Data: 16/01/2027 Horário: 19:30 (horário de Brasília; consulte a programação) Local: Estádio Maracanã, Avenida Presidente Castelo Branco, s/n, Maracanã, Rio de Janeiro - RJ Informações e ingressos: https://www.eventim.com.br/event/bk-10-anos-castelos-e-ruinas-estadio-maracana-22001280/ Imagem: Material de divulgação da Eventim Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Maracanã",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2027-01-16-bk-castelos-ruinas-10-anos",
+      "added": "2026-12-13",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-13"
+        }
+      ],
+      "capacidade": 78000,
+      "resumo": {
+        "pt": "BK' celebra dez anos do álbum de estreia Castelos & Ruínas com um espetáculo no Estádio Maracanã, no Rio de Janeiro, em 16/01/2027, às 19h30 (horário de Brasília). Os setores e horários detalhados estão na Eventim.",
+        "en": "BK' celebrates ten years of his debut album Castelos & Ruínas with a show at Maracanã Stadium in Rio de Janeiro on January 16, 2027, at 7:30 PM (Brasília time). Sectors and detailed schedule are listed on Eventim.",
+        "es": "BK' celebra diez años de su álbum debut Castelos & Ruínas con un espectáculo en el Estadio Maracanã, en Río de Janeiro, el 16 de enero de 2027, a las 19:30 (hora de Brasilia). Los sectores y horarios detallados están en Eventim."
+      }
+    },
+    {
       "title": "Sorriso Eu Gosto no Pagode RJ",
       "start": "2027-01-16T20:00:00-03:00",
       "time_known": false,
@@ -19494,7 +20145,7 @@
       },
       "registration": "ingresso",
       "url": "https://www.ingresse.com/sorriso-eu-gosto-no-pagode-rj/",
-      "image": null,
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2021/11/gabriel-rissi-JoJuM-n20zo-unsplash-e1636655168259.jpg",
       "organizer": null,
       "description": {
         "pt": "Sorriso Maroto — Sorriso Eu Gosto no Pagode, no Riocentro. Ingressos na Ingresse.",
@@ -19521,6 +20172,11 @@
           "fonte": "manual",
           "via": "manual",
           "data": "2026-12-04"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-13"
         }
       ],
       "id": "2027-01-16-sorriso-eu-gosto-no-pagode-rj",
@@ -19529,7 +20185,112 @@
         "pt": "Show do Sorriso Maroto, \"Sorriso Eu Gosto no Pagode\", no Riocentro, no Rio de Janeiro. Ingressos pela Ingresse.",
         "en": "Sorriso Maroto concert, \"Sorriso Eu Gosto no Pagode\", at Riocentro in Rio de Janeiro. Tickets via Ingresse.",
         "es": "Concierto de Sorriso Maroto, \"Sorriso Eu Gosto no Pagode\", en el Riocentro de Río de Janeiro. Entradas por Ingresse."
-      }
+      },
+      "descricao_completa": "O Sorriso Maroto encerra a turnê Sorriso Eu Gosto no Pagode no Riocentro, retornando ao Rio de Janeiro depois de apresentações em diversas cidades brasileiras. O projeto coloca a roda de samba no centro da experiência e reúne fãs do pagode em uma edição de despedida. A produção anunciou diferentes áreas de acesso, incluindo a arena e o setor VIP. O encontro está marcado para a tarde de sábado. As condições de entrada, os setores e os valores atualizados estão disponíveis na bilheteria oficial. Data: 16/01/2027 Horário: 15:00 (horário de Brasília; consulte a programação) Local: Riocentro, Avenida Salvador Allende, 6555, Barra da Tijuca, Rio de Janeiro - RJ Informações e ingressos: https://www.ingresse.com/sorriso-eu-gosto-no-pagode-rj/ Imagem: Cartaz da Ingresse, acessado via Agenda Rio Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "historico": [
+        {
+          "campo": "start",
+          "antes": "2027-01-16T20:00:00-03:00",
+          "depois": "2027-01-16T15:00:00-03:00",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-13",
+          "aplicado": false
+        },
+        {
+          "campo": "venue",
+          "antes": "Riocentro",
+          "depois": "Riocentro, Avenida Salvador Allende, 6555, Barra da Tijuca, Rio de Janeiro - RJ",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-13",
+          "aplicado": false
+        }
+      ]
+    },
+    {
+      "title": "Paulinho da Viola no Vivo Rio",
+      "start": "2027-01-16T21:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Vivo Rio, Avenida Infante Dom Henrique, 85, Parque do Flamengo, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 60"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/paulinho-da-viola-no-vivo-rio-4",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/destaque-site-5-853x1024.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Paulinho da Viola se apresenta no Vivo Rio em janeiro, trazendo ao palco uma trajetória ligada ao samba, ao choro e à MPB. Compositor e intérprete de obras como Foi um Rio que Passou em Minha Vida e Coração Leviano, o…"
+      },
+      "tags": [
+        "shows",
+        "samba-roda",
+        "medio"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Paulinho da Viola se apresenta no Vivo Rio em janeiro, trazendo ao palco uma trajetória ligada ao samba, ao choro e à MPB. Compositor e intérprete de obras como Foi um Rio que Passou em Minha Vida e Coração Leviano, o músico cresceu em um ambiente de encontros musicais em Botafogo e construiu uma carreira marcada pela relação com a cultura popular carioca. A apresentação é uma oportunidade de acompanhar ao vivo um dos nomes fundamentais da música brasileira. A casa abre às 19h e o show começa às 21h. Classificação indicativa: 18 anos. Data: 16/01/2027 Horário: 21:00 (horário de Brasília; consulte a programação) Local: Vivo Rio, Avenida Infante Dom Henrique, 85, Parque do Flamengo, Rio de Janeiro - RJ Ingressos: A partir de R$ 60 (meia) e R$ 120 (inteira) Informações e ingressos: https://vivorio.com.br/eventos/paulinho-da-viola-2/ Imagem: Foto de divulgação do Vivo Rio Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Botafogo",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2027-01-16-paulinho-da-viola-no-vivo-rio",
+      "added": "2026-12-13",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-13"
+        }
+      ],
+      "capacidade": 4000
+    },
+    {
+      "title": "Péricles na Fundição Progresso",
+      "start": "2027-01-16T21:00:00-03:00",
+      "end": "2027-01-17T02:00:00-03:00",
+      "time_known": true,
+      "venue": "Fundição Progresso, Rua dos Arcos, 24, Lapa, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/pericles-na-fundicao-progresso",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/SHOT_PERICAO_vinh9o.png",
+      "organizer": "",
+      "description": {
+        "pt": "Péricles se apresenta na Fundição Progresso em janeiro, com uma noite dedicada ao pagode. O cantor construiu uma trajetória marcada pela passagem pelo Exaltasamba e pela carreira solo, tornando-se uma referência do…"
+      },
+      "tags": [
+        "shows",
+        "pagode",
+        "grande"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Péricles se apresenta na Fundição Progresso em janeiro, com uma noite dedicada ao pagode. O cantor construiu uma trajetória marcada pela passagem pelo Exaltasamba e pela carreira solo, tornando-se uma referência do gênero. A data indicada no cartaz e na programação da bilheteria é sábado, 16 de janeiro de 2027; um trecho do texto promocional menciona incorretamente sexta-feira. A abertura está prevista para as 21h e o encerramento para as 2h do dia seguinte. Data: 16/01/2027 a 17/01/2027 Horário: 21:00 (horário de Brasília; consulte a programação) Local: Fundição Progresso, Rua dos Arcos, 24, Lapa, Rio de Janeiro - RJ Informações e ingressos: https://shotgun.live/pt-br/events/pericles-na-fundicao Imagem: Cartaz oficial publicado na Shotgun Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Lapa",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2027-01-16-pericles-na-fundicao-progresso",
+      "added": "2026-12-13",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-13"
+        }
+      ],
+      "capacidade": 5000
     },
     {
       "title": "Woof Week Rio 2027 transforma a cidade em destino LGBTQIA+ internacional",
@@ -19754,6 +20515,46 @@
       }
     },
     {
+      "title": "Templo — Hernan Cattaneo",
+      "start": "2027-01-23T13:00:00-03:00",
+      "end": "2027-01-24T01:00:00-03:00",
+      "time_known": true,
+      "venue": "Templo, Estrada das Furnas, próximo ao nº 2711, Itanhangá, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/templo-hernan-cattaneo",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/templo_2301_shotgun_gdbfls.png",
+      "organizer": "",
+      "description": {
+        "pt": "O DJ e produtor argentino Hernan Cattaneo é a atração anunciada de uma edição do Templo no Itanhangá. Reconhecido internacionalmente pela trajetória ligada ao progressive house, o artista integra a programação de verão…"
+      },
+      "tags": [
+        "eletronica"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O DJ e produtor argentino Hernan Cattaneo é a atração anunciada de uma edição do Templo no Itanhangá. Reconhecido internacionalmente pela trajetória ligada ao progressive house, o artista integra a programação de verão do espaço. O encontro começa às 13h e está previsto para terminar à 1h do dia seguinte. Os ingressos e as orientações de acesso estão na bilheteria oficial. Data: 23/01/2027 a 24/01/2027 Horário: 13:00 (horário de Brasília; consulte a programação) Local: Templo, Estrada das Furnas, próximo ao nº 2711, Itanhangá, Rio de Janeiro - RJ Informações e ingressos: https://shotgun.live/pt-br/events/templo-hernan-cattaneo Imagem: Cartaz oficial publicado na Shotgun Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Itanhangá",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2027-01-23-templo-hernan-cattaneo",
+      "added": "2026-12-13",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-13"
+        }
+      ]
+    },
+    {
       "title": "Vivo Social Clube",
       "start": "2027-01-23T17:00:00-03:00",
       "end": "2027-01-23T21:00:00-03:00",
@@ -19837,9 +20638,98 @@
           "fonte": "agendacultural:gratuitos",
           "via": "feed",
           "data": "2026-11-30"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-13"
         }
       ],
       "capacidade": 70000
+    },
+    {
+      "title": "Ricky Vallen apresenta A Voz Mutante no Teatro Rival Petrobras",
+      "start": "2027-01-23T19:30:00-03:00",
+      "end": "2027-01-23T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Teatro Rival Petrobras",
+      "address": "Rua Álvaro Alvim ,33 - Subsolo, Rio de Janeiro - Rio de Janeiro",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/ricky-vallen-apresenta-a-voz-mutante-no-teatro-rival-petrobras",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/pos-1-23-27-Ricky-Valien-feed-720x720.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Ricky Vallen retorna ao palco da Cinelândia com A Voz Mutante, espetáculo que reúne músicas brasileiras, referências internacionais e composições associadas à carreira do cantor. O roteiro anunciado inclui obras de…"
+      },
+      "tags": [
+        "shows",
+        "intimo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Ricky Vallen retorna ao palco da Cinelândia com A Voz Mutante, espetáculo que reúne músicas brasileiras, referências internacionais e composições associadas à carreira do cantor. O roteiro anunciado inclui obras de Chico Buarque e Gonzaguinha, além de interpretações de repertórios do pop nacional e estrangeiro. Canções como Sei Lá e Vidro Fumê representam a produção do próprio artista na apresentação. SERVIÇO Data: 23/01/2027 Horário: 19h30 (horário de Brasília) Local: Teatro Rival Petrobras Endereço: Rua Álvaro Alvim, 33, subsolo, Cinelândia, Centro, Rio de Janeiro - RJ Classificação indicativa: 18 anos. Informações e ingressos: https://bileto.sympla.com.br/event/130942 Imagem: Divulgação oficial / Teatro Rival Petrobras",
+      "categoria": "shows",
+      "bairro": "Cinelândia",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2027-01-23-ricky-vallen-apresenta-a-voz-mutante-no-teatro-r",
+      "added": "2026-12-13",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-13"
+        }
+      ],
+      "capacidade": 400
+    },
+    {
+      "title": "Club Vittar — Rio de Janeiro",
+      "start": "2027-01-23T20:00:00-03:00",
+      "end": "2027-01-24T02:00:00-03:00",
+      "time_known": true,
+      "venue": "Espaço Sacadura 154, Saúde, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/club-vittar-rio-de-janeiro",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/CLUBVITTAR_Artes_Ticketeira_RiodeJaneiro_1920x1080px_mofiyi.png",
+      "organizer": "",
+      "description": {
+        "pt": "O projeto Club Vittar chega ao Rio de Janeiro em janeiro, com uma programação de festa associada ao universo musical de Pabllo Vittar. O encontro acontece no Espaço Sacadura 154, na região portuária da cidade. O cartaz…"
+      },
+      "tags": [
+        "festa-popular",
+        "medio"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O projeto Club Vittar chega ao Rio de Janeiro em janeiro, com uma programação de festa associada ao universo musical de Pabllo Vittar. O encontro acontece no Espaço Sacadura 154, na região portuária da cidade. O cartaz e o endereço vinculado à bilheteria apresentam números de porta diferentes; confirme a entrada correta com a organização. A programação está anunciada das 20h às 2h do dia seguinte. Data: 23/01/2027 a 24/01/2027 Horário: 20:00 (horário de Brasília; consulte a programação) Local: Espaço Sacadura 154, Saúde, Rio de Janeiro - RJ Informações e ingressos: https://shotgun.live/pt-br/events/club-vittar-riodejaneiro Imagem: Cartaz oficial publicado na Shotgun Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Saúde",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2027-01-23-club-vittar-rio-de-janeiro",
+      "added": "2026-12-13",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-13"
+        }
+      ],
+      "capacidade": 1500
     },
     {
       "title": "Covinh4 ao vivo no Circo Voador em janeiro de 2027",
