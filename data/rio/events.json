@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-13",
   "events": [
     {
       "title": "III Ciclo do programa SandBox.Rio",
@@ -7305,6 +7305,45 @@
         "en": "A one-day hands-on immersion on building, testing and securing AI agents, covering safety, governance, observability and evals, with a prize challenge backed by Solana. Bring a laptop.",
         "es": "Inmersión práctica de un día para construir, probar y proteger agentes de IA, con temas de seguridad, gobernanza, observabilidad y evaluación, y un desafío con premios respaldado por Solana. Se recomienda llevar laptop."
       }
+    },
+    {
+      "title": "Coffee Office ☕️💻",
+      "start": "2026-12-14T10:00:00-03:00",
+      "end": "2026-12-14T16:00:00-03:00",
+      "time_known": true,
+      "venue": "Rio de Janeiro, RJ",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "inscricao",
+      "url": "https://luma.com/ye13g8zk",
+      "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/4l/d0308c23-9ce9-4d0a-9c71-e8aee9529131.jpg",
+      "organizer": "Calendário De Projetos",
+      "description": {
+        "pt": "Precisando mudar de ar para focar no trabalho ou nos estudos? No Coffee OFFICE você encontra café entre amigos, networking e troca de ideias, excepcionalmente nesta edição, nosso Happy Hour será partir das 14h. É o…"
+      },
+      "tags": [
+        "networking",
+        "carreira"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Precisando mudar de ar para focar no trabalho ou nos estudos? No Coffee OFFICE você encontra café entre amigos, networking e troca de ideias, excepcionalmente nesta edição, nosso Happy Hour será partir das 14h. É o nosso encontro semanal, onde o trabalho encontra o café, negócios e pessoas.\n🚀Mentoria e Treinamentos.\nCRONOGRAMA ⏳️\n10h - Trabalho remoto e estudo fora de casa;\n13h- Mentoria Presencial;\n14h - Happy Hour e Networking.\nUSO DO ESPAÇO:\nESPAÇO INTERNO 🤫💻📝🚭\nVoltado para quem quer trabalhar e estudar em um ambiente com pouco barulho.\nESPAÇO EXTERNO 🍻🔊\nVoltado para quem quer conversar, jogar, dar boas risadas e muito Networking.\nCOMANDA INDIVIDUAL: Cada um paga o seu consumo.\nEntre no grupo e acompanhe as informações em tempo real:\nhttps://chat.whatsapp.com/J6nHj0d82Z2AEvtzvdW7vh?s=cl&p=a&mlu=4&ilr=4",
+      "source": "luma.com",
+      "fonte": "correio:luma",
+      "via": "correio",
+      "vistos": [
+        {
+          "fonte": "correio:luma",
+          "via": "correio",
+          "data": "2026-12-13"
+        }
+      ],
+      "id": "2026-12-14-coffee-office",
+      "added": "2026-12-13"
     },
     {
       "title": "NextGen Summit",

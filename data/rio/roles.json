@@ -17922,7 +17922,12 @@
           "data": "2026-12-12"
         }
       ],
-      "capacidade": 1500
+      "capacidade": 1500,
+      "resumo": {
+        "pt": "Festa de 17 anos do Chá da Alice, na Sacadura 154, no Rio de Janeiro, com Thiago Pantaleão, Melody, Lexa e Pocah, reunindo apresentações e música de pista entre 29 e 30/12/2026. Ingressos a partir de R$ 60.",
+        "en": "Chá da Alice's 17th anniversary party at Sacadura 154 in Rio de Janeiro, featuring Thiago Pantaleão, Melody, Lexa and Pocah with performances and dance music, on 29–30/12/2026. Tickets from R$ 60.",
+        "es": "Fiesta por los 17 años de Chá da Alice en Sacadura 154, en Río de Janeiro, con Thiago Pantaleão, Melody, Lexa y Pocah, con actuaciones y música de pista del 29 al 30/12/2026. Entradas desde R$ 60."
+      }
     },
     {
       "title": "Somewhere com Artbat — pré-Réveillon",
@@ -20247,7 +20252,12 @@
           "data": "2026-12-13"
         }
       ],
-      "capacidade": 4000
+      "capacidade": 4000,
+      "resumo": {
+        "pt": "Paulinho da Viola se apresenta ao vivo no Vivo Rio, no Rio de Janeiro, em 16/01/2027, com a casa abrindo às 19h e o show às 21h. Recomendado para maiores de 18 anos; ingressos a partir de R$ 60 (meia) e R$ 120 (inteira).",
+        "en": "Paulinho da Viola performs live at Vivo Rio in Rio de Janeiro on 16/01/2027, doors at 7pm and show at 9pm. Rated 18+; tickets from R$ 60 (half price) and R$ 120 (full price).",
+        "es": "Paulinho da Viola se presenta en vivo en el Vivo Rio, en Río de Janeiro, el 16/01/2027, con apertura de puertas a las 19h y show a las 21h. Clasificación 18+; entradas desde R$ 60 (media) y R$ 120 (entera)."
+      }
     },
     {
       "title": "Péricles na Fundição Progresso",
