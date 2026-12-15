@@ -17525,7 +17525,12 @@
           "data": "2026-12-12"
         }
       ],
-      "capacidade": 7000
+      "capacidade": 7000,
+      "resumo": {
+        "pt": "Ensaio da bateria do Monobloco na Brava Arena Jockey, no Rio de Janeiro, em 26/12/2026, às 20h (portões às 18h), para maiores de 16 anos. O evento antecipa a energia do carnaval com repertórios que misturam gêneros da música brasileira.",
+        "en": "Monobloco's drum ensemble rehearsal at Brava Arena Jockey in Rio de Janeiro on December 26, 2026, at 8 pm (gates open at 6 pm), rated 16+. It previews carnival energy with repertoire spanning Brazilian music genres.",
+        "es": "Ensayo de la batería de Monobloco en la Brava Arena Jockey de Río de Janeiro, el 26/12/2026 a las 20h (puertas a las 18h), para mayores de 16 años. Anticipa la energía del carnaval con repertorio que mezcla géneros de la música brasileña."
+      }
     },
     {
       "title": "Patrice Bäumel",
@@ -18862,7 +18867,12 @@
           "via": "feed",
           "data": "2026-12-13"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Festa de Réveillon no Pink Flamingo, em Copacabana (Rio de Janeiro), das 20h de 31/12/2026 às 6h de 01/01/2027, com DJs, performances drag e dança, além de alimentação e bebidas. Faz parte do circuito LGBTQIA+ da vida noturna carioca.",
+        "en": "New Year's Eve party at Pink Flamingo in Copacabana, Rio de Janeiro, from 8 pm on Dec 31, 2026 to 6 am on Jan 1, 2027, with DJs, drag performances and dancing, plus food and drinks. Part of Rio's LGBTQIA+ nightlife scene.",
+        "es": "Fiesta de Nochevieja en Pink Flamingo, en Copacabana (Río de Janeiro), de 20:00 del 31/12/2026 a 06:00 del 01/01/2027, con DJs, shows drag y baile, además de comida y bebidas. Forma parte de la vida nocturna LGBTQIA+ carioca."
+      }
     },
     {
       "title": "☮️Let's Meditate New Year Eve. Celebrate within ❤️",

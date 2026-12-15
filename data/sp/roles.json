@@ -5314,7 +5314,12 @@
           "data": "2026-12-06"
         }
       ],
-      "capacidade": 26000
+      "capacidade": 26000,
+      "resumo": {
+        "pt": "Luan Santana apresenta o show Registro Histórico no Mercado Livre Arena Pacaembu, em São Paulo, em duas noites, 19 e 20 de dezembro de 2026. O espetáculo celebra sua carreira no sertanejo pop, voltado a fãs de diferentes gerações.",
+        "en": "Luan Santana performs Registro Histórico at Mercado Livre Arena Pacaembu in São Paulo on December 19 and 20, 2026. The show celebrates his career in sertanejo pop for fans of different generations.",
+        "es": "Luan Santana presenta Registro Histórico en el Mercado Livre Arena Pacaembu de São Paulo los días 19 y 20 de diciembre de 2026. El espectáculo celebra su carrera en el sertanejo pop para fans de distintas generaciones."
+      }
     },
     {
       "title": "Casa das Rosas terá concertos gratuitos de corais de Natal na Avenida Paulista",
@@ -5939,7 +5944,12 @@
           "via": "feed",
           "data": "2026-12-11"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Primeira edição do Preta Frequência, em São Miguel Paulista, no dia 20 de dezembro, com musicalidade negra, cultura e feira com 12 empreendimentos de afroempreendedores. Atrações: Carica Sensação, Comunidade Samba Jorge e DJ Nando Sabino.",
+        "en": "First edition of Preta Frequência in São Miguel Paulista on December 20, featuring Black music, culture and a fair with 12 Black-owned businesses. Performers include Carica Sensação, Comunidade Samba Jorge and DJ Nando Sabino.",
+        "es": "Primera edición de Preta Frequência en São Miguel Paulista, el 20 de diciembre, con música negra, cultura y una feria con 12 emprendimientos de afroempresarios. Artistas: Carica Sensação, Comunidade Samba Jorge y DJ Nando Sabino."
+      }
     },
     {
       "title": "Show de Anyma que estreou no Coachella chega a São Paulo com música eletrônica e arte digital",
@@ -6955,7 +6965,12 @@
           "via": "feed",
           "data": "2026-12-15"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Réveillon no Eu Tu Eles Bar Paulista, nos Jardins (São Paulo), com banda, DJ, brinde à meia-noite e serviço gastronômico, das 21h de 31/12/2026 às 3h de 1º/01/2027. Entrada até 1h; menores são admitidos acompanhados de responsáveis.",
+        "en": "New Year's Eve party at Eu Tu Eles Bar Paulista in Jardins, São Paulo, with a band, DJ, midnight toast and food service, running from 9 pm on Dec 31, 2026 to 3 am on Jan 1, 2027. Entry until 1 am; minors are allowed with guardians.",
+        "es": "Fiesta de Nochevieja en Eu Tu Eles Bar Paulista, en Jardins (São Paulo), con banda, DJ, brindis a medianoche y servicio gastronómico, de 21h del 31/12/2026 a 3h del 01/01/2027. Entrada hasta la 1h; menores acompañados de responsables."
+      }
     },
     {
       "title": "KL Jay e convidados comandam Réveillon com hip-hop, soul e funk no centro de São Paulo",
@@ -6997,7 +7012,12 @@
           "via": "feed",
           "data": "2026-12-15"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Festa de Réveillon Sintonia no Katarina Bar, na República (São Paulo), das 22h de 31/12/2026 às 6h de 1º/01/2027, com discotecagem de KL Jay, Ajamu, Kalfani e Will em hip-hop, soul, funk e música brasileira. Venda antecipada pela Shotgun.",
+        "en": "Sintonia New Year's Eve party at Katarina Bar in República, São Paulo, from 10 PM on Dec 31, 2026 to 6 AM on Jan 1, 2027, with DJs KL Jay, Ajamu, Kalfani and Will playing hip-hop, soul, funk and Brazilian music. Advance tickets on Shotgun.",
+        "es": "Fiesta de Nochevieja Sintonia en Katarina Bar, en República (São Paulo), de 22h del 31/12/2026 a 6h del 01/01/2027, con los DJs KL Jay, Ajamu, Kalfani y Will tocando hip-hop, soul, funk y música brasileña. Venta anticipada en Shotgun."
+      }
     },
     {
       "title": "Lauryn Hill e Wyclef Jean — 30 Years of The Score",
