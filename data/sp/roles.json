@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "events": [
     {
       "title": "Meu Caminho: Paulo Kaetano apresenta show de música e poesia em São Paulo",
@@ -461,6 +461,38 @@
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-13",
           "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-15",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-15",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-15",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-15",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-15",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-15",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-15",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-15",
+          "aplicado": false
         }
       ]
     },
@@ -709,6 +741,22 @@
           "depois": "2026-12-14",
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-13",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-15",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-15",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-15",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-15",
           "aplicado": false
         }
       ]
@@ -1464,6 +1512,38 @@
           "depois": "2026-12-14",
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-13",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-05",
+          "depois": "2026-12-15",
+          "fonte": "agendacultural:sp-gratuitos",
+          "data": "2026-12-15",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-05",
+          "depois": "2026-12-15",
+          "fonte": "agendacultural:sp-gratuitos",
+          "data": "2026-12-15",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-05",
+          "depois": "2026-12-15",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-15",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-05",
+          "depois": "2026-12-15",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-15",
           "aplicado": false
         }
       ]
@@ -4952,7 +5032,12 @@
           "via": "feed",
           "data": "2026-12-04"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Fernando Deluqui, conhecido do rock brasileiro e ex-RPM, apresenta o Sarau Rock'n Roll no Blue Note São Paulo, na Avenida Paulista, em 18/12/2026, às 20h. Ingressos e repertório na página do evento.",
+        "en": "Fernando Deluqui, known from Brazilian rock and RPM, performs the Sarau Rock'n Roll at Blue Note São Paulo on Avenida Paulista, on 18/12/2026 at 8 pm. Tickets and setlist are on the event page.",
+        "es": "Fernando Deluqui, conocido del rock brasileño y de RPM, presenta el Sarau Rock'n Roll en Blue Note São Paulo, en la Avenida Paulista, el 18/12/2026 a las 20 h. Entradas y repertorio en la página del evento."
+      }
     },
     {
       "title": "Pedro Baby e Lucio Mauro Filho apresentam Manifesto Tropical com DJ Tutu Moraes",
@@ -6556,6 +6641,11 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-03"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-15"
         }
       ],
       "resumo": {
@@ -6824,6 +6914,88 @@
           "fonte": "agendacultural:sp-fim-de-semana",
           "via": "feed",
           "data": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "title": "Eu Tu Eles terá Réveillon com banda e DJ perto da Avenida Paulista",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "time_known": false,
+      "venue": "Eu Tu Eles Bar Paulista, Alameda Joaquim Eugênio de Lima, 612, Jardins, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/eu-tu-eles-tera-reveillon-com-banda-e-dj-perto-da-avenida-paulista",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/eb80346da019c478c48789cf1ad121b31df41d99ebea70c3a5307e34c2d7adc8.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Nos Jardins, o Eu Tu Eles Bar Paulista prepara uma festa de Ano Novo com banda, DJ e alimentação em estações ao longo da noite. A programação começa às 21h e termina às 3h, com entrada permitida até a 1h, segundo as…"
+      },
+      "tags": [
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Nos Jardins, o Eu Tu Eles Bar Paulista prepara uma festa de Ano Novo com banda, DJ e alimentação em estações ao longo da noite. A programação começa às 21h e termina às 3h, com entrada permitida até a 1h, segundo as orientações da organização. A celebração inclui brinde à meia-noite e serviço gastronômico desde a recepção até os lanches da madrugada. O evento admite menores acompanhados de responsáveis. Crianças com até cinco anos e onze meses têm gratuidade, enquanto as de seis a doze contam com ingresso infantil de 50% do valor. A entrada não garante mesa, e o ingresso é individual e nominal. É necessário apresentar documento com foto. O endereço fica nas proximidades da Paulista, mas a festa é independente da programação pública da avenida. SERVIÇO Data: 31 de dezembro de 2026 e 1º de janeiro de 2027 Horário: 21h00 às 03h00 de 1º de janeiro Local: Eu Tu Eles Bar Paulista Endereço: Alameda Joaquim Eugênio de Lima, 612, Jardins, São Paulo - SP, Brasil Ingressos: Consulte os lotes na Sympla; condições infantis na descrição. Informações e ingressos: https://www.sympla.com.br/evento/reveillon-eu-tu-eles-2027-eu-tu-eles-bar-paulista/3601599",
+      "categoria": "festas",
+      "bairro": "Paulista",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-31-eu-tu-eles-tera-reveillon-com-banda-e-dj-perto-d",
+      "added": "2026-12-15",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "title": "KL Jay e convidados comandam Réveillon com hip-hop, soul e funk no centro de São Paulo",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "time_known": false,
+      "venue": "Katarina Bar, Av. São Luís, 272, República, São Paulo - SP",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/kl-jay-e-convidados-comandam-reveillon-com-hip-hop-soul-e-funk-no-centro-de-sao-paulo",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/feed_6_apiyt8.png",
+      "organizer": "",
+      "description": {
+        "pt": "A República ganha uma opção de Ano Novo voltada à música negra e à cultura das pistas de dança. O Katarina Bar recebe a festa Sintonia na noite de 31 de dezembro, com programação das 22h às 6h. KL Jay, Ajamu, Kalfani e…"
+      },
+      "tags": [
+        "funk",
+        "hiphop",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A República ganha uma opção de Ano Novo voltada à música negra e à cultura das pistas de dança. O Katarina Bar recebe a festa Sintonia na noite de 31 de dezembro, com programação das 22h às 6h. KL Jay, Ajamu, Kalfani e Will estão entre os DJs anunciados para a celebração, que marca o terceiro Réveillon consecutivo da casa. O repertório anunciado percorre hip-hop, soul, funk e diferentes expressões da música brasileira. Em vez de concentrar a programação em uma única apresentação, a festa tem a discotecagem como elemento central, com vários artistas compartilhando a noite. A organização também sinaliza que outras novidades poderão ser anunciadas. Localizado na Avenida São Luís, o Katarina fica nas proximidades das estações República e Anhangabaú. Quem pretende utilizar transporte público deve conferir a operação especial de fim de ano. A venda antecipada está disponível pela plataforma Shotgun. SERVIÇO Data: 31 de dezembro de 2026 a 1º de janeiro de 2027 Horário: 22h00 às 06h00 Local: Katarina Bar Endereço: Av. São Luís, 272, República, São Paulo - SP Ingressos: Consulte o lote vigente. Informações e ingressos: https://shotgun.live/pt-br/events/reveillon-2026-2027-no-katarina-bar",
+      "categoria": "festas",
+      "bairro": "Centro",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-31-kl-jay-e-convidados-comandam-reveillon-com-hip-h",
+      "added": "2026-12-15",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-15"
         }
       ]
     },

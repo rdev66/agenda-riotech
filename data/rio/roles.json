@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "events": [
     {
       "title": "Entrada Oficial para o Estádio do Maracanã",
@@ -326,7 +326,12 @@
       "capacidade": 10000,
       "urls": [
         "https://agendaculturalriodejaneiro.com/events/sunset-sailing-trip-in-rio-de-janeiro"
-      ]
+      ],
+      "resumo": {
+        "pt": "Passeio de veleiro ao pôr do sol, com saída da Marina da Glória (Rio de Janeiro), cerca de três horas, com bebidas e lanches, para grupos pequenos. Ocorre às quartas, sextas, sábados e domingos, às 15h, até 31 de outubro de 2026.",
+        "en": "Sunset sailing trip from Marina da Glória in Rio de Janeiro, lasting about three hours, with drinks and snacks, for small groups. It runs Wednesdays, Fridays, Saturdays and Sundays at 3 pm until October 31, 2026.",
+        "es": "Paseo en velero al atardecer desde la Marina da Glória en Río de Janeiro, de unas tres horas, con bebidas y aperitivos, para grupos pequeños. Se realiza miércoles, viernes, sábados y domingos a las 15 h hasta el 31 de octubre de 2026."
+      }
     },
     {
       "title": "Centro Cultural Candido Mendes inaugura exposição da artista Fernanda Leme",
@@ -1440,6 +1445,70 @@
           "depois": "2026-12-14",
           "fonte": "agendacultural:vivo-rio",
           "data": "2026-12-13",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-15T16:00:00-03:00",
+          "fonte": "agendacultural:shows",
+          "data": "2026-12-15",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-15",
+          "fonte": "agendacultural:shows",
+          "data": "2026-12-15",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-15T16:00:00-03:00",
+          "fonte": "agendacultural:gratuitos",
+          "data": "2026-12-15",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-15",
+          "fonte": "agendacultural:gratuitos",
+          "data": "2026-12-15",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-15T16:00:00-03:00",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-15",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-15",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-15",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-15T16:00:00-03:00",
+          "fonte": "agendacultural:circo-voador",
+          "data": "2026-12-15",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-15",
+          "fonte": "agendacultural:circo-voador",
+          "data": "2026-12-15",
           "aplicado": false
         }
       ],
@@ -16979,6 +17048,51 @@
       "capacidade": 400
     },
     {
+      "title": "Conversação no Instituto Movimento em São Gonçalo",
+      "start": "2026-12-23T19:00:00-03:00",
+      "end": "2026-12-23T21:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/clubepoliglotarj/events/hdptxtyjcqbfc",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Clube Poliglota Rio de Janeiro O Clube Poliglota Rio de Janeiro agora vai organizar seus encontros de conversação com lugar fixo em São Gonçalo. Venha praticar idiomas com a gente!"
+      },
+      "tags": [
+        "idiomas"
+      ],
+      "status": "confirmado",
+      "categoria": "comunidades",
+      "idioma": "multi",
+      "descricao_completa": "Clube Poliglota Rio de Janeiro\nO Clube Poliglota Rio de Janeiro agora vai organizar seus encontros de conversação com lugar fixo em São Gonçalo. Venha praticar idiomas com a gente!",
+      "source": "Meetup · Clube Poliglota RJ",
+      "fonte": "meetup:clubepoliglotarj",
+      "via": "feed",
+      "id": "2026-12-23-conversacao-no-instituto-movimento-em-sao-goncal",
+      "added": "2026-12-15",
+      "vistos": [
+        {
+          "fonte": "meetup:clubepoliglotarj",
+          "via": "feed",
+          "data": "2026-12-15"
+        }
+      ],
+      "resumo": {
+        "pt": "O Clube Poliglota Rio de Janeiro passa a realizar encontros de conversação em idiomas em um local fixo em São Gonçalo. O texto convida o público a praticar idiomas com o grupo.",
+        "en": "The Clube Poliglota Rio de Janeiro will hold language conversation meetups at a fixed location in São Gonçalo. The text invites people to practice languages with the group.",
+        "es": "El Clube Poliglota Rio de Janeiro organizará encuentros de conversación en idiomas en un lugar fijo de São Gonçalo. El texto invita a practicar idiomas con el grupo."
+      }
+    },
+    {
       "title": "Mundo Lingo Rio - Botafogo",
       "start": "2026-12-24T19:00:00-03:00",
       "end": "2026-12-25T05:00:00-03:00",
@@ -17598,7 +17712,12 @@
           "data": "2026-12-12"
         }
       ],
-      "capacidade": 7000
+      "capacidade": 7000,
+      "resumo": {
+        "pt": "Show de Elba Ramalho e Geraldo Azevedo na Brava Arena Jockey, no Rio de Janeiro, em 27/12/2026, às 20h (portões às 18h). Reúne dois nomes da música popular brasileira e nordestina; repertório não anunciado.",
+        "en": "Concert by Elba Ramalho and Geraldo Azevedo at Brava Arena Jockey in Rio de Janeiro on 12/27/2026, at 8pm (gates open at 6pm). Two leading names of Brazilian and Northeastern popular music; setlist not announced.",
+        "es": "Concierto de Elba Ramalho y Geraldo Azevedo en la Brava Arena Jockey, en Río de Janeiro, el 27/12/2026, a las 20h (puertas a las 18h). Reúne a dos referentes de la música popular brasileña y nordestina; repertorio no anunciado."
+      }
     },
     {
       "title": "Rara Alto Verão",
@@ -18614,7 +18733,12 @@
           "via": "feed",
           "data": "2026-12-13"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Edição de Réveillon do White Rooftop em Santa Teresa, Rio de Janeiro, com programação musical de 31/12/2026 (20h) a 01/01/2027 (6h). Ingressos a partir de R$ 690, conforme lote; o endereço exato ainda não foi divulgado.",
+        "en": "New Year's Eve edition of White Rooftop in Santa Teresa, Rio de Janeiro, with music from 8 pm on 31 Dec 2026 to 6 am on 1 Jan 2027. Tickets from R$ 690, depending on the batch; the exact address has not yet been announced.",
+        "es": "Edición de Nochevieja de White Rooftop en Santa Teresa, Río de Janeiro, con música desde las 20h del 31/12/2026 hasta las 6h del 01/01/2027. Entradas desde R$ 690, según el lote; la dirección exacta aún no se ha anunciado."
+      }
     },
     {
       "title": "Réveillon 2027 — Clubinho com MAZ no EXC",
