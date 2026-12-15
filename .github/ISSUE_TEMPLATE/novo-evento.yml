@@ -7,10 +7,11 @@ body:
     id: agenda
     attributes:
       label: Agenda
-      description: "Tech é tecnologia. Rolês é a vida social no Rio."
+      description: "Tech é tecnologia. Rolês é a vida social. Blocos é o Carnaval de Rua (Rio)."
       options:
         - Tech
         - Rolês
+        - Blocos
     validations:
       required: true
   - type: dropdown

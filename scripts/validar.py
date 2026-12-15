@@ -278,6 +278,7 @@ def caminhos_cidade(cidade_id: str | None = None, root: Path | None = None) -> d
         "dir": pasta,
         "events": pasta / "events.json",
         "roles": pasta / "roles.json",
+        "blocos": pasta / "blocos.json",
         "descartados": pasta / "descartados.json",
         "fixos": pasta / "roles_fixos.json",
     }
@@ -291,8 +292,10 @@ RIO = FUSO
 REQUIRED = ["id", "title", "start", "format", "cost", "registration", "url", "tags"]
 DESCARTADOS = dir_cidade(CIDADE["id"]) / "descartados.json"
 ROLES = dir_cidade(CIDADE["id"]) / "roles.json"
+BLOCOS = dir_cidade(CIDADE["id"]) / "blocos.json"
 FIXOS = dir_cidade(CIDADE["id"]) / "roles_fixos.json"
 TAGS_ROLES = ROOT / "data" / "tags_roles.json"
+TAGS_BLOCOS = ROOT / "data" / "tags_blocos.json"
 
 
 _FRAGMENTO_SHOW = re.compile(r"show-[a-z0-9]+(?:-[a-z0-9]+)*")
@@ -795,12 +798,23 @@ def erro_rrule(rrule: str) -> str | None:
     return None
 
 
-def _vocab_roles(root: Path | None = None) -> tuple[set[str], set[str]]:
-    caminho = (root / "data" / "tags_roles.json") if root else TAGS_ROLES
+def _vocab_tags_arquivo(caminho: Path) -> tuple[set[str], set[str]]:
     dados = json.loads(caminho.read_text(encoding="utf-8"))
     tags = set(dados.get("tags") or {})
     categorias = {c.get("id") for c in dados.get("categories") or [] if isinstance(c, dict)}
     return tags, categorias
+
+
+def _vocab_roles(root: Path | None = None) -> tuple[set[str], set[str]]:
+    caminho = (root / "data" / "tags_roles.json") if root else TAGS_ROLES
+    return _vocab_tags_arquivo(caminho)
+
+
+def _vocab_blocos(root: Path | None = None) -> tuple[set[str], set[str]]:
+    caminho = (root / "data" / "tags_blocos.json") if root else TAGS_BLOCOS
+    if not caminho.exists():
+        return set(), set()
+    return _vocab_tags_arquivo(caminho)
 
 
 def erros_extras_roles(eventos: list, categorias: set[str], fuso: ZoneInfo | None = None) -> list[str]:
@@ -1587,7 +1601,7 @@ def validar_cidade(
     caminhos = caminhos_cidade(cid, root)
     errs: list[str] = []
     prefixo = f"data/{cid}"
-    contagem = {"tech": 0, "roles": 0, "fixos": 0}
+    contagem = {"tech": 0, "roles": 0, "blocos": 0, "fixos": 0}
 
     bruto_desc = ler_descartados(caminhos["descartados"])
     if isinstance(bruto_desc, str):
@@ -1612,6 +1626,18 @@ def validar_cidade(
             errs.extend(f"{prefixo}/roles.json: {e}" for e in erros_extras_roles(roles["events"], categorias, fuso))
     elif cid == "rio":
         errs.append(f"{prefixo}/roles.json: arquivo ausente")
+
+    if caminhos["blocos"].exists():
+        # caminhos["dir"] = data/<cid> → parents[1] = raiz do repo
+        vocab_blocos, cats_blocos = _vocab_blocos(caminhos["dir"].parents[1])
+        blocos = json.loads(caminhos["blocos"].read_text(encoding="utf-8"))
+        contagem["blocos"] = len(blocos.get("events") or []) if isinstance(blocos, dict) else 0
+        errs.extend(f"{prefixo}/blocos.json: {e}" for e in check(blocos, vocab_blocos, descartadas))
+        if isinstance(blocos.get("events"), list) and cats_blocos:
+            errs.extend(
+                f"{prefixo}/blocos.json: {e}"
+                for e in erros_extras_roles(blocos["events"], cats_blocos, fuso)
+            )
 
     if caminhos["fixos"].exists():
         fixos = json.loads(caminhos["fixos"].read_text(encoding="utf-8"))
@@ -1643,12 +1669,12 @@ def main(root: Path | None = None) -> int:
         ativas = [c for c in cidades_todas if c["ativo"]]
     vocab = set(json.loads((base / "data" / "tags.json").read_text(encoding="utf-8"))["tags"])
     vocab_roles, categorias = _vocab_roles(base)
-    totais = {"tech": 0, "roles": 0, "fixos": 0}
+    totais = {"tech": 0, "roles": 0, "blocos": 0, "fixos": 0}
     for cidade in ativas:
         c_errs, c_totais = validar_cidade(cidade, vocab, vocab_roles, categorias, base)
         errs.extend(c_errs)
         for k in totais:
-            totais[k] += c_totais[k]
+            totais[k] += c_totais.get(k, 0)
     cidades_validas = {c["id"] for c in cidades_todas}
     if cidades_validas:
         errs.extend(erros_arquivo_fontes(base / "fontes.json", cidades_validas))
@@ -1658,7 +1684,10 @@ def main(root: Path | None = None) -> int:
         print("❌ a agenda tem problemas:")
         print("\n".join(f"  - {e}" for e in errs))
         return 1
-    print(f"✅ {totais['tech']} eventos de tech, {totais['roles']} rolês e {totais['fixos']} fixos válidos.")
+    print(
+        f"✅ {totais['tech']} eventos de tech, {totais['roles']} rolês, "
+        f"{totais['blocos']} blocos e {totais['fixos']} fixos válidos."
+    )
     return 0
 
 

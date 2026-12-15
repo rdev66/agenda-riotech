@@ -32,8 +32,9 @@ ROOT = Path(__file__).resolve().parents[1]
 DESTINOS = {
     "tech": ROOT / "data" / validar.CIDADE["id"] / "events.json",
     "roles": ROOT / "data" / validar.CIDADE["id"] / "roles.json",
+    "blocos": ROOT / "data" / validar.CIDADE["id"] / "blocos.json",
 }
-NOMES = {"tech": "Tech", "roles": "Rolês"}
+NOMES = {"tech": "Tech", "roles": "Rolês", "blocos": "Blocos"}
 MODELO = "claude-haiku-5-5"
 ANTHROPIC_URL = "https://api.anthropic.com/v1/messages"
 ANTHROPIC_VERSION = "2026-10-21"
@@ -207,6 +208,9 @@ def destinos_ativos(root: Path | None = None) -> list[tuple[str, str, Path]]:
         cid = cidade["id"]
         saida.append((cid, "tech", base / "data" / cid / "events.json"))
         saida.append((cid, "roles", base / "data" / cid / "roles.json"))
+        blocos = base / "data" / cid / "blocos.json"
+        if blocos.exists():
+            saida.append((cid, "blocos", blocos))
     return saida
 
 
@@ -281,7 +285,7 @@ def rodar(agendas: list[str], hoje: dt.date, chamar, destinos: dict[str, Path] |
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--agenda", choices=["tech", "roles"], help="só uma agenda; sem isto, Tech e Rolês")
+    ap.add_argument("--agenda", choices=["tech", "roles", "blocos"], help="só uma agenda; sem isto, Tech, Rolês e Blocos")
     ap.add_argument("--dry-run", action="store_true", help="não grava o JSON")
     args = ap.parse_args(argv)
     if not (os.environ.get("ANTHROPIC_API_KEY") or "").strip():
@@ -289,7 +293,7 @@ def main(argv=None) -> int:
         print("tokens: entrada 0 · saída 0")
         return 0
     hoje = dt.datetime.now(importar.RIO).date()
-    agendas = [args.agenda] if args.agenda else ["tech", "roles"]
+    agendas = [args.agenda] if args.agenda else ["tech", "roles", "blocos"]
     print(rodar(agendas, hoje, chamar_modelo, gravar=not args.dry_run))
     return 0
 

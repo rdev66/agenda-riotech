@@ -6,7 +6,7 @@ Eventos de tecnologia no Rio: software, IA, ciência, biotech, energia, hardware
 
 ## Como funciona
 
-- **O site** é um `index.html` estático, sem framework e sem build. A aba Tech lê `data/<cidade>/events.json` e `data/tags.json`. A aba Rolês lê `data/<cidade>/roles.json`, `data/tags_roles.json` e `data/<cidade>/roles_fixos.json` só quando abre. As cidades ficam em `config.json`.
+- **O site** é um `index.html` estático, sem framework e sem build. A aba Tech lê `data/<cidade>/events.json` e `data/tags.json`. A aba Rolês lê `data/<cidade>/roles.json`, `data/tags_roles.json` e `data/<cidade>/roles_fixos.json` só quando abre. A aba Blocos (Carnaval de Rua) aparece só se a cidade tiver `data/<cidade>/blocos.json` e lê também `data/tags_blocos.json`. As cidades ficam em `config.json`.
 - **Os dados** ficam em JSON, um evento por objeto. Todo PR passa pelo `scripts/validar.py` e pelos testes.
 - **O importador** (`scripts/importar.py`, só biblioteca padrão do Python):
   - lê páginas de evento (Luma, Meetup, Sympla, Even3, Eventbrite) pelos dados estruturados `schema.org/Event`;
@@ -25,6 +25,10 @@ Eventos de tecnologia no Rio: software, IA, ciência, biotech, energia, hardware
 ## Agenda Rolês
 
 A mesma página tem uma segunda agenda, **Rolês**: festas, rodas, cinema especial, comunidades, cultura e rolê ao ar livre. A aba fica embaixo do título. `#roles` abre Rolês; sem hash, a última aba escolhida (ou Tech).
+
+## Agenda Blocos
+
+No Rio há uma terceira agenda, **Blocos** (Carnaval de Rua): concentração por dia e por zona (Centro, Zona Sul, Zona Norte, Zona Oeste). Dados em `data/rio/blocos.json` e tags em `data/tags_blocos.json`. `#blocos` abre a aba. A fonte `riotur:blocos` em `fontes_roles.json` grava aí (`--agenda blocos`); fica `"ativo": false` até sair o calendário oficial em carnavalderua.rio. O parser (`scripts/riotur_blocos.py`) cobre o formato das listas oficiais 2026 e JSON se a API pública voltar. Ensaios técnicos do Sambódromo não entram.
 
 Os dados são `data/<cidade>/roles.json`. Os encontros que se repetem toda semana ou todo mês ficam em `data/<cidade>/roles_fixos.json`, com a regra e o link que confirma. A página monta as próximas 4 semanas e marca o cartão com «Fixo · confira antes».
 

@@ -1,6 +1,16 @@
 {
-  "_leia": "Fontes da agenda Rolês. O importador lê iCal ou schema.org/Event em JSON-LD. Exceções de HTML, só para fatos: «artigo_agenda» (turnês internacionais, segunda-feira; «frequencia»: «semanal») e «sesc» (programação do Sesc RJ pelo ajax que o próprio site usa, todo dia). «ativo»: false fica de fora. Sem Instagram, Facebook ou WhatsApp de terceiros.",
+  "_leia": "Fontes da agenda Rolês e da agenda Blocos. O importador lê iCal ou schema.org/Event em JSON-LD. Exceções de HTML, só para fatos: «artigo_agenda» (turnês internacionais, segunda-feira; «frequencia»: «semanal»), «sesc» (programação do Sesc RJ pelo ajax que o próprio site usa, todo dia) e «riotur_blocos» (Carnaval de Rua → data/<cidade>/blocos.json). «ativo»: false fica de fora. Sem Instagram, Facebook ou WhatsApp de terceiros.",
   "fontes": [
+    {
+      "id": "riotur:blocos",
+      "nome": "Riotur · Carnaval de Rua (blocos)",
+      "cidade": "rio",
+      "tipo": "riotur_blocos",
+      "url": "https://www.carnavalderua.rio/",
+      "ativo": false,
+      "metodo": "html",
+      "nota": "Fonte oficial da Prefeitura/Riotur: site carnavalderua.rio e app Blocos do Rio (mesma programação). Em 15/12/2026 o site 2027 estava «em construção» sem API JSON pública; robots.txt não bloqueia (Allow comentado). Sem página de termos que proíba leitura automática. Não usar carnavalrio.eu (guia de terceiros com reserva TDM). O parser (scripts/riotur_blocos.py) lê o formato das listas oficiais 2026 (editoriais riotur.rio «SERVIÇO – PROGRAMAÇÃO» e JSON se a API voltar). Ensaios técnicos do Sambódromo ficam de fora. Ativar em janeiro/2027 quando sair o calendário: «ativo»: true e, se a URL da grade mudar, atualizar «url». Rodar: python3 scripts/importar.py --agenda blocos --fontes fontes_roles.json"
+    },
     {
       "id": "ra",
       "nome": "Resident Advisor (Rio)",

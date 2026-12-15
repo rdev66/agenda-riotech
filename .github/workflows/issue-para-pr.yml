@@ -42,3 +42,4 @@ jobs:
           add-paths: |
             data/*/events.json
             data/*/roles.json
+            data/*/blocos.json

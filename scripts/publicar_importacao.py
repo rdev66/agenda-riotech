@@ -37,11 +37,11 @@ ROOT = Path(__file__).resolve().parents[1]
 RIO = ZoneInfo("America/Sao_Paulo")
 BOT_EMAIL = "41898282+github-actions[bot]@users.noreply.github.com"
 BOT_NOME = "github-actions[bot]"
-PERMITIDO_RE = re.compile(r"^data/[a-z0-9]+(?:-[a-z0-9]+)*/(events|roles)\.json$")
+PERMITIDO_RE = re.compile(r"^data/[a-z0-9]+(?:-[a-z0-9]+)*/(events|roles|blocos)\.json$")
 PERMITIDOS = frozenset(
     f"data/{c['id']}/{arq}"
     for c in validar.cidades_ativas()
-    for arq in ("events.json", "roles.json")
+    for arq in ("events.json", "roles.json", "blocos.json")
 )
 TENTATIVAS = 3
 
@@ -76,6 +76,8 @@ def montar_relatorio(blocos: list[tuple[str, str]], erro: str | None) -> str:
 
 
 def slug_e_rotulo(agendas: list[str]) -> tuple[str, str]:
+    if agendas == ["tech", "roles", "blocos"]:
+        return "tech-e-roles-e-blocos", "tech, rolês e blocos"
     if agendas == ["tech", "roles"]:
         return "tech-e-roles", "tech e rolês"
     if len(agendas) == 1:
@@ -140,6 +142,16 @@ def planos(fluxo: str) -> list[Plano]:
                     (py, "scripts/resumir.py", "--agenda", "roles"),
                 ),
                 "relatorio-roles.md",
+            ),
+            Plano(
+                "blocos",
+                _arquivos_ativas(("blocos.json",)),
+                (
+                    (py, "scripts/importar.py", "--agenda", "blocos", "--fontes", "fontes_roles.json",
+                     "--relatorio", "relatorio-blocos.md"),
+                    (py, "scripts/resumir.py", "--agenda", "blocos"),
+                ),
+                "relatorio-blocos.md",
             ),
         ]
     if fluxo == "correio":

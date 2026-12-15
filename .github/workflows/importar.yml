@@ -54,6 +54,7 @@ jobs:
           add-paths: |
             data/*/events.json
             data/*/roles.json
+            data/*/blocos.json
           labels: importacao-automatica
       - name: A main não mudou
         if: success() && steps.publicar.outputs.revisar == 'true'

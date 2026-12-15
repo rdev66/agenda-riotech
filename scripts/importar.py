@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Importa eventos para data/events.json ou data/roles.json.
+"""Importa eventos para data/events.json, data/roles.json ou data/blocos.json.
 
 Fontes:
-  --agenda tech|roles  tech grava data/events.json; roles grava data/roles.json
+  --agenda tech|roles|blocos  tech → events.json; roles → roles.json; blocos → blocos.json
   --url URL            uma página de evento (Luma, Meetup, Sympla, Even3, Eventbrite…)
   --whatsapp ARQUIVO   exportação do chat do WhatsApp (_chat.txt): só os links de eventos são lidos
   --fontes fontes.json calendários iCal e páginas listadas no repositório
@@ -10,8 +10,9 @@ Fontes:
 Na agenda Rolês cada fonte precisa passar em robots.txt e, se for página, no ToS.
 Entra iCal ou schema.org/Event em JSON-LD. Exceções de HTML, só para fatos:
 «artigo_agenda» (turnês internacionais, uma vez por semana, segunda-feira,
-«frequencia»: «semanal») e «sesc» (programação do Sesc RJ pelo ajax que o
-próprio site usa, todo dia). Sem Instagram, Facebook ou WhatsApp de terceiros.
+«frequencia»: «semanal»), «sesc» (programação do Sesc RJ pelo ajax que o
+próprio site usa, todo dia) e «riotur_blocos» (Carnaval de Rua / carnavalderua.rio,
+grava em blocos.json). Sem Instagram, Facebook ou WhatsApp de terceiros.
 
 Regras:
   - Nunca sobrescreve um campo já preenchido à mão: só completa campos vazios.
@@ -67,6 +68,7 @@ import urllib.request
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+import riotur_blocos
 import sesc
 import validar
 
@@ -76,6 +78,34 @@ TAGS = ROOT / "data" / "tags.json"
 RIO = validar.FUSO
 NOME_CIDADE = validar.CIDADE["nome"]
 UA = "Mozilla/5.0 (compatible; AgendaRioTech/1.0; +https://github.com)"
+
+
+def _arquivo_agenda(agenda: str, cidade_id: str, root: Path | None = None) -> Path:
+    """Caminho do JSON da agenda nesta cidade."""
+    pasta = (root or ROOT) / "data" / cidade_id
+    if agenda == "roles":
+        return pasta / "roles.json"
+    if agenda == "blocos":
+        return pasta / "blocos.json"
+    return pasta / "events.json"
+
+
+def _outras_listas(pasta: Path, agenda: str) -> list[dict]:
+    """Eventos das outras agendas da mesma cidade (dedup cruzado)."""
+    nomes = {
+        "tech": ("roles.json", "blocos.json"),
+        "roles": ("events.json", "blocos.json"),
+        "blocos": ("events.json", "roles.json"),
+    }
+    outra: list[dict] = []
+    for nome in nomes.get(agenda, ()):
+        caminho = pasta / nome
+        if not caminho.exists():
+            continue
+        bruto = json.loads(caminho.read_text(encoding="utf-8"))
+        if isinstance(bruto, dict) and isinstance(bruto.get("events"), list):
+            outra.extend(ev for ev in bruto["events"] if isinstance(ev, dict))
+    return outra
 
 EVENT_HOSTS = re.compile(
     r"(luma\.com|lu\.ma|meetup\.com|sympla\.com\.br|even3\.com\.br|doity\.com\.br|eventbrite\.[a-z.]+|"
@@ -788,6 +818,8 @@ def fonte_aceitavel(fonte: dict, robots: str, corpo: str, termos: str | None = N
         return False, "a resposta não é um iCal"
     if tipo == "sesc":
         return True, "programação do Sesc"
+    if tipo == "riotur_blocos":
+        return True, "lista oficial de blocos"
     if jsonld_events(corpo or ""):
         return True, "JSON-LD"
     if re.search(r"text/calendar|\.ics\b|api\.lu\.ma/ics", corpo or "", re.I):
@@ -2597,7 +2629,17 @@ def merge(existing: list[dict], new: dict, today: dt.date, descartadas: set[str]
     if not historico and fim < today:
         return "passado"
     for e in existing:
-        if agenda == "roles" and (mesmo_role(new, e) or mesmo_agendacultural(new, e)):
+        if agenda in ("roles", "blocos") and mesmo_role(new, e):
+            mudou = _juntar_urls(e, new)
+            mudou = _completar_campos(e, new) or mudou
+            if agenda == "roles":
+                mudou = aplicar_agendacultural(e) or mudou
+                mudou = _herdar_custo_agendacultural(e, new) or mudou
+            mudou = _aplicar_origem(e, new, today.isoformat()) or mudou
+            if agenda == "roles":
+                mudou = aplicar_tamanho_recinto(e, cid_obj) or mudou
+            return "completado" if mudou else "igual"
+        if agenda == "roles" and mesmo_agendacultural(new, e):
             mudou = _juntar_urls(e, new)
             mudou = _completar_campos(e, new) or mudou
             mudou = aplicar_agendacultural(e) or mudou
@@ -2635,6 +2677,14 @@ def merge(existing: list[dict], new: dict, today: dt.date, descartadas: set[str]
 
     if any(_chave_bate(new, item) for item in (outra or [])):
         return "já na outra agenda"
+    # Blocos: mesmo título+hora+lugar na Tech/Rolês (ensaios etc.) não entram de novo.
+    if agenda == "blocos" and any(mesmo_role(new, item) for item in (outra or [])):
+        return "já na outra agenda"
+    if agenda == "blocos" and riotur_blocos.e_nao_bloco(
+        str(new.get("title") or ""),
+        str(new.get("venue") or new.get("address") or ""),
+    ):
+        return "não é bloco (ensaio/Sapucaí)"
     if not historico and (new.get("city") or "") and not casa_cidade(new.get("city"), cid_obj):
         return "fora do Rio" if cid_obj["id"] == "rio" else f"fora de {cid_obj['sigla']}"
     new = dict(new)
@@ -2661,7 +2711,12 @@ def agenda_e_categoria(corpo: str) -> tuple[str, str | None]:
     for achou in re.finditer(r"###\s*([^\n]+)\n+([^\n]+)", corpo or ""):
         campos[_sem_acento(achou.group(1)).strip()] = achou.group(2).strip()
     agenda_txt = _sem_acento(campos.get("agenda", ""))
-    agenda = "roles" if re.search(r"\brol", agenda_txt) or "social" in agenda_txt else "tech"
+    if re.search(r"\bbloc", agenda_txt):
+        agenda = "blocos"
+    elif re.search(r"\brol", agenda_txt) or "social" in agenda_txt:
+        agenda = "roles"
+    else:
+        agenda = "tech"
     cat_txt = _sem_acento(campos.get("categoria", ""))
     mapa = {
         "festas": "festas",
@@ -3486,6 +3541,33 @@ def mesmo_show_internacional(new: dict, e: dict) -> bool:
     return ini_a <= fim_b and ini_b <= fim_a
 
 
+def coletar_riotur_blocos(fonte: dict, cidade: dict, hoje: dt.date) -> tuple[list[dict], list[str]]:
+    """Lê a lista oficial de blocos (carnavalderua.rio ou editorial Riotur)."""
+    nome = fonte.get("nome") or fonte.get("id") or "Riotur blocos"
+    url = str(fonte.get("url") or "")
+    host = _host(url)
+    if not (
+        host.endswith("carnavalderua.rio")
+        or host.endswith("riotur.rio")
+        or host.endswith("carnaval.rio")
+    ):
+        return [], [f"⚠️ Fonte «{nome}»: URL fora de carnavalderua.rio / riotur.rio"]
+    corpo, motivo = ler_permitido(url)
+    if motivo:
+        return [], [f"⚠️ Fonte «{nome}»: {motivo}"]
+    texto = corpo or ""
+    if "em construção" in _sem_acento(texto) and "programacao" not in _sem_acento(texto):
+        return [], [
+            f"⚠️ Fonte «{nome}»: site ainda em construção (sem programação publicada)"
+        ]
+    lidos = riotur_blocos.eventos_da_pagina(texto, url, hoje=hoje)
+    if not lidos:
+        return [], [f"⚠️ Fonte «{nome}»: nenhum bloco encontrado na página"]
+    for ev in lidos:
+        ev["city"] = cidade.get("nome") or ev.get("city") or "Rio de Janeiro"
+    return lidos, [f"Riotur blocos: {len(lidos)} desfiles lidos."]
+
+
 def coletar_sesc(fonte: dict, cidade: dict, hoje: dt.date) -> tuple[list[dict], list[str]]:
     """Lê a programação do Sesc se o robots.txt deixar o ajax que a página usa."""
     nome = fonte.get("nome") or fonte.get("id") or "Sesc"
@@ -3588,7 +3670,7 @@ def _importar_para_cidade(
     fuso = ZoneInfo(str(cidade["timezone"]))
     today = dt.datetime.now(fuso).date()
     pasta = ROOT / "data" / cid
-    destino = pasta / ("roles.json" if agenda == "roles" else "events.json")
+    destino = _arquivo_agenda(agenda, cid)
     if destino.exists():
         data = json.loads(destino.read_text(encoding="utf-8"))
     else:
@@ -3618,12 +3700,7 @@ def _importar_para_cidade(
     report: list[str] = list(report_prefix)
     descartadas = validar.chaves_descartadas(pasta / "descartados.json")
     bloqueadas = chaves_bloqueadas(descartadas)
-    outro = pasta / ("events.json" if agenda == "roles" else "roles.json")
-    outra: list[dict] = []
-    if outro.exists():
-        bruto_outro = json.loads(outro.read_text(encoding="utf-8"))
-        if isinstance(bruto_outro, dict) and isinstance(bruto_outro.get("events"), list):
-            outra = bruto_outro["events"]
+    outra = _outras_listas(pasta, agenda)
     por_fonte: dict[str, int] = {}
 
     candidates: list[tuple[str, dict | None, str | None]] = []
@@ -3635,7 +3712,18 @@ def _importar_para_cidade(
             candidates.append((u, None, "descartado"))
             continue
         try:
-            if agenda == "roles":
+            if agenda == "blocos":
+                corpo_pagina, motivo = ler_permitido(u)
+                if motivo:
+                    candidates.append((u, None, motivo))
+                    continue
+                lista = riotur_blocos.eventos_da_pagina(corpo_pagina or "", u, hoje=today)
+                if not lista:
+                    candidates.append((u, None, "sem blocos na página"))
+                    continue
+                for ev in lista:
+                    candidates.append((ev.get("url") or u, ev, None))
+            elif agenda == "roles":
                 corpo_pagina, motivo = ler_permitido(u)
                 if motivo:
                     candidates.append((u, None, motivo))
@@ -3659,7 +3747,18 @@ def _importar_para_cidade(
         try:
             if parar_luma and _e_luma(f.get("url")):
                 continue
+            if agenda == "blocos":
+                if f.get("tipo") != "riotur_blocos":
+                    continue
+                lidos, avisos = coletar_riotur_blocos(f, cidade, today)
+                report.extend(avisos)
+                for ev in lidos:
+                    _marcar_fonte(ev, f)
+                    candidates.append((ev.get("url") or f["url"], ev, None))
+                continue
             if agenda == "roles":
+                if f.get("tipo") == "riotur_blocos":
+                    continue
                 if f.get("tipo") == "sesc":
                     lidos, avisos = coletar_sesc(f, cidade, today)
                     report.extend(avisos)
@@ -3882,7 +3981,7 @@ def _importar_para_cidade(
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--agenda", choices=["tech", "roles"], help="tech (padrão) ou roles")
+    ap.add_argument("--agenda", choices=["tech", "roles", "blocos"], help="tech (padrão), roles ou blocos")
     ap.add_argument("--cidade", help="id da cidade (ex.: rio). Sem isso, processa as cidades ativas das fontes.")
     ap.add_argument("--url", action="append", default=[])
     ap.add_argument("--whatsapp", type=Path)
@@ -3939,6 +4038,11 @@ def main(argv=None) -> int:
     if args.fontes:
         for f in json.loads(args.fontes.read_text(encoding="utf-8")).get("fontes", []):
             if f.get("ativo") is False or f.get("tipo") == "manual":
+                continue
+            tipo_fonte = str(f.get("tipo") or "")
+            if agenda == "blocos" and tipo_fonte != "riotur_blocos":
+                continue
+            if agenda != "blocos" and tipo_fonte == "riotur_blocos":
                 continue
             if not fonte_na_vez(f, hoje_fontes, args.todas_frequencias):
                 continue
