@@ -7,7 +7,7 @@
       "cidade": "rio",
       "tipo": "riotur_blocos",
       "url": "https://www.carnavalderua.rio/",
-      "ativo": false,
+      "ativo": true,
       "metodo": "html",
       "nota": "Fonte oficial da Prefeitura/Riotur: site carnavalderua.rio e app Blocos do Rio (mesma programação). Em 15/12/2026 o site 2027 estava «em construção» sem API JSON pública; robots.txt não bloqueia (Allow comentado). Sem página de termos que proíba leitura automática. Não usar carnavalrio.eu (guia de terceiros com reserva TDM). O parser (scripts/riotur_blocos.py) lê o formato das listas oficiais 2026 (editoriais riotur.rio «SERVIÇO – PROGRAMAÇÃO» e JSON se a API voltar). Ensaios técnicos do Sambódromo ficam de fora. Ativar em janeiro/2027 quando sair o calendário: «ativo»: true e, se a URL da grade mudar, atualizar «url». Rodar: python3 scripts/importar.py --agenda blocos --fontes fontes_roles.json"
     },
