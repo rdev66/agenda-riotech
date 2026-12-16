@@ -42,9 +42,13 @@
       document.head.appendChild(preload);
     }
     var hash = (location.hash || "").replace(/^#/, "").toLowerCase();
-    var agenda = hash === "roles" ? "roles" : (hash ? "tech" : (localStorage.getItem("riotech.agenda") === "roles" ? "roles" : "tech"));
+    var salvaAgenda = localStorage.getItem("riotech.agenda");
+    var agenda = hash === "roles" || hash === "blocos" ? hash
+      : (hash ? "tech" : (salvaAgenda === "roles" || salvaAgenda === "blocos" ? salvaAgenda : "tech"));
     if (agenda === "roles") document.title = "Rolês · Agenda Tech";
-    var key = agenda === "roles" ? "agenda-feedback-roles" : "agenda-feedback-tech";
+    if (agenda === "blocos") document.title = "Blocos · Agenda Tech";
+    var key = agenda === "roles" ? "agenda-feedback-roles"
+      : (agenda === "blocos" ? "agenda-feedback-blocos" : "agenda-feedback-tech");
     var raw = localStorage.getItem(key);
     if (!raw && agenda === "tech") raw = localStorage.getItem("agenda-feedback");
     if (!raw) return;
@@ -622,6 +626,7 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
     <div class="agendas" role="tablist" id="agendas" aria-label="Agendas">
       <button type="button" role="tab" id="tab-tech" data-agenda="tech" aria-controls="painel" aria-selected="true" tabindex="0">Tech</button>
       <button type="button" role="tab" id="tab-roles" data-agenda="roles" aria-controls="painel" aria-selected="false" tabindex="-1">Rolês</button>
+      <button type="button" role="tab" id="tab-blocos" data-agenda="blocos" aria-controls="painel" aria-selected="false" tabindex="-1" hidden>Blocos</button>
     </div>
   </div>
   <section class="feedback" id="feedback" aria-labelledby="feedback-q">
@@ -896,6 +901,41 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
         fbAsk: "¿Cómo los rolês te están sirviendo?",
         fbIa: "Más rolês de comunidade", fbWa: "Aviso no WhatsApp", fbBairro: "Filtro por barrio", fbGratis: "Rolês de graça"
       }
+    },
+    blocos: {
+      pt: {
+        kicker: "{cidade} · Blocos", title: "Blocos · Agenda {sigla} Tech",
+        tagline: "Carnaval de Rua em {cidade}: concentração por dia e por zona. Confira sempre a página oficial.",
+        search: "Buscar bloco, bairro ou zona", what: "Que bloco?",
+        addTitle: "Tem um bloco?", addBody: "Manda o link ou a referência oficial (Riotur / carnavalderua.rio).",
+        suggest: "Sugerir bloco ↗", addIssue: "Sugerir pelo GitHub",
+        sources: "Confira sempre a programação oficial: horário e ponto de concentração mudam.",
+        noteRoles: "Confira sempre a programação oficial: horário e ponto de concentração mudam.",
+        fbAsk: "Como os blocos estão te servindo?",
+        fbIa: "Mais megablocos", fbWa: "Aviso no WhatsApp", fbBairro: "Filtro por zona", fbGratis: "Só de graça"
+      },
+      en: {
+        kicker: "{cidade} · Blocos", title: "Blocos · Agenda {sigla} Tech",
+        tagline: "Street Carnival in {cidade}: concentration by day and zone. Always check the official page.",
+        search: "Search a bloco, neighborhood or zone", what: "Which bloco?",
+        addTitle: "Got a bloco?", addBody: "Send the official Riotur / carnavalderua.rio reference.",
+        suggest: "Suggest a bloco ↗", addIssue: "Suggest on GitHub",
+        sources: "Always check the official schedule: time and meeting point change.",
+        noteRoles: "Always check the official schedule: time and meeting point change.",
+        fbAsk: "How useful is the blocos agenda?",
+        fbIa: "More megablocos", fbWa: "WhatsApp alerts", fbBairro: "Filter by zone", fbGratis: "Free only"
+      },
+      pn: {
+        kicker: "{cidade} · Blocos", title: "Blocos · Agenda {sigla} Tech",
+        tagline: "Carnaval de Rua en {cidade}: concentración por día y por zona. Chequeá siempre la oficial.",
+        search: "Buscá bloco, barrio o zona", what: "¿Qué bloco?",
+        addTitle: "¿Tenés un bloco?", addBody: "Mandá el link o la referencia oficial (Riotur / carnavalderua.rio).",
+        suggest: "Sugerí un bloco ↗", addIssue: "Sugerí por GitHub",
+        sources: "Chequeá siempre la programación oficial: horário y punto de concentración mudan.",
+        noteRoles: "Chequeá siempre la programación oficial: horário y punto de concentración mudan.",
+        fbAsk: "¿Cómo los blocos te están sirviendo?",
+        fbIa: "Más megablocos", fbWa: "Aviso no WhatsApp", fbBairro: "Filtro por zona", fbGratis: "Só de graça"
+      }
     }
   };
 
@@ -905,12 +945,14 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
     "jogos-tabuleiro": "GG", "nerd-geek": "GG", leitura: "Aa", exposicoes: "▣", palestras: "Mic", corrida: "→", trilha: "↗", volei: "●",
     web3: "W3", games: "GG", design: "Aa", produto: "PM", startups: "↗", investimento: "$", founders: "↗",
     empreendedorismo: "↗", inovacao: "✦", networking: "Oi", conferencia: "Mic", meetup: "Oi", workshop: "Lab",
-    hackathon: "#", palestra: "Mic", carreira: "CV", educacao: "Edu", comunidade: "Oi", "impacto-social": "♥", diversidade: "♥", "open-source": "OS" };
+    hackathon: "#", palestra: "Mic", carreira: "CV", educacao: "Edu", comunidade: "Oi", "impacto-social": "♥", diversidade: "♥", "open-source": "OS",
+    bloco: "♪", megabloco: "♪", infantil: "♪", "de-graca": "★" };
 
   // weekOn começa ligado: a primeira pintura já é o clique no dia de hoje.
   // Eventos com mais de 7 dias saem da lista do dia antes de qualquer clique.
   var state = { lang: "pt", agenda: "tech", q: "", intents: {}, free: false, past: false, tag: null, weekStart: null, weekOn: true, hoje: false, fds: false, ingles: false, tamanhos: {}, zonas: {}, countedPath: "" };
-  var filtros = { tech: null, roles: null };
+  var filtros = { tech: null, roles: null, blocos: null };
+  var cidadesComBlocos = {};
   var bundles = {};
   var DATA = { events: [], updated: null };
   var TAGS = { tags: {}, intents: [] };
@@ -927,9 +969,11 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
     if (!gc || !gc.count || trackingOff()) return;
     gc.count({ path: path, title: title, event: true });
   }
+  function agendaSocial() { return state.agenda === "roles" || state.agenda === "blocos"; }
   function countPage() {
     var base = CIDADE && CIDADE.id && CIDADE.id !== "rio" ? "/" + CIDADE.id : "";
-    var path = state.agenda === "roles" ? base + "/roles" : (base || "/");
+    var path = state.agenda === "roles" ? base + "/roles"
+      : (state.agenda === "blocos" ? base + "/blocos" : (base || "/"));
     var title = document.title;
     if (state.countedPath === path) return;
     var tries = 0;
@@ -978,7 +1022,11 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
     }
     return v;
   }
-  function agendaValor() { return state.agenda === "roles" ? "social" : "tech"; }
+  function agendaValor() {
+    if (state.agenda === "roles") return "social";
+    if (state.agenda === "blocos") return "blocos";
+    return "tech";
+  }
   function el(tag, attrs, kids) {
     var n = document.createElement(tag);
     if (attrs) for (var a in attrs) {
@@ -1019,7 +1067,7 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
   // Festa que termina na madrugada seguinte marca só o dia em que começa.
   function displaySpan(e) {
     var s = spanYmd(e);
-    if (state.agenda === "roles" && e.end && String(e.end).length > 10 && s[1] === addDaysYmd(s[0], 1)) return [s[0], s[0]];
+    if (agendaSocial() && e.end && String(e.end).length > 10 && s[1] === addDaysYmd(s[0], 1)) return [s[0], s[0]];
     return s;
   }
   function overlaps(e, a, b) { var s = displaySpan(e); return s[0] <= b && s[1] >= a; }
@@ -1049,6 +1097,12 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
   }
   function zonaDe(e) {
     var zones = cityZones();
+    if (e.zona) {
+      var zid = String(e.zona).toLowerCase();
+      for (var zi = 0; zi < zones.length; zi++) {
+        if (zones[zi].id === zid) return zones[zi].id;
+      }
+    }
     var alvo = (e.bairro || "").toLowerCase();
     var i, j, nome;
     for (i = 0; i < zones.length; i++) {
@@ -1143,14 +1197,14 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
   function matches(e, now) {
     if (!state.past && parseEnd(e) < now) return false;
     if (state.free && e.cost.type !== "gratis") return false;
-    if (state.agenda === "roles") {
+    if (agendaSocial()) {
       var today = cityTodayYmd();
       if (state.hoje && !overlapsReal(e, today, today)) return false;
       if (state.fds) {
         var fds = weekendYmds();
         if (!overlapsReal(e, fds[0], fds[1])) return false;
       }
-      if (state.ingles && e.idioma !== "en" && e.idioma !== "multi" && (e.tags || []).indexOf("expats") < 0) return false;
+      if (state.agenda === "roles" && state.ingles && e.idioma !== "en" && e.idioma !== "multi" && (e.tags || []).indexOf("expats") < 0) return false;
       if (tamanhoAtivo() && !NIVEIS_TAMANHO.some(function (n) { return state.tamanhos[n] && (e.tags || []).indexOf(n) >= 0; })) return false;
       var zonasOn = Object.keys(state.zonas).filter(function (k) { return state.zonas[k]; });
       if (zonasOn.length && zonasOn.indexOf(zonaDe(e)) < 0) return false;
@@ -1306,7 +1360,7 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
     if (e.idioma === "en" || e.idioma === "multi") title.appendChild(el("span", { class: "badge lang", text: "EN" }));
     var tipo = state.agenda === "roles" ? tipoDoEvento(e) : null;
     if (tipo) title.appendChild(el("span", { class: "badge tipo", text: (t("tipos") || {})[tipo] || tipo }));
-    var nivel = state.agenda === "roles" ? nivelDoEvento(e) : null;
+    var nivel = agendaSocial() ? nivelDoEvento(e) : null;
     if (nivel) title.appendChild(el("span", { class: "badge " + nivel, text: tagLabel(nivel) }));
     var whereBits = [e.venue, e.address].filter(Boolean);
     if (e.bairro && whereBits.join(" ").toLowerCase().indexOf(String(e.bairro).toLowerCase()) < 0) whereBits.push(e.bairro);
@@ -1483,11 +1537,13 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
     var ul = document.getElementById("toggles");
     ul.replaceChildren();
     var items = [];
-    if (state.agenda === "roles") {
+    if (agendaSocial()) {
       items.push({ id: "t-hoje", text: t("hoje"), flip: function () { state.hoje = !state.hoje; } });
       items.push({ id: "t-fds", text: t("fds"), flip: function () { state.fds = !state.fds; } });
       items.push({ id: "t-free", text: t("free"), flip: function () { state.free = !state.free; } });
-      items.push({ id: "t-ingles", text: t("ingles"), flip: function () { state.ingles = !state.ingles; } });
+      if (state.agenda === "roles") {
+        items.push({ id: "t-ingles", text: t("ingles"), flip: function () { state.ingles = !state.ingles; } });
+      }
       items.push({ group: "tamanho", niveis: NIVEIS_TAMANHO });
       cityZones().forEach(function (z) {
         items.push({ id: "z-" + z.id, text: (z.label && (z.label[state.lang] || z.label.pt)) || z.id, flip: function () { state.zonas[z.id] = !state.zonas[z.id]; } });
@@ -1535,12 +1591,12 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
     var box = document.getElementById("cta-actions"); box.replaceChildren();
     if (REPO) {
       var base = REPO.replace(/\/$/, "");
-      var agendaNome = state.agenda === "roles" ? "Rolês" : "Tech";
+      var agendaNome = state.agenda === "roles" ? "Rolês" : (state.agenda === "blocos" ? "Blocos" : "Tech");
       var issue = base + "/issues/new?template=novo-evento.yml&agenda=" + encodeURIComponent(agendaNome);
       suggest.href = issue;
       suggest.hidden = false;
       box.appendChild(el("a", { class: "btn primary", href: issue, target: "_blank", rel: "noopener", text: t("addIssue") + " ↗", onclick: function () { track("cta/sugerir", "Sugerir evento"); } }));
-      var arquivo = "data/" + CIDADE.id + "/" + (state.agenda === "roles" ? "roles.json" : "events.json");
+      var arquivo = "data/" + CIDADE.id + "/" + (state.agenda === "roles" ? "roles.json" : (state.agenda === "blocos" ? "blocos.json" : "events.json"));
       box.appendChild(el("a", { class: "btn", href: base + "/blob/main/" + arquivo, target: "_blank", rel: "noopener", text: t("addPR") }));
     } else {
       suggest.hidden = true;
@@ -1592,7 +1648,7 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
     syncCityTitleAndMeta();
     var note = document.getElementById("agenda-note");
     if (note) {
-      note.hidden = state.agenda !== "roles";
+      note.hidden = !agendaSocial();
       note.textContent = t("noteRoles");
     }
     var tablist = document.getElementById("agendas");
@@ -1604,7 +1660,7 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
         new Intl.DateTimeFormat(activeLocale(), { timeZone: TZ, day: "numeric", month: "long", year: "numeric" }).format(d) + ".";
     }
     if (TAGS.categories && !TAGS.intents) TAGS.intents = TAGS.categories;
-    if (state.agenda === "roles" && TAGS.categories) TAGS.intents = TAGS.categories;
+    if (agendaSocial() && TAGS.categories) TAGS.intents = TAGS.categories;
     buildIntents(); buildToggles(); buildCta(); syncThemeButton(); render();
   }
 
@@ -1641,7 +1697,11 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
     if (!raw) return null;
     try { return JSON.parse(raw); } catch (e) { return null; }
   }
-  function fbKey() { return state.agenda === "roles" ? "agenda-feedback-roles" : "agenda-feedback-tech"; }
+  function fbKey() {
+    if (state.agenda === "roles") return "agenda-feedback-roles";
+    if (state.agenda === "blocos") return "agenda-feedback-blocos";
+    return "agenda-feedback-tech";
+  }
   function readProgress() {
     var o = readJson(fbKey());
     if ((!o || typeof o.resposta !== "string") && state.agenda === "tech") o = readJson("agenda-feedback");
@@ -1977,10 +2037,37 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
       DATA = { updated: b[0].updated, events: (b[0].events || []).concat(expandirFixos(b[2] || { events: [] })) };
       TAGS = b[1];
       TAGS.intents = TAGS.categories || [];
+    } else if (agenda === "blocos") {
+      DATA = b[0];
+      TAGS = b[1];
+      TAGS.intents = TAGS.categories || [];
     } else {
       DATA = b[0];
       TAGS = b[1];
     }
+  }
+  function hashDaAgenda(agenda) {
+    if (agenda === "roles") return "#roles";
+    if (agenda === "blocos") return "#blocos";
+    return "";
+  }
+  function syncBlocosTab(cid, done) {
+    var tab = document.getElementById("tab-blocos");
+    if (!tab) { if (done) done(false); return; }
+    if (Object.prototype.hasOwnProperty.call(cidadesComBlocos, cid)) {
+      tab.hidden = !cidadesComBlocos[cid];
+      if (done) done(!!cidadesComBlocos[cid]);
+      return;
+    }
+    fetch("data/" + cid + "/blocos.json", { cache: "no-cache" }).then(function (r) {
+      cidadesComBlocos[cid] = !!r.ok;
+      tab.hidden = !r.ok;
+      if (done) done(!!r.ok);
+    }).catch(function () {
+      cidadesComBlocos[cid] = false;
+      tab.hidden = true;
+      if (done) done(false);
+    });
   }
   function guardarFiltros() {
     filtros[state.agenda] = JSON.parse(JSON.stringify({
@@ -2009,22 +2096,23 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
   }
   function agendaInicial() {
     var h = (location.hash || "").replace(/^#/, "").toLowerCase();
-    if (h === "roles") return "roles";
-    if (h === "tech") return "tech";
+    if (h === "roles" || h === "blocos" || h === "tech") return h;
     if (!h) {
       var savedAgenda = load("riotech.agenda");
-      if (savedAgenda === "roles" || savedAgenda === "tech") return savedAgenda;
+      if (savedAgenda === "roles" || savedAgenda === "blocos" || savedAgenda === "tech") return savedAgenda;
     }
     return "tech";
   }
   function syncTabs() {
     document.querySelectorAll("#agendas [role=tab]").forEach(function (tab) {
+      if (tab.hidden) return;
       var on = tab.dataset.agenda === state.agenda;
       tab.setAttribute("aria-selected", on ? "true" : "false");
       tab.tabIndex = on ? 0 : -1;
     });
     var painel = document.getElementById("painel");
-    if (painel) painel.setAttribute("aria-labelledby", state.agenda === "roles" ? "tab-roles" : "tab-tech");
+    var tabId = state.agenda === "roles" ? "tab-roles" : (state.agenda === "blocos" ? "tab-blocos" : "tab-tech");
+    if (painel) painel.setAttribute("aria-labelledby", tabId);
   }
   function ensure(agenda, done) {
     var cid = CIDADE.id;
@@ -2039,6 +2127,18 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
         bundles[key] = res;
         done();
       }).catch(function () { done(true); });
+    } else if (agenda === "blocos") {
+      Promise.all([
+        fetchJson("data/" + cid + "/blocos.json"),
+        fetchJson("data/tags_blocos.json")
+      ]).then(function (res) {
+        cidadesComBlocos[cid] = true;
+        bundles[key] = res;
+        done();
+      }).catch(function () {
+        cidadesComBlocos[cid] = false;
+        done(true);
+      });
     } else {
       Promise.all([
         fetchJson("data/" + cid + "/events.json"),
@@ -2051,13 +2151,14 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
   }
   function selectAgenda(agenda, opts) {
     opts = opts || {};
-    if (agenda !== "roles") agenda = "tech";
+    if (agenda !== "roles" && agenda !== "blocos") agenda = "tech";
+    if (agenda === "blocos" && cidadesComBlocos[CIDADE.id] === false) agenda = "tech";
     var mudou = state.agenda !== agenda;
     if (mudou) guardarFiltros();
     state.agenda = agenda;
     store("riotech.agenda", agenda);
     if (!opts.fromHash) {
-      history.replaceState(null, "", location.pathname + location.search + (agenda === "roles" ? "#roles" : ""));
+      history.replaceState(null, "", location.pathname + location.search + hashDaAgenda(agenda));
     }
     syncTabs();
     syncFeedback();
@@ -2068,8 +2169,20 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
     ensure(agenda, function (err) {
       if (state.agenda !== pedidoAgenda || CIDADE.id !== pedidoCidade) return;
       if (err) {
+        if (pedidoAgenda === "blocos") {
+          cidadesComBlocos[pedidoCidade] = false;
+          var tab = document.getElementById("tab-blocos");
+          if (tab) tab.hidden = true;
+          if (state.agenda === "blocos") selectAgenda("tech", { fromHash: true });
+          return;
+        }
         list.replaceChildren(el("p", { class: "empty", text: t("loadErr") }));
         return;
+      }
+      if (pedidoAgenda === "blocos") {
+        cidadesComBlocos[pedidoCidade] = true;
+        var tabOk = document.getElementById("tab-blocos");
+        if (tabOk) tabOk.hidden = false;
       }
       aplicarBundle(agenda);
       if (mudou) restaurarFiltros(agenda);
@@ -2169,16 +2282,19 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
         var params = new URLSearchParams(location.search);
         params.set("cidade", next.id);
         var qs = params.toString();
-        history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + (state.agenda === "roles" ? "#roles" : ""));
+        history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + hashDaAgenda(state.agenda));
       } catch (e) {}
     }
     var savedLang = load("riotech.lang");
     state.lang = (savedLang && T[savedLang]) ? savedLang : langForCity(CIDADE);
     state.weekStart = null;
     state.zonas = {};
-    filtros = { tech: null, roles: null };
+    filtros = { tech: null, roles: null, blocos: null };
     syncCitySelector();
-    selectAgenda(state.agenda, { fromHash: true });
+    syncBlocosTab(next.id, function (tem) {
+      if (!tem && state.agenda === "blocos") state.agenda = "tech";
+      selectAgenda(state.agenda, { fromHash: true });
+    });
   }
 
   var citySelectEl = document.getElementById("city-select");
@@ -2188,23 +2304,26 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
     });
   }
 
-  document.querySelectorAll("#agendas [role=tab]").forEach(function (tab, i, all) {
+  document.querySelectorAll("#agendas [role=tab]").forEach(function (tab) {
     tab.addEventListener("click", function () { selectAgenda(tab.dataset.agenda); });
     tab.addEventListener("keydown", function (ev) {
+      var visibles = [].slice.call(document.querySelectorAll("#agendas [role=tab]")).filter(function (t) { return !t.hidden; });
+      var i = visibles.indexOf(tab);
+      if (i < 0) return;
       var next = -1;
-      if (ev.key === "ArrowRight" || ev.key === "ArrowDown") next = (i + 1) % all.length;
-      else if (ev.key === "ArrowLeft" || ev.key === "ArrowUp") next = (i + all.length - 1) % all.length;
+      if (ev.key === "ArrowRight" || ev.key === "ArrowDown") next = (i + 1) % visibles.length;
+      else if (ev.key === "ArrowLeft" || ev.key === "ArrowUp") next = (i + visibles.length - 1) % visibles.length;
       else if (ev.key === "Home") next = 0;
-      else if (ev.key === "End") next = all.length - 1;
+      else if (ev.key === "End") next = visibles.length - 1;
       else return;
       ev.preventDefault();
-      all[next].focus();
-      selectAgenda(all[next].dataset.agenda);
+      visibles[next].focus();
+      selectAgenda(visibles[next].dataset.agenda);
     });
   });
   window.addEventListener("hashchange", function () {
     var h = (location.hash || "").replace(/^#/, "").toLowerCase();
-    var agenda = h === "roles" ? "roles" : "tech";
+    var agenda = h === "roles" || h === "blocos" ? h : "tech";
     if (agenda !== state.agenda) selectAgenda(agenda, { fromHash: true });
   });
 
@@ -2219,7 +2338,11 @@ html[data-cidade="sp"] .skyline-sp { display: block; }
     state.lang = (saved && T[saved]) ? saved : langForCity(CIDADE);
     syncCitySelector();
     syncCityTitleAndMeta();
-    selectAgenda(agendaInicial());
+    var inicial = agendaInicial();
+    syncBlocosTab(CIDADE.id, function (tem) {
+      if (!tem && inicial === "blocos") inicial = "tech";
+      selectAgenda(inicial);
+    });
   }).catch(function () {
     var list = document.getElementById("list");
     if (list) list.replaceChildren(el("p", { class: "empty", text: "Não deu para carregar a configuração da cidade." }));

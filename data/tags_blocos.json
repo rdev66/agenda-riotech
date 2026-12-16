@@ -1,0 +1,184 @@
+{
+  "tags": {
+    "bloco": {
+      "pt": "Bloco",
+      "en": "Street bloco",
+      "pn": "Bloco"
+    },
+    "megabloco": {
+      "pt": "Megabloco",
+      "en": "Megabloco",
+      "pn": "Megabloco"
+    },
+    "infantil": {
+      "pt": "Infantil",
+      "en": "Kids",
+      "pn": "Infantil"
+    },
+    "de-graca": {
+      "pt": "De graça",
+      "en": "Free",
+      "pn": "De graça"
+    },
+    "massivo": {
+      "pt": "Massivo",
+      "en": "Massive",
+      "pn": "Massivo"
+    },
+    "grande": {
+      "pt": "Grande",
+      "en": "Large",
+      "pn": "Grande"
+    },
+    "medio": {
+      "pt": "Médio",
+      "en": "Medium",
+      "pn": "Mediano"
+    },
+    "intimo": {
+      "pt": "Íntimo",
+      "en": "Intimate",
+      "pn": "Íntimo"
+    }
+  },
+  "categories": [
+    {
+      "id": "bloco",
+      "label": {
+        "pt": "Bloco",
+        "en": "Street bloco",
+        "pn": "Bloco"
+      },
+      "tags": [
+        "bloco"
+      ]
+    },
+    {
+      "id": "megabloco",
+      "label": {
+        "pt": "Megabloco",
+        "en": "Megabloco",
+        "pn": "Megabloco"
+      },
+      "tags": [
+        "megabloco"
+      ]
+    },
+    {
+      "id": "infantil",
+      "label": {
+        "pt": "Infantil",
+        "en": "Kids",
+        "pn": "Infantil"
+      },
+      "tags": [
+        "infantil"
+      ]
+    }
+  ],
+  "zones": [
+    {
+      "id": "centro",
+      "label": {
+        "pt": "Centro",
+        "en": "Centro",
+        "pn": "Centro"
+      },
+      "bairros": [
+        "Centro",
+        "Cinelândia",
+        "Cidade Nova",
+        "Estácio",
+        "Gamboa",
+        "Lapa",
+        "Paquetá",
+        "Rio Comprido",
+        "Santa Teresa",
+        "Santo Cristo",
+        "Saúde"
+      ]
+    },
+    {
+      "id": "zona-sul",
+      "label": {
+        "pt": "Zona Sul",
+        "en": "South Zone",
+        "pn": "Zona Sur"
+      },
+      "bairros": [
+        "Botafogo",
+        "Catete",
+        "Copacabana",
+        "Cosme Velho",
+        "Flamengo",
+        "Gávea",
+        "Glória",
+        "Humaitá",
+        "Ipanema",
+        "Jardim Botânico",
+        "Lagoa",
+        "Laranjeiras",
+        "Leblon",
+        "Leme",
+        "São Conrado",
+        "Urca",
+        "Vidigal"
+      ]
+    },
+    {
+      "id": "zona-norte",
+      "label": {
+        "pt": "Zona Norte",
+        "en": "North Zone",
+        "pn": "Zona Norte"
+      },
+      "bairros": [
+        "Alto da Boa Vista",
+        "Andaraí",
+        "Benfica",
+        "Bonsucesso",
+        "Caju",
+        "Encantado",
+        "Engenho Novo",
+        "Grajaú",
+        "Ilha do Governador",
+        "Irajá",
+        "Madureira",
+        "Maracanã",
+        "Méier",
+        "Penha",
+        "Ramos",
+        "São Cristóvão",
+        "Tijuca",
+        "Turiaçú",
+        "Vila Isabel",
+        "Zumbi"
+      ]
+    },
+    {
+      "id": "zona-oeste",
+      "label": {
+        "pt": "Zona Oeste",
+        "en": "West Zone",
+        "pn": "Zona Oeste"
+      },
+      "bairros": [
+        "Bangu",
+        "Barra da Tijuca",
+        "Campo Grande",
+        "Cidade de Deus",
+        "Freguesia",
+        "Itanhangá",
+        "Jacarepaguá",
+        "Jardim Oceânico",
+        "Padre Miguel",
+        "Pedra de Guaratiba",
+        "Realengo",
+        "Recreio dos Bandeirantes",
+        "Santa Cruz",
+        "Vargem Grande",
+        "Vargem Pequena"
+      ]
+    }
+  ]
+}

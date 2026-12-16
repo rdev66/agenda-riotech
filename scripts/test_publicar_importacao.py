@@ -97,9 +97,10 @@ class TestRelatorio(unittest.TestCase):
 
     def test_comandos_em_serie(self):
         diario = pub.planos("diario")
-        self.assertEqual([p.agenda for p in diario], ["tech", "roles"])
+        self.assertEqual([p.agenda for p in diario], ["tech", "roles", "blocos"])
         self.assertEqual(diario[0].arquivos, ("data/rio/events.json", "data/sp/events.json"))
         self.assertEqual(diario[1].arquivos, ("data/rio/roles.json", "data/sp/roles.json"))
+        self.assertEqual(diario[2].arquivos, ("data/rio/blocos.json", "data/sp/blocos.json"))
         self.assertEqual(
             diario[0].comandos[0][1:],
             ("scripts/importar.py", "--agenda", "tech", "--fontes", "fontes.json", "--relatorio", "relatorio-tech.md"),
@@ -111,6 +112,11 @@ class TestRelatorio(unittest.TestCase):
              "--relatorio", "relatorio-roles.md"),
         )
         self.assertEqual(diario[1].comandos[1][1:], ("scripts/resumir.py", "--agenda", "roles"))
+        self.assertEqual(
+            diario[2].comandos[0][1:],
+            ("scripts/importar.py", "--agenda", "blocos", "--fontes", "fontes_roles.json",
+             "--relatorio", "relatorio-blocos.md"),
+        )
         correio = pub.planos("correio")
         self.assertEqual(len(correio), 1)
         self.assertEqual(
