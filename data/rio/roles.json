@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "events": [
     {
       "title": "Entrada Oficial para o Estádio do Maracanã",
@@ -1509,6 +1509,22 @@
           "depois": "2026-12-15",
           "fonte": "agendacultural:circo-voador",
           "data": "2026-12-15",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-16T16:00:00-03:00",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-16",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-16",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-16",
           "aplicado": false
         }
       ],
@@ -16741,7 +16757,12 @@
           "data": "2026-12-12"
         }
       ],
-      "capacidade": 400
+      "capacidade": 400,
+      "resumo": {
+        "pt": "Espetáculo no Teatro Rival Petrobras (Rio de Janeiro), em 21/12/2026 às 19h30, dedicado às mulheres e às formas do samba, com dez intérpretes e a Velha Guarda da Grande Rio como convidada. Classificação indicativa: 18 anos.",
+        "en": "Show at Teatro Rival Petrobras in Rio de Janeiro on 12/21/2026 at 7:30 PM, dedicated to women and the many forms of samba, with ten performers and Velha Guarda da Grande Rio as special guest. Age rating: 18+.",
+        "es": "Espectáculo en el Teatro Rival Petrobras de Río de Janeiro, el 21/12/2026 a las 19:30, dedicado a las mujeres y a las formas del samba, con diez intérpretes y la Velha Guarda da Grande Rio como invitada. Clasificación: 18 años."
+      }
     },
     {
       "title": "Suco da Luz do Sol - Oficina Sabores&Saberes Livre",
@@ -18875,6 +18896,48 @@
       }
     },
     {
+      "title": "Réveillon 2027 — Coco Verde Experience em Copacabana",
+      "start": "2026-12-31T20:00:00-03:00",
+      "end": "2027-01-01T03:00:00-03:00",
+      "time_known": true,
+      "venue": "Quiosque Coco Verde, Avenida Atlântica, QL 13, Copacabana, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-2027-coco-verde-experience-em-copacabana",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/3baf582570889fcc96503970cb717c10363a0bd1822eee113a0ff97de1eec137.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O quiosque Coco Verde realiza uma festa à beira-mar com pagode ao vivo, DJ e gastronomia. O serviço anunciado inclui entradas, pratos principais, sobremesas e bebidas. Crianças menores de dez anos têm gratuidade,…"
+      },
+      "tags": [
+        "pagode",
+        "festa-popular",
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O quiosque Coco Verde realiza uma festa à beira-mar com pagode ao vivo, DJ e gastronomia. O serviço anunciado inclui entradas, pratos principais, sobremesas e bebidas. Crianças menores de dez anos têm gratuidade, conforme as condições publicadas pela organização. Data: 31 de dezembro de 2026 -- virada para 2027 Horário: 20:00 a 03:00 de 01/01 Local: Quiosque Coco Verde, Avenida Atlântica, QL 13, Copacabana, Rio de Janeiro - RJ Informações e ingressos: https://www.sympla.com.br/evento/reveillon-coco-verde-2027-experience/3530062 Imagem: Material de divulgação do evento, reproduzido no iHoje Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Copacabana",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-2027-coco-verde-experience-em-copacaba",
+      "added": "2026-12-16",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-16"
+        }
+      ]
+    },
+    {
       "title": "☮️Let's Meditate New Year Eve. Celebrate within ❤️",
       "start": "2026-12-31T22:45:00-03:00",
       "end": "2026-12-31T23:45:00-03:00",
@@ -19372,6 +19435,51 @@
         "pt": "Encontro semanal do Mundo Lingo no Rio de Janeiro, em Botafogo, para socializar e conversar com pessoas de vários países e idiomas, de todas as idades e níveis. É gratuito; a recepção é das 19h às 22h e há promoções de bebidas.",
         "en": "Weekly Mundo Lingo meetup in Botafogo, Rio de Janeiro, for socialising and chatting with people from many countries and languages, of all ages and levels. It is free; reception runs 7–10pm with drink specials.",
         "es": "Encuentro semanal de Mundo Lingo en Botafogo, Río de Janeiro, para socializar y conversar con personas de muchos países e idiomas, de todas las edades y niveles. Es gratis; la recepción es de 19:00 a 22:00 con ofertas en bebidas."
+      }
+    },
+    {
+      "title": " corrida no Maracanã ",
+      "start": "2027-01-07T19:00:00-03:00",
+      "end": "2027-01-07T20:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/ptvbbpykccbkb",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Meetup de Corrida Rio de Janeiro pessoal correremos todas as terças e quintas as 19:30. corrida tranquila, pois a ideia eh tornar isso um hábito, que posso garantir que eh muito bom. pace entre 5:30 e 6:30, dependendo…"
+      },
+      "tags": [
+        "corrida"
+      ],
+      "status": "confirmado",
+      "categoria": "ao-ar-livre",
+      "bairro": "Maracanã",
+      "descricao_completa": "Meetup de Corrida Rio de Janeiro\npessoal correremos todas as terças e quintas as 19:30. corrida tranquila, pois a ideia eh tornar isso um hábito, que posso garantir que eh muito bom. pace entre 5:30 e 6:30, dependendo do grupo que aparecer para correr no dia, já que a ideia eh um incentivar o outro. Grande abraço.",
+      "source": "Meetup · Corrida Rio de Janeiro",
+      "fonte": "meetup:meetup-de-corrida-rio-de-janeiro",
+      "via": "feed",
+      "id": "2027-01-07-corrida-no-maracana",
+      "added": "2026-12-16",
+      "vistos": [
+        {
+          "fonte": "meetup:meetup-de-corrida-rio-de-janeiro",
+          "via": "feed",
+          "data": "2026-12-16"
+        }
+      ],
+      "resumo": {
+        "pt": "Encontro de corrida no Rio de Janeiro, com o Maracanã no título, às terças e quintas às 19:30. A proposta é uma corrida tranquila, com ritmo entre 5:30 e 6:30 por km, para criar o hábito e incentivar uns aos outros.",
+        "en": "Running meetup in Rio de Janeiro, with Maracanã in the title, on Tuesdays and Thursdays at 19:30. It is a relaxed run at a pace of about 5:30 to 6:30 per km, meant to build a habit and encourage each other.",
+        "es": "Encuentro de running en Río de Janeiro, con Maracanã en el título, los martes y jueves a las 19:30. Es una carrera tranquila, a un ritmo de 5:30 a 6:30 por km, para crear el hábito y animarse unos a otros."
       }
     },
     {
@@ -20478,6 +20586,9 @@
           "via": "feed",
           "data": "2026-11-25"
         }
+      ],
+      "urls": [
+        "https://agendaculturalriodejaneiro.com/events/woof-week-rio-2027-transforms-the-city-into-an-international-lgbt-destination"
       ]
     },
     {

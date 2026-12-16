@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "events": [
     {
       "title": "Meu Caminho: Paulo Kaetano apresenta show de música e poesia em São Paulo",
@@ -493,6 +493,38 @@
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-15",
           "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-16",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-16",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-16",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-16",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-16",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-16",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-16",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-16",
+          "aplicado": false
         }
       ]
     },
@@ -757,6 +789,22 @@
           "depois": "2026-12-15",
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-15",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-16",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-16",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-16",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-16",
           "aplicado": false
         }
       ]
@@ -1544,6 +1592,38 @@
           "depois": "2026-12-15",
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-15",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-05",
+          "depois": "2026-12-16",
+          "fonte": "agendacultural:sp-gratuitos",
+          "data": "2026-12-16",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-05",
+          "depois": "2026-12-16",
+          "fonte": "agendacultural:sp-gratuitos",
+          "data": "2026-12-16",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-05",
+          "depois": "2026-12-16",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-16",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-05",
+          "depois": "2026-12-16",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-16",
           "aplicado": false
         }
       ]
@@ -4909,6 +4989,61 @@
       }
     },
     {
+      "title": "QUINTAS NO VINYL",
+      "start": "2026-12-17",
+      "end": "2026-12-18",
+      "time_known": false,
+      "venue": "Rua Quinze de Novembro, 317 - Centro Histórico de São Paulo, São Paulo - SP, 01013-000, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalsaopaulo.com/eventos/quintas-no-vinyl",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-15.55.43-1.jpeg",
+      "organizer": "",
+      "description": {
+        "pt": "Quintas no Vinyl | ÚLTIMA DO ANO A última edição do ano é no Home Club, com DJs da cena paulistana tocando house e disco em sets 100% em vinil. 17/12, das 21h às 5h Home Club · Rua Quinze de Novembro, 317, 4º andar,…"
+      },
+      "tags": [
+        "eletronica"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Quintas no Vinyl | ÚLTIMA DO ANO A última edição do ano é no Home Club, com DJs da cena paulistana tocando house e disco em sets 100% em vinil. 17/12, das 21h às 5h Home Club · Rua Quinze de Novembro, 317, 4º andar, Centro, São Paulo Entrada gratuita Host · Paulinho Line-up Ale Vaz · Alex RDV · André Prado · Brenno Gurgel · DiCi aka DJ BDC · Du Schwab · Guilherme G · Scoob · Taty Chumski · T.O.M.Importante A entrada está sujeita à lotação da casa. O nome na lista não garante acesso ao espaço. Cheguem cedo!",
+      "categoria": "festas",
+      "bairro": "Centro",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-17-quintas-no-vinyl",
+      "added": "2026-12-16",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-16"
+        },
+        {
+          "fonte": "agendacultural:sp-gratuitos",
+          "via": "feed",
+          "data": "2026-12-16"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-16"
+        }
+      ],
+      "resumo": {
+        "pt": "Última edição do ano da noite Quintas no Vinyl, no Home Club (Centro de São Paulo), no dia 17/12, das 21h às 5h. DJs da cena paulistana tocam house e disco em sets só de vinil; entrada gratuita, sujeita à lotação.",
+        "en": "Last edition of the year of the Quintas no Vinyl night, at Home Club in downtown São Paulo, on December 17 from 9 pm to 5 am. São Paulo DJs play house and disco in all-vinyl sets; free entry, subject to venue capacity.",
+        "es": "Última edición del año de la noche Quintas no Vinyl, en Home Club (centro de São Paulo), el 17 de diciembre de 21 h a 5 h. DJs de la escena paulistana tocan house y disco en sets solo de vinilo; entrada gratuita, sujeta al aforo."
+      }
+    },
+    {
       "title": "Slayer + Kreator no Allianz Parque",
       "start": "2026-12-17T20:00:00-03:00",
       "time_known": false,
@@ -7018,6 +7153,86 @@
         "en": "Sintonia New Year's Eve party at Katarina Bar in República, São Paulo, from 10 PM on Dec 31, 2026 to 6 AM on Jan 1, 2027, with DJs KL Jay, Ajamu, Kalfani and Will playing hip-hop, soul, funk and Brazilian music. Advance tickets on Shotgun.",
         "es": "Fiesta de Nochevieja Sintonia en Katarina Bar, en República (São Paulo), de 22h del 31/12/2026 a 6h del 01/01/2027, con los DJs KL Jay, Ajamu, Kalfani y Will tocando hip-hop, soul, funk y música brasileña. Venta anticipada en Shotgun."
       }
+    },
+    {
+      "title": "Réveillon Rebobi & Desculpa leva duas pistas e música pop ao Komplexo Tempo",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "time_known": false,
+      "venue": "Komplexo Tempo, Av. Henry Ford, 511, Parque da Mooca, São Paulo - SP",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/reveillon-rebobi-desculpa-leva-duas-pistas-e-musica-pop-ao-komplexo-tempo",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/IMG_3929_iv9t6y.png",
+      "organizer": "",
+      "description": {
+        "pt": "Dois projetos de festas da noite paulistana voltam a reunir forças para a chegada de 2027. Rebobi e Desculpa Qualquer Coisa organizam uma celebração no Komplexo Tempo, no Parque da Mooca, com início às 22h de 31 de…"
+      },
+      "tags": [
+        "eletronica",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Dois projetos de festas da noite paulistana voltam a reunir forças para a chegada de 2027. Rebobi e Desculpa Qualquer Coisa organizam uma celebração no Komplexo Tempo, no Parque da Mooca, com início às 22h de 31 de dezembro e encerramento às 6h de 1º de janeiro. A proposta musical privilegia o pop e suas conexões com a música eletrônica, incluindo referências de house, disco e eurodance. O material de divulgação anuncia duas pistas para a noite, criando uma alternativa para quem pretende passar a virada dançando e continuar a comemoração durante a madrugada. A parceria entre os dois coletivos dá identidade própria à festa, que se diferencia das comemorações organizadas em restaurantes e hotéis pela ênfase na experiência de pista. A programação completa de artistas não estava detalhada na página consultada. Os interessados podem acompanhar as atualizações dos organizadores pela bilheteria oficial, onde também devem consultar as modalidades e condições de entrada. SERVIÇO Data: 31 de dezembro de 2026 a 1º de janeiro de 2027 Horário: 22h00 às 06h00 Local: Komplexo Tempo Endereço: Av. Henry Ford, 511, Parque da Mooca, São Paulo - SP Ingressos: Consulte os lotes na Shotgun. Informações e ingressos: https://shotgun.live/pt-br/events/rebobi-desculpa-reveillon-2027",
+      "categoria": "festas",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-rebobi-desculpa-leva-duas-pistas-e-mus",
+      "added": "2026-12-16",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "title": "Festa Nostalgias 2000 leva hits de uma geração ao Réveillon da Rua Augusta",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "time_known": false,
+      "venue": "Augusta Hi-Fi, Rua Augusta, 591, Consolação, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 80"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/festa-nostalgias-2000-leva-hits-de-uma-geracao-ao-reveillon-da-rua-augusta",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/c98eac76aa8f55c9a0c58e47c5468a8668c2c6a208bed7a463f0c683cb59c00a.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Os sucessos da década de 2000 serão o fio condutor de uma festa temática de Réveillon no Augusta Hi-Fi, na Consolação. A edição especial do projeto Nostalgias 2000 atravessa a madrugada de 1º de janeiro, apostando na…"
+      },
+      "tags": [
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Os sucessos da década de 2000 serão o fio condutor de uma festa temática de Réveillon no Augusta Hi-Fi, na Consolação. A edição especial do projeto Nostalgias 2000 atravessa a madrugada de 1º de janeiro, apostando na memória musical e visual de uma geração que cresceu acompanhando videoclipes, filmes e séries do período. A organização anuncia decoração temática, espaços para fotografias e contagem regressiva. Há duas modalidades de ingresso: pista e camarote, este último com área e serviços exclusivos. O acesso é restrito a maiores de 18 anos. Os ingressos não incluem copos; a produção orienta o público a levar recipiente reutilizável apropriado ou adquiri-lo no local. O evento dispõe de guarda-volumes. SERVIÇO Data: 31 de dezembro de 2026 e 1º de janeiro de 2027 Horário: 22h00 às 06h00 de 1º de janeiro Local: Augusta Hi-Fi Endereço: Rua Augusta, 591, Consolação, São Paulo - SP, Brasil Ingressos: Pista anunciada a partir de R$ 80; camarote a partir de R$ 120. Informações e ingressos: https://www.sympla.com.br/evento/nostalgias-2000-a-festa-reveillon-open-bar-2027-edicao-sao-paulo-rua-augusta-591/3623011",
+      "categoria": "festas",
+      "bairro": "Consolação",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-31-festa-nostalgias-2000-leva-hits-de-uma-geracao-a",
+      "added": "2026-12-16",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-16"
+        }
+      ]
     },
     {
       "title": "Lauryn Hill e Wyclef Jean — 30 Years of The Score",
