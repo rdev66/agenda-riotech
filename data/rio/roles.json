@@ -15608,7 +15608,12 @@
           "data": "2026-12-09"
         }
       ],
-      "capacidade": 2500
+      "capacidade": 2500,
+      "resumo": {
+        "pt": "Show do Matanza Ritual Fest, com Matanza Ritual, Gangrena Gasosa e Laceria, no Circo Voador (Lapa, Rio de Janeiro), em 18/12/2026 às 20h, voltado ao público de rock pesado e metal. Ingressos e regras de acesso pela bilheteria oficial.",
+        "en": "Matanza Ritual Fest, with Matanza Ritual, Gangrena Gasosa and Laceria, at Circo Voador (Lapa, Rio de Janeiro) on 18/12/2026 at 8pm, aimed at fans of heavy rock and metal. Tickets and access rules are on the official box office.",
+        "es": "Matanza Ritual Fest, con Matanza Ritual, Gangrena Gasosa y Laceria, en el Circo Voador (Lapa, Río de Janeiro) el 18/12/2026 a las 20h, dirigido al público del rock pesado y el metal. Entradas y reglas de acceso en la taquilla oficial."
+      }
     },
     {
       "title": "In Da Club com Victor Ruiz",
@@ -16672,7 +16677,12 @@
           "data": "2026-11-25"
         }
       ],
-      "capacidade": 8000
+      "capacidade": 8000,
+      "resumo": {
+        "pt": "Show tributo ao Rei do Pop Michael Jackson, com banda ao vivo, bailarinos, figurinos, coreografias e efeitos, no Qualistage (Barra da Tijuca, Rio de Janeiro), em 20/12/2026, às 19h. Classificação indicativa de 16 anos.",
+        "en": "Michael Jackson tribute show, \"Rei do Pop,\" with live band, dancers, costumes, choreography and special effects, at Qualistage (Barra da Tijuca, Rio de Janeiro) on December 20, 2026, at 7 pm. Rated 16+.",
+        "es": "Espectáculo homenaje a Michael Jackson, \"Rei do Pop\", con banda en vivo, bailarines, vestuario, coreografías y efectos, en Qualistage (Barra da Tijuca, Río de Janeiro), el 20 de diciembre de 2026 a las 19 h. Clasificación 16 años."
+      }
     },
     {
       "title": "Xuxa — O Último Voo da Nave no Maracanã",
