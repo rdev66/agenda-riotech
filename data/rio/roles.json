@@ -16460,7 +16460,12 @@
           "data": "2026-12-09"
         }
       ],
-      "capacidade": 5000
+      "capacidade": 5000,
+      "resumo": {
+        "pt": "Apresentação do grupo Awurê com a edição Veste Branco, pela primeira vez na Fundição Progresso, no Rio de Janeiro. Celebra as raízes afro-brasileiras com música, canto e convivência coletiva, no domingo, 20/12/2026, das 16h às 21h.",
+        "en": "Awurê group presents its Veste Branco edition, debuting at Fundição Progresso in Rio de Janeiro. It celebrates Afro-Brazilian roots through music, singing and communal gathering on Sunday, 20/12/2026, from 4pm to 9pm.",
+        "es": "El grupo Awurê presenta su edición Veste Branco, por primera vez en Fundição Progresso, en Río de Janeiro. Celebra las raíces afrobrasileñas con música, canto y convivencia el domingo 20/12/2026, de 16h a 21h."
+      }
     },
     {
       "title": "DJAVANEIO e Divino Maravilhoso — Domingo Divino",
@@ -19699,7 +19704,12 @@
           "data": "2026-12-12"
         }
       ],
-      "capacidade": 400
+      "capacidade": 400,
+      "resumo": {
+        "pt": "Moyseis Marques apresenta o show Sambaluz no Teatro Rival Petrobras, no Rio de Janeiro, em 09/01/2027 às 19h30, dedicado à obra de Luiz Carlos da Vila com músicos de cordas, percussão e sopros. Classificação indicativa de 18 anos.",
+        "en": "Singer Moyseis Marques performs the show Sambaluz at Teatro Rival Petrobras in Rio de Janeiro on 09/01/2027 at 7:30 pm, dedicated to the work of samba composer Luiz Carlos da Vila. Rated 18+.",
+        "es": "El cantante Moyseis Marques presenta el show Sambaluz en el Teatro Rival Petrobras de Río de Janeiro el 09/01/2027 a las 19:30, dedicado a la obra del compositor Luiz Carlos da Vila. Clasificación de 18 años."
+      }
     },
     {
       "title": "Violeta de Outono — 40 anos do álbum de estreia",
@@ -20542,7 +20552,12 @@
           "data": "2026-12-13"
         }
       ],
-      "capacidade": 5000
+      "capacidade": 5000,
+      "resumo": {
+        "pt": "Péricles faz uma noite de pagode na Fundição Progresso, na Lapa, Rio de Janeiro, em janeiro de 2027, com abertura prevista para as 21h e encerramento às 2h. O cantor é conhecido pela passagem pelo Exaltasamba e pela carreira solo.",
+        "en": "Péricles performs a pagode night at Fundição Progresso in Lapa, Rio de Janeiro, in January 2027, with opening planned for 9 pm and closing at 2 am. The singer is known for his time in Exaltasamba and his solo career.",
+        "es": "Péricles ofrece una noche de pagode en Fundição Progresso, en Lapa, Río de Janeiro, en enero de 2027, con apertura prevista a las 21 h y cierre a las 2 h. El cantante es conocido por su paso por Exaltasamba y su carrera en solitario."
+      }
     },
     {
       "title": "Woof Week Rio 2027 transforma a cidade em destino LGBTQIA+ internacional",

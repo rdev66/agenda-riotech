@@ -942,13 +942,70 @@
           "fonte": "correio:ims",
           "data": "2026-12-02",
           "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-02T19:30:00-03:00",
+          "depois": "2026-12-17T19:30:00-03:00",
+          "fonte": "correio:ims",
+          "data": "2026-12-16",
+          "aplicado": false
+        },
+        {
+          "campo": "venue",
+          "antes": "Cinema do IMS Paulista",
+          "depois": "IMS Paulista",
+          "fonte": "correio:ims",
+          "data": "2026-12-16",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-02T19:30:00-03:00",
+          "depois": "2026-12-19T18:00:00-03:00",
+          "fonte": "correio:ims",
+          "data": "2026-12-16",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-02T19:30:00-03:00",
+          "depois": "2026-12-19T19:45:00-03:00",
+          "fonte": "correio:ims",
+          "data": "2026-12-16",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-02T19:30:00-03:00",
+          "depois": "2026-12-22T19:30:00-03:00",
+          "fonte": "correio:ims",
+          "data": "2026-12-16",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-02T19:30:00-03:00",
+          "depois": "2026-12-27T18:10:00-03:00",
+          "fonte": "correio:ims",
+          "data": "2026-12-16",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-02T19:30:00-03:00",
+          "depois": "2026-12-30T17:45:00-03:00",
+          "fonte": "correio:ims",
+          "data": "2026-12-16",
+          "aplicado": false
         }
       ],
       "resumo": {
         "pt": "Sessão gratuita do filme ABC África (2001), de Abbas Kiarostami, na mostra Abbas Kiarostami em retrospectiva, no Cinema do IMS Paulista. Ingressos são retirados uma hora antes.",
         "en": "Free screening of ABC Africa (2001), by Abbas Kiarostami, part of the Abbas Kiarostami retrospective at the Cinema do IMS Paulista. Tickets are picked up one hour before the show.",
         "es": "Función gratuita de ABC África (2001), de Abbas Kiarostami, dentro de la retrospectiva Abbas Kiarostami en el Cinema do IMS Paulista. Las entradas se retiran una hora antes."
-      }
+      },
+      "idioma": "multi"
     },
     {
       "title": "Parque Trianon recebe exposição gratuita com games gigantes e arte digital interativa em São Paulo",
@@ -4808,6 +4865,54 @@
         "en": "Free Cordel do Fogo Encantado show at Centro Cultural FIESP on Avenida Paulista, December 16, 2026, at 8 pm, marking 25 years of their debut album and honoring Naná Vasconcelos. Reservations via the official SESI-SP page.",
         "es": "Concierto gratuito de Cordel do Fogo Encantado en el Centro Cultural FIESP, en la Avenida Paulista, el 16/12/2026 a las 20:00, por los 25 años de su álbum debut, con homenaje a Naná Vasconcelos. Reserva en la página oficial del SESI-SP."
       }
+    },
+    {
+      "title": "Sessão Mutual Films: Terra sem pão e Simão do deserto, de Luis Buñuel, com debate",
+      "start": "2026-12-16T19:00:00-03:00",
+      "end": null,
+      "venue": "IMS Paulista",
+      "address": "Av Paulista, 2424",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://ims.com.br/sessao/sessao-mutual-films-a-danca-da-vida-edvard-munch-e-simao-do-deserto",
+      "description": {
+        "pt": "Sessão com Terra sem pão (1933) e Simão do deserto (1965), de Luis Buñuel, seguida de debate com a pesquisadora Liciane Mamede, mediado por Aaron Cutler e Mariana Shellard. Entrada gratuita. Filmes em cópias digitais restauradas."
+      },
+      "tags": [
+        "palestras"
+      ],
+      "status": "confirmado",
+      "idioma": "multi",
+      "time_known": true,
+      "source": "ims.com.br",
+      "fonte": "correio:ims",
+      "via": "correio",
+      "vistos": [
+        {
+          "fonte": "correio:ims",
+          "via": "correio",
+          "data": "2026-12-16"
+        }
+      ],
+      "categoria": "cultura",
+      "bairro": "Paulista",
+      "id": "2026-12-16-sessao-mutual-films-terra-sem-pao-e-simao-do-des",
+      "added": "2026-12-16",
+      "historico": [
+        {
+          "campo": "start",
+          "antes": "2026-12-16T19:00:00-03:00",
+          "depois": "2026-12-20T00:00:00-03:00",
+          "fonte": "correio:ims",
+          "data": "2026-12-16",
+          "aplicado": false
+        }
+      ]
     },
     {
       "title": "Slayer volta a São Paulo para celebrar os 40 anos de Reign in Blood com show no Nubank Parque",
