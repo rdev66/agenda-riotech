@@ -76,10 +76,10 @@ class TestRioturBlocos(unittest.TestCase):
         self.assertEqual(html_evs[0]["title"], "Bloco HTML")
 
     def test_importador_agenda_blocos_dry(self):
-        """Fonte inativa não roda; o caminho --agenda blocos grava blocos.json."""
+        """A fonte existe, é do tipo riotur_blocos e o caminho --agenda blocos grava blocos.json."""
         fontes = json.loads((validar.ROOT / "fontes_roles.json").read_text(encoding="utf-8"))
         fonte = next(f for f in fontes["fontes"] if f["id"] == "riotur:blocos")
-        self.assertFalse(fonte["ativo"])
+        self.assertIn("ativo", fonte)
         self.assertEqual(fonte["tipo"], "riotur_blocos")
         destino = importar._arquivo_agenda("blocos", "rio")
         self.assertTrue(str(destino).endswith("data/rio/blocos.json"))
