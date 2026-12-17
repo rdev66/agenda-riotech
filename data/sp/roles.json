@@ -5584,7 +5584,12 @@
           "via": "feed",
           "data": "2026-12-17"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Audição e festa de lançamento do EP \"Gostosas Ouvem Roo\", com pocket show de ROO, participações de MCs e DJ set de RicJay e DJ TKR. Evento aberto ao público, com entrada VIP até 00:00.",
+        "en": "Listening session and launch party for the EP \"Gostosas Ouvem Roo\", with a pocket show by ROO, guest MCs and a DJ set by RicJay and DJ TKR. Open to the public, with VIP entry until 00:00.",
+        "es": "Escucha y fiesta de lanzamiento del EP \"Gostosas Ouvem Roo\", con un pocket show de ROO, MCs invitados y un DJ set de RicJay y DJ TKR. Abierto al público, con entrada VIP hasta las 00:00."
+      }
     },
     {
       "title": "Candlelight: Clássicos de Natal",
@@ -5869,7 +5874,12 @@
           "via": "feed",
           "data": "2026-12-06"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Show de música ao vivo de Tonanni no Blue Note São Paulo (Conjunto Nacional), em 19/12/2026, às 20h, com tributo ao repertório de Michael Bublé e clássicos natalinos. A lista exata de canções não foi divulgada.",
+        "en": "Live music show by Tonanni at Blue Note São Paulo (Conjunto Nacional) on 12/19/2026 at 8 pm, paying tribute to the repertoire associated with Michael Bublé and Christmas classics. The exact song list has not been announced.",
+        "es": "Show de música en vivo de Tonanni en Blue Note São Paulo (Conjunto Nacional) el 19/12/2026 a las 20 h, con un homenaje al repertorio asociado a Michael Bublé y clásicos navideños. La lista exacta de canciones no se ha anunciado."
+      }
     },
     {
       "title": "Chico Chico encerra a turnê Deixa Arder com show na Audio em São Paulo",

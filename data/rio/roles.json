@@ -18918,7 +18918,12 @@
           "data": "2026-12-13"
         }
       ],
-      "capacidade": 7000
+      "capacidade": 7000,
+      "resumo": {
+        "pt": "Virada de réveillon com música eletrônica no Jockey Club (EXC, Rio de Janeiro), de 31/12/2026 a 01/01/2027, das 20h às 7h, com MAZ na programação e outros DJs. Classificação 18 anos; bebidas incluídas e alimentação vendida à parte.",
+        "en": "New Year's Eve party with electronic music at Jockey Club (EXC, Rio de Janeiro), from Dec 31, 2026 to Jan 1, 2027, 8 pm to 7 am, headlined by MAZ with other DJs. Ages 18+; drinks included, food sold separately.",
+        "es": "Fiesta de Nochevieja con música electrónica en Jockey Club (EXC, Río de Janeiro), del 31/12/2026 al 01/01/2027, de 20:00 a 07:00, con MAZ en el cartel. Solo mayores de 18; bebidas incluidas y comida a parte."
+      }
     },
     {
       "title": "Réveillon 2027 — Maguje no Jardim Botânico",
@@ -19675,7 +19680,12 @@
           "via": "feed",
           "data": "2026-11-29"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Show gratuito, com inscrição, da Velha Guarda Musical da Mangueira pelos seus 70 anos, no Circo Crescer e Viver (Rio de Janeiro), em 08/01/2027, às 19h. A programação valoriza a memória do samba e a transmissão de saberes entre gerações.",
+        "en": "Free show, with registration, by Velha Guarda Musical da Mangueira celebrating 70 years, at Circo Crescer e Viver in Rio de Janeiro, on 08/01/2027 at 7pm. The program highlights samba memory and passing knowledge across generations.",
+        "es": "Show gratuito, con inscripción, de la Velha Guarda Musical da Mangueira por sus 70 años, en el Circo Crescer e Viver de Río de Janeiro, el 08/01/2027 a las 19h. Destaca la memoria del samba y la transmisión de saberes entre generaciones."
+      }
     },
     {
       "title": "Rio Speaks English",
