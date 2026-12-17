@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "events": [
     {
       "title": "Entrada Oficial para o Estádio do Maracanã",
@@ -1525,6 +1525,54 @@
           "depois": "2026-12-16",
           "fonte": "agendacultural:fim-de-semana",
           "data": "2026-12-16",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-17T16:00:00-03:00",
+          "fonte": "agendacultural:shows",
+          "data": "2026-12-17",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-17",
+          "fonte": "agendacultural:shows",
+          "data": "2026-12-17",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-17T16:00:00-03:00",
+          "fonte": "agendacultural:gratuitos",
+          "data": "2026-12-17",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-17",
+          "fonte": "agendacultural:gratuitos",
+          "data": "2026-12-17",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-17T16:00:00-03:00",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-17",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-17",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-17",
           "aplicado": false
         }
       ],
@@ -15381,6 +15429,9 @@
           "via": "feed",
           "data": "2026-12-11"
         }
+      ],
+      "urls": [
+        "https://www.meetup.com/clubepoliglotarj/events/317853322"
       ]
     },
     {
@@ -16729,7 +16780,12 @@
           "data": "2026-12-12"
         }
       ],
-      "capacidade": 78000
+      "capacidade": 78000,
+      "resumo": {
+        "pt": "Xuxa leva ao Maracanã o show de despedida dos grandes palcos \"O Último Voo da Nave\", em 20/12/2026, às 19h. Para quem curte o repertório que marcou a infância de diferentes gerações; ingressos e setores na Eventim.",
+        "en": "Xuxa brings her farewell stadium show \"O Último Voo da Nave\" to the Maracanã on December 20, 2026, at 7 pm. Aimed at fans of the repertoire that marked childhoods across generations; tickets and sectors via Eventim.",
+        "es": "Xuxa llega al Maracanã con el show de despedida de los grandes escenarios \"O Último Voo da Nave\", el 20/12/2026 a las 19 h. Para quienes disfrutan del repertorio que marcó la infancia de varias generaciones; entradas y sectores en Eventim."
+      }
     },
     {
       "title": "Samba in Rio — Sons e Vozes das Damas do Samba no Teatro Rival Petrobras",
@@ -17220,6 +17276,46 @@
       },
       "urls": [
         "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/317706794"
+      ]
+    },
+    {
+      "title": "Prática de conversação ",
+      "start": "2026-12-25T19:00:00-03:00",
+      "end": "2026-12-25T21:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/clubepoliglotarj/events/vxklttyjcqbhc",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Clube Poliglota Rio de Janeiro Prática de conversação em diferentes idiomas. Todos os idiomas são bem vindos! Venha praticar inglês, espanhol, italiano, francês... Se duas pessoas falarem, você pode praticar! Nos…"
+      },
+      "tags": [
+        "idiomas"
+      ],
+      "status": "confirmado",
+      "categoria": "comunidades",
+      "idioma": "multi",
+      "descricao_completa": "Clube Poliglota Rio de Janeiro\nPrática de conversação em diferentes idiomas. Todos os idiomas são bem vindos! Venha praticar inglês, espanhol, italiano, francês... Se duas pessoas falarem, você pode praticar!\n\nNos encontramos no segundo andar e geralmente ficamos no espaço externo, onde ficam as mesas e cadeiras.\n\nNão tem nível específico também, temos membros do inciante ao avançado!\n\nEste é um evento do Clube Poliglota Rio de Janeiro.\n\nAll languages are welcome.\n\nWe meet on the second floor and normally stay in the outdoor space, where the tables and chairs are.\n\nThere is no specific level either, we have members from beginner to advanced!\n\nThis event is organized by the Rio de Janeiro's Polyglot Club.",
+      "source": "Meetup · Clube Poliglota RJ",
+      "fonte": "meetup:clubepoliglotarj",
+      "via": "feed",
+      "id": "2026-12-25-pratica-de-conversacao",
+      "added": "2026-12-17",
+      "vistos": [
+        {
+          "fonte": "meetup:clubepoliglotarj",
+          "via": "feed",
+          "data": "2026-12-17"
+        }
       ]
     },
     {
@@ -18953,6 +19049,47 @@
       ]
     },
     {
+      "title": "Réveillon 2027 — NYX Boat Party na Marina da Glória",
+      "start": "2026-12-31T20:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Axia Marina da Glória, Glória, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-2027-nyx-boat-party-na-marina-da-gloria",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/9b06493ac6891365986c6f795be4083070a2701f3416a742743713c4f8af569c.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A NYX Boat Party propõe uma celebração de Ano Novo a bordo, com saída da Marina da Glória. O cartaz anuncia DJ, alimentação e bebidas incluídas e brinde de Réveillon. A experiência náutica depende das condições de…"
+      },
+      "tags": [
+        "eletronica",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A NYX Boat Party propõe uma celebração de Ano Novo a bordo, com saída da Marina da Glória. O cartaz anuncia DJ, alimentação e bebidas incluídas e brinde de Réveillon. A experiência náutica depende das condições de navegação; confira as instruções de embarque na bilheteria. Data: 31 de dezembro de 2026 -- virada para 2027 Horário: 20:00 (encerramento a confirmar) Local: Axia Marina da Glória, Glória, Rio de Janeiro - RJ Informações e ingressos: https://www.sympla.com.br/evento/nyx-boat-party-reveillon-2027/3570590 Imagem: Material de divulgação do evento, reproduzido no iHoje Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Glória",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-2027-nyx-boat-party-na-marina-da-glori",
+      "added": "2026-12-17",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-17"
+        }
+      ]
+    },
+    {
       "title": "☮️Let's Meditate New Year Eve. Celebrate within ❤️",
       "start": "2026-12-31T22:45:00-03:00",
       "end": "2026-12-31T23:45:00-03:00",
@@ -19363,7 +19500,10 @@
         "pt": "Encontro de corrida no Rio de Janeiro, no Maracanã, toda terça e quinta às 19:30. Corrida tranquila, com pace entre 5:30 e 6:30 min/km, para criar o hábito de correr em grupo.",
         "en": "Group running meetup in Rio de Janeiro, at the Maracanã, every Tuesday and Thursday at 7:30 PM. Relaxed runs at a 5:30 to 6:30 min/km pace, aimed at building a regular running habit together.",
         "es": "Encuentro de running en Río de Janeiro, en el Maracanã, todos los martes y jueves a las 19:30. Carreras tranquilas, con ritmo de 5:30 a 6:30 min/km, para crear el hábito de correr en grupo."
-      }
+      },
+      "urls": [
+        "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/317853145"
+      ]
     },
     {
       "title": "Rio Speaks English",
@@ -20654,6 +20794,47 @@
         }
       ],
       "descricao_completa": "Literatura Rio de Janeiro\nEncontro literário aberto\nApresentação dos novos inscritos no grupo\nQuinzenalmente às terças.\n\nNeste encontro vamos definir dias e horários para cada estilo literário e oficinas de escrita criativa.\n\nFaremos um grupo (Zap e Telegram) para melhorar nosso contato.\n\nAguardamos vocês!"
+    },
+    {
+      "title": "Mundo Lingo Botafogo/Humaitá",
+      "start": "2027-01-19T19:00:00-03:00",
+      "end": "2027-01-20T13:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://www.meetup.com/mundo-lingo-rio/events/317588677",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Mundo Lingo Rio de Janeiro 100s of people from around the 🌎 meet weekly to socialise, have a drink, and meet foreign/local people of all ages. It's chilled, fun and free. 🟢 The Flags Place flags on your chest from top…"
+      },
+      "tags": [
+        "idiomas"
+      ],
+      "status": "confirmado",
+      "categoria": "comunidades",
+      "idioma": "multi",
+      "bairro": "Botafogo",
+      "descricao_completa": "Mundo Lingo Rio de Janeiro\n100s of people from around the 🌎 meet weekly to socialise, have a drink, and meet foreign/local people of all ages. It's chilled, fun and free.\n\n🟢 The Flags\nPlace flags on your chest from top to bottom according to fluency. We offer flags from 200+ places.\n\n🟢 Stand to mingle, sit to dwindle!\n\n🗣 Talk about anything you like. You don't have to be an advanced speaker - it's open to everyone!\n\n🛎 Reception 7 - 10pm\nNot obligatory, but arrive at this time if you’re new or want those drinks specials.\n\nConnect with us 👉 mundolingo.org",
+      "source": "Meetup · Mundo Lingo Rio",
+      "fonte": "meetup:mundo-lingo-rio",
+      "via": "feed",
+      "id": "2027-01-19-mundo-lingo-botafogo-humaita",
+      "added": "2026-12-17",
+      "vistos": [
+        {
+          "fonte": "meetup:mundo-lingo-rio",
+          "via": "feed",
+          "data": "2026-12-17"
+        }
+      ]
     },
     {
       "title": "Rio Speaks English",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "events": [
     {
       "title": "Meu Caminho: Paulo Kaetano apresenta show de música e poesia em São Paulo",
@@ -525,6 +525,38 @@
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-16",
           "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-17",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-17",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-17",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-17",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-17",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-17",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-17",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-17",
+          "aplicado": false
         }
       ]
     },
@@ -805,6 +837,22 @@
           "depois": "2026-12-16",
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-16",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-17",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-17",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-17",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-17",
           "aplicado": false
         }
       ]
@@ -1681,6 +1729,38 @@
           "depois": "2026-12-16",
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-16",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-05",
+          "depois": "2026-12-17",
+          "fonte": "agendacultural:sp-gratuitos",
+          "data": "2026-12-17",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-05",
+          "depois": "2026-12-17",
+          "fonte": "agendacultural:sp-gratuitos",
+          "data": "2026-12-17",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-05",
+          "depois": "2026-12-17",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-17",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-05",
+          "depois": "2026-12-17",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-17",
           "aplicado": false
         }
       ]
@@ -5465,6 +5545,48 @@
       }
     },
     {
+      "title": "Audição GOSTOSAS OUVEM ROO",
+      "start": "2026-12-18T22:00:00-03:00",
+      "end": "2026-12-19T04:00:00-03:00",
+      "time_known": true,
+      "venue": "High Line Bar",
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://luma.com/l1xdjysh",
+      "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/rq/102f5883-2021-4e8a-a675-b589edaa24e0.png",
+      "organizer": "Roo777",
+      "description": {
+        "pt": "Audição & Festa de lançamento do EP \"Gostosas Ouvem Roo\". Audição + Pocket Show ROO convida: MC Vine7, MC Mari, Lezin, Junin, Marin, MC Pablo, Annino e Vitin da City. DJ SET: RicJay, DJ TKR Evento aberto ao público,…"
+      },
+      "tags": [
+        "shows",
+        "eletronica",
+        "festa-popular",
+        "palestras"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Audição & Festa de lançamento do EP \"Gostosas Ouvem Roo\".\nAudição + Pocket Show ROO convida:\nMC Vine7, MC Mari, Lezin, Junin, Marin, MC Pablo, Annino e Vitin da City.\nDJ SET: RicJay, DJ TKR\n\nEvento aberto ao público, Entrada VIP até 00:00.",
+      "categoria": "shows",
+      "source": "Luma (SP)",
+      "fonte": "luma:sp",
+      "via": "feed",
+      "id": "2026-12-18-audicao-gostosas-ouvem-roo",
+      "added": "2026-12-17",
+      "vistos": [
+        {
+          "fonte": "luma:sp",
+          "via": "feed",
+          "data": "2026-12-17"
+        }
+      ]
+    },
+    {
       "title": "Candlelight: Clássicos de Natal",
       "start": "2026-12-19",
       "end": "2026-12-19",
@@ -6942,6 +7064,11 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-03"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-17"
         }
       ]
     },
@@ -7336,6 +7463,45 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "title": "São Paulo terá Réveillon de reggaeton e música latina no The Atro, na Bela Vista",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "time_known": false,
+      "venue": "The Atro, Rua Rui Barbosa, 201, Bela Vista, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "Lotes anunciados de R$ 90 a R$ 180; consulte disponibilidade. Informações e ingressos:"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/sao-paulo-tera-reveillon-de-reggaeton-e-musica-latina-no-the-atro-na-bela-vista",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/3a32af419bf12e95b289ef86d50753db20fec4a6dc4922565b95e7ba9ed3d69b.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A Festa Gasolina dedica a noite da virada à música latina e ao reggaeton no The Atro, na Bela Vista. A programação começa às 22h e termina às 6h de 1º de janeiro. DJ Tintel e convidados comandam a seleção musical, que…"
+      },
+      "tags": [
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Festa Gasolina dedica a noite da virada à música latina e ao reggaeton no The Atro, na Bela Vista. A programação começa às 22h e termina às 6h de 1º de janeiro. DJ Tintel e convidados comandam a seleção musical, que reúne referências do reggaeton clássico e da produção latina contemporânea. O repertório anunciado cita nomes como Daddy Yankee, Karol G, Bad Bunny e Shakira como referências para as pistas, e não como atrações presenciais. O formato inclui bebidas conforme o ingresso. A produção adota uma política de redução de plástico descartável e orienta os participantes a levar copo reutilizável de plástico ou acrílico de até 400 ml; recipientes de vidro não são permitidos. A programação valoriza a diversidade do público. SERVIÇO Data: 31 de dezembro de 2026 e 1º de janeiro de 2027 Horário: 22h00 às 06h00 de 1º de janeiro Local: The Atro Endereço: Rua Rui Barbosa, 201, Bela Vista, São Paulo - SP, Brasil Ingressos: Lotes anunciados de R$ 90 a R$ 180; consulte disponibilidade. Informações e ingressos: https://www.sympla.com.br/evento/gasolina-de-reveillon-open-bar-de-ano-novo-com-reggaeton-31-12/3567128",
+      "categoria": "festas",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-31-sao-paulo-tera-reveillon-de-reggaeton-e-musica-l",
+      "added": "2026-12-17",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-17"
         }
       ]
     },
