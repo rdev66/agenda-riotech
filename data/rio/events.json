@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-17",
   "events": [
     {
       "title": "III Ciclo do programa SandBox.Rio",
@@ -7430,6 +7430,45 @@
           "fonte": "luma:maravalley",
           "data": "2026-12-08",
           "aplicado": true
+        }
+      ]
+    },
+    {
+      "title": "Aprendizado em agentes de red team, benchmarks, criptoanálise e bug bounty",
+      "start": "2026-12-18T19:00:00-03:00",
+      "end": "2026-12-18T21:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/aiseceng-rio-de-janeiro/events/317859677",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "AI Security Engineers - Rio de Janeiro, BR No segundo episódio do podcast AI Security Engineers RJ, o [Antonio Horta, DSc](https://www.linkedin.com/in/antoniohorta/) apresenta o ANURA, uma proposta de avaliação…"
+      },
+      "tags": [
+        "ia",
+        "seguranca"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "AI Security Engineers - Rio de Janeiro, BR\nNo segundo episódio do podcast AI Security Engineers RJ, o [Antonio Horta, DSc](https://www.linkedin.com/in/antoniohorta/) apresenta o ANURA, uma proposta de avaliação colaborativa de IA inspirada em bug bounty.\n\nA conversa também passa por aprendizado por reforço em red team e pelo URUTU, projeto de pesquisa em segurança pós-quântica.\n\n▶️ Assista ao episódio completo: [https://lnkd.in/dquU9xjR](https://lnkd.in/dquU9xjR)",
+      "source": "AI Security Engineers - Rio de Janeiro, BR (Meetup)",
+      "fonte": "meetup:aiseceng-rio-de-janeiro",
+      "via": "feed",
+      "id": "2026-12-18-aprendizado-em-agentes-de-red-team-benchmarks-cr",
+      "added": "2026-12-17",
+      "vistos": [
+        {
+          "fonte": "meetup:aiseceng-rio-de-janeiro",
+          "via": "feed",
+          "data": "2026-12-17"
         }
       ]
     },

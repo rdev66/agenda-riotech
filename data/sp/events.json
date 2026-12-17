@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-17",
   "events": [
     {
       "title": "Cloud Sessions #4 - Gestão de Nuvem e IA [Exclusivo para CTOs]",
@@ -616,14 +616,19 @@
           "via": "feed",
           "data": "2026-11-30"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Encontro da comunidade São Paulo AI Developer Group sobre IA, LLMs e machine learning, com palestras técnicas, comida, bebida e networking. Destaque para a palestra sobre harness para agentes de código (Marcos Barbero, Camunda).",
+        "en": "Meetup of the São Paulo AI Developer Group on AI, LLMs and machine learning, with technical talks, food, drinks and networking. Highlight: a talk on harnesses for coding agents by Marcos Barbero (Camunda).",
+        "es": "Encuentro del São Paulo AI Developer Group sobre IA, LLMs y machine learning, con charlas técnicas, comida, bebida y networking. Destacado: charla sobre harness para agentes de código de Marcos Barbero (Camunda)."
+      }
     },
     {
       "title": "Claude for HR · São Paulo Community",
       "start": "2026-12-18T09:00:00-03:00",
       "end": "2026-12-18T12:00:00-03:00",
       "time_known": true,
-      "venue": "Av. Paulista, 2300 - 14o andar",
+      "venue": "São Paulo, SP",
       "address": "Av. Paulista, 2300 - 14o andar",
       "city": "São Paulo",
       "format": "presencial",
@@ -654,6 +659,16 @@
           "fonte": "luma:sp",
           "via": "feed",
           "data": "2026-12-12"
+        }
+      ],
+      "historico": [
+        {
+          "campo": "venue",
+          "antes": "Av. Paulista, 2300 - 14o andar",
+          "depois": "São Paulo, SP",
+          "fonte": "luma:sp",
+          "data": "2026-12-17",
+          "aplicado": true
         }
       ]
     },
