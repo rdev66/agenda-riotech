@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "events": [
     {
       "title": "Meu Caminho: Paulo Kaetano apresenta show de música e poesia em São Paulo",
@@ -557,6 +557,38 @@
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-17",
           "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-18",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-18",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-18",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-18",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-18",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-18",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-18",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-18",
+          "aplicado": false
         }
       ]
     },
@@ -853,6 +885,22 @@
           "depois": "2026-12-17",
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-17",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-18",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-18",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-18",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-18",
           "aplicado": false
         }
       ]
@@ -1761,6 +1809,38 @@
           "depois": "2026-12-17",
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-17",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-05",
+          "depois": "2026-12-18",
+          "fonte": "agendacultural:sp-gratuitos",
+          "data": "2026-12-18",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-05",
+          "depois": "2026-12-18",
+          "fonte": "agendacultural:sp-gratuitos",
+          "data": "2026-12-18",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-05",
+          "depois": "2026-12-18",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-18",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-05",
+          "depois": "2026-12-18",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-18",
           "aplicado": false
         }
       ]
@@ -7120,6 +7200,11 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-03"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-18"
         }
       ],
       "resumo": {
@@ -7166,6 +7251,11 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-03"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-18"
         }
       ],
       "resumo": {
@@ -7514,6 +7604,219 @@
           "data": "2026-12-17"
         }
       ]
+    },
+    {
+      "title": "Blitz Haus terá oito horas de Réveillon com pop, rock, funk e karaokê na Augusta",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "time_known": false,
+      "venue": "Blitz Haus, Rua Augusta, 657, Consolação, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 100"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/blitz-haus-tera-oito-horas-de-reveillon-com-pop-rock-funk-e-karaoke-na-augusta",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/05ef9b8b1952dfb107a9fbd382aa3cff710adcaacc28b499b618bef965b65c9a.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A Blitz Haus estende sua programação pela madrugada de Ano Novo com uma festa que reúne funk, eletrônica, rock alternativo, pop nacional e internacional e hits dos anos 2000. A casa da Rua Augusta recebe o público a…"
+      },
+      "tags": [
+        "funk",
+        "eletronica",
+        "rock",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Blitz Haus estende sua programação pela madrugada de Ano Novo com uma festa que reúne funk, eletrônica, rock alternativo, pop nacional e internacional e hits dos anos 2000. A casa da Rua Augusta recebe o público a partir das 22h, com encerramento previsto para as 6h de 1º de janeiro. Além da pista com DJs, o espaço anuncia karaokê no piso superior e lounge com sinuca, pebolim e jogos de arcade. O restaurante oferece opções como pizzas e hambúrgueres; a inclusão de bebidas segue as condições do ingresso, e a alimentação não deve ser presumida como incluída. A produção informa que os ingressos antecipados são limitados e que a lista de desconto não garante acesso caso a capacidade seja atingida. SERVIÇO Data: 31 de dezembro de 2026 e 1º de janeiro de 2027 Horário: 22h00 às 06h00 de 1º de janeiro Local: Blitz Haus Endereço: Rua Augusta, 657, Consolação, São Paulo - SP, Brasil Ingressos: Lotes anunciados a partir de R$ 100; consulte o valor atual. Informações e ingressos: https://www.sympla.com.br/evento/reveillon-open-bar-o-maior-ano-novo-da-rua-augusta-e-na-blitz-haus/3652094",
+      "categoria": "festas",
+      "bairro": "Consolação",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-31-blitz-haus-tera-oito-horas-de-reveillon-com-pop-",
+      "added": "2026-12-18",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "title": "Kat Klub prepara virada de ano com pop e funk até as 6h na Rua Augusta",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "time_known": false,
+      "venue": "Kat Klub, Rua Augusta, 609, Consolação, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/kat-klub-prepara-virada-de-ano-com-pop-e-funk-ate-as-6h-na-rua-augusta",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/6bfd09fe32173f98bbf2a751ab93c5557965f8f3bacba92549ec562901ffff1c.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A Kat Klub recebe o Ano Novo com uma programação voltada ao pop e ao funk na Consolação. A edição especial de Réveillon começa às 22h de 31 de dezembro e segue até as 6h, reunindo nomes da cena noturna paulistana em…"
+      },
+      "tags": [
+        "funk",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Kat Klub recebe o Ano Novo com uma programação voltada ao pop e ao funk na Consolação. A edição especial de Réveillon começa às 22h de 31 de dezembro e segue até as 6h, reunindo nomes da cena noturna paulistana em uma mesma pista. O cartaz anuncia Tiffany Bradshaw, Mael Nery, Jhoow da ZL, Jay Franchini, Guixty e Mahina Starlight. A seleção musical marca a proposta de uma noite voltada à dança, com referências do pop contemporâneo e do funk brasileiro. O ingresso segue o formato anunciado de bebidas incluídas, sujeito às regras da organização. Para planejar a chegada e a saída durante a virada, consulte os horários especiais de transporte na região da Augusta e as orientações da casa. SERVIÇO Data: 31 de dezembro de 2026 e 1º de janeiro de 2027 Horário: 22h00 às 06h00 de 1º de janeiro Local: Kat Klub Endereço: Rua Augusta, 609, Consolação, São Paulo - SP, Brasil Ingressos: Consulte os lotes na Shotgun. Informações e ingressos: https://shotgun.live/en/events/reveillon-open-bar-da-kat-klub",
+      "categoria": "festas",
+      "bairro": "Consolação",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-31-kat-klub-prepara-virada-de-ano-com-pop-e-funk-at",
+      "added": "2026-12-18",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "title": "Réveillon na Vila Mariana terá DJs e robô de LED até o amanhecer de 2027",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "time_known": false,
+      "venue": "Jai Club, Rua Vergueiro, 2676, Vila Mariana, São Paulo - SP",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/reveillon-na-vila-mariana-tera-djs-e-robo-de-led-ate-o-amanhecer-de-2027",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/One_More_Party_Reveillon_2027_Shotgun_1920x1080_zkwfgm.png",
+      "organizer": "",
+      "description": {
+        "pt": "Quem pretende estender a comemoração de Ano Novo pela madrugada encontra na Vila Mariana uma festa com horário pouco convencional. A One More Party, no Jai Club, começa às 23h59 de 31 de dezembro e segue até as 6h de…"
+      },
+      "tags": [
+        "eletronica",
+        "rock",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Quem pretende estender a comemoração de Ano Novo pela madrugada encontra na Vila Mariana uma festa com horário pouco convencional. A One More Party, no Jai Club, começa às 23h59 de 31 de dezembro e segue até as 6h de 1º de janeiro. A programação anunciada inclui DJ Andy, DJ Cleitão e uma performance visual com robô de LED. A identidade musical da festa remete aos grandes sucessos da música eletrônica e do pop que marcaram as pistas de dança nas últimas décadas. O cartaz menciona referências como Daft Punk, Avicii, Calvin Harris, Rihanna e David Guetta, cujas músicas integram a proposta de repertório. Esses artistas não estão anunciados como apresentações presenciais. O evento acontece na Rua Vergueiro e é uma opção para quem prefere uma celebração noturna com discotecagem. Como a abertura está marcada praticamente para a meia-noite, é importante planejar o deslocamento e confirmar as condições de entrada junto à casa. SERVIÇO Data: 31 de dezembro de 2026 a 1º de janeiro de 2027 Horário: 23h59 às 06h00 Local: Jai Club Endereço: Rua Vergueiro, 2676, Vila Mariana, São Paulo - SP Ingressos: Consulte os lotes na Shotgun. Informações e ingressos: https://shotgun.live/pt-br/events/reveillon-2027-na-jai-one-more-party",
+      "categoria": "festas",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-na-vila-mariana-tera-djs-e-robo-de-led",
+      "added": "2026-12-18",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-18"
+        }
+      ],
+      "resumo": {
+        "pt": "Festa de Réveillon no Jai Club, Rua Vergueiro, Vila Mariana (São Paulo), organizada pela One More Party, das 23h59 de 31/12/2026 às 6h de 1º/01/2027, com DJ Andy, DJ Cleitão e performance com robô de LED. Ingressos por lotes na Shotgun.",
+        "en": "New Year's Eve party at Jai Club, Rua Vergueiro, Vila Mariana (São Paulo), run by One More Party, from 11:59 PM on Dec 31, 2026 to 6 AM on Jan 1, 2027, with DJ Andy, DJ Cleitão and an LED robot show. Tickets in lots via Shotgun.",
+        "es": "Fiesta de Nochevieja en Jai Club, Rua Vergueiro, Vila Mariana (São Paulo), organizada por One More Party, de 23:59 del 31/12/2026 a las 6:00 del 01/01/2027, con DJ Andy, DJ Cleitão y un show con robot LED. Entradas por lotes en Shotgun."
+      }
+    },
+    {
+      "title": "Symphonic Queen | Orquestra sinfônica e banda tocam Queen no Teatro Bradesco",
+      "start": "2027-01-14",
+      "end": "2027-01-14",
+      "time_known": false,
+      "venue": "Teatro Bradesco",
+      "address": "Rua Palestra Itália, 500 - Loja 263, 3° Piso - Perdizes, 5005-900",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/symphonic-queen-orquestra-sinfonica-e-banda-tocam-queen-no-teatro-bradesco",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/symphonic-queen-palco.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Orquestra sinfônica e banda de rock tocam Queen, com arranjos originais do Maestro Rodrigo Müller. O espetáculo foi criado em 2005 pela Sociedade Filarmônica Camerata Aberta (SFCA) e tem 1h20 de duração. Quando: 14 de…"
+      },
+      "tags": [
+        "rock",
+        "shows",
+        "palestras"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Orquestra sinfônica e banda de rock tocam Queen, com arranjos originais do Maestro Rodrigo Müller. O espetáculo foi criado em 2005 pela Sociedade Filarmônica Camerata Aberta (SFCA) e tem 1h20 de duração. Quando: 14 de janeiro de 2027, quinta-feira, às 20h Onde: Teatro Bradesco, São Paulo Ingressos: uhuu.com/evento/sp/sao-paulo/symphonic-queen-16618 Mais informações: camerata-aberta.com/espetaculos/symphonic-queen",
+      "categoria": "festas",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2027-01-14-symphonic-queen-orquestra-sinfonica-e-banda-toca",
+      "added": "2026-12-18",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "title": "Lauryn Hill e Wyclef Jean celebram 30 anos dos Fugees em São Paulo com Criolo e convidados",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "time_known": false,
+      "venue": "Nubank Parque, Rua Palestra Itália, 200, Perdizes, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/lauryn-hill-e-wyclef-jean-celebram-30-anos-dos-fugees-em-sao-paulo-com-criolo-e-convidados",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2022/09/AGENDA-CULTURAL-SAO-PAULO.png",
+      "organizer": "",
+      "description": {
+        "pt": "São Paulo receberá um encontro especial em janeiro para celebrar três décadas de The Score, álbum de 1996 que consolidou os Fugees como uma referência internacional do hip-hop. Lauryn Hill e Wyclef Jean estarão no…"
+      },
+      "tags": [
+        "hiphop",
+        "palestras",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "São Paulo receberá um encontro especial em janeiro para celebrar três décadas de The Score, álbum de 1996 que consolidou os Fugees como uma referência internacional do hip-hop. Lauryn Hill e Wyclef Jean estarão no Nubank Parque em uma programação que aproxima rap, soul e reggae. A celebração vai além dos dois artistas: Damian Marley e Chance the Rapper integram a programação anunciada, com Criolo na abertura e participações de YG Marley e Zion Marley. O encontro coloca em perspectiva a circulação de influências entre a música negra norte-americana, caribenha e brasileira, reunindo trajetórias de diferentes gerações. The Score tornou-se um marco pela combinação de gêneros musicais e pela interpretação vocal de Lauryn Hill. A apresentação em São Paulo representa uma oportunidade de revisitar o legado do disco em um contexto de celebração coletiva, sem que isso implique uma reunião da formação completa dos Fugees. O público deve conferir as informações sobre setores e ingressos na página oficial. SERVIÇO 16 de janeiro de 2027, às 21h. Abertura às 15h. Local: Nubank Parque, Rua Palestra Itália, 200, Perdizes, São Paulo - SP, Brasil Ingressos: Consultar bilheteria Informações: https://www.ticketmaster.com.br/event/ms-lauryn-hill-and-wyclef-jean-celebrate-30-years-of-the-fugees Imagem: Divulgação Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "festas",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2027-01-16-lauryn-hill-e-wyclef-jean-celebram-30-anos-dos-f",
+      "added": "2026-12-18",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-18"
+        }
+      ],
+      "capacidade": 45000
     },
     {
       "title": "Lauryn Hill e Wyclef Jean — 30 Years of The Score",

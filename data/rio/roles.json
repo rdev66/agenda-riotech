@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "events": [
     {
       "title": "Entrada Oficial para o Estádio do Maracanã",
@@ -1573,6 +1573,86 @@
           "depois": "2026-12-17",
           "fonte": "agendacultural:fim-de-semana",
           "data": "2026-12-17",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-18T16:00:00-03:00",
+          "fonte": "agendacultural:gratuitos",
+          "data": "2026-12-18",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-18",
+          "fonte": "agendacultural:gratuitos",
+          "data": "2026-12-18",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-18T16:00:00-03:00",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-18",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-18",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-18",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-18T16:00:00-03:00",
+          "fonte": "agendacultural:marina-da-gloria",
+          "data": "2026-12-18",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-18",
+          "fonte": "agendacultural:marina-da-gloria",
+          "data": "2026-12-18",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-18T16:00:00-03:00",
+          "fonte": "agendacultural:circo-voador",
+          "data": "2026-12-18",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-18",
+          "fonte": "agendacultural:circo-voador",
+          "data": "2026-12-18",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-18T16:00:00-03:00",
+          "fonte": "agendacultural:vivo-rio",
+          "data": "2026-12-18",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-18",
+          "fonte": "agendacultural:vivo-rio",
+          "data": "2026-12-18",
           "aplicado": false
         }
       ],
@@ -4485,6 +4565,14 @@
           "depois": "2026-12-17T16:00:00-03:00",
           "fonte": "agendacultural:shows",
           "data": "2026-12-07",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-03T19:00:00-03:00",
+          "depois": "2026-12-25T19:00:00-03:00",
+          "fonte": "agendacultural:shows",
+          "data": "2026-12-18",
           "aplicado": false
         }
       ]
@@ -19092,6 +19180,133 @@
           "via": "feed",
           "data": "2026-12-17"
         }
+      ],
+      "resumo": {
+        "pt": "Festa de Réveillon a bordo da NYX Boat Party, com saída da Marina da Glória, no Rio de Janeiro, em 31/12/2026, a partir das 20:00. Inclui DJ, alimentação, bebidas e brinde de Réveillon; a navegação depende das condições.",
+        "en": "New Year's Eve party aboard the NYX Boat Party, departing from Marina da Glória in Rio de Janeiro on 31 Dec 2026 from 8 PM. Includes DJ, food, drinks and a New Year's toast; sailing depends on weather conditions.",
+        "es": "Fiesta de Nochevieja a bordo del NYX Boat Party, con salida desde la Marina da Glória en Río de Janeiro el 31/12/2026 desde las 20:00. Incluye DJ, comida, bebidas y brindis; la navegación depende de las condiciones."
+      }
+    },
+    {
+      "title": "Réveillon 2027 — Baródromo na orla de Copacabana",
+      "start": "2026-12-31T20:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Quiosque Baródromo, Posto 3, Copacabana, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-2027-barodromo-na-orla-de-copacabana",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/0e48f945cf598e59bcb7df7dd6897e35d9f872f0dcd94c8a7bbda1d394feef79.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Baródromo promove uma festa na orla de Copacabana com DJ, passistas e intérprete de escola de samba. A proposta inclui alimentação e bebidas, aproximando a cultura do carnaval da celebração de Ano Novo. O início está…"
+      },
+      "tags": [
+        "samba-roda",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Baródromo promove uma festa na orla de Copacabana com DJ, passistas e intérprete de escola de samba. A proposta inclui alimentação e bebidas, aproximando a cultura do carnaval da celebração de Ano Novo. O início está previsto para as 20h. Data: 31 de dezembro de 2026 -- virada para 2027 Horário: 20:00 (encerramento a confirmar) Local: Quiosque Baródromo, Posto 3, Copacabana, Rio de Janeiro - RJ Informações e ingressos: https://www.ingresse.com/reveillon-barodromo-quiosque-2027/ Imagem: Material de divulgação do evento, reproduzido no iHoje Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Copacabana",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-2027-barodromo-na-orla-de-copacabana",
+      "added": "2026-12-18",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "title": "Réveillon 2027 — Radisson Barra no Restaurante Origens",
+      "start": "2026-12-31T20:00:00-03:00",
+      "end": "2027-01-01T04:00:00-03:00",
+      "time_known": true,
+      "venue": "Radisson Rio de Janeiro Barra, Avenida Evandro Lins e Silva, 600, Barra da Tijuca, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 1.200"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-2027-radisson-barra-no-restaurante-origens",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/Radisson-Barra-da-Tijuca_Reveillon_Divulgacao-300x200.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Restaurante Origens, no Radisson Barra, recebe uma festa com buffet do chef Gilvan Nogueira, música ao vivo e DJs. A programação inclui serviço de bebidas e queima de fogos à meia-noite. O cardápio anunciado reúne…"
+      },
+      "tags": [
+        "shows",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Restaurante Origens, no Radisson Barra, recebe uma festa com buffet do chef Gilvan Nogueira, música ao vivo e DJs. A programação inclui serviço de bebidas e queima de fogos à meia-noite. O cardápio anunciado reúne frutos do mar, carnes, massas e sobremesas. Data: 31 de dezembro de 2026 -- virada para 2027 Horário: 20:00 a 04:00 de 01/01 Local: Radisson Rio de Janeiro Barra, Avenida Evandro Lins e Silva, 600, Barra da Tijuca, Rio de Janeiro - RJ Ingressos: A partir de R$ 1.200 por adulto no primeiro lote; R$ 690 de 6 a 11 anos. Até 5 anos, cortesia. Reservas: (21) 99795-4238 ou (21) 3512-9508. Informações e reservas: https://riotur.rio/editorial/hoteis-festas-de-reveillon-2027/ Imagem: Divulgação / Riotur Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Barra da Tijuca",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-2027-radisson-barra-no-restaurante-ori",
+      "added": "2026-12-18",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "title": "Réveillon 2027 — Good Vibes no CDesign Hotel",
+      "start": "2026-12-31T20:00:00-03:00",
+      "end": "2027-01-01T03:00:00-03:00",
+      "time_known": true,
+      "venue": "CDesign Hotel, Avenida Lúcio Costa, 17360, Recreio dos Bandeirantes, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 1.500"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-2027-good-vibes-no-cdesign-hotel",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/CDesign-Hotel_Reveillon_divulgacao.-199x300.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O CDesign Hotel combina ceia e festa de Ano Novo no Recreio dos Bandeirantes. A programação começa com jantar às 20h e continua às 22h com Lui Medeiros, Rafa Trumpete e DJ Max. A organização anuncia queima de fogos em…"
+      },
+      "tags": [
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O CDesign Hotel combina ceia e festa de Ano Novo no Recreio dos Bandeirantes. A programação começa com jantar às 20h e continua às 22h com Lui Medeiros, Rafa Trumpete e DJ Max. A organização anuncia queima de fogos em frente à praia e entretenimento infantil até 1h. Data: 31 de dezembro de 2026 -- virada para 2027 Horário: 20:00 a 03:00 de 01/01 Local: CDesign Hotel, Avenida Lúcio Costa, 17360, Recreio dos Bandeirantes, Rio de Janeiro - RJ Ingressos: R$ 1.500 no primeiro lote; R$ 1.800 a partir de 30/11, sujeito à disponibilidade. Reservas: (21) 3613-9700; cdreservas@cdesignhotel.com.br. Ceia até 0h30. Informações e reservas: https://riotur.rio/editorial/hoteis-festas-de-reveillon-2027/ Imagem: Divulgação / Riotur Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Recreio dos Bandeirantes",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-2027-good-vibes-no-cdesign-hotel",
+      "added": "2026-12-18",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-18"
+        }
       ]
     },
     {
@@ -19688,6 +19903,51 @@
       }
     },
     {
+      "title": "Corrida na Quinta da Boa Vista",
+      "start": "2027-01-09T08:30:00-03:00",
+      "end": "2027-01-09T09:30:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/lwvbbpykccbmb",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Meetup de Corrida Rio de Janeiro vamos correr na quinta da boa vista. costumo sempre correr por lá nos fins de semanas. o local eh bem movimentado e com policiais no parque, nunca tendo visto nada anormal. o lugar eh…"
+      },
+      "tags": [
+        "corrida"
+      ],
+      "status": "confirmado",
+      "categoria": "ao-ar-livre",
+      "bairro": "Maracanã",
+      "descricao_completa": "Meetup de Corrida Rio de Janeiro\nvamos correr na quinta da boa vista. costumo sempre correr por lá nos fins de semanas. o local eh bem movimentado e com policiais no parque, nunca tendo visto nada anormal. o lugar eh super agradável para correr, bem arborizado e com variações interessantes de inclinação do terreno. Corrida de 7 km por 2 cartões postais da cidade (Quinta da Boa Vista e Maracanã)",
+      "source": "Meetup · Corrida Rio de Janeiro",
+      "fonte": "meetup:meetup-de-corrida-rio-de-janeiro",
+      "via": "feed",
+      "id": "2027-01-09-corrida-na-quinta-da-boa-vista",
+      "added": "2026-12-18",
+      "vistos": [
+        {
+          "fonte": "meetup:meetup-de-corrida-rio-de-janeiro",
+          "via": "feed",
+          "data": "2026-12-18"
+        }
+      ],
+      "resumo": {
+        "pt": "Encontro do Meetup de Corrida do Rio de Janeiro para uma corrida de 7 km na Quinta da Boa Vista, com passagem pelo Maracanã. O local é arborizado, tem variações de inclinação e costuma ter movimento e policiais no parque.",
+        "en": "Rio de Janeiro Running Meetup group event: a 7 km run through Quinta da Boa Vista, passing the Maracanã. The park is wooded, has varied terrain slopes, and is usually busy with police presence.",
+        "es": "Evento del Meetup de Corrida de Río de Janeiro: carrera de 7 km por la Quinta da Boa Vista, con paso por el Maracanã. El parque tiene mucha arboleda, desniveles variados y suele haber movimiento y presencia policial."
+      }
+    },
+    {
       "title": "Rio Speaks English",
       "start": "2027-01-09T10:30:00-03:00",
       "end": "2027-01-09T12:00:00-03:00",
@@ -20234,6 +20494,44 @@
       ]
     },
     {
+      "title": "Exposição “Diálogos”",
+      "start": "2027-01-15",
+      "time_known": false,
+      "venue": "Arte Sesc",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://www.sescrio.org.br/programacao/cultura/exposicao-dialogos/#show-arte-sesc-2027-01-15",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2023/10/Arte-Sesc-Mansão-Figner4-scaled.jpg",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Exposição no Arte Sesc."
+      },
+      "tags": [
+        "exposicoes"
+      ],
+      "categoria": "cultura",
+      "status": "confirmado",
+      "bairro": "Flamengo",
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2027-01-15-exposicao-dialogos",
+      "added": "2026-12-18",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-18"
+        }
+      ]
+    },
+    {
       "title": "CasaBloco — É Festa do Norte ao Nordeste",
       "start": "2027-01-15T16:00:00-03:00",
       "end": "2027-01-16T01:00:00-03:00",
@@ -20457,7 +20755,10 @@
         "pt": "Encontro presencial e descontraído para praticar inglês em conversa, todo sábado, das 10h30 às 12h, no café da Livraria Travessa, em Botafogo. Aberto a todos os níveis, com até 16 vagas e pagamento no local.",
         "en": "A relaxed in-person English conversation meetup every Saturday, 10:30 AM–12:00 PM, at the café of Livraria Travessa in Botafogo. Open to all levels, up to 16 people, paid at the door (R$25 Pix/cash, R$30 card).",
         "es": "Encuentro presencial y relajado para practicar inglés conversando, todos los sábados de 10:30 a 12:00, en el café de la Livraria Travessa, en Botafogo. Abierto a todos los niveles, hasta 16 personas, pago en el lugar."
-      }
+      },
+      "urls": [
+        "https://www.meetup.com/rio-de-janeiro-esl-friends-meetup-group/events/317866073"
+      ]
     },
     {
       "title": "CasaBloco — Noite dos Tambores",
@@ -20888,6 +21189,52 @@
       ]
     },
     {
+      "title": "Mundo Lingo Rio - Botafogo",
+      "start": "2027-01-21T19:00:00-03:00",
+      "end": "2027-01-22T05:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://www.meetup.com/mundo-lingo-rio/events/317588679",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Mundo Lingo Rio de Janeiro 100s of people from around the 🌎 meet weekly to socialise, have a drink, and meet foreign/local people of all ages. It's chilled, fun and free. 🟢 The Flags Place flags on your chest from top…"
+      },
+      "tags": [
+        "idiomas"
+      ],
+      "status": "confirmado",
+      "categoria": "comunidades",
+      "idioma": "multi",
+      "bairro": "Botafogo",
+      "descricao_completa": "Mundo Lingo Rio de Janeiro\n100s of people from around the 🌎 meet weekly to socialise, have a drink, and meet foreign/local people of all ages. It's chilled, fun and free.\n\n🟢 The Flags\nPlace flags on your chest from top to bottom according to fluency. We offer flags from 200+ places.\n\n🟢 Stand to mingle, sit to dwindle!\n🗣 Talk about anything you like. You don't have to be an advanced speaker - it's open to everyone!\n\n🛎 Reception 7 - 10pm\nNot obligatory, but arrive at this time if you’re new or want those drinks specials.\n\nConnect with us 👉 mundolingo.org",
+      "source": "Meetup · Mundo Lingo Rio",
+      "fonte": "meetup:mundo-lingo-rio",
+      "via": "feed",
+      "id": "2027-01-21-mundo-lingo-rio-botafogo",
+      "added": "2026-12-18",
+      "vistos": [
+        {
+          "fonte": "meetup:mundo-lingo-rio",
+          "via": "feed",
+          "data": "2026-12-18"
+        }
+      ],
+      "resumo": {
+        "pt": "Encontro semanal no Rio de Janeiro (Botafogo) em que pessoas de vários países se reúnem para socializar, conversar e praticar idiomas. Gratuito, aberto a todos os níveis, com recepção das 19h às 22h para quem é novo.",
+        "en": "Weekly meetup in Botafogo, Rio de Janeiro, where people from around the world gather to socialise, chat and practise languages. Free and open to all levels, with reception from 7 to 10pm, especially for newcomers.",
+        "es": "Encuentro semanal en Botafogo, Río de Janeiro, donde personas de todo el mundo se reúnen para socializar, conversar y practicar idiomas. Gratis y abierto a todos los niveles; recepción de 19 a 22 h."
+      }
+    },
+    {
       "title": "Irma - World Tour 2027",
       "start": "2027-01-21T20:00:00-03:00",
       "end": "2027-01-21T22:00:00-03:00",
@@ -20983,7 +21330,10 @@
         "pt": "Encontro presencial e descontraído para praticar inglês em conversa, todo sábado, das 10h30 às 12h, no café da Livraria Travessa em Botafogo. Aberto a todos os níveis, com até 16 vagas e pagamento no local (R$25 ou R$30).",
         "en": "Relaxed in-person English conversation meetup every Saturday, 10:30 AM–12:00 PM, at the café in Livraria Travessa, Botafogo. Open to all levels, up to 16 people, paid at the door (R$25 or R$30).",
         "es": "Encuentro presencial y relajado para practicar conversación en inglés cada sábado, de 10:30 a 12:00, en el café de Livraria Travessa, Botafogo. Abierto a todos los niveles, hasta 16 personas, pago en el lugar (R$25 o R$30)."
-      }
+      },
+      "urls": [
+        "https://www.meetup.com/rio-de-janeiro-esl-friends-meetup-group/events/317866072"
+      ]
     },
     {
       "title": "Templo — Hernan Cattaneo",
@@ -21309,6 +21659,47 @@
     },
     {
       "title": "Rio Speaks English",
+      "start": "2027-01-28T19:00:00-03:00",
+      "end": "2027-01-28T20:30:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/rio-de-janeiro-esl-friends-meetup-group/events/317638141",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Rio Speaks English *Em português:* Um encontro presencial e descontraído para praticar inglês de verdade, todo sábado de manhã, no coração de Botafogo. A cada semana escolhemos um tema para puxar a conversa — mas o…"
+      },
+      "tags": [
+        "idiomas"
+      ],
+      "status": "confirmado",
+      "categoria": "comunidades",
+      "idioma": "multi",
+      "bairro": "Botafogo",
+      "descricao_completa": "Rio Speaks English\n*Em português:*\nUm encontro presencial e descontraído para praticar inglês de verdade, todo sábado de manhã, no coração de Botafogo. A cada semana escolhemos um tema para puxar a conversa — mas o foco é conversar, se soltar e conhecer gente nova.\n\nTodos os níveis são bem-vindos, do avançado ao iniciante. Não tem prova, não tem pressão — é só uma mesa amigável onde todo mundo se ajuda. Se você está aprendendo inglês, aqui é o lugar para finalmente falar sem medo de errar.\n\nAnfitrião: Jader\n\n📍 Onde: Café no 2º andar da Livraria Travessa, Botafogo\n🕥 Quando: Toda quinta-feira, 19h – 20:30\n👥 Vagas: Até 16 pessoas\n☕ Valor: R25 (Pix ou dinheiro) / R30 (cartão), pago no local\nEntre no nosso grupo do WhatsApp!\n\n👉 **Link do grupo:** [https://chat.whatsapp.com/JRCxwCcTb9eFn9RSI9rCIa?s=cl&p=a&ilr=4](https://chat.whatsapp.com/JRCxwCcTb9eFn9RSI9rCIa?s=cl&p=a&ilr=4)\n\n*In English:*\nJoin us for a relaxed, in-person English conversation meetup in the heart of Botafogo. Each week we pick a theme — culture, travel, ideas, life in Rio, whatever gets us talking — and dive into a real conversation. The goal isn't a lesson; it's practice, connection, and a good excuse to meet interesting people.\n\nAll levels are welcome, from confident speakers to nervous beginners. There's no test and no pressure — just a friendly table where everyone helps each other out. We wander off-topic, we laugh, and the weekly themes are simply there to break the ice.\n\nLocals and foreigners mix equally here. If you're learning English, it's a safe space to actually speak it. If you're new to Rio, it's a great way to meet Cariocas and make friends.\n\nYour host is Jader.\n\n📍 Where: Café on the 2nd floor of Livraria Travessa, Botafogo\n🕥 When: Every Thursday, 07:00 PM – 08:30 PM\n👥 Group size: Up to 16 people\n☕ Cost: R25 (Pix or cash) / R30 (credit card), paid at the meetup\n\nJoin our WhatsApp group!\n👉 **Group link:** [https://chat.whatsapp.com/JRCxwCcTb9eFn9RSI9rCIa?s=cl&p=a&ilr=4](https://chat.whatsapp.com/JRCxwCcTb9eFn9RSI9rCIa?s=cl&p=a&ilr=4)",
+      "source": "Meetup · Rio de Janeiro ESL Friends",
+      "fonte": "meetup:rio-de-janeiro-esl-friends-meetup-group",
+      "via": "feed",
+      "id": "2027-01-28-rio-speaks-english",
+      "added": "2026-12-18",
+      "vistos": [
+        {
+          "fonte": "meetup:rio-de-janeiro-esl-friends-meetup-group",
+          "via": "feed",
+          "data": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "title": "Rio Speaks English",
       "start": "2027-01-30T10:30:00-03:00",
       "end": "2027-01-30T12:00:00-03:00",
       "time_known": true,
@@ -21351,7 +21742,10 @@
         "pt": "Encontro presencial e descontraído para praticar inglês de verdade, todo sábado, das 10h30 às 12h, no café da Livraria Travessa em Botafogo. Aberto a todos os níveis, locais e estrangeiros, com até 16 vagas.",
         "en": "A relaxed, in-person English conversation meetup every Saturday, 10:30 AM to 12:00 PM, at the café of Livraria Travessa in Botafogo. Open to all levels, locals and foreigners, up to 16 people.",
         "es": "Encuentro presencial y relajado para practicar inglés cada sábado, de 10:30 a 12:00, en el café de Livraria Travessa en Botafogo. Abierto a todos los niveles, locales y extranjeros, hasta 16 personas."
-      }
+      },
+      "urls": [
+        "https://www.meetup.com/rio-de-janeiro-esl-friends-meetup-group/events/317866069"
+      ]
     },
     {
       "title": "Rush no Estádio Nilton Santos (Engenhão)",
@@ -21506,6 +21900,47 @@
         "en": "Open literary meeting in Rio de Janeiro to introduce the new members of the group. It takes place every two weeks on Tuesdays, where days and times will be set for each literary style and creative writing workshops.",
         "es": "Encuentro literario abierto en Río de Janeiro para presentar a los nuevos integrantes del grupo. Se realiza quincenalmente los martes, y en él se definirán días y horarios para cada estilo literario y talleres de escritura creativa."
       }
+    },
+    {
+      "title": "Rio Speaks English",
+      "start": "2027-02-04T19:00:00-03:00",
+      "end": "2027-02-04T20:30:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/rio-de-janeiro-esl-friends-meetup-group/events/317638146",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Rio Speaks English *Em português:* Um encontro presencial e descontraído para praticar inglês de verdade, todo sábado de manhã, no coração de Botafogo. A cada semana escolhemos um tema para puxar a conversa — mas o…"
+      },
+      "tags": [
+        "idiomas"
+      ],
+      "status": "confirmado",
+      "categoria": "comunidades",
+      "idioma": "multi",
+      "bairro": "Botafogo",
+      "descricao_completa": "Rio Speaks English\n*Em português:*\nUm encontro presencial e descontraído para praticar inglês de verdade, todo sábado de manhã, no coração de Botafogo. A cada semana escolhemos um tema para puxar a conversa — mas o foco é conversar, se soltar e conhecer gente nova.\n\nTodos os níveis são bem-vindos, do avançado ao iniciante. Não tem prova, não tem pressão — é só uma mesa amigável onde todo mundo se ajuda. Se você está aprendendo inglês, aqui é o lugar para finalmente falar sem medo de errar.\n\nAnfitrião: Jader\n\n📍 Onde: Café no 2º andar da Livraria Travessa, Botafogo\n🕥 Quando: Toda quinta-feira, 19h – 20:30\n👥 Vagas: Até 16 pessoas\n☕ Valor: R25 (Pix ou dinheiro) / R30 (cartão), pago no local\nEntre no nosso grupo do WhatsApp!\n\n👉 **Link do grupo:** [https://chat.whatsapp.com/JRCxwCcTb9eFn9RSI9rCIa?s=cl&p=a&ilr=4](https://chat.whatsapp.com/JRCxwCcTb9eFn9RSI9rCIa?s=cl&p=a&ilr=4)\n\n*In English:*\nJoin us for a relaxed, in-person English conversation meetup in the heart of Botafogo. Each week we pick a theme — culture, travel, ideas, life in Rio, whatever gets us talking — and dive into a real conversation. The goal isn't a lesson; it's practice, connection, and a good excuse to meet interesting people.\n\nAll levels are welcome, from confident speakers to nervous beginners. There's no test and no pressure — just a friendly table where everyone helps each other out. We wander off-topic, we laugh, and the weekly themes are simply there to break the ice.\n\nLocals and foreigners mix equally here. If you're learning English, it's a safe space to actually speak it. If you're new to Rio, it's a great way to meet Cariocas and make friends.\n\nYour host is Jader.\n\n📍 Where: Café on the 2nd floor of Livraria Travessa, Botafogo\n🕥 When: Every Thursday, 07:00 PM – 08:30 PM\n👥 Group size: Up to 16 people\n☕ Cost: R25 (Pix or cash) / R30 (credit card), paid at the meetup\n\nJoin our WhatsApp group!\n👉 **Group link:** [https://chat.whatsapp.com/JRCxwCcTb9eFn9RSI9rCIa?s=cl&p=a&ilr=4](https://chat.whatsapp.com/JRCxwCcTb9eFn9RSI9rCIa?s=cl&p=a&ilr=4)",
+      "source": "Meetup · Rio de Janeiro ESL Friends",
+      "fonte": "meetup:rio-de-janeiro-esl-friends-meetup-group",
+      "via": "feed",
+      "id": "2027-02-04-rio-speaks-english",
+      "added": "2026-12-18",
+      "vistos": [
+        {
+          "fonte": "meetup:rio-de-janeiro-esl-friends-meetup-group",
+          "via": "feed",
+          "data": "2026-12-18"
+        }
+      ]
     },
     {
       "title": "Rio Speaks English",
