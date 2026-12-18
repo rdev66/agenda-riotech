@@ -5869,7 +5869,12 @@
           "data": "2026-12-09"
         }
       ],
-      "capacidade": 4500
+      "capacidade": 4500,
+      "resumo": {
+        "pt": "Show \"Segue o Baile\" do Jota Quest, em 19 de dezembro de 2026, às 21h (abertura às 19h), no Suhai Music Hall, em São Paulo. A noite tem parte dedicada à obra de Tim Maia, com soul e funk, convidados e DJs ligados aos bailes black.",
+        "en": "Jota Quest's \"Segue o Baile\" show on December 19, 2026, at 9 pm (doors at 7 pm), at Suhai Music Hall in São Paulo. Part of the night honors Tim Maia's music, with soul and funk, guests and DJs from the black dance parties.",
+        "es": "Show \"Segue o Baile\" de Jota Quest, el 19 de diciembre de 2026, a las 21 h (apertura a las 19 h), en Suhai Music Hall de São Paulo. Parte de la noche homenajea la obra de Tim Maia, con soul y funk, invitados y DJs de los bailes black."
+      }
     },
     {
       "title": "Paulinho Moska toca violões feitos com madeira resgatada do incêndio do Museu Nacional",
