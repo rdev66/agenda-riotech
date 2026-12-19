@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "events": [
     {
       "title": "Entrada Oficial para o Estádio do Maracanã",
@@ -1653,6 +1653,22 @@
           "depois": "2026-12-18",
           "fonte": "agendacultural:vivo-rio",
           "data": "2026-12-18",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-19T16:00:00-03:00",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-19",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-19",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-19",
           "aplicado": false
         }
       ],
@@ -15983,6 +15999,53 @@
       }
     },
     {
+      "title": "Zuzuê Contos Africanos",
+      "start": "2026-12-19T11:00:00-03:00",
+      "end": "2027-01-10",
+      "time_known": true,
+      "venue": "Teatro Ruth de Souza",
+      "address": "R. Murtinho Nobre, 169 - Santa Teresa.",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/zuzue-contos-africanos",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/10/zuzue_1128x635.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Zuzuê – Contos Africanos leva narrativas africanas e diaspóricas ao Teatro Municipal Ruth de Souza, em Santa Teresa Espetáculo de narração de histórias reúne ancestralidade africana, música, corpo e Libras em temporada…"
+      },
+      "tags": [
+        "funk",
+        "eletronica",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Zuzuê – Contos Africanos leva narrativas africanas e diaspóricas ao Teatro Municipal Ruth de Souza, em Santa Teresa Espetáculo de narração de histórias reúne ancestralidade africana, música, corpo e Libras em temporada aos sábados e domingos, de 7 a 29 de novembro O Teatro Municipal Ruth de Souza, em Santa Teresa, recebe, de 7 a 29 de novembro, o espetáculo “Zuzuê – Contos Africanos”, uma experiência de narração de histórias africanas e diaspóricas voltada para todas as idades. As apresentações acontecem aos sábados e domingos, sempre às 11h, com classificação livre e duração aproximada de 50 minutos. Em cena, Paulinha Cavalcanti, Anderson Barreto e Árvore Vicente compartilham narrativas de diferentes matrizes africanas e afro-diaspóricas, construindo uma experiência que articula palavra, corpo, presença e ancestralidade. A proposta valoriza a memória coletiva e a potência dos contos ancestrais como linguagem artística, formação de público e instrumento de transformação social. Um dos diferenciais do espetáculo é a presença de Libras como parte integrante da cena, e não apenas como recurso de acessibilidade. Árvore Vicente atua também como intérprete em Libras, estabelecendo uma comunicação que integra diferentes formas de expressão ao próprio acontecimento teatral. “Zuzuê Contos Africanos” é resultado de uma trajetória contínua de pesquisa e atuação de seus artistas na linguagem dos contos africanas e diaspóricas. O trabalho vem circulando por diferentes espaços culturais e educativos, aproximando crianças, jovens e adultos de narrativas ancestrais africanas e suas permanências na diáspora. Serviço Zuzuê – Contos Africanos 7 a 29 de novembro 📍 Teatro Municipal Ruth de Souza Rua Murtinho Nobre, 169 – Santa Teresa, Rio de Janeiro/RJ Sábados e domingos, às 11h Duração: 50 minutos Classificação livre Ingressos: Sympla – Zuzuê – Contos Africanos Ficha técnica: Atuação: Paulinha Cavalcanti Atuação: Anderson Barreto Atuação e interpretação em Libras: Árvore Vicente Técnica de som e iluminação: Raquel Lázaro Bilheteria do teatro: quintas e sextas, das 14h às 18h; sábados e domingos, das 10h às 12h30 e das 14h às 18h.",
+      "bairro": "Santa Teresa",
+      "categoria": "festas",
+      "source": "Agenda Cultural RJ — Marina da Glória",
+      "fonte": "agendacultural:marina-da-gloria",
+      "via": "feed",
+      "id": "2026-12-19-zuzue-contos-africanos",
+      "added": "2026-12-19",
+      "vistos": [
+        {
+          "fonte": "agendacultural:marina-da-gloria",
+          "via": "feed",
+          "data": "2026-12-19"
+        },
+        {
+          "fonte": "agendacultural:vivo-rio",
+          "via": "feed",
+          "data": "2026-12-19"
+        }
+      ]
+    },
+    {
       "title": "Domply Dive Pool Party (Errol, Craig, Giu)",
       "start": "2026-12-19T16:00:00-03:00",
       "time_known": true,
@@ -19139,7 +19202,12 @@
           "via": "feed",
           "data": "2026-12-16"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Festa de réveillon à beira-mar no Quiosque Coco Verde, na Avenida Atlântica, em Copacabana (Rio de Janeiro), com pagode ao vivo, DJ e gastronomia, das 20h de 31/12/2026 às 3h de 01/01/2027. Crianças menores de dez anos têm gratuidade.",
+        "en": "New Year's Eve beach party at Quiosque Coco Verde, Avenida Atlântica, Copacabana (Rio de Janeiro), with live pagode, DJ and food, from 8 pm on Dec 31, 2026 to 3 am on Jan 1, 2027. Children under ten get free entry.",
+        "es": "Fiesta de fin de año frente al mar en el Quiosco Coco Verde, Avenida Atlântica, Copacabana (Río de Janeiro), con pagode en vivo, DJ y gastronomía, del 31/12/2026 a las 20:00 al 01/01/2027 a las 03:00. Los menores de diez años entran gratis."
+      }
     },
     {
       "title": "Réveillon 2027 — NYX Boat Party na Marina da Glória",
@@ -19226,7 +19294,12 @@
           "via": "feed",
           "data": "2026-12-18"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Festa de Réveillon na virada de 31/12/2026 para 2027, no Quiosque Baródromo, Posto 3, em Copacabana (Rio de Janeiro), a partir das 20h. Terá DJ, passistas e intérprete de escola de samba, com alimentação e bebidas.",
+        "en": "New Year's Eve party on December 31, 2026 at Quiosque Baródromo, Posto 3, Copacabana (Rio de Janeiro), starting at 8 pm. Features a DJ, samba dancers and a samba school singer, with food and drinks included.",
+        "es": "Fiesta de Nochevieja el 31 de diciembre de 2026 en el Quiosco Baródromo, Posto 3, en Copacabana (Río de Janeiro), desde las 20:00. Incluye DJ, bailarines de samba e intérprete de escuela de samba, con comida y bebidas."
+      }
     },
     {
       "title": "Réveillon 2027 — Radisson Barra no Restaurante Origens",
@@ -19308,6 +19381,307 @@
           "data": "2026-12-18"
         }
       ]
+    },
+    {
+      "title": "Réveillon 2027 — Garota Copacabana",
+      "start": "2026-12-31T20:00:00-03:00",
+      "end": "2027-01-01T03:00:00-03:00",
+      "time_known": true,
+      "venue": "Garota Copacabana, Avenida Atlântica, 3744, Copacabana, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "Salão interno R$ 850; esplanada R$ 1.050, sujeitos a alteração. Informações e ingressos:"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-2027-garota-copacabana",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/c9673b22e2c2945da5cee9301fed30d919bbaa3ccd63c4af8c6dd6346dcf858b.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O restaurante Garota Copacabana celebra a virada com música ao vivo, jantar e bebidas incluídas. O cardápio anunciado reúne entradas servidas à mesa, buffet com pratos quentes, saladas e sobremesas. A festa oferece…"
+      },
+      "tags": [
+        "shows",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O restaurante Garota Copacabana celebra a virada com música ao vivo, jantar e bebidas incluídas. O cardápio anunciado reúne entradas servidas à mesa, buffet com pratos quentes, saladas e sobremesas. A festa oferece setores de esplanada e salão interno, com condições diferentes de ingresso. Data: 31 de dezembro de 2026 -- virada para 2027 Horário: 20:00 a 03:00 de 01/01 Local: Garota Copacabana, Avenida Atlântica, 3744, Copacabana, Rio de Janeiro - RJ Ingressos: Salão interno R$ 850; esplanada R$ 1.050, sujeitos a alteração. Informações e ingressos: https://www.sympla.com.br/evento/reveillon-copacabana-2027/3660250 Imagem: Material de divulgação do evento, reproduzido no iHoje Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Copacabana",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-2027-garota-copacabana",
+      "added": "2026-12-19",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "title": "Réveillon 2027 — Into the Night com Pixote no Fairmont",
+      "start": "2026-12-31T20:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Fairmont Rio de Janeiro Copacabana, Avenida Atlântica, 4240, Copacabana, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-2027-into-the-night-com-pixote-no-fairmont",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/f8d1ebe8a08e32cc42a13d9f4847ed200f0156b69a0bd2d16fb913086c94e00f.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Into the Night acontece no centro de convenções do Fairmont, com show do Pixote, bateria da Grande Rio e DJ Carol Emmerick. Realizada pelo Camarote Arpoador, a festa prevê uma área reservada na orla para acompanhar a…"
+      },
+      "tags": [
+        "shows",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Into the Night acontece no centro de convenções do Fairmont, com show do Pixote, bateria da Grande Rio e DJ Carol Emmerick. Realizada pelo Camarote Arpoador, a festa prevê uma área reservada na orla para acompanhar a virada e retornar ao evento. Data: 31 de dezembro de 2026 -- virada para 2027 Horário: 20:00 (encerramento a confirmar) Local: Fairmont Rio de Janeiro Copacabana, Avenida Atlântica, 4240, Copacabana, Rio de Janeiro - RJ Menores de 18 anos apenas acompanhados dos responsáveis, conforme regras da bilheteria. Horário de encerramento não confirmado. Informações e ingressos: https://www.ticketmaster.com.br/event/into-the-night-rio-de-janeiro Imagem: Material de divulgação do evento, reproduzido no iHoje Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Copacabana",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-2027-into-the-night-com-pixote-no-fair",
+      "added": "2026-12-19",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "title": "Réveillon 2027 — Encanta Rio no Kauai",
+      "start": "2026-12-31T20:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Kauai Gastrolounge, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-2027-encanta-rio-no-kauai",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/4b981564c4cefd1c1ab10341f3545460b7fa8f55579d7b5e09fb0c15327756e3.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Réveillon Encanta Rio reúne gastronomia e música no Kauai Gastrolounge. Farias e convidados são os destaques anunciados no cartaz da celebração, que apresenta um formato all inclusive. A festa começa às 20h e integra…"
+      },
+      "tags": [
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Réveillon Encanta Rio reúne gastronomia e música no Kauai Gastrolounge. Farias e convidados são os destaques anunciados no cartaz da celebração, que apresenta um formato all inclusive. A festa começa às 20h e integra o circuito de eventos privados da virada carioca. Data: 31 de dezembro de 2026 -- virada para 2027 Horário: 20:00 (encerramento a confirmar) Local: Kauai Gastrolounge, Rio de Janeiro - RJ Informações e ingressos: https://www.meubilhete.com.br/reveillon-encanta-rio Imagem: Material de divulgação do evento, reproduzido no iHoje Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-2027-encanta-rio-no-kauai",
+      "added": "2026-12-19",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-19"
+        }
+      ],
+      "resumo": {
+        "pt": "Réveillon Encanta Rio, festa de virada de 31/12/2026 para 2027 no Kauai Gastrolounge, Rio de Janeiro, com gastronomia e música, formato all inclusive e início às 20h. Farias e convidados são as atrações anunciadas.",
+        "en": "Réveillon Encanta Rio, a New Year's Eve party on 31 December 2026 at Kauai Gastrolounge in Rio de Janeiro, with food and music, all-inclusive format, starting at 8 pm. Farias and guests are the announced headliners.",
+        "es": "Réveillon Encanta Rio, fiesta de Nochevieja del 31 de diciembre de 2026 en el Kauai Gastrolounge de Río de Janeiro, con gastronomía y música, formato todo incluido y comienzo a las 20 h. Farias y invitados son los artistas anunciados."
+      }
+    },
+    {
+      "title": "Réveillon 2027 — Aldeia do Índio no Catete",
+      "start": "2026-12-31T20:00:00-03:00",
+      "end": "2027-01-01T04:00:00-03:00",
+      "time_known": true,
+      "venue": "Aldeia do Índio, Rua Tavares Bastos, 296, Catete, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-2027-aldeia-do-indio-no-catete",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/b8bdf0962cc30c27466f43b133f189c9d2290b7a1bbbfed569b1697201c3a050.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Binho Mendes, DJ Camponesa e DJ Marcus Alves animam o Réveillon da Aldeia do Índio, no Catete. O espaço anuncia vista para os fogos da Praia do Flamengo, com serviço de alimentação e bebidas incluído. A programação…"
+      },
+      "tags": [
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Binho Mendes, DJ Camponesa e DJ Marcus Alves animam o Réveillon da Aldeia do Índio, no Catete. O espaço anuncia vista para os fogos da Praia do Flamengo, com serviço de alimentação e bebidas incluído. A programação estende-se das 20h às 4h. Data: 31 de dezembro de 2026 -- virada para 2027 Horário: 20:00 a 04:00 de 01/01 Local: Aldeia do Índio, Rua Tavares Bastos, 296, Catete, Rio de Janeiro - RJ Informações e ingressos: https://www.sympla.com.br/evento/reveillon-2027-da-aldeia-do-indio-open-bar-e-open-food/3633082 Imagem: Material de divulgação do evento, reproduzido no iHoje Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Flamengo",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-2027-aldeia-do-indio-no-catete",
+      "added": "2026-12-19",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-19"
+        }
+      ],
+      "resumo": {
+        "pt": "Réveillon 2027 na Aldeia do Índio, no Catete, Rio de Janeiro, com DJs Binho Mendes, DJ Camponesa e DJ Marcus Alves. Das 20h às 4h, com vista para os fogos da Praia do Flamengo e alimentação e bebidas incluídas.",
+        "en": "New Year's Eve 2027 party at Aldeia do Índio in Catete, Rio de Janeiro, with DJs Binho Mendes, DJ Camponesa and DJ Marcus Alves. Runs 8 pm to 4 am, with a view of the Flamengo Beach fireworks and food and drinks included.",
+        "es": "Fiesta de Nochevieja 2027 en Aldeia do Índio, en Catete, Río de Janeiro, con los DJ Binho Mendes, DJ Camponesa y DJ Marcus Alves. De 20h a 4h, con vista a los fuegos artificiales de Praia do Flamengo y comida y bebida incluidas."
+      }
+    },
+    {
+      "title": "Réveillon 2027 — Vira Virou no Píer",
+      "start": "2026-12-31T20:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Píer de Pedra Santos Dumont, Avenida Almirante Silvio de Noronha, Centro, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-2027-vira-virou-no-pier",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/d023450aeee892501ef507303d720797a79c0799a410e001c5e619079a90b319.webp",
+      "organizer": "",
+      "description": {
+        "pt": "A festa Vira Virou no Píer celebra a chegada de 2027 com música eletrônica no Píer de Pedra Santos Dumont. Tesfon, DJ ChãnceDaSilva, Icehead e Drama.efx estão no elenco divulgado. Entre os estilos apresentados estão…"
+      },
+      "tags": [
+        "eletronica",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A festa Vira Virou no Píer celebra a chegada de 2027 com música eletrônica no Píer de Pedra Santos Dumont. Tesfon, DJ ChãnceDaSilva, Icehead e Drama.efx estão no elenco divulgado. Entre os estilos apresentados estão house, electro, acid house e Miami bass. O evento é realizado por Vira Virou no Pier e Thermal. Data: 31 de dezembro de 2026 -- virada para 2027 Horário: 20:00 (encerramento a confirmar) Local: Píer de Pedra Santos Dumont, Avenida Almirante Silvio de Noronha, Centro, Rio de Janeiro - RJ Informações e ingressos: https://shotgun.live/en/events/vira-virou-no-pier-2027 Imagem: Material de divulgação do evento, reproduzido no iHoje Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-2027-vira-virou-no-pier",
+      "added": "2026-12-19",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "title": "Rio Réveillon 2027: 20 anos com Bom Gosto e Fica Comigo no Jockey Club",
+      "start": "2026-12-31T21:00:00-03:00",
+      "end": "2027-01-01T05:00:00-03:00",
+      "time_known": true,
+      "venue": "Jockey Club Brasileiro, Praça Santos Dumont, 31, Gávea, Rio de Janeiro, RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/rio-reveillon-2027-20-anos-com-bom-gosto-e-fica-comigo-no-jockey-club",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/bomgosto.png",
+      "organizer": "",
+      "description": {
+        "pt": "O Rio Réveillon celebra duas décadas de história no Jockey Club Brasileiro, na Gávea, com uma edição dedicada à tradição do samba carioca. A festa começa às 21h de 31 de dezembro e segue até as 5h do primeiro dia de…"
+      },
+      "tags": [
+        "shows",
+        "samba-roda",
+        "pagode",
+        "festa-popular",
+        "grande"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Rio Réveillon celebra duas décadas de história no Jockey Club Brasileiro, na Gávea, com uma edição dedicada à tradição do samba carioca. A festa começa às 21h de 31 de dezembro e segue até as 5h do primeiro dia de 2027. A programação inclui apresentações do grupo Bom Gosto e do Fica Comigo, além de uma bateria de escola de samba e DJs. O encontro musical aproxima o pagode de diferentes gerações e a energia do carnaval, em uma festa que marca os vinte anos do evento. A estrutura está organizada em três espaços, Exclusive, Lagoa e Gávea, com diferentes condições de alimentação, bebidas e acesso. A organização informa que a classificação indicativa é livre, mas que não haverá área infantil dedicada. As mesas dos espaços Lagoa e Exclusive são compartilhadas. A venda online é realizada pela Ingresse, com acesso pela página oficial do evento, onde é possível comparar as modalidades de ingresso e consultar os serviços de cada setor. 📅 Data e horário: 31 de dezembro de 2026, das 21h às 5h de 1º de janeiro de 2027 📍 Local: Jockey Club Brasileiro, Praça Santos Dumont, 31, Gávea, Rio de Janeiro, RJ 💸 Ingressos: Ingressos pagos; consultar os setores no site oficial 🎟️ Bilheteria: https://rioreveillon.com.br/ Organização: Original Produções LTDA Classificação indicativa: Livre Crédito da imagem: Rio Réveillon/Divulgação Confira mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/shows-rio-de-janeiro-musica-concertos/ https://agendaculturalriodejaneiro.com/o-que-fazer-no-rio-de-janeiro-a-noite/ https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Gávea",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-rio-reveillon-2027-20-anos-com-bom-gosto-e-fica-",
+      "added": "2026-12-19",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-19"
+        }
+      ],
+      "capacidade": 7000
+    },
+    {
+      "title": "Réveillon Maravilha 2027 com Belo no MAM Rio",
+      "start": "2026-12-31T21:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "MAM Rio - Museu de Arte Moderna, Av. Infante Dom Henrique, 85, Glória, Rio de Janeiro, RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-maravilha-2027-com-belo-no-mam-rio",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/32490-20260505110643.webp",
+      "organizer": "",
+      "description": {
+        "pt": "O Museu de Arte Moderna do Rio de Janeiro recebe o Réveillon Maravilha 2027 na noite de 31 de dezembro. Belo é a principal atração da festa, que também terá Pagode do Adame, bateria da Mangueira e DJs. A abertura dos…"
+      },
+      "tags": [
+        "shows",
+        "pagode",
+        "festa-popular",
+        "grande"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Museu de Arte Moderna do Rio de Janeiro recebe o Réveillon Maravilha 2027 na noite de 31 de dezembro. Belo é a principal atração da festa, que também terá Pagode do Adame, bateria da Mangueira e DJs. A abertura dos portões está prevista para as 21h. A presença do cantor, conhecido por sua trajetória no pagode e na música romântica brasileira, dá o tom da programação musical. A bateria da Mangueira acrescenta referências ao carnaval carioca, enquanto os DJs completam a seleção de atrações da noite. A festa oferece dois tipos de ingresso, All Inclusive e Xclusive Premium. O primeiro inclui serviço de bebidas e alimentação, com estações de jantar, lanches, sobremesas e café da manhã. O segundo acrescenta áreas reservadas, buffet de comida japonesa e serviços exclusivos. Realizado no MAM, no Aterro do Flamengo, o evento tem classificação indicativa de 18 anos. Os valores e a disponibilidade de cada modalidade devem ser consultados na bilheteria oficial. 📅 Data e horário: 31 de dezembro de 2026, abertura às 21h 📍 Local: MAM Rio - Museu de Arte Moderna, Av. Infante Dom Henrique, 85, Glória, Rio de Janeiro, RJ 💸 Ingressos: Ingressos pagos; consultar valores na Ticket360 🎟️ Bilheteria: https://www.ticket360.com.br/evento/32490/ingressos-para-reveillon-maravilha-2027-com-belo Organização: Union Produções Artísticas LTDA Classificação indicativa: 18 anos Crédito da imagem: Union Produções/Ticket360 - Divulgação Confira mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/shows-rio-de-janeiro-musica-concertos/ https://agendaculturalriodejaneiro.com/o-que-fazer-no-rio-de-janeiro-a-noite/ https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Flamengo",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-maravilha-2027-com-belo-no-mam-rio",
+      "added": "2026-12-19",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-19"
+        }
+      ],
+      "capacidade": 10000
     },
     {
       "title": "☮️Let's Meditate New Year Eve. Celebrate within ❤️",
@@ -19855,7 +20229,10 @@
         "pt": "Encontro de corrida no Rio de Janeiro, com o Maracanã no título, às terças e quintas às 19:30. A proposta é uma corrida tranquila, com ritmo entre 5:30 e 6:30 por km, para criar o hábito e incentivar uns aos outros.",
         "en": "Running meetup in Rio de Janeiro, with Maracanã in the title, on Tuesdays and Thursdays at 19:30. It is a relaxed run at a pace of about 5:30 to 6:30 per km, meant to build a habit and encourage each other.",
         "es": "Encuentro de running en Río de Janeiro, con Maracanã en el título, los martes y jueves a las 19:30. Es una carrera tranquila, a un ritmo de 5:30 a 6:30 por km, para crear el hábito y animarse unos a otros."
-      }
+      },
+      "urls": [
+        "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/317878389"
+      ]
     },
     {
       "title": "70 anos da Velha Guarda Musical da Mangueira — show gratuito",
@@ -20364,6 +20741,51 @@
         "pt": "Encontro semanal do Mundo Lingo no Botafogo/Humaitá, Rio de Janeiro, para socializar e praticar idiomas com pessoas de diversas nacionalidades e idades. Gratuito; recepção das 19h às 22h, com bebidas em promoção.",
         "en": "Weekly Mundo Lingo meetup in Botafogo/Humaitá, Rio de Janeiro, to socialise and practise languages with people from many countries and ages. Free; reception 7–10pm, with drink specials.",
         "es": "Encuentro semanal de Mundo Lingo en Botafogo/Humaitá, Río de Janeiro, para socializar y practicar idiomas con personas de distintos países y edades. Gratis; recepción de 19:00 a 22:00, con ofertas de bebidas."
+      }
+    },
+    {
+      "title": " corrida no Maracanã ",
+      "start": "2027-01-12T19:00:00-03:00",
+      "end": "2027-01-12T20:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/ptvbbpykccbqb",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Meetup de Corrida Rio de Janeiro pessoal correremos todas as terças e quintas as 19:30. corrida tranquila, pois a ideia eh tornar isso um hábito, que posso garantir que eh muito bom. pace entre 5:30 e 6:30, dependendo…"
+      },
+      "tags": [
+        "corrida"
+      ],
+      "status": "confirmado",
+      "categoria": "ao-ar-livre",
+      "bairro": "Maracanã",
+      "descricao_completa": "Meetup de Corrida Rio de Janeiro\npessoal correremos todas as terças e quintas as 19:30. corrida tranquila, pois a ideia eh tornar isso um hábito, que posso garantir que eh muito bom. pace entre 5:30 e 6:30, dependendo do grupo que aparecer para correr no dia, já que a ideia eh um incentivar o outro. Grande abraço.",
+      "source": "Meetup · Corrida Rio de Janeiro",
+      "fonte": "meetup:meetup-de-corrida-rio-de-janeiro",
+      "via": "feed",
+      "id": "2027-01-12-corrida-no-maracana",
+      "added": "2026-12-19",
+      "vistos": [
+        {
+          "fonte": "meetup:meetup-de-corrida-rio-de-janeiro",
+          "via": "feed",
+          "data": "2026-12-19"
+        }
+      ],
+      "resumo": {
+        "pt": "Encontro de corrida no Rio de Janeiro, no Maracanã, para corredores que querem criar o hábito. Acontece às terças e quintas, às 19:30, em ritmo tranquilo, entre 5:30 e 6:30 por km.",
+        "en": "Running meetup in Rio de Janeiro, at the Maracanã, for runners who want to build a habit. It takes place on Tuesdays and Thursdays at 19:30, at an easy pace between 5:30 and 6:30 per km.",
+        "es": "Encuentro de running en Río de Janeiro, en el Maracanã, para corredores que quieren crear el hábito. Se realiza los martes y jueves a las 19:30, a un ritmo tranquilo de entre 5:30 y 6:30 por km."
       }
     },
     {
@@ -21553,6 +21975,92 @@
       "capacidade": 1500
     },
     {
+      "title": "João Bosco — 80 anos no Circo Voador",
+      "start": "2027-01-23T20:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Circo Voador, Rua dos Arcos, s/n, Lapa, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/joao-bosco-80-anos-no-circo-voador",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/joaobosco_circovoador_eventim_profile.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "João Bosco celebra seus 80 anos em uma apresentação no Circo Voador. Compositor, cantor e violonista, o artista construiu uma obra que atravessa o samba, a MPB e diferentes tradições rítmicas brasileiras. A…"
+      },
+      "tags": [
+        "shows",
+        "samba-roda",
+        "medio"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "João Bosco celebra seus 80 anos em uma apresentação no Circo Voador. Compositor, cantor e violonista, o artista construiu uma obra que atravessa o samba, a MPB e diferentes tradições rítmicas brasileiras. A apresentação comemorativa ocupa o palco da Lapa em janeiro e integra uma nova data da agenda carioca. Confira na bilheteria os horários e as condições de acesso. Data: 23/01/2027 Horário: 20:00 (horário de Brasília; consulte a programação) Local: Circo Voador, Rua dos Arcos, s/n, Lapa, Rio de Janeiro - RJ Informações e ingressos: https://www.eventim.com.br/event/joao-bosco-80-anos-no-circo-voador-circo-voador-22248525/ Imagem: Material de divulgação da Eventim Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Lapa",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2027-01-23-joao-bosco-80-anos-no-circo-voador",
+      "added": "2026-12-19",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-19"
+        }
+      ],
+      "capacidade": 2500
+    },
+    {
+      "title": "Baco Exu do Blues na Fundição Progresso",
+      "start": "2027-01-23T21:00:00-03:00",
+      "end": "2027-01-24T02:00:00-03:00",
+      "time_known": true,
+      "venue": "Fundição Progresso, Rua dos Arcos, 24, Lapa, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/baco-exu-do-blues-na-fundicao-progresso",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/WhatsApp_Image_2026-10-29_at_08.27.12_gifzh9.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Baco Exu do Blues retorna à Fundição Progresso para uma apresentação que reúne momentos de sua trajetória e uma nova identidade visual anunciada pela produção. O rapper baiano é reconhecido pela obra que dialoga com…"
+      },
+      "tags": [
+        "shows",
+        "hiphop",
+        "grande"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Baco Exu do Blues retorna à Fundição Progresso para uma apresentação que reúne momentos de sua trajetória e uma nova identidade visual anunciada pela produção. O rapper baiano é reconhecido pela obra que dialoga com identidade, afetos e questões sociais, aproximando o hip-hop de outras referências musicais. A programação começa às 21h e está prevista para se estender até as 2h do dia seguinte. Data: 23/01/2027 a 24/01/2027 Horário: 21:00 (horário de Brasília; consulte a programação) Local: Fundição Progresso, Rua dos Arcos, 24, Lapa, Rio de Janeiro - RJ Informações e ingressos: https://shotgun.live/pt-br/events/bacoexudoblues-na-fundicao Imagem: Cartaz oficial publicado na Shotgun Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Lapa",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2027-01-23-baco-exu-do-blues-na-fundicao-progresso",
+      "added": "2026-12-19",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-19"
+        }
+      ],
+      "capacidade": 5000
+    },
+    {
       "title": "Covinh4 ao vivo no Circo Voador em janeiro de 2027",
       "start": "2027-01-23T21:30:00-03:00",
       "end": "2027-01-23T23:30:00-03:00",
@@ -22075,6 +22583,47 @@
         }
       ],
       "id": "2027-02-08-baile-da-syon-carnaval"
+    },
+    {
+      "title": "Rio Speaks English",
+      "start": "2027-02-13T10:30:00-03:00",
+      "end": "2027-02-13T12:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/rio-de-janeiro-esl-friends-meetup-group/events/317866071",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Rio Speaks English *Em português:* Um encontro presencial e descontraído para praticar inglês de verdade, todo sábado de manhã, no coração de Botafogo. A cada semana escolhemos um tema para puxar a conversa — mas o…"
+      },
+      "tags": [
+        "idiomas"
+      ],
+      "status": "confirmado",
+      "categoria": "comunidades",
+      "idioma": "multi",
+      "bairro": "Botafogo",
+      "descricao_completa": "Rio Speaks English\n*Em português:*\nUm encontro presencial e descontraído para praticar inglês de verdade, todo sábado de manhã, no coração de Botafogo. A cada semana escolhemos um tema para puxar a conversa — mas o foco é conversar, se soltar e conhecer gente nova.\n\nTodos os níveis são bem-vindos, do avançado ao iniciante. Não tem prova, não tem pressão — é só uma mesa amigável onde todo mundo se ajuda. Se você está aprendendo inglês, aqui é o lugar para finalmente falar sem medo de errar.\n\nAnfitrião: Murillo, com Jader como co-anfitrião.\n\n📍 Onde: Café no 2º andar da Livraria Travessa, Botafogo\n🕥 Quando: Todo sábado, 10h30 – 12h00\n👥 Vagas: Até 16 pessoas\n☕ Valor: R25 (Pix ou dinheiro) / R30 (cartão), pago no local\n\nEntre no nosso grupo do WhatsApp!\n\n👉 **Link do grupo:**\n\nhttps://chat.whatsapp.com/FDHxfV9FC2IAqTyshQSzPz?s=cl&p=a&iam=2\n\n*In English:*\nJoin us for a relaxed, in-person English conversation meetup in the heart of Botafogo. Each week we pick a theme — culture, travel, ideas, life in Rio, whatever gets us talking — and dive into a real conversation. The goal isn't a lesson; it's practice, connection, and a good excuse to meet interesting people.\n\nAll levels are welcome, from confident speakers to nervous beginners. There's no test and no pressure — just a friendly table where everyone helps each other out. We wander off-topic, we laugh, and the weekly themes are simply there to break the ice.\n\nLocals and foreigners mix equally here. If you're learning English, it's a safe space to actually speak it. If you're new to Rio, it's a great way to meet Cariocas and make friends.\n\nYour host is Murillo, with Jader co-hosting and stepping in when needed.\n\n📍 Where: Café on the 2nd floor of Livraria Travessa, Botafogo\n🕥 When: Every Saturday, 10:30 AM – 12:00 PM\n👥 Group size: Up to 16 people\n☕ Cost: R25 (Pix or cash) / R30 (credit card), paid at the meetup\n\nJoin our WhatsApp group!\n\n👉 **Group link:**\n[https://chat.whatsapp.com/FDHxfV9FC2IAqTyshQSzPz?s=cl&p=a&iam=2](https://chat.whatsapp.com/FDHxfV9FC2IAqTyshQSzPz?s=cl&p=a&iam=2)",
+      "source": "Meetup · Rio de Janeiro ESL Friends",
+      "fonte": "meetup:rio-de-janeiro-esl-friends-meetup-group",
+      "via": "feed",
+      "id": "2027-02-13-rio-speaks-english",
+      "added": "2026-12-19",
+      "vistos": [
+        {
+          "fonte": "meetup:rio-de-janeiro-esl-friends-meetup-group",
+          "via": "feed",
+          "data": "2026-12-19"
+        }
+      ]
     },
     {
       "title": "Conversas com a Terra",
@@ -22918,7 +23467,12 @@
           "data": "2026-12-12"
         }
       ],
-      "capacidade": 4000
+      "capacidade": 4000,
+      "resumo": {
+        "pt": "Jorge Vercillo apresenta o show Todo Sempre no Vivo Rio, no Parque do Flamengo, em 11 de junho de 2027, às 21h (abertura às 19h). Classificação indicativa de 18 anos; ingressos a partir de R$ 90 (meia) e R$ 180 (inteira), pela Ticket360.",
+        "en": "Jorge Vercillo performs the show Todo Sempre at Vivo Rio, in Parque do Flamengo, on June 11, 2027, at 9 pm (doors at 7 pm). Rated 18+; tickets from R$ 90 (half price) and R$ 180 (full), via Ticket360.",
+        "es": "Jorge Vercillo presenta el show Todo Sempre en Vivo Rio, en Parque do Flamengo, el 11 de junio de 2027, a las 21h (apertura a las 19h). Clasificación de 18 años; entradas desde R$ 90 (medio precio) y R$ 180 (entera), por Ticket360."
+      }
     },
     {
       "title": "A-Front: Love Songs leva clima de Dia dos Namorados ao Baiúca DJBar",

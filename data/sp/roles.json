@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "events": [
     {
       "title": "Meu Caminho: Paulo Kaetano apresenta show de música e poesia em São Paulo",
@@ -589,6 +589,38 @@
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-18",
           "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-19",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-19",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-19",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-19",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-19",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-19",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-19",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-19",
+          "aplicado": false
         }
       ]
     },
@@ -901,6 +933,22 @@
           "depois": "2026-12-18",
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-18",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-19",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-19",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-19",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-19",
           "aplicado": false
         }
       ]
@@ -1841,6 +1889,38 @@
           "depois": "2026-12-18",
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-18",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-05",
+          "depois": "2026-12-19",
+          "fonte": "agendacultural:sp-gratuitos",
+          "data": "2026-12-19",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-05",
+          "depois": "2026-12-19",
+          "fonte": "agendacultural:sp-gratuitos",
+          "data": "2026-12-19",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-05",
+          "depois": "2026-12-19",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-19",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-05",
+          "depois": "2026-12-19",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-19",
           "aplicado": false
         }
       ]
@@ -7307,6 +7387,11 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-03"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-19"
         }
       ],
       "resumo": {
@@ -7352,6 +7437,11 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-13"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-19"
         }
       ],
       "resumo": {
@@ -7436,6 +7526,11 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-15"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-19"
         }
       ],
       "resumo": {
@@ -7934,6 +8029,130 @@
       "capacidade": 26000
     },
     {
+      "title": "Spotify reúne Anitta, Ludmilla, Pedro Sampaio e grandes nomes da música em experiência inédita em São Paulo",
+      "start": "2027-01-22",
+      "end": "2027-01-24",
+      "time_known": false,
+      "venue": "Distrito Anhembi, Avenida Olavo Fontoura, 1209, Santana, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "Consultar modalidade; valores anunciados desde R$ 115 (meia para 22/01) Informações:"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/spotify-reune-anitta-ludmilla-pedro-sampaio-e-grandes-nomes-da-musica-em-experiencia-inedita-em-sao-paulo",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/SFX-Brazil.png",
+      "organizer": "",
+      "description": {
+        "pt": "A relação entre fãs e artistas ganha um evento próprio em São Paulo com o Spotify Superfans Experience, marcado para três dias no Anhembi. A programação combina apresentações musicais e experiências que aproximam o…"
+      },
+      "tags": [
+        "shows",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A relação entre fãs e artistas ganha um evento próprio em São Paulo com o Spotify Superfans Experience, marcado para três dias no Anhembi. A programação combina apresentações musicais e experiências que aproximam o público dos diferentes universos criativos dos artistas. O dia 22 terá a Spoiler Night, com experiência ligada a Anitta. No sábado, a programação inclui shows de Ludmilla e Pedro Sampaio e experiências com nomes como Jão, Luísa Sonza, Marina Sena e Pabllo Vittar. No domingo, a atenção se volta também para a cena urbana, com nomes como Matuê, MC Hariel, MC Livinho e Veigh. As modalidades de participação variam conforme o dia. É importante distinguir as apresentações musicais das demais experiências anunciadas e consultar a agenda oficial antes da compra. SERVIÇO 22 a 24 de janeiro de 2027; programação e horários variam por dia. Local: Distrito Anhembi, Avenida Olavo Fontoura, 1209, Santana, São Paulo - SP, Brasil Ingressos: Consultar modalidade; valores anunciados desde R$ 115 (meia para 22/01) Informações: https://spotifysuperfansexperience.com.br/ Imagem: Arte oficial Spotify Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Anhembi",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2027-01-22-spotify-reune-anitta-ludmilla-pedro-sampaio-e-gr",
+      "added": "2026-12-19",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-19"
+        }
+      ],
+      "capacidade": 30000
+    },
+    {
+      "title": "Candlelight Ballet: O Melhor de Tchaikovsky",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "time_known": false,
+      "venue": "Theatro São Pedro, Rua Barra Funda, 171 - Barra Funda, São Paulo - SP, 01152-000, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 78,50"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/candlelight-ballet-o-melhor-de-tchaikovsky-4",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/08/073db61e-2020-11f0-a226-461578d92733.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Candlelight Ballet: O Melhor de Tchaikovsky leva ao Theatro São Pedro uma seleção de algumas das páginas mais conhecidas do compositor russo em uma apresentação que combina quarteto de cordas, dança e a atmosfera…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Candlelight Ballet: O Melhor de Tchaikovsky leva ao Theatro São Pedro uma seleção de algumas das páginas mais conhecidas do compositor russo em uma apresentação que combina quarteto de cordas, dança e a atmosfera característica dos concertos Candlelight. O palco e a plateia são envolvidos por um cenário iluminado por velas, criando uma experiência visual pensada para aproximar o público da música clássica em São Paulo. A interpretação musical fica a cargo do Quarteto de Cordas Monte Cristo. O programa previsto percorre obras ligadas a O Lago dos Cisnes, O Quebra-Nozes e A Bela Adormecida, além de outras composições de Tchaikovsky. Entre os trechos anunciados estão Valsa das Flores, Dança da Fada Açucarada, Trepak, Dança Árabe, Pas de Deux, Serenata para Cordas e movimentos de O Lago dos Cisnes. Parte do repertório conta com acompanhamento de bailarina, integrando música e movimento em momentos selecionados da apresentação. Cada sessão dura aproximadamente 60 minutos. As portas abrem 30 minutos antes do início e a organização informa que não é permitida entrada depois que o espetáculo começa. A indicação etária é a partir de 8 anos, com menores de 16 acompanhados por um adulto, e o espaço possui acessibilidade para cadeirantes. O Theatro São Pedro, na Barra Funda, é um dos espaços históricos dedicados às artes cênicas e à música de concerto na capital paulista. O teatro recebe óperas, concertos e espetáculos de diferentes formatos. A combinação entre um repertório popular de Tchaikovsky, ballet e iluminação à luz de velas coloca esta edição entre as opções de música clássica e dança na programação cultural de São Paulo. 📅 Data: 23 de outubro de 2026 e 23 de janeiro de 2027 ⏰ Horário: 19h e 21h 📍 Local: Theatro São Pedro, Rua Barra Funda, 171 - Barra Funda, São Paulo - SP, 01152-000, Brasil 💸 Ingressos: A partir de R$ 78,50, conforme categoria -- Bilheteria: https://fever.pxf.io/vDm34j",
+      "categoria": "shows",
+      "bairro": "Barra Funda",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2027-01-23-candlelight-ballet-o-melhor-de-tchaikovsky",
+      "added": "2026-12-19",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "title": "Rush volta a São Paulo após longa ausência com dois shows da turnê Fifty Something",
+      "start": "2027-01-24",
+      "end": "2027-01-25",
+      "time_known": false,
+      "venue": "Nubank Parque, Avenida Francisco Matarazzo, 1705, Água Branca, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "Valores anunciados desde R$ 222,50 (meia) e R$ 445 (inteira); consultar disponibilidade Informações:"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/rush-volta-a-sao-paulo-apos-longa-ausencia-com-dois-shows-da-turne-fifty-something",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/rush.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O rock progressivo terá um dos grandes encontros de 2027 em São Paulo com o retorno do Rush. A turnê Fifty Something celebra mais de cinco décadas de música e homenageia o baterista e letrista Neil Peart. Após a…"
+      },
+      "tags": [
+        "shows",
+        "rock",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O rock progressivo terá um dos grandes encontros de 2027 em São Paulo com o retorno do Rush. A turnê Fifty Something celebra mais de cinco décadas de música e homenageia o baterista e letrista Neil Peart. Após a procura pela primeira data, foi anunciada uma segunda apresentação no dia 26 de janeiro. Geddy Lee e Alex Lifeson voltam aos palcos acompanhados pela baterista Anika Nilles e pelo tecladista Loren Gold. A proposta prevê duas partes por noite e seleção variável de canções de um catálogo que reúne mais de 40 músicas preparadas para a turnê. As apresentações ocorrem nos dias 24 e 26, sem show no dia intermediário. A arte original da turnê foi publicada antes da confirmação da data extra. Consulte a bilheteria para verificar os ingressos disponíveis por sessão. SERVIÇO 24 e 26 de janeiro de 2027, sem apresentação no dia 25. Portões às 16h na primeira data; horário do show a confirmar. Local: Nubank Parque, Avenida Francisco Matarazzo, 1705, Água Branca, São Paulo - SP, Brasil Ingressos: Valores anunciados desde R$ 222,50 (meia) e R$ 445 (inteira); consultar disponibilidade Informações: https://www.eventim.com.br/campaign/rush Imagem: Divulgação Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2027-01-24-rush-volta-a-sao-paulo-apos-longa-ausencia-com-d",
+      "added": "2026-12-19",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-19"
+        }
+      ],
+      "capacidade": 45000
+    },
+    {
       "title": "Rush no Allianz Parque (24 e 26/1)",
       "start": "2027-01-24T20:00:00-03:00",
       "end": "2027-01-26T23:59:00-03:00",
@@ -7998,7 +8217,7 @@
       },
       "registration": "ingresso",
       "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-saint-levant-sp",
-      "image": null,
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2022/09/AGENDA-CULTURAL-SAO-PAULO.png",
       "organizer": null,
       "description": {
         "pt": "Show internacional anunciado: Saint Levant, Cine Joia, São Paulo. Horário e preço a confirmar."
@@ -8020,13 +8239,38 @@
           "fonte": "artigo:billboard-2027-sp",
           "via": "feed",
           "data": "2026-12-07"
+        },
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-19"
         }
       ],
       "resumo": {
         "pt": "Show internacional do artista Saint Levant no Cine Joia, em São Paulo. Horário e preço ainda não foram confirmados.",
         "en": "International concert by Saint Levant at Cine Joia, São Paulo. Time and ticket price have not been confirmed yet.",
         "es": "Concierto internacional de Saint Levant en Cine Joia, São Paulo. El horario y el precio aún no están confirmados."
-      }
+      },
+      "descricao_completa": "O Cine Joia recebe em janeiro Saint Levant, artista que ganhou projeção internacional com uma sonoridade marcada pelo encontro entre referências árabes, rap, pop e produção eletrônica. A passagem pela capital paulista faz parte da turnê AFANDI e amplia a diversidade de artistas internacionais na programação cultural do verão. A música do cantor dialoga com experiências de deslocamento e pertencimento, combinando diferentes idiomas e tradições sonoras. Essa característica ajuda a explicar o interesse de ouvintes que acompanham a expansão da música produzida fora dos circuitos anglófonos tradicionais. O show acontece na Liberdade, em uma casa conhecida pela programação de música contemporânea e pela proximidade entre artistas e plateia. Para quem acompanha as novas cenas internacionais de rap e pop, é uma alternativa aos grandes concertos de estádio. A abertura está prevista para duas horas antes da apresentação. Consulte a bilheteria para verificar preços, classificação e regras de acesso. SERVIÇO 24 de janeiro de 2027, às 20h. Abertura às 18h. Local: Cine Joia, Praça Carlos Gomes, 82, Liberdade, São Paulo - SP, Brasil Ingressos: Consultar bilheteria Informações: https://www.ticketmaster.com.br/event/saint-levant Imagem: Divulgação Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "bairro": "Liberdade",
+      "historico": [
+        {
+          "campo": "start",
+          "antes": "2027-01-24T20:00:00-03:00",
+          "depois": "2027-01-24",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-19",
+          "aplicado": false
+        },
+        {
+          "campo": "venue",
+          "antes": "Cine Joia",
+          "depois": "Cine Joia, Praça Carlos Gomes, 82, Liberdade, São Paulo - SP, Brasil",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-19",
+          "aplicado": false
+        }
+      ]
     },
     {
       "title": "Freya Skye",
@@ -8043,7 +8287,7 @@
       },
       "registration": "ingresso",
       "url": "https://www.ticketmaster.com.br/event/freya-skye",
-      "image": null,
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2022/09/AGENDA-CULTURAL-SAO-PAULO.png",
       "organizer": null,
       "description": {
         "pt": "Show internacional anunciado: Freya Skye, Audio, São Paulo. Horário e preço a confirmar."
@@ -8068,12 +8312,138 @@
           "fonte": "artigo:billboard-2027-sp",
           "via": "feed",
           "data": "2026-12-07"
+        },
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-19"
         }
       ],
       "resumo": {
         "pt": "Show internacional de Freya Skye no Audio, em São Paulo. Horário e preço ainda não foram confirmados.",
         "en": "International concert by Freya Skye at Audio, in São Paulo. Time and ticket price have not been confirmed yet.",
         "es": "Concierto internacional de Freya Skye en Audio, en São Paulo. El horario y el precio aún no están confirmados."
+      },
+      "descricao_completa": "Freya Skye incluiu São Paulo em sua agenda internacional de janeiro de 2027, com duas apresentações consecutivas na Audio. A jovem cantora britânica chega à cidade em um momento de expansão de sua carreira musical e de aproximação com o público brasileiro que acompanha as novas gerações do pop. A artista ganhou visibilidade ainda jovem, inclusive por sua participação no Junior Eurovision, e vem construindo uma trajetória que conecta música, interpretação e entretenimento audiovisual. A passagem pelo Brasil integra esse movimento de internacionalização, com um formato de apresentação voltado ao contato direto com os fãs. As duas datas serão realizadas no mesmo espaço, na região da Água Branca. A primeira aparecia sem ingressos disponíveis na consulta à bilheteria, por isso é recomendável verificar a situação atual de cada sessão. O horário publicado para a segunda apresentação é às 21h. A programação detalhada de repertório e eventuais atrações de abertura deve ser acompanhada pelos canais oficiais. SERVIÇO 27 e 28 de janeiro de 2027. Sessão de 28 de janeiro anunciada para 21h; consultar horário de 27/01. Local: Audio, Avenida Francisco Matarazzo, 694, Água Branca, São Paulo - SP, Brasil Ingressos: Consultar bilheteria; sessão de 27/01 aparecia esgotada na consulta. Informações: https://www.ticketmaster.com.br/event/freya-skye Imagem: Divulgação Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "historico": [
+        {
+          "campo": "start",
+          "antes": "2027-01-27T20:00:00-03:00",
+          "depois": "2027-01-27",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-19",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2027-01-28T23:59:00-03:00",
+          "depois": "2027-01-28",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-19",
+          "aplicado": false
+        },
+        {
+          "campo": "venue",
+          "antes": "Audio",
+          "depois": "Audio, Avenida Francisco Matarazzo, 694, Água Branca, São Paulo - SP, Brasil",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-19",
+          "aplicado": false
+        }
+      ]
+    },
+    {
+      "title": "Ney Matogrosso celebra 85 anos de ousadia com grande show no Nubank Parque",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "time_known": false,
+      "venue": "Nubank Parque, Avenida Francisco Matarazzo, 1705, Água Branca, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/ney-matogrosso-celebra-85-anos-de-ousadia-com-grande-show-no-nubank-parque",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/Ney-Matogrosso-Divulgacao_30e-1024x538.webp",
+      "organizer": "",
+      "description": {
+        "pt": "A capital paulista recebe em janeiro a turnê 85 Anos de Ousadia, de Ney Matogrosso. O projeto celebra a trajetória de um artista que transformou a presença cênica na música brasileira, atravessando gerações com sua…"
+      },
+      "tags": [
+        "shows",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A capital paulista recebe em janeiro a turnê 85 Anos de Ousadia, de Ney Matogrosso. O projeto celebra a trajetória de um artista que transformou a presença cênica na música brasileira, atravessando gerações com sua voz, interpretação e liberdade estética. Da experiência no Secos & Molhados à carreira solo, Ney construiu uma identidade marcada pelo diálogo entre música, figurino e performance. Sua capacidade de reinterpretar canções de diferentes compositores tornou a obra uma referência que vai muito além de um único gênero musical. A apresentação no Nubank Parque leva essa celebração a uma arena de grande porte. É uma oportunidade de acompanhar ao vivo um nome central da cultura brasileira em uma etapa comemorativa da carreira. Os detalhes de setores e disponibilidade estão na Eventim. SERVIÇO 30 de janeiro de 2027, às 19h; abertura dos portões às 15h. Local: Nubank Parque, Avenida Francisco Matarazzo, 1705, Água Branca, São Paulo - SP, Brasil Ingressos: Consultar bilheteria Informações: https://www.eventim.com.br/event/ney-matogrosso-tour-85-anos-de-ousadia-nubank-parque-22046812/ Imagem: Divulgação 30e Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Liberdade",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2027-01-30-ney-matogrosso-celebra-85-anos-de-ousadia-com-gr",
+      "added": "2026-12-19",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-19"
+        }
+      ],
+      "capacidade": 45000,
+      "resumo": {
+        "pt": "Show da turnê \"85 Anos de Ousadia\", de Ney Matogrosso, que celebra sua trajetória musical, do Secos & Molhados à carreira solo. Acontece em 30 de janeiro de 2027, às 19h, no Nubank Parque, em São Paulo.",
+        "en": "Ney Matogrosso's \"85 Anos de Ousadia\" tour celebrates his career, from Secos & Molhados to his solo work. The show takes place January 30, 2027, at 7 pm, at Nubank Parque in São Paulo.",
+        "es": "La gira \"85 Anos de Ousadia\" de Ney Matogrosso celebra su trayectoria, desde Secos & Molhados hasta su carrera en solitario. El show será el 30 de enero de 2027, a las 19 h, en el Nubank Parque de São Paulo."
+      }
+    },
+    {
+      "title": "The Wailers, Pato Banton e Maneva se encontram em festival de reggae em São Paulo",
+      "start": "2027-01-31",
+      "end": "2027-02-01",
+      "time_known": false,
+      "venue": "Suhai Music Hall, Avenida das Nações Unidas, 22540, Jurubatuba, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/the-wailers-pato-banton-e-maneva-se-encontram-em-festival-de-reggae-em-sao-paulo",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/summer-reggae-sp1920x1080.webp",
+      "organizer": "",
+      "description": {
+        "pt": "Três vertentes do reggae estarão reunidas no Summer Reggae, em janeiro, na Suhai Music Hall. O evento anuncia apresentações completas de The Wailers, Pato Banton e Maneva, conectando a tradição jamaicana, a produção…"
+      },
+      "tags": [
+        "shows",
+        "festival-musica",
+        "medio"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Três vertentes do reggae estarão reunidas no Summer Reggae, em janeiro, na Suhai Music Hall. O evento anuncia apresentações completas de The Wailers, Pato Banton e Maneva, conectando a tradição jamaicana, a produção britânica e a cena brasileira. The Wailers carrega o legado do grupo associado a Bob Marley e revisita parte importante do repertório que internacionalizou o reggae. Pato Banton acrescenta a experiência do reggae britânico e do dancehall, enquanto o Maneva representa uma geração que consolidou o gênero junto ao público brasileiro. A proposta permite ouvir diferentes caminhos de uma música conhecida por sua circulação internacional e pela relação entre ritmo e mensagem. A casa abre no fim da tarde; os horários individuais serão divulgados pela organização. SERVIÇO 31 de janeiro de 2027. Abertura às 17h; horários dos shows ainda não divulgados. Local: Suhai Music Hall, Avenida das Nações Unidas, 22540, Jurubatuba, São Paulo - SP, Brasil Ingressos: Consultar bilheteria Informações: https://suhaimusichall.com.br/evento/summer-reggae/ Imagem: Divulgação Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2027-01-31-the-wailers-pato-banton-e-maneva-se-encontram-em",
+      "added": "2026-12-19",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-19"
+        }
+      ],
+      "capacidade": 4500,
+      "resumo": {
+        "pt": "Festival de reggae Summer Reggae, em 31 de janeiro de 2027, na Suhai Music Hall (São Paulo), com shows de The Wailers, Pato Banton e Maneva. Abertura às 17h; horários dos shows ainda não divulgados e ingressos na bilheteria.",
+        "en": "Summer Reggae festival on January 31, 2027, at Suhai Music Hall in São Paulo, featuring The Wailers, Pato Banton and Maneva. Doors open at 5pm; set times not yet announced and tickets are available at the box office.",
+        "es": "Festival de reggae Summer Reggae el 31 de enero de 2027 en Suhai Music Hall, São Paulo, con The Wailers, Pato Banton y Maneva. Apertura a las 17h; horarios por anunciar y entradas en taquilla."
       }
     },
     {
