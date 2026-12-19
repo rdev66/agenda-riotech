@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-19",
   "events": [
     {
       "title": "Cloud Sessions #4 - Gestão de Nuvem e IA [Exclusivo para CTOs]",
@@ -724,6 +724,42 @@
         "en": "The end-of-year party for São Paulo's startup community, organized by ZeroOnze since 2017, with no stage or panels. It is for founders, teams, mentors, investors, accelerators and partners, with group ticket bundles for startups.",
         "es": "La fiesta de fin de año de la comunidad de startups de São Paulo, organizada por ZeroOnze desde 2017, sin escenario ni paneles. Es para fundadores, equipos, mentores, inversores, aceleradoras y socios, con combos de entradas para startups."
       }
+    },
+    {
+      "title": "TECH SUMMIT CAFÉ EM CODIGO 2027",
+      "start": "2027-01-09T09:30:00-03:00",
+      "end": "2027-01-09T14:30:00-03:00",
+      "time_known": true,
+      "venue": "AWS Builder Loft São Paulo",
+      "address": "AWS Builder Loft São Paulo",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "inscricao",
+      "url": "https://luma.com/mo6prh79",
+      "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/s4/aa39e042-6ff4-4abb-a82e-122a912e55c0.jpg",
+      "organizer": "Café em Código",
+      "description": {},
+      "tags": [
+        "cloud",
+        "conferencia"
+      ],
+      "status": "confirmado",
+      "source": "Luma São Paulo (Luma)",
+      "fonte": "luma:sp",
+      "via": "feed",
+      "id": "2027-01-09-tech-summit-cafe-em-codigo-2027",
+      "added": "2026-12-19",
+      "vistos": [
+        {
+          "fonte": "luma:sp",
+          "via": "feed",
+          "data": "2026-12-19"
+        }
+      ]
     },
     {
       "title": "PHPSP Pub",
