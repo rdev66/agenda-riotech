@@ -19681,7 +19681,12 @@
           "data": "2026-12-19"
         }
       ],
-      "capacidade": 10000
+      "capacidade": 10000,
+      "resumo": {
+        "pt": "Réveillon Maravilha 2027 no MAM Rio, na noite de 31/12/2026, com show de Belo, Pagode do Adame, bateria da Mangueira e DJs. Abertura dos portões às 21h; ingressos pagos (All Inclusive ou Xclusive Premium), classificação 18 anos.",
+        "en": "Maravilha New Year's Eve 2027 at MAM Rio on December 31, 2026, featuring Belo, Pagode do Adame, the Mangueira drum corps and DJs. Gates open at 9 pm; paid tickets, All Inclusive or Xclusive Premium, 18+.",
+        "es": "Réveillon Maravilha 2027 en el MAM Río, la noche del 31 de diciembre de 2026, con Belo, Pagode do Adame, la batería de la Mangueira y DJs. Apertura a las 21 h; entradas pagas, 18 años."
+      }
     },
     {
       "title": "☮️Let's Meditate New Year Eve. Celebrate within ❤️",
@@ -22058,7 +22063,12 @@
           "data": "2026-12-19"
         }
       ],
-      "capacidade": 5000
+      "capacidade": 5000,
+      "resumo": {
+        "pt": "Baco Exu do Blues volta à Fundição Progresso, na Lapa, Rio de Janeiro, com apresentação que reúne momentos de sua trajetória e uma nova identidade visual. Começa às 21h, em 23 e 24/01/2027, previsto até as 2h do dia seguinte.",
+        "en": "Baco Exu do Blues returns to Fundição Progresso in Lapa, Rio de Janeiro, with a show that revisits moments of his career and features a new visual identity. Scheduled for 23–24 January 2027, starting at 9 pm and running until 2 am.",
+        "es": "Baco Exu do Blues regresa a la Fundição Progresso, en Lapa, Río de Janeiro, con un show que recorre momentos de su trayectoria y una nueva identidad visual. Previsto del 23 al 24 de enero de 2027, desde las 21 h hasta las 2 h."
+      }
     },
     {
       "title": "Covinh4 ao vivo no Circo Voador em janeiro de 2027",

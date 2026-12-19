@@ -7703,7 +7703,12 @@
           "via": "feed",
           "data": "2026-12-17"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Festa de Réveillon com reggaeton e música latina no The Atro, na Bela Vista (São Paulo), com DJ Tintel e convidados, das 22h de 31/12/2026 às 6h de 1º/01/2027. Inclui bebidas conforme o ingresso; ingressos de R$ 90 a R$ 180.",
+        "en": "New Year's Eve party with reggaeton and Latin music at The Atro in Bela Vista, São Paulo, hosted by DJ Tintel and guests, from 10 pm on Dec 31, 2026 to 6 am on Jan 1, 2027. Drinks included depending on ticket; tickets R$ 90 to R$ 180.",
+        "es": "Fiesta de Nochevieja con reguetón y música latina en The Atro, en Bela Vista (São Paulo), con DJ Tintel e invitados, desde las 22h del 31/12/2026 hasta las 6h del 1/1/2027. Incluye bebidas según la entrada; entradas de R$ 90 a R$ 180."
+      }
     },
     {
       "title": "Blitz Haus terá oito horas de Réveillon com pop, rock, funk e karaokê na Augusta",
@@ -7916,7 +7921,12 @@
           "data": "2026-12-18"
         }
       ],
-      "capacidade": 45000
+      "capacidade": 45000,
+      "resumo": {
+        "pt": "Show em São Paulo, no Nubank Parque, em 16 de janeiro de 2027, às 21h, para celebrar 30 anos do álbum The Score, dos Fugees, com Lauryn Hill e Wyclef Jean. Criolo abre a programação e Damian Marley e Chance the Rapper também se apresentam.",
+        "en": "Concert at Nubank Parque in São Paulo on January 16, 2027, at 9pm, marking 30 years of the Fugees' album The Score, with Lauryn Hill and Wyclef Jean. Criolo opens, and Damian Marley and Chance the Rapper also perform.",
+        "es": "Concierto en el Nubank Parque de São Paulo el 16 de enero de 2027, a las 21h, por los 30 años del álbum The Score de los Fugees, con Lauryn Hill y Wyclef Jean. Criolo abre, y Damian Marley y Chance the Rapper también actúan."
+      }
     },
     {
       "title": "Lauryn Hill e Wyclef Jean — 30 Years of The Score",
@@ -8108,7 +8118,12 @@
           "via": "feed",
           "data": "2026-12-19"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Concerto Candlelight com quarteto de cordas Monte Cristo e bailarina, em sessões no Theatro São Pedro, em São Paulo, com trechos de Tchaikovsky como Valsa das Flores e Lago dos Cisnes. Indicado a partir de 8 anos; dura cerca de 60 minutos.",
+        "en": "Candlelight concert with the Monte Cristo String Quartet and a ballerina, playing Tchaikovsky favourites such as Waltz of the Flowers and Swan Lake at Theatro São Pedro in São Paulo. Suitable from age 8; about 60 minutes.",
+        "es": "Concierto Candlelight con el Cuarteto de Cuerdas Monte Cristo y una bailarina, con piezas de Tchaikovsky como el Vals de las Flores y El Lago de los Cisnes en el Theatro São Pedro, São Paulo. Para mayores de 8 años; dura unos 60 minutos."
+      }
     },
     {
       "title": "Rush volta a São Paulo após longa ausência com dois shows da turnê Fifty Something",
