@@ -7077,7 +7077,12 @@
           "via": "feed",
           "data": "2026-12-03"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Réveillon no Mundo Pensante, no Bixiga (São Paulo), com DJs do coletivo Calefação Tropicaos e convidados, das 21h de 31/12/2026 às 6h de 1º/01/2027. Mistura axé, brega, piseiro, remixes e sonoridades latinas; restrito a maiores de 18 anos.",
+        "en": "New Year's Eve party at Mundo Pensante in Bixiga, São Paulo, with DJs from the Calefação Tropicaos collective and guests, from 9pm on Dec 31, 2026 to 6am on Jan 1, 2027. Mixes axé, brega, piseiro, remixes and Latin sounds; 18+ only.",
+        "es": "Fiesta de Nochevieja en Mundo Pensante, en Bixiga (São Paulo), con DJs del colectivo Calefação Tropicaos e invitados, de 21h del 31/12/2026 a 6h del 01/01/2027. Mezcla axé, brega, piseiro, remixes y sonidos latinos; solo mayores de 18 años."
+      }
     },
     {
       "title": "Réveillon 2027 terá DJ internacional e três pistas no High Club, em São Paulo",
@@ -8265,7 +8270,12 @@
           "data": "2026-12-19"
         }
       ],
-      "capacidade": 45000
+      "capacidade": 45000,
+      "resumo": {
+        "pt": "Rush retorna a São Paulo com dois shows da turnê Fifty Something, em 24 e 26 de janeiro de 2027, no Nubank Parque. A turnê celebra mais de cinco décadas de música e homenageia Neil Peart, com Geddy Lee e Alex Lifeson.",
+        "en": "Rush returns to São Paulo with two shows of the Fifty Something tour on January 24 and 26, 2027, at Nubank Parque. The tour celebrates over five decades of music and honors Neil Peart, with Geddy Lee and Alex Lifeson.",
+        "es": "Rush regresa a São Paulo con dos shows de la gira Fifty Something, los días 24 y 26 de enero de 2027, en el Nubank Parque. La gira celebra más de cinco décadas de música y homenajea a Neil Peart, con Geddy Lee y Alex Lifeson."
+      }
     },
     {
       "title": "Rush no Allianz Parque (24 e 26/1)",
@@ -8909,7 +8919,12 @@
           "data": "2026-12-20"
         }
       ],
-      "capacidade": 66000
+      "capacidade": 66000,
+      "resumo": {
+        "pt": "Show dos Foo Fighters no Estádio MorumBIS, em São Paulo, em 20 de fevereiro de 2027, às 20h, como parte da Take Cover Tour. Os ingressos incluem setores como a arquibancada, com ingresso digital pelo aplicativo Quentro.",
+        "en": "Foo Fighters play Estádio MorumBIS in São Paulo on February 20, 2027, at 8 pm, as part of the Take Cover Tour. Tickets include arquibancada sections, with digital tickets via the Quentro app.",
+        "es": "Concierto de Foo Fighters en el Estádio MorumBIS de São Paulo, el 20 de febrero de 2027, a las 20h, dentro de la Take Cover Tour. Las entradas incluyen la arquibancada, con entrada digital mediante la app Quentro."
+      }
     },
     {
       "title": "Placebo retorna a São Paulo para celebrar 30 anos de seu primeiro álbum",

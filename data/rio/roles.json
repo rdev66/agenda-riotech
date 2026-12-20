@@ -281,7 +281,12 @@
           "via": "feed",
           "data": "2026-11-28"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Exposição de Andréa Hygino no MAM Rio, no foyer, com cinco peças que aproximam objetos de parque infantil e mobiliário escolar, investigando educação, infância e espaço coletivo. Em cartaz de 17/10/2026 a 14/03/2027, com entrada gratuita.",
+        "en": "Exhibition by Andréa Hygino at MAM Rio's foyer, with five pieces that bring playground objects and school furniture together, exploring education, childhood and shared space. Open 17/10/2026 to 14/03/2027, free admission.",
+        "es": "Exposición de Andréa Hygino en el foyer del MAM Río, con cinco piezas que acercan objetos de parque infantil y mobiliario escolar sobre educación, infancia y espacio colectivo. Del 17/10/2026 al 14/03/2027, entrada gratuita."
+      }
     },
     {
       "title": "Passeio de vela ao pôr do sol no Rio de Janeiro",
@@ -19377,7 +19382,12 @@
           "via": "feed",
           "data": "2026-12-18"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Festa de Réveillon 2027 no Restaurante Origens, no Radisson Barra (Rio de Janeiro), com buffet do chef Gilvan Nogueira, música ao vivo, DJs, bebidas e queima de fogos à meia-noite. Acontece de 31/12/2026 a 01/01/2027, das 20h às 4h.",
+        "en": "New Year's Eve 2027 party at Restaurante Origens, Radisson Barra (Rio de Janeiro), with a buffet by chef Gilvan Nogueira, live music, DJs, drinks and fireworks at midnight. Runs 31 Dec 2026 to 1 Jan 2027, 8 pm to 4 am.",
+        "es": "Fiesta de Nochevieja 2027 en el Restaurante Origens, Radisson Barra (Río de Janeiro), con buffet del chef Gilvan Nogueira, música en vivo, DJs, bebidas y fuegos artificiales a medianoche. Del 31/12/2026 al 01/01/2027, de 20:00 a 04:00."
+      }
     },
     {
       "title": "Réveillon 2027 — Good Vibes no CDesign Hotel",
@@ -23046,7 +23056,12 @@
           "via": "feed",
           "data": "2026-12-20"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Baile de Carnaval do Copacabana Palace, edição 2027, com tema \"Rio de Corpo e Alma\", direção artística de Gustavo Barchilon, buffet e open bar. Para maiores de 18 anos, com traje de fantasia de luxo ou black-tie, das 22h às 5h.",
+        "en": "Carnival ball at the Copacabana Palace, 2027 edition, themed \"Rio de Corpo e Alma,\" artistic direction by Gustavo Barchilon, with buffet and open bar. For ages 18+, luxury fancy dress or black-tie, 10 pm to 5 am.",
+        "es": "Baile de Carnaval del Copacabana Palace, edición 2027, con el tema \"Rio de Corpo e Alma\", dirección artística de Gustavo Barchilon, buffet y open bar. Para mayores de 18 años, con traje de fantasía de lujo o black-tie, de 22h a 5h."
+      }
     },
     {
       "title": "Baile da Syon — Carnaval",
@@ -23130,7 +23145,12 @@
           "via": "feed",
           "data": "2026-12-19"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Encontro presencial e descontraído para praticar inglês conversando, todo sábado das 10h30 às 12h, no café da Livraria Travessa em Botafogo, Rio. Aberto a todos os níveis, com até 16 vagas e pagamento de R$25 ou R$30 no local.",
+        "en": "A relaxed in-person English conversation meetup every Saturday, 10:30 AM–12:00 PM, at the 2nd-floor café of Livraria Travessa in Botafogo, Rio. Open to all levels, up to 16 people, costs R$25 (Pix or cash) or R$30 (card), paid on site.",
+        "es": "Encuentro presencial y relajado para practicar inglés conversando, todos los sábados de 10:30 a 12:00, en el café de la Livraria Travessa en Botafogo, Río. Abierto a todos los niveles, hasta 16 personas, cuesta R$25 o R$30 en el lugar."
+      }
     },
     {
       "title": "Conversas com a Terra",
