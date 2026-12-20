@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "events": [
     {
       "title": "Entrada Oficial para o Estádio do Maracanã",
@@ -1669,6 +1669,22 @@
           "depois": "2026-12-19",
           "fonte": "agendacultural:fim-de-semana",
           "data": "2026-12-19",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-20T16:00:00-03:00",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-20",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-20",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-20",
           "aplicado": false
         }
       ],
@@ -16536,7 +16552,7 @@
       "end": "2026-12-20T20:00:00-03:00",
       "time_known": true,
       "venue": "Vivo Rio, Rio de Janeiro - RJ",
-      "address": "",
+      "address": "Av. das Américas, 5300 - Barra da Tijuca, Rio de Janeiro, 5300, Rio de Janeiro - Rio de Janeiro",
       "city": "Rio de Janeiro",
       "format": "presencial",
       "cost": {
@@ -16573,9 +16589,20 @@
           "fonte": "agendacultural:shows",
           "via": "feed",
           "data": "2026-12-09"
+        },
+        {
+          "fonte": "agendacultural:gratuitos",
+          "via": "feed",
+          "data": "2026-12-20"
+        },
+        {
+          "fonte": "agendacultural:vivo-rio",
+          "via": "feed",
+          "data": "2026-12-20"
         }
       ],
-      "capacidade": 4000
+      "capacidade": 4000,
+      "bairro": "Jardim Botânico"
     },
     {
       "title": "An Idiot’s Guide to Wine: Uma Comédia sobre Vinho",
@@ -16620,7 +16647,17 @@
         "pt": "Espetáculo de stand-up comedy com degustação de cinco vinhos, em português, no Teatro Rival Petrobras (Cinelândia, Rio de Janeiro), com duração de cerca de 70 minutos. Sessões em 20 e 27/09, 23/10, 15/11 e 20/12/2026, às 15h30 ou 18h30.",
         "en": "Stand-up comedy show with a five-wine tasting, performed in Portuguese at Teatro Rival Petrobras in Rio de Janeiro's Cinelândia, lasting about 70 minutes. Sessions on Sept 20 and 27, Oct 23, Nov 15 and Dec 20, 2026, at 3:30 pm or 6:30 pm.",
         "es": "Espectáculo de stand-up comedy con cata de cinco vinos, en portugués, en el Teatro Rival Petrobras de Cinelândia, Río de Janeiro, de unos 70 minutos. Funciones el 20 y 27/9, 23/10, 15/11 y 20/12/2026, a las 15:30 o 18:30."
-      }
+      },
+      "historico": [
+        {
+          "campo": "start",
+          "antes": "2026-12-20T15:30:00-03:00",
+          "depois": "2026-12-20T12:30:00-03:00",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-20",
+          "aplicado": false
+        }
+      ]
     },
     {
       "title": "Awurê Veste Branco na Fundição Progresso",
@@ -19689,6 +19726,214 @@
       }
     },
     {
+      "title": "Réveillon 2027 — BLK Rio na Marina da Glória",
+      "start": "2026-12-31T21:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Marina da Glória, Avenida Infante Dom Henrique, s/n, Glória, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-2027-blk-rio-na-marina-da-gloria",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/ef6a76190a4c4bc86cf20fb0edc6d1ab07adb91d88f500c9057ea25c3af2b5d7.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A Marina da Glória recebe a festa BLK Rio, com proposta all inclusive e uma programação dedicada às pistas. Allison Nunes, Aron, bewav, Chris Turina, John W e Luan Poffo estão anunciados no material de divulgação. A…"
+      },
+      "tags": [
+        "festa-popular",
+        "grande"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Marina da Glória recebe a festa BLK Rio, com proposta all inclusive e uma programação dedicada às pistas. Allison Nunes, Aron, bewav, Chris Turina, John W e Luan Poffo estão anunciados no material de divulgação. A localização coloca a festa no calendário de celebrações da região da Baía de Guanabara. Data: 31 de dezembro de 2026 -- virada para 2027 Horário: 21:00 (encerramento a confirmar) Local: Marina da Glória, Avenida Infante Dom Henrique, s/n, Glória, Rio de Janeiro - RJ Informações e ingressos: https://www.ingresse.com/reveillon-blk-rio-2027/ Imagem: Material de divulgação do evento, reproduzido no iHoje Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Glória",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-2027-blk-rio-na-marina-da-gloria",
+      "added": "2026-12-20",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-20"
+        }
+      ],
+      "capacidade": 10000
+    },
+    {
+      "title": "Réveillon 2027 — Nuth Club na Barra",
+      "start": "2026-12-31T21:00:00-03:00",
+      "end": "2027-01-01T04:00:00-03:00",
+      "time_known": true,
+      "venue": "Nuth Club, Avenida Lúcio Costa, 3150, Barra da Tijuca, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-2027-nuth-club-na-barra",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/17eb1fe53154a258a5e34acbf2c7d895b44cbf222e40712cb33722a07a16bca9.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Nuth Barra organiza sua festa de Réveillon com atrações, serviço de alimentação e bebidas. A celebração acontece na orla da Barra da Tijuca, em uma casa voltada a eventos e entretenimento noturno. A programação segue…"
+      },
+      "tags": [
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Nuth Barra organiza sua festa de Réveillon com atrações, serviço de alimentação e bebidas. A celebração acontece na orla da Barra da Tijuca, em uma casa voltada a eventos e entretenimento noturno. A programação segue até as primeiras horas do novo ano. Data: 31 de dezembro de 2026 -- virada para 2027 Horário: 21:00 a 04:00 de 01/01 Local: Nuth Club, Avenida Lúcio Costa, 3150, Barra da Tijuca, Rio de Janeiro - RJ Informações e ingressos: https://www.sympla.com.br/evento/reveillon-nuth-club/3561552 Imagem: Material de divulgação do evento, reproduzido no iHoje Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Barra da Tijuca",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-2027-nuth-club-na-barra",
+      "added": "2026-12-20",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "title": "Réveillon 2027 — Sunset Gigóia com Marvvila",
+      "start": "2026-12-31T21:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Sunset Gigóia, Ilha da Gigóia, Barra da Tijuca, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-2027-sunset-gigoia-com-marvvila",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/1fe876c0913cf860d3952cc7a68a6705fd167e95f25f1ba9ce8953f91b33f6cb.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Marvvila, Pagode do Adame, Bernini, bateria da Mangueira, DJ Tubarão e DJ Thiago Cézar estão anunciados para a virada na Ilha da Gigóia. A festa reúne samba, pagode e música de pista em uma programação com alimentação…"
+      },
+      "tags": [
+        "samba-roda",
+        "pagode",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Marvvila, Pagode do Adame, Bernini, bateria da Mangueira, DJ Tubarão e DJ Thiago Cézar estão anunciados para a virada na Ilha da Gigóia. A festa reúne samba, pagode e música de pista em uma programação com alimentação e bebidas incluídas. O público deve consultar as orientações de acesso à ilha. Data: 31 de dezembro de 2026 -- virada para 2027 Horário: 21:00 (encerramento a confirmar) Local: Sunset Gigóia, Ilha da Gigóia, Barra da Tijuca, Rio de Janeiro - RJ Informações e ingressos: https://www.sympla.com.br/evento/reveillon-sunset-gigoia/3624263 Imagem: Material de divulgação do evento, reproduzido no iHoje Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Barra da Tijuca",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-2027-sunset-gigoia-com-marvvila",
+      "added": "2026-12-20",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "title": "Réveillon 2027 — Palace Hall em Campo Grande",
+      "start": "2026-12-31T21:00:00-03:00",
+      "end": "2027-01-01T04:00:00-03:00",
+      "time_known": true,
+      "venue": "Palace Hall, Estrada da Cachamorra, 1964, Campo Grande, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-2027-palace-hall-em-campo-grande",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/21762dbf6fa98f3d480bf2a2e51127c4ca269e43ef004937808296510557818e.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Palace Hall prepara uma festa de Ano Novo na Zona Oeste com apresentações da bateria da União da Ilha, Grupo 100% e Kenzzy. A programação inclui queima de fogos, alimentação e bebidas, além de espaço infantil. O…"
+      },
+      "tags": [
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Palace Hall prepara uma festa de Ano Novo na Zona Oeste com apresentações da bateria da União da Ilha, Grupo 100% e Kenzzy. A programação inclui queima de fogos, alimentação e bebidas, além de espaço infantil. O serviço gastronômico prevê jantar, sobremesas, petiscos e café da manhã. Data: 31 de dezembro de 2026 -- virada para 2027 Horário: 21:00 a 04:00 de 01/01 Local: Palace Hall, Estrada da Cachamorra, 1964, Campo Grande, Rio de Janeiro - RJ Informações e ingressos: https://www.sympla.com.br/evento/reveillon-palace-hall-2027-31dez-campo-grande-rj/3473178 Imagem: Material de divulgação do evento, reproduzido no iHoje Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Campo Grande",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-2027-palace-hall-em-campo-grande",
+      "added": "2026-12-20",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "title": "Réveillon 2027 — Celebration no Orla 21 Rooftop",
+      "start": "2026-12-31T21:00:00-03:00",
+      "end": "2027-01-01T03:00:00-03:00",
+      "time_known": true,
+      "venue": "Orla 21 Rooftop, Prodigy Santos Dumont, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-2027-celebration-no-orla-21-rooftop",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/6375faae6182b73a0658881a657e169356e97215707ef51a7ad1147ea95ceabd.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Orla 21 Rooftop promove a festa Celebration no Prodigy Santos Dumont. A programação musical anunciada reúne a Banda Pop 21, DJ e saxofone. O cenário voltado à Baía de Guanabara integra as opções de festas de virada…"
+      },
+      "tags": [
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Orla 21 Rooftop promove a festa Celebration no Prodigy Santos Dumont. A programação musical anunciada reúne a Banda Pop 21, DJ e saxofone. O cenário voltado à Baía de Guanabara integra as opções de festas de virada na região central do Rio. Data: 31 de dezembro de 2026 -- virada para 2027 Horário: 21:00 a 03:00 de 01/01 Local: Orla 21 Rooftop, Prodigy Santos Dumont, Rio de Janeiro - RJ Informações e ingressos: https://www.sympla.com.br/evento/reveillon-celebration-orla-21-rooftop/3576905 Imagem: Material de divulgação do evento, reproduzido no iHoje Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-2027-celebration-no-orla-21-rooftop",
+      "added": "2026-12-20",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-20"
+        }
+      ],
+      "resumo": {
+        "pt": "Festa de Réveillon 2027 no Orla 21 Rooftop, no Prodigy Santos Dumont, Rio de Janeiro, com vista para a Baía de Guanabara. A programação musical anunciada inclui a Banda Pop 21, DJ e saxofone, de 31/12/2026 a 01/01/2027, das 21h às 3h.",
+        "en": "New Year's Eve 2027 party at Orla 21 Rooftop, at Prodigy Santos Dumont in Rio de Janeiro, overlooking Guanabara Bay. Announced music includes Banda Pop 21, a DJ and saxophone, running from 31 Dec 2026 to 1 Jan 2027, 9 PM to 3 AM.",
+        "es": "Fiesta de Nochevieja 2027 en Orla 21 Rooftop, en Prodigy Santos Dumont, Río de Janeiro, con vista a la Bahía de Guanabara. La música anunciada incluye Banda Pop 21, un DJ y saxofón, del 31/12/2026 al 01/01/2027, de 21:00 a 03:00."
+      }
+    },
+    {
       "title": "☮️Let's Meditate New Year Eve. Celebrate within ❤️",
       "start": "2026-12-31T22:45:00-03:00",
       "end": "2026-12-31T23:45:00-03:00",
@@ -20327,7 +20572,10 @@
         "pt": "Encontro do Meetup de Corrida do Rio de Janeiro para uma corrida de 7 km na Quinta da Boa Vista, com passagem pelo Maracanã. O local é arborizado, tem variações de inclinação e costuma ter movimento e policiais no parque.",
         "en": "Rio de Janeiro Running Meetup group event: a 7 km run through Quinta da Boa Vista, passing the Maracanã. The park is wooded, has varied terrain slopes, and is usually busy with police presence.",
         "es": "Evento del Meetup de Corrida de Río de Janeiro: carrera de 7 km por la Quinta da Boa Vista, con paso por el Maracanã. El parque tiene mucha arboleda, desniveles variados y suele haber movimiento y presencia policial."
-      }
+      },
+      "urls": [
+        "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/317895675"
+      ]
     },
     {
       "title": "Rio Speaks English",
@@ -22266,6 +22514,47 @@
       ]
     },
     {
+      "title": "Rush — Fifty Something Tour no Engenhão",
+      "start": "2027-01-30T16:00:00-03:00",
+      "end": "2027-01-30T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Estádio Nilton Santos, Rua José dos Reis, 425, Engenho de Dentro, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 222,50"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/rush-fifty-something-tour-no-engenhao",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/csm_rush-capa-headliner-header.jpg_a930e89c1e.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A banda canadense Rush retorna ao Rio de Janeiro em 30 de janeiro de 2027, com a turnê Fifty Something. Geddy Lee e Alex Lifeson celebram a obra do grupo e a memória de Neil Peart, com a participação da baterista Anika…"
+      },
+      "tags": [
+        "shows",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A banda canadense Rush retorna ao Rio de Janeiro em 30 de janeiro de 2027, com a turnê Fifty Something. Geddy Lee e Alex Lifeson celebram a obra do grupo e a memória de Neil Peart, com a participação da baterista Anika Nilles e do tecladista Loren Gold. A produção prevê dois blocos musicais e repertório variável ao longo da turnê, que visita diversas cidades brasileiras. A abertura dos portões no Estádio Nilton Santos está marcada para as 16h; o horário do show ainda será anunciado. Ingressos pela Eventim. Data: 30/01/2027 Horário: 16:00 (horário de Brasília; consulte a programação) Local: Estádio Nilton Santos, Rua José dos Reis, 425, Engenho de Dentro, Rio de Janeiro - RJ Ingressos: A partir de R$ 222,50 (meia), sujeito à disponibilidade Organização: 30e Informações e ingressos: https://www.eventim.com.br/event/rush-fifty-something-tour-estadio-nilton-santos-21351415/ Imagem: Foto de divulgação publicada pela Eventim Headliner Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2027-01-30-rush-fifty-something-tour-no-engenhao",
+      "added": "2026-12-20",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-20"
+        }
+      ],
+      "capacidade": 45000
+    },
+    {
       "title": "Rush no Estádio Nilton Santos (Engenhão)",
       "start": "2027-01-30T20:00:00-03:00",
       "time_known": false,
@@ -22461,6 +22750,49 @@
       ]
     },
     {
+      "title": "Carnaval 2027 — Desfiles das escolas de samba da Série Ouro",
+      "start": "2027-02-05T20:50:00-03:00",
+      "end": "2027-02-06T23:59:00-03:00",
+      "time_known": true,
+      "venue": "Sambódromo da Marquês de Sapucaí, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/carnaval-2027-desfiles-das-escolas-de-samba-da-serie-ouro",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/imperio-serrano_desfile_2026_07.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A Série Ouro abre os desfiles oficiais da Marquês de Sapucaí em 5 e 6 de fevereiro. Dezessete escolas disputam o acesso ao Grupo Especial, com início previsto às 20h50 nas duas noites. Na sexta, apresentam-se São…"
+      },
+      "tags": [
+        "samba-roda",
+        "festa-popular",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Série Ouro abre os desfiles oficiais da Marquês de Sapucaí em 5 e 6 de fevereiro. Dezessete escolas disputam o acesso ao Grupo Especial, com início previsto às 20h50 nas duas noites. Na sexta, apresentam-se São Clemente, Unidos do Jacarezinho, Porto da Pedra, Vigário Geral, Acadêmicos de Niterói, União da Ilha, Unidos da Ponte e Unidos de Bangu. No sábado, desfilam Acadêmicos de Santa Cruz, Inocentes de Belford Roxo, Estácio de Sá, Unidos de Padre Miguel, Arranco, Império Serrano, Em Cima da Hora, Botafogo Samba Clube e União do Parque Acari. Os ingressos são vendidos por noite e setor. Data: 05/02/2027 a 06/02/2027 Horário: 20:50 (horário de Brasília; consulte a programação) Local: Sambódromo da Marquês de Sapucaí, Rio de Janeiro - RJ Organização: Liga RJ Informações e ingressos: https://www.ticketmaster.com.br/event/rio-carnaval-2027 Imagem: Foto de arquivo do Império Serrano em 2026: Site Carnavalesco, via Canal do Carnaval Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Santa Cruz",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2027-02-05-carnaval-2027-desfiles-das-escolas-de-samba-da-s",
+      "added": "2026-12-20",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-20"
+        }
+      ],
+      "capacidade": 70000
+    },
+    {
       "title": "Rio Speaks English",
       "start": "2027-02-06T10:30:00-03:00",
       "end": "2027-02-06T12:00:00-03:00",
@@ -22550,6 +22882,171 @@
         "en": "Vivo Social Clube, an event by Arte Viva Atelier with music, dance and poetry alongside flavors and knowledge from Arte Viva Gourmet. It aims to play, get to know oneself and have fun, with multimedia content that stimulates creativity.",
         "es": "Vivo Social Clube, evento de Arte Viva Atelier con música, danza y poesía junto a sabores y saberes de Arte Viva Gourmet. Busca jugar, conocerse y divertirse, con contenidos multimedia que estimulan la creatividad."
       }
+    },
+    {
+      "title": "Carna Lagoa 2027 — Salgueiro, Chora Me Liga e Fogo e Paixão",
+      "start": "2027-02-06T18:00:00-03:00",
+      "end": "2027-02-06T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Clube Monte Líbano, Avenida Borges de Medeiros, 701, Lagoa, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/carna-lagoa-2027-salgueiro-chora-me-liga-e-fogo-e-paixao",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2021/11/gabriel-rissi-JoJuM-n20zo-unsplash-e1636655168259.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Carna Lagoa retorna no sábado de Carnaval, em 6 de fevereiro, com atrações que aproximam a experiência dos blocos de rua e das escolas de samba. O cartaz oficial confirma o Clube Monte Líbano, na Lagoa, como local da…"
+      },
+      "tags": [
+        "samba-roda",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Carna Lagoa retorna no sábado de Carnaval, em 6 de fevereiro, com atrações que aproximam a experiência dos blocos de rua e das escolas de samba. O cartaz oficial confirma o Clube Monte Líbano, na Lagoa, como local da edição. A programação reúne os blocos Chora Me Liga e Fogo e Paixão e os Acadêmicos do Salgueiro. A festa anuncia open bar e começa às 18h. Consulte as condições de acesso e os ingressos disponíveis na Ingresse. Data: 06/02/2027 Horário: 18:00 (horário de Brasília; consulte a programação) Local: Clube Monte Líbano, Avenida Borges de Medeiros, 701, Lagoa, Rio de Janeiro - RJ Informações e ingressos: https://www.ingresse.com/carna-lagoa2027/ Imagem: Cartaz oficial da Ingresse, via Agenda Rio Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Lagoa",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2027-02-06-carna-lagoa-2027-salgueiro-chora-me-liga-e-fogo-",
+      "added": "2026-12-20",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "title": "Carnarildy 2027 — Anitta, Ludmilla, João Gomes e outros",
+      "start": "2027-02-06T18:00:00-03:00",
+      "end": "2027-02-13T23:59:00-03:00",
+      "time_known": true,
+      "venue": "AXIA Marina da Glória, Avenida Infante Dom Henrique, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/carnarildy-2027-anitta-ludmilla-joao-gomes-e-outros",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/plateia.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Carnarildy volta à Marina da Glória com quatro datas de festa no Carnaval de 2027. Em 6 de fevereiro, a programação reúne Veigh, Kevin O Chris e Matheus Alves, entre outros. Dia 7, Sorriso Maroto, Ferrugem e Filipe…"
+      },
+      "tags": [
+        "festa-popular",
+        "grande"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Carnarildy volta à Marina da Glória com quatro datas de festa no Carnaval de 2027. Em 6 de fevereiro, a programação reúne Veigh, Kevin O Chris e Matheus Alves, entre outros. Dia 7, Sorriso Maroto, Ferrugem e Filipe Ret estão entre as atrações. Dia 8, o público acompanha Anitta, João Gomes, Dilsinho e Amigos da Onça. O encerramento em 13 de fevereiro reúne Ludmilla, Matuê e Matheus & Kauan. A primeira noite está anunciada para as 18h; consulte a programação oficial para os horários de cada dia. A festa não ocorre continuamente entre as datas. Data: 06/02/2027 a 13/02/2027 Horário: 18:00 (horário de Brasília; consulte a programação) Local: AXIA Marina da Glória, Avenida Infante Dom Henrique, Rio de Janeiro - RJ Informações e ingressos: https://carnarildy.com.br/ Imagem: Foto de divulgação de edição anterior no site oficial do Carnarildy Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Glória",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2027-02-06-carnarildy-2027-anitta-ludmilla-joao-gomes-e-out",
+      "added": "2026-12-20",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-20"
+        }
+      ],
+      "capacidade": 10000
+    },
+    {
+      "title": "BOMA Carnaval 2027 — Peggy Gou e Chris Stussy",
+      "start": "2027-02-06T22:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Museu do Amanhã, Praça Mauá, 1, Centro, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/boma-carnaval-2027-peggy-gou-e-chris-stussy",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/fotos-06-poster.3uo3h9rv32x0p.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O BOMA Carnaval ocupa a área do Museu do Amanhã em sete datas de fevereiro. A edição de 6 de fevereiro tem Peggy Gou e Chris Stussy entre as atrações anunciadas, em uma programação dedicada à música eletrônica. Com a…"
+      },
+      "tags": [
+        "eletronica",
+        "festa-popular",
+        "festival-musica"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O BOMA Carnaval ocupa a área do Museu do Amanhã em sete datas de fevereiro. A edição de 6 de fevereiro tem Peggy Gou e Chris Stussy entre as atrações anunciadas, em uma programação dedicada à música eletrônica. Com a Baía de Guanabara como cenário, o festival reúne artistas nacionais e internacionais e oferece ingressos por data. A abertura está prevista para as 22:00. O acesso é pela Praça Mauá; consulte o limite de entrada e as condições do ingresso no site oficial antes de se deslocar. Data: 06/02/2027 Horário: 22:00 (horário de Brasília; consulte a programação) Local: Museu do Amanhã, Praça Mauá, 1, Centro, Rio de Janeiro - RJ Organização: BOMA Informações e ingressos: https://bomacarnaval.ingresse.com/bomacarnaval/ Imagem: Foto de divulgação oficial do BOMA para esta data Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2027-02-06-boma-carnaval-2027-peggy-gou-e-chris-stussy",
+      "added": "2026-12-20",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "title": "Baile do Copa 2027 — Rio de Corpo e Alma",
+      "start": "2027-02-06T22:00:00-03:00",
+      "end": "2027-02-07T05:00:00-03:00",
+      "time_known": true,
+      "venue": "Copacabana Palace, Avenida Atlântica, 1702, Copacabana, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/baile-do-copa-2027-rio-de-corpo-e-alma",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/unnamed-6-696x464.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O tradicional Baile do Copa realiza sua edição de 2027 no sábado de Carnaval, com o tema Rio de Corpo e Alma. Sob direção artística de Gustavo Barchilon, a festa percorre os salões do Copacabana Palace com uma…"
+      },
+      "tags": [
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O tradicional Baile do Copa realiza sua edição de 2027 no sábado de Carnaval, com o tema Rio de Corpo e Alma. Sob direção artística de Gustavo Barchilon, a festa percorre os salões do Copacabana Palace com uma cenografia inspirada no bem-estar, na natureza e na relação dos cariocas com a cidade. A experiência inclui buffet do chef executivo Nello Cassese e open bar. O evento acontece das 22h às 5h, com ingressos individuais e opções de mesas. O traje exigido é fantasia de luxo ou black-tie. Classificação indicativa: 18 anos. Data: 06/02/2027 a 07/02/2027 Horário: 22:00 (horário de Brasília; consulte a programação) Local: Copacabana Palace, Avenida Atlântica, 1702, Copacabana, Rio de Janeiro - RJ Organização: Copacabana Palace / Belmond Informações e ingressos: https://bileto.sympla.com.br/event/125294 Imagem: Foto de divulgação do Copacabana Palace, publicada pela Brasilturis Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Copacabana",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2027-02-06-baile-do-copa-2027-rio-de-corpo-e-alma",
+      "added": "2026-12-20",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-20"
+        }
+      ]
     },
     {
       "title": "Baile da Syon — Carnaval",
@@ -22836,7 +23333,10 @@
           "data": "2026-11-25"
         }
       ],
-      "capacidade": 10000
+      "capacidade": 10000,
+      "urls": [
+        "https://agendaculturalriodejaneiro.com/events/barko-after-carnival-makes-the-carnival-hangover-at-marina-da-gloria"
+      ]
     },
     {
       "title": "Suco da Luz do Sol - Oficina Sabores&Saberes Livre",

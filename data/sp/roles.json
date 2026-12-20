@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "events": [
     {
       "title": "Meu Caminho: Paulo Kaetano apresenta show de música e poesia em São Paulo",
@@ -621,6 +621,38 @@
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-19",
           "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-20",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-20",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-20",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-20",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-20",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-20",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-20",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-20",
+          "aplicado": false
         }
       ]
     },
@@ -949,6 +981,22 @@
           "depois": "2026-12-19",
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-19",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-20",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-20",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-20",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-20",
           "aplicado": false
         }
       ]
@@ -1921,6 +1969,38 @@
           "depois": "2026-12-19",
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-19",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-05",
+          "depois": "2026-12-20",
+          "fonte": "agendacultural:sp-gratuitos",
+          "data": "2026-12-20",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-05",
+          "depois": "2026-12-20",
+          "fonte": "agendacultural:sp-gratuitos",
+          "data": "2026-12-20",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-05",
+          "depois": "2026-12-20",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-20",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-05",
+          "depois": "2026-12-20",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-20",
           "aplicado": false
         }
       ]
@@ -7663,6 +7743,11 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-16"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-20"
         }
       ]
     },
@@ -7702,6 +7787,11 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-17"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-20"
         }
       ],
       "resumo": {
@@ -7750,6 +7840,11 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-18"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-20"
         }
       ]
     },
@@ -7791,6 +7886,11 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-18"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-20"
         }
       ]
     },
@@ -8462,6 +8562,56 @@
       }
     },
     {
+      "title": "Pitbull volta a São Paulo em janeiro com Pedro Sampaio como convidado",
+      "start": "2027-01-31",
+      "end": "2027-02-01",
+      "time_known": false,
+      "venue": "Nubank Parque, Rua Palestra Itália, 200, Perdizes, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/pitbull-volta-a-sao-paulo-em-janeiro-com-pedro-sampaio-como-convidado",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2022/09/AGENDA-CULTURAL-SAO-PAULO.png",
+      "organizer": "",
+      "description": {
+        "pt": "O encontro entre Pitbull e Pedro Sampaio está entre os destaques da programação musical de janeiro em São Paulo. O artista norte-americano retorna à América Latina com a turnê I'm Back e fará uma apresentação no Nubank…"
+      },
+      "tags": [
+        "shows",
+        "funk",
+        "hiphop",
+        "eletronica",
+        "palestras",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O encontro entre Pitbull e Pedro Sampaio está entre os destaques da programação musical de janeiro em São Paulo. O artista norte-americano retorna à América Latina com a turnê I'm Back e fará uma apresentação no Nubank Parque, com participação anunciada do produtor e DJ brasileiro. A carreira de Pitbull é marcada pela circulação entre hip-hop, pop latino e música eletrônica, com colaborações que alcançaram pistas de dança de diferentes países. A nova fase de sua trajetória inclui o projeto PITCOIN. Pedro Sampaio, por sua vez, representa uma geração de artistas que levou referências do funk brasileiro a produções de grande alcance no ambiente digital. A combinação de dois nomes ligados à cultura das pistas dá ao evento um perfil distinto entre os shows internacionais previstos para o verão paulistano. A apresentação acontecerá na zona oeste, em um espaço de grande capacidade. Informações sobre horários, setores e eventuais mudanças na programação devem ser confirmadas no canal oficial de venda. SERVIÇO 31 de janeiro de 2027. Horário: consultar bilheteria. Local: Nubank Parque, Rua Palestra Itália, 200, Perdizes, São Paulo - SP, Brasil Ingressos: Consultar bilheteria Informações: https://www.ticketmaster.com.br/event/pitbull Imagem: Divulgação Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2027-01-31-pitbull-volta-a-sao-paulo-em-janeiro-com-pedro-s",
+      "added": "2026-12-20",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-20"
+        }
+      ],
+      "capacidade": 45000,
+      "resumo": {
+        "pt": "Pitbull se apresenta em São Paulo em 31 de janeiro de 2027, no Nubank Parque, na turnê I'm Back, com participação anunciada do produtor e DJ Pedro Sampaio. Horários e ingressos devem ser consultados na bilheteria.",
+        "en": "Pitbull performs in São Paulo on January 31, 2027, at Nubank Parque, on his I'm Back tour, with Brazilian producer and DJ Pedro Sampaio announced as a guest. Times and tickets are to be checked at the box office.",
+        "es": "Pitbull actúa en São Paulo el 31 de enero de 2027, en el Nubank Parque, con su gira I'm Back y la participación anunciada del productor y DJ brasileño Pedro Sampaio. Horarios y entradas deben consultarse en taquilla."
+      }
+    },
+    {
       "title": "Pitbull no Nubank Parque (part. Pedro Sampaio)",
       "start": "2027-01-31T20:00:00-03:00",
       "time_known": false,
@@ -8527,6 +8677,49 @@
       ]
     },
     {
+      "title": "Ludmilla, Gloria Groove e Léo Santana agitam três dias de Carnaval em São Paulo em 2027",
+      "start": "2027-02-07",
+      "end": "2027-02-08",
+      "time_known": false,
+      "venue": "Centro Esportivo Tietê, Avenida Santos Dumont, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/ludmilla-gloria-groove-e-leo-santana-agitam-tres-dias-de-carnaval-em-sao-paulo-em-2027",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/Ludmilla-Divulgacao-1.webp",
+      "organizer": "",
+      "description": {
+        "pt": "O Carnaval Na Cidade e o CarnaUOL se unem em 2027 para três dias de música na capital paulista. A programação reúne axé, pop, funk, pagode e música eletrônica, com datas distribuídas entre o Carnaval e o sábado das…"
+      },
+      "tags": [
+        "pagode",
+        "funk",
+        "eletronica",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Carnaval Na Cidade e o CarnaUOL se unem em 2027 para três dias de música na capital paulista. A programação reúne axé, pop, funk, pagode e música eletrônica, com datas distribuídas entre o Carnaval e o sábado das campeãs. No dia 7, o público terá Ludmilla, Gloria Groove, Dennis DJ e Banda Eva. O dia 8 recebe Vintage Culture, Léo Foguete, Jeito Moleque, Felipe e Rodrigo e Doozie. No sábado, 13, a programação anuncia Léo Santana, Bell Marques, Henry Freitas e Syon Trio. O novo formato concentra as apresentações em três datas específicas, em vez de uma sequência contínua. A venda é realizada pela Ingresse, com setores Arena e Open Bar. Consulte as condições de acesso, horários e preços de cada dia. SERVIÇO 7, 8 e 13 de fevereiro de 2027; não há programação nos dias intermediários. Local: Centro Esportivo Tietê, Avenida Santos Dumont, São Paulo - SP, Brasil Ingressos: Consultar Ingresse Informações: https://www.uol.com.br/splash/noticias/2026/11/04/carnauol-2027-tera-ludmilla-leo-santana-gloria-groove-e-mais-atracoes.ghtm Imagem: Ludmilla / Divulgação Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "festas",
+      "bairro": "Paulista",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2027-02-07-ludmilla-gloria-groove-e-leo-santana-agitam-tres",
+      "added": "2026-12-20",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-20"
+        }
+      ]
+    },
+    {
       "title": "Carnaval na Cidade",
       "start": "2027-02-07T20:00:00-03:00",
       "time_known": false,
@@ -8568,6 +8761,48 @@
         }
       ],
       "id": "2027-02-07-carnaval-na-cidade"
+    },
+    {
+      "title": "Karol G em São Paulo: estrela latina faz show na Mercado Livre Arena Pacaembu",
+      "start": "2027-02-12",
+      "end": "2027-02-12",
+      "time_known": false,
+      "venue": "Mercado Livre Arena Pacaembu, São Paulo",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 2.743,00"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/karol-g-em-sao-paulo-estrela-latina-faz-show-na-mercado-livre-arena-pacaembu",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/07/31a8488a-6ccd-4339-8042-deff4603d52e-karolglanding1920x720.gif",
+      "organizer": "",
+      "description": {
+        "pt": "🎤 Karol G leva sua força latina para uma noite de arena em São Paulo Karol G desembarca em São Paulo para uma apresentação de grande porte na Mercado Livre Arena Pacaembu. A artista colombiana, um dos nomes mais fortes…"
+      },
+      "tags": [
+        "shows",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "🎤 Karol G leva sua força latina para uma noite de arena em São Paulo Karol G desembarca em São Paulo para uma apresentação de grande porte na Mercado Livre Arena Pacaembu. A artista colombiana, um dos nomes mais fortes da música latina contemporânea, leva ao público paulista um show voltado para fãs de pop urbano, reggaeton e grandes produções internacionais. A apresentação integra uma agenda de alta procura e reúne estrutura de arena, abertura antecipada de portões e pacotes VIP oficiais, fazendo do evento uma das principais atrações internacionais do calendário musical de São Paulo. 📅 Data: Sexta-feira, 12 de fevereiro de 2027 ⏰ Horário: Show às 20h00; abertura dos portões às 16h00 📍 Local: Mercado Livre Arena Pacaembu, Praça Charles Miller, s/n - Pacaembu, São Paulo - SP 💸 Ingressos: Pacotes VIP informados a partir de R$ 2.743,00 inteira; demais valores devem ser consultados na Ticketmaster Bilheteria oficial: consulte disponibilidade e condições diretamente na Ticketmaster.",
+      "categoria": "shows",
+      "bairro": "Paulista",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2027-02-12-karol-g-em-sao-paulo-estrela-latina-faz-show-na-",
+      "added": "2026-12-20",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-20"
+        }
+      ],
+      "capacidade": 26000
     },
     {
       "title": "Karol G — Tropitour no Pacaembu",
@@ -8635,6 +8870,89 @@
       ]
     },
     {
+      "title": "Foo Fighters voltam a São Paulo com show no MorumBIS em fevereiro de 2027",
+      "start": "2027-02-20",
+      "end": "2027-02-20",
+      "time_known": false,
+      "venue": "Estádio MorumBIS, Praça Roberto Gomes Pedrosa, 1, Morumbi, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "Arquibancada: R$ 295 (meia) e R$ 590 (inteira), antes de taxas; consultar disponibilidade. Informações:"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalsaopaulo.com/eventos/foo-fighters-voltam-a-sao-paulo-com-show-no-morumbis-em-fevereiro-de-2027",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2022/09/AGENDA-CULTURAL-SAO-PAULO.png",
+      "organizer": "",
+      "description": {
+        "pt": "Os Foo Fighters voltam ao calendário de grandes shows de São Paulo em fevereiro de 2027. A banda norte-americana fará uma apresentação no estádio MorumBIS como parte da Take Cover Tour, em um dos encontros mais…"
+      },
+      "tags": [
+        "shows",
+        "rock",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Os Foo Fighters voltam ao calendário de grandes shows de São Paulo em fevereiro de 2027. A banda norte-americana fará uma apresentação no estádio MorumBIS como parte da Take Cover Tour, em um dos encontros mais relevantes do rock internacional previstos para o primeiro semestre. Fundado por Dave Grohl após o fim do Nirvana, o grupo desenvolveu uma identidade própria que combina guitarras marcantes, melodias e uma forte relação com os concertos ao vivo. Ao longo de sua trajetória, a banda se tornou uma referência do rock de arena e construiu uma base expressiva de fãs no Brasil. A apresentação está prevista para as 20h, com abertura do estádio quatro horas antes. A comercialização inclui diferentes setores, com preços e condições de acesso específicos. A organização informa o uso de ingresso digital, e os compradores devem consultar as orientações da plataforma sobre o aplicativo Quentro. O repertório completo da noite não foi divulgado na ficha de venda. SERVIÇO 20 de fevereiro de 2027, às 20h. Abertura às 16h. Local: Estádio MorumBIS, Praça Roberto Gomes Pedrosa, 1, Morumbi, São Paulo - SP, Brasil Ingressos: Arquibancada: R$ 295 (meia) e R$ 590 (inteira), antes de taxas; consultar disponibilidade. Informações: https://www.ticketmaster.com.br/event/venda-geral-foo-fighters-sao-paulo Imagem: Divulgação Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2027-02-20-foo-fighters-voltam-a-sao-paulo-com-show-no-moru",
+      "added": "2026-12-20",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-20"
+        }
+      ],
+      "capacidade": 66000
+    },
+    {
+      "title": "Placebo retorna a São Paulo para celebrar 30 anos de seu primeiro álbum",
+      "start": "2027-02-20",
+      "end": "2027-02-20",
+      "time_known": false,
+      "venue": "Suhai Music Hall, Avenida das Nações Unidas, 22540, Jurubatuba, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/placebo-retorna-a-sao-paulo-para-celebrar-30-anos-de-seu-primeiro-album",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/PLACEBO-27_v1_1920x1080_SUHAI-BANNER-SITE.webp",
+      "organizer": "",
+      "description": {
+        "pt": "O Placebo volta ao Brasil em fevereiro de 2027 com um espetáculo dedicado às origens de sua trajetória. Em São Paulo, a turnê RE:CREATED chega à Suhai Music Hall no dia 20, celebrando as três décadas do primeiro álbum…"
+      },
+      "tags": [
+        "shows",
+        "medio"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Placebo volta ao Brasil em fevereiro de 2027 com um espetáculo dedicado às origens de sua trajetória. Em São Paulo, a turnê RE:CREATED chega à Suhai Music Hall no dia 20, celebrando as três décadas do primeiro álbum da banda britânica, lançado em 1996. O projeto revisita o disco de estreia a partir de novas versões de suas faixas, trabalhadas com base nas gravações originais. A proposta incorpora a experiência de décadas de estrada sem abandonar o caráter alternativo que distinguiu o grupo na cena britânica dos anos 1990. Além das músicas do primeiro álbum, o repertório contempla o segundo trabalho, Without You I'm Nothing. O show representa uma oportunidade de reencontrar a sonoridade que estabeleceu a identidade do Placebo. A venda oficial ocorre pela Eventim. SERVIÇO 20 de fevereiro de 2027, às 21h. Abertura às 19h. Local: Suhai Music Hall, Avenida das Nações Unidas, 22540, Jurubatuba, São Paulo - SP, Brasil Ingressos: Consultar Eventim Informações: https://suhaimusichall.com.br/evento/placebo/ Imagem: Divulgação Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2027-02-20-placebo-retorna-a-sao-paulo-para-celebrar-30-ano",
+      "added": "2026-12-20",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-20"
+        }
+      ],
+      "capacidade": 4500
+    },
+    {
       "title": "Jack Johnson",
       "start": "2027-02-20T20:00:00-03:00",
       "time_known": false,
@@ -8648,7 +8966,7 @@
       },
       "registration": "ingresso",
       "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-jack-johnson-sp",
-      "image": null,
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/JJ_Livepass_Profile_222x222_v1.jpg",
       "organizer": null,
       "description": {
         "pt": "Show internacional anunciado: Jack Johnson, Nubank Parque, São Paulo. Horário e preço a confirmar."
@@ -8670,13 +8988,38 @@
           "fonte": "artigo:billboard-2027-sp",
           "via": "feed",
           "data": "2026-12-07"
+        },
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-20"
         }
       ],
       "resumo": {
         "pt": "Show internacional do cantor Jack Johnson no Nubank Parque, em São Paulo. Horário e preço ainda a confirmar.",
         "en": "International concert by Jack Johnson at Nubank Parque, São Paulo. Time and ticket price still to be confirmed.",
         "es": "Concierto internacional de Jack Johnson en el Nubank Parque, São Paulo. Horario y precio aún por confirmar."
-      }
+      },
+      "end": "2027-02-21",
+      "descricao_completa": "A programação de fevereiro em São Paulo reúne Jack Johnson e Ben Harper & The Innocent Criminals no Nubank Parque. O encontro também terá Donavon Frankenreiter e G. Love entre os nomes anunciados, aproximando artistas associados ao folk, ao blues, ao rock e à cultura do surfe. Jack Johnson construiu uma carreira internacional marcada por arranjos acústicos e composições de atmosfera intimista. Ben Harper, por sua vez, transita entre diferentes tradições musicais, incluindo soul, blues e rock. A presença de ambos na mesma programação oferece a oportunidade de acompanhar abordagens distintas da música de raízes norte-americana. O evento acontece em um sábado e terá abertura dos portões durante a tarde. A hora de início de cada apresentação ainda deve ser consultada na programação oficial. A venda contempla diferentes setores, incluindo cadeiras, e os preços podem variar conforme o lote. O público interessado deve conferir também as regras para entrada no estádio. SERVIÇO 20 de fevereiro de 2027. Abertura às 16h; horário do show a confirmar. Local: Nubank Parque, Rua Palestra Itália, 200, Perdizes, São Paulo - SP, Brasil Ingressos: A partir de R$ 127,50 (meia) e R$ 255 (inteira), conforme setor e disponibilidade. Informações: https://www.eventim.com.br/artist/jack-johnson/ Imagem: Divulgação Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "historico": [
+        {
+          "campo": "start",
+          "antes": "2027-02-20T20:00:00-03:00",
+          "depois": "2027-02-20",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-20",
+          "aplicado": false
+        },
+        {
+          "campo": "venue",
+          "antes": "Nubank Parque",
+          "depois": "Nubank Parque, Rua Palestra Itália, 200, Perdizes, São Paulo - SP, Brasil",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-20",
+          "aplicado": false
+        }
+      ]
     },
     {
       "title": "Rhapsody",
