@@ -20207,7 +20207,12 @@
           "via": "feed",
           "data": "2026-12-21"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Festa de réveillon do Portal, na Rua do Lavradio, 163, Lapa (Rio de Janeiro), das 21h de 31/12/2026 às 7h de 01/01/2027, com alimentação e bebidas incluídas. Indicada para quem quer virar o ano na Lapa.",
+        "en": "New Year's Eve party at Portal, Rua do Lavradio 163, in Lapa (Rio de Janeiro), from 9pm on Dec 31, 2026 to 7am on Jan 1, 2027, with food and drinks included. Suited to those who want to ring in the new year in Lapa.",
+        "es": "Fiesta de Nochevieja en Portal, Rua do Lavradio 163, en Lapa (Río de Janeiro), de 21 h del 31/12/2026 a 7 h del 01/01/2027, con comida y bebidas incluidas. Pensada para quienes quieren recibir el año nuevo en Lapa."
+      }
     },
     {
       "title": "Réveillon 2027 — 10 e Meio Beach Club",
@@ -23541,7 +23546,12 @@
           "via": "feed",
           "data": "2026-12-21"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "BOMA Carnaval 2027, festival de música eletrônica no Museu do Amanhã, Rio de Janeiro, com Adriatique e Ben Sterling anunciados para 7 de fevereiro de 2027, a partir das 14:00. Os ingressos são por data e o acesso é pela Praça Mauá.",
+        "en": "BOMA Carnaval 2027, an electronic music festival at the Museu do Amanhã in Rio de Janeiro, with Adriatique and Ben Sterling announced for February 7, 2027, opening at 2:00 PM. Tickets are sold per date; access is via Praça Mauá.",
+        "es": "BOMA Carnaval 2027, festival de música electrónica en el Museo del Mañana de Río de Janeiro, con Adriatique y Ben Sterling anunciados para el 7 de febrero de 2027, desde las 14:00. Los boletos son por fecha; el acceso es por la Praça Mauá."
+      }
     },
     {
       "title": "Baile da Syon — Carnaval",
