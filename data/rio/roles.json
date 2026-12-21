@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "events": [
     {
       "title": "Entrada Oficial para o Estádio do Maracanã",
@@ -1690,6 +1690,22 @@
           "depois": "2026-12-20",
           "fonte": "agendacultural:fim-de-semana",
           "data": "2026-12-20",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-22T16:00:00-03:00",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-21",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-22",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-21",
           "aplicado": false
         }
       ],
@@ -16981,6 +16997,51 @@
       }
     },
     {
+      "title": "Pietra Canle abre novo ciclo de exposições da Galeria L com “Decidi sonhar para não sucumbir",
+      "start": "2026-12-21T18:00:00-03:00",
+      "end": "2026-12-21",
+      "time_known": true,
+      "venue": "Arena Carioca Dicró",
+      "address": "Parque Ari Barroso - Entrada pela - Rua Flora Lôbo, s/n - Penha Circular, Rio de Janeiro - RJ, Brasil",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://agendaculturalriodejaneiro.com/events/pietra-canle-abre-novo-ciclo-de-exposicoes-da-galeria-l-com-decidi-sonhar-para-nao-sucumbir",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-02-at-17.37.31.jpeg",
+      "organizer": "",
+      "description": {
+        "pt": "Mostra inaugura na sexta-feira, 4 de setembro, e aborda o sonho a partir das experiências de mulheres negras periféricas A Galeria L, espaço expositivo da Arena Cultural Dicró, na Penha, inaugura um novo ciclo de…"
+      },
+      "tags": [
+        "exposicoes"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Mostra inaugura na sexta-feira, 4 de setembro, e aborda o sonho a partir das experiências de mulheres negras periféricas A Galeria L, espaço expositivo da Arena Cultural Dicró, na Penha, inaugura um novo ciclo de exposições com “Decidi sonhar para não sucumbir”, de Pietra Canle. Equipamento cultural da Prefeitura do Rio, cogestionado pela Secretaria Municipal de Cultura e pelo Observatório de Favelas, a Arena recebe a mostra, que aborda as experiências de mulheres negras periféricas e o lugar do sonho em meio às demandas da vida cotidiana. A exposição reúne trabalhos em diferentes técnicas, entre pinturas, giz pastel oleoso e uma instalação com lambe. A abertura acontece na sexta-feira, 4 de setembro, às 18h. A abertura contará com uma visita guiada e uma atividade aberta ao público conduzida pela própria. Na mostra, Pietra parte de experiências negras e situações do cotidiano para abordar a rotina de mulheres que dividem o tempo entre o trabalho, os cuidados e outras responsabilidades. Natural de Nova Iguaçu, na Baixada Fluminense, a artista também traz para sua produção a relação com o território onde vive e atua, explorando as brechas que surgem no dia a dia para imaginar outros caminhos e pensar sobre os próprios desejos. A artista reflete sobre como o sonho se insere na rotina, entre tarefas domésticas, deslocamentos, cuidados com os filhos e trabalho. A exposição também questiona o custo de realizar um desejo, que pode significar abrir mão de horas de descanso, sono e tempo artista. SERVIÇO “Decidi sonhar para não sucumbir” | Pietra Canle Inauguração: sexta-feira, 04/09, às 18h Local: Arena Cultural Dicró – Palco Externo Endereço: Rua Flora Lobo, s/n, Parque Ary Barroso, Penha Circular – Rio de Janeiro – RJ Visitação: Terça a sexta, de 10h às 21h Sábados, domingos e feriados, a partir das 10h Classificação: Livre Entrada: Gratuita   Sobre a Galeria L A Galeria L é o espaço expositivo da Arena Cultural Dicró, localizado na Praça de Convivência do equipamento, na Penha. O espaço foi desenvolvido para otimizar as instalações físicas da Arena e, ao mesmo tempo, ampliar a visibilidade de trabalhos de artes visuais. Desde 2019, a Galeria L já recebeu mais de 20 projetos expográficos, entre exposições individuais e coletivas, realizados dentro do Programa de Residências Artísticas Arena Dicró. Sobre o Observatório de Favelas O Observatório de Favelas, criado em 2001, é uma organização da sociedade civil sediada no Conjunto de Favelas da Maré, com atuação nacional. Dedica-se à produção de conhecimento e metodologias visando incidir em políticas públicas sobre as favelas e promover o direito à cidade. Fundado por pesquisadores e profissionais oriundos de espaços populares, tem como missão construir experiências que contribuam para a superação das desigualdades e o fortalecimento da democracia a partir da afirmação das favelas e periferias como territórios de potências e direitos. Atualmente, desenvolve programas e projetos em cinco áreas: Arte e Território, Comunicação, Direito à Vida e Segurança Pública, Educação e Políticas Urbanas.",
+      "categoria": "cultura",
+      "bairro": "Penha",
+      "source": "Agenda Cultural RJ — Circo Voador",
+      "fonte": "agendacultural:circo-voador",
+      "via": "feed",
+      "id": "2026-12-21-pietra-canle-abre-novo-ciclo-de-exposicoes-da-ga",
+      "added": "2026-12-21",
+      "vistos": [
+        {
+          "fonte": "agendacultural:circo-voador",
+          "via": "feed",
+          "data": "2026-12-21"
+        },
+        {
+          "fonte": "agendacultural:vivo-rio",
+          "via": "feed",
+          "data": "2026-12-21"
+        }
+      ]
+    },
+    {
       "title": "Samba in Rio — Sons e Vozes das Damas do Samba no Teatro Rival Petrobras",
       "start": "2026-12-21T19:30:00-03:00",
       "end": "2026-12-21T20:00:00-03:00",
@@ -17375,7 +17436,10 @@
         "pt": "O Clube Poliglota Rio de Janeiro passa a realizar encontros de conversação em idiomas em um local fixo em São Gonçalo. O texto convida o público a praticar idiomas com o grupo.",
         "en": "The Clube Poliglota Rio de Janeiro will hold language conversation meetups at a fixed location in São Gonçalo. The text invites people to practice languages with the group.",
         "es": "El Clube Poliglota Rio de Janeiro organizará encuentros de conversación en idiomas en un lugar fijo de São Gonçalo. El texto invita a practicar idiomas con el grupo."
-      }
+      },
+      "urls": [
+        "https://www.meetup.com/clubepoliglotarj/events/317908329"
+      ]
     },
     {
       "title": "Mundo Lingo Rio - Botafogo",
@@ -19944,6 +20008,293 @@
       }
     },
     {
+      "title": "Réveillon 2027 — Desejo Baru no Recreio",
+      "start": "2026-12-31T21:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Baru Rio, Estrada do Pontal, 7230, Recreio dos Bandeirantes, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-2027-desejo-baru-no-recreio",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/315201ffd3baabf1490e832388dd008b6fb60160561e9810b29dd5ca32b3fbda.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Baru Rio promove o Réveillon Desejo no Recreio dos Bandeirantes. O cartaz anuncia Luidd, DJ Bacalhau, The Pups e Deeaz, além de serviço de alimentação das 22h às 4h com cardápio do chef Rodrigo Lima. A abertura…"
+      },
+      "tags": [
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Baru Rio promove o Réveillon Desejo no Recreio dos Bandeirantes. O cartaz anuncia Luidd, DJ Bacalhau, The Pups e Deeaz, além de serviço de alimentação das 22h às 4h com cardápio do chef Rodrigo Lima. A abertura indicada no cartaz é às 21h. Data: 31 de dezembro de 2026 -- virada para 2027 Horário: 21:00 (encerramento a confirmar) Local: Baru Rio, Estrada do Pontal, 7230, Recreio dos Bandeirantes, Rio de Janeiro - RJ A ficha de pesquisa indicava início às 22h; confirme o horário de acesso com a organização. Informações e ingressos: https://www.meubilhete.com.br/reveillon-desejo-baru Imagem: Material de divulgação do evento, reproduzido no iHoje Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Recreio dos Bandeirantes",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-2027-desejo-baru-no-recreio",
+      "added": "2026-12-21",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "title": "Réveillon 2027 — Pestana Rio Atlântica",
+      "start": "2026-12-31T21:00:00-03:00",
+      "end": "2027-01-01T02:00:00-03:00",
+      "time_known": true,
+      "venue": "Pestana Rio Atlântica, Avenida Atlântica, 2964, Copacabana, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-2027-pestana-rio-atlantica",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/Pestana-Rio-Atlantica_Reveillon_divulgacao.-300x200.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A cobertura do Pestana Rio Atlântica recebe a bateria da Beija-Flor e os DJs Marcelo V'Re, Naldo Torres e Sander na noite da virada. O evento prevê dois setores, Deck Bar e Sollarium, ambos com serviços de alimentação…"
+      },
+      "tags": [
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A cobertura do Pestana Rio Atlântica recebe a bateria da Beija-Flor e os DJs Marcelo V'Re, Naldo Torres e Sander na noite da virada. O evento prevê dois setores, Deck Bar e Sollarium, ambos com serviços de alimentação e bebidas. O hotel está localizado de frente para a praia de Copacabana. Data: 31 de dezembro de 2026 -- virada para 2027 Horário: 21:00 a 02:00 de 01/01 Local: Pestana Rio Atlântica, Avenida Atlântica, 2964, Copacabana, Rio de Janeiro - RJ Informações e ingressos: https://www.sympla.com.br/evento/reveillon-rio-atlantica-27-by-pestana/3586577 Imagem: Divulgação / Riotur Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Copacabana",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-2027-pestana-rio-atlantica",
+      "added": "2026-12-21",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "title": "Réveillon 2027 — Cheers com Pabllo Vittar e Gloria Groove",
+      "start": "2026-12-31T21:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Museu do Amanhã, Praça Mauá, 1, Centro, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-2027-cheers-com-pabllo-vittar-e-gloria-groove",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/reveillon-cheers-2027-rj-3112-1.png",
+      "organizer": "",
+      "description": {
+        "pt": "O Cheers celebra sua 15ª edição no Museu do Amanhã, com Pabllo Vittar e Gloria Groove à frente da programação. A festa reúne dois palcos, dedicados à música pop e eletrônica, com Clementaum, Barja, Marvitto, Diveras e…"
+      },
+      "tags": [
+        "eletronica",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Cheers celebra sua 15ª edição no Museu do Amanhã, com Pabllo Vittar e Gloria Groove à frente da programação. A festa reúne dois palcos, dedicados à música pop e eletrônica, com Clementaum, Barja, Marvitto, Diveras e Nicky Abe entre os nomes anunciados. A edição também recebe Orel Sabag, Karol Figueiredo, Erik Vilar, Van Müller, Lipe Lourenço e Lucas Lu no palco eletrônico. A realização é da FF Entretenimento, com diferentes setores de ingresso na Praça Mauá. Data: 31 de dezembro de 2026 -- virada para 2027 Horário: 21:00 (encerramento a confirmar) Local: Museu do Amanhã, Praça Mauá, 1, Centro, Rio de Janeiro - RJ Classificação: 18 anos. Informações e ingressos: https://q2ingressos.com.br/events/reveillon-cheers2027museu Imagem: Material de divulgação do evento, reproduzido por RA Entretenimento Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Glória",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-2027-cheers-com-pabllo-vittar-e-gloria",
+      "added": "2026-12-21",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "title": "Réveillon 2027 — Força & Saúde em Copacabana",
+      "start": "2026-12-31T21:00:00-03:00",
+      "end": "2027-01-01T03:00:00-03:00",
+      "time_known": true,
+      "venue": "Quiosque Força & Saúde, Avenida Atlântica, QC24, entre Santa Clara e Figueiredo de Magalhães, Copacabana, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-2027-forca-saude-em-copacabana",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/2eb9e9edcca5236f061b561775de82e8a54ba50792423debfa117bb042642b31.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O quiosque Força & Saúde promove uma virada com banda ao vivo, DJ e ceia na orla de Copacabana. A recepção começa com petiscos às 21h e o jantar está previsto para 22h30, com opções de carnes, frutos do mar e…"
+      },
+      "tags": [
+        "festa-popular",
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O quiosque Força & Saúde promove uma virada com banda ao vivo, DJ e ceia na orla de Copacabana. A recepção começa com petiscos às 21h e o jantar está previsto para 22h30, com opções de carnes, frutos do mar e sobremesas. A organização oferece mesas reservadas de acordo com o tamanho de cada grupo. O espaço fica próximo à estação Siqueira Campos. Data: 31 de dezembro de 2026 -- virada para 2027 Horário: 21:00 a 03:00 de 01/01 Local: Quiosque Força & Saúde, Avenida Atlântica, QC24, entre Santa Clara e Figueiredo de Magalhães, Copacabana, Rio de Janeiro - RJ Crianças até 6 anos têm cortesia com responsável pagante; de 7 a 15 anos, consulte a meia-entrada. Informações e ingressos: https://www.sympla.com.br/evento/reveillon-2027-quiosque-forca-saude/3525610 Imagem: Material de divulgação do evento, reproduzido no iHoje Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Copacabana",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-2027-forca-saude-em-copacabana",
+      "added": "2026-12-21",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "title": "Réveillon 2027 — Portal na Lapa",
+      "start": "2026-12-31T21:00:00-03:00",
+      "end": "2027-01-01T07:00:00-03:00",
+      "time_known": true,
+      "venue": "Portal Club Rio, Rua do Lavradio, 163, Lapa, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-2027-portal-na-lapa",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/21f92bbdb95034ce681bbd2f5373d7209361fbfe088cc92594a797865114182e.webp",
+      "organizer": "",
+      "description": {
+        "pt": "O Portal anuncia dez horas de festa na Rua do Lavradio, no coração da Lapa. O material da edição de 2027 confirma abertura às 21h e um formato de alimentação e bebidas incluídas. A celebração atravessa a madrugada e…"
+      },
+      "tags": [
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Portal anuncia dez horas de festa na Rua do Lavradio, no coração da Lapa. O material da edição de 2027 confirma abertura às 21h e um formato de alimentação e bebidas incluídas. A celebração atravessa a madrugada e integra a programação de fim de ano do tradicional bairro de vida noturna do Rio. Data: 31 de dezembro de 2026 -- virada para 2027 Horário: 21:00 a 07:00 de 01/01 Local: Portal Club Rio, Rua do Lavradio, 163, Lapa, Rio de Janeiro - RJ Página de venda com acesso restrito na consulta; confirme condições e disponibilidade diretamente com o produtor. Informações e ingressos: https://cheers.com.br/evento/3112-reveillon-do-portal-all-inclusive-open-bar-e-open-food-37885 Imagem: Material de divulgação do evento, reproduzido no iHoje Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Lapa",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-2027-portal-na-lapa",
+      "added": "2026-12-21",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "title": "Réveillon 2027 — 10 e Meio Beach Club",
+      "start": "2026-12-31T21:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "10 e Meio Beach Club, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-2027-10-e-meio-beach-club",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/8686e5f794521cf34a4cbfd4c1089eb8dbd4075fd5563cc9c06779280b6157a0.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O 10 e Meio Beach Club recebe uma festa com Watz Good, Reeis, Luiz Dias e Marlon Fraga, nomes anunciados no cartaz da edição. A programação marca a passagem de 2026 para 2027 com música em um espaço de praia, a partir…"
+      },
+      "tags": [
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O 10 e Meio Beach Club recebe uma festa com Watz Good, Reeis, Luiz Dias e Marlon Fraga, nomes anunciados no cartaz da edição. A programação marca a passagem de 2026 para 2027 com música em um espaço de praia, a partir das 21h. Data: 31 de dezembro de 2026 -- virada para 2027 Horário: 21:00 (encerramento a confirmar) Local: 10 e Meio Beach Club, Rio de Janeiro - RJ Informações e ingressos: https://zig.tickets/evento/10-e-meio-reveillon Imagem: Material de divulgação do evento, reproduzido no iHoje Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-2027-10-e-meio-beach-club",
+      "added": "2026-12-21",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "title": "Réveillon 2027 — da Pracinha no Boteco Boa Praça",
+      "start": "2026-12-31T21:00:00-03:00",
+      "end": "2027-01-01T04:00:00-03:00",
+      "time_known": true,
+      "venue": "Boteco Boa Praça, Ipanema, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-2027-da-pracinha-no-boteco-boa-praca",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/418b601d3f0e38c97dfaab3ae0ad81b689ea728105296f47913aaba1a20686b6.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Boteco Boa Praça celebra a virada na unidade de Ipanema com música ao vivo, DJ e serviço de alimentação e bebidas. A festa da Pracinha acontece de frente para o mar e atravessa a madrugada até as 4h. O evento é…"
+      },
+      "tags": [
+        "shows",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Boteco Boa Praça celebra a virada na unidade de Ipanema com música ao vivo, DJ e serviço de alimentação e bebidas. A festa da Pracinha acontece de frente para o mar e atravessa a madrugada até as 4h. O evento é realizado por Alife Nino. Data: 31 de dezembro de 2026 -- virada para 2027 Horário: 21:00 a 04:00 de 01/01 Local: Boteco Boa Praça, Ipanema, Rio de Janeiro - RJ Informações e ingressos: https://www.sympla.com.br/evento/reveillon-da-pracinha-ipanema-2027-boteco-boa-praca-ipanema/3597816 Imagem: Material de divulgação do evento, reproduzido no iHoje Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Ipanema",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-2027-da-pracinha-no-boteco-boa-praca",
+      "added": "2026-12-21",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-21"
+        }
+      ],
+      "resumo": {
+        "pt": "Réveillon 2027 no Boteco Boa Praça, unidade de Ipanema (Rio de Janeiro), com música ao vivo, DJ e serviço de alimentação e bebidas, de frente para o mar. A festa vai de 31/12/2026 para 01/01/2027, das 21h às 4h.",
+        "en": "New Year's Eve 2027 party at Boteco Boa Praça in Ipanema, Rio de Janeiro, with live music, DJ, food and drinks, facing the sea. Runs from 9 PM on Dec 31, 2026 to 4 AM on Jan 1, 2027.",
+        "es": "Fiesta de Nochevieja 2027 en el Boteco Boa Praça, sede de Ipanema (Río de Janeiro), con música en vivo, DJ, comida y bebidas, frente al mar. Va del 31/12/2026 al 01/01/2027, de 21 h a 4 h."
+      }
+    },
+    {
       "title": "☮️Let's Meditate New Year Eve. Celebrate within ❤️",
       "start": "2026-12-31T22:45:00-03:00",
       "end": "2026-12-31T23:45:00-03:00",
@@ -20721,7 +21072,10 @@
         "pt": "Evento \"Vivo Social Clube\" no Arte Viva Atelier, com música, dança e poesia aliadas a sabores e saberes do Arte Viva Gourmet. A proposta é brincar, conhecer-se e divertir-se, com conteúdos multimídia que estimulam a criatividade.",
         "en": "\"Vivo Social Clube\" at Arte Viva Atelier: an event combining music, dance and poetry with flavors and knowledge from Arte Viva Gourmet. It aims to encourage play, self-discovery and fun, with multimedia content that stimulates creativity.",
         "es": "\"Vivo Social Clube\" en Arte Viva Atelier: evento con música, danza y poesía, junto a sabores y saberes de Arte Viva Gourmet. Busca fomentar el juego, el autodescubrimiento y la diversión, con contenido multimedia creativo."
-      }
+      },
+      "urls": [
+        "https://www.meetup.com/arte-viva-atelier/events/317900643"
+      ]
     },
     {
       "title": "Moyseis Marques homenageia Luiz Carlos da Vila no show Sambaluz",
@@ -23064,6 +23418,132 @@
       }
     },
     {
+      "title": "Esbórnia Carnaval Rio 2027",
+      "start": "2027-02-06T22:00:00-03:00",
+      "end": "2027-02-07T08:00:00-03:00",
+      "time_known": true,
+      "venue": "Secret Spot, Barra da Tijuca, Rio de Janeiro - RJ (endereço a divulgar)",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/esbornia-carnaval-rio-2027",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/comprar-ingressos-esbornia-carnaval-rj-2027.p6ZM5DaQ.webp",
+      "organizer": "",
+      "description": {
+        "pt": "A Esbórnia realiza sua edição de Carnaval no Rio em 6 de fevereiro, das 22h às 8h do dia seguinte. A festa anuncia uma experiência musical e open bar na Barra da Tijuca. O endereço exato e as atrações ainda serão…"
+      },
+      "tags": [
+        "funk",
+        "hiphop",
+        "eletronica",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Esbórnia realiza sua edição de Carnaval no Rio em 6 de fevereiro, das 22h às 8h do dia seguinte. A festa anuncia uma experiência musical e open bar na Barra da Tijuca. O endereço exato e as atrações ainda serão informados pela produção. A marca é conhecida por suas festas de música eclética, com referências ao funk, ao rap e à música eletrônica. A venda oficial ocorre na Sympla. O acesso é exclusivo para maiores de 18 anos. Data: 06/02/2027 a 07/02/2027 Horário: 22:00 (horário de Brasília; consulte a programação) Local: Secret Spot, Barra da Tijuca, Rio de Janeiro - RJ (endereço a divulgar) Organização: Agência Lorde Informações e ingressos: https://www.sympla.com.br/evento/esbornia-carnaval-2027/3616563 Imagem: Cartaz promocional publicado pela Max Eventos, parceira de divulgação Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Barra da Tijuca",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2027-02-06-esbornia-carnaval-rio-2027",
+      "added": "2026-12-21",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "title": "Templo Carnaval — Armin van Buuren e Cat Dealers",
+      "start": "2027-02-07T13:00:00-03:00",
+      "end": "2027-02-08T01:00:00-03:00",
+      "time_known": true,
+      "venue": "Templo, Estrada das Furnas, próximo ao nº 2711, Itanhangá, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/templo-carnaval-armin-van-buuren-e-cat-dealers",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/templo_0702_shotgun_odfleq.png",
+      "organizer": "",
+      "description": {
+        "pt": "Armin van Buuren e Cat Dealers integram a programação de Carnaval do Templo, no Itanhangá. O encontro reúne uma referência internacional do trance e uma dupla brasileira de música eletrônica, em uma edição que ocupa a…"
+      },
+      "tags": [
+        "eletronica",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Armin van Buuren e Cat Dealers integram a programação de Carnaval do Templo, no Itanhangá. O encontro reúne uma referência internacional do trance e uma dupla brasileira de música eletrônica, em uma edição que ocupa a tarde e a noite de domingo. O horário anunciado é das 13h à 1h do dia seguinte. Consulte a programação detalhada e as condições de entrada na bilheteria oficial. Data: 07/02/2027 a 08/02/2027 Horário: 13:00 (horário de Brasília; consulte a programação) Local: Templo, Estrada das Furnas, próximo ao nº 2711, Itanhangá, Rio de Janeiro - RJ Informações e ingressos: https://shotgun.live/pt-br/events/templo-carnaval-armin-van-burin Imagem: Cartaz oficial publicado na Shotgun Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Itanhangá",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2027-02-07-templo-carnaval-armin-van-buuren-e-cat-dealers",
+      "added": "2026-12-21",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "title": "BOMA Carnaval 2027 — Adriatique e Ben Sterling",
+      "start": "2027-02-07T14:00:00-03:00",
+      "end": "2027-02-07T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Museu do Amanhã, Praça Mauá, 1, Centro, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/boma-carnaval-2027-adriatique-e-ben-sterling",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/fotos-07-poster.34qx-rs977n3n.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O BOMA Carnaval ocupa a área do Museu do Amanhã em sete datas de fevereiro. A edição de 7 de fevereiro tem Adriatique e Ben Sterling entre as atrações anunciadas, em uma programação dedicada à música eletrônica. Com a…"
+      },
+      "tags": [
+        "eletronica",
+        "festa-popular",
+        "festival-musica"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O BOMA Carnaval ocupa a área do Museu do Amanhã em sete datas de fevereiro. A edição de 7 de fevereiro tem Adriatique e Ben Sterling entre as atrações anunciadas, em uma programação dedicada à música eletrônica. Com a Baía de Guanabara como cenário, o festival reúne artistas nacionais e internacionais e oferece ingressos por data. A abertura está prevista para as 14:00. O acesso é pela Praça Mauá; consulte o limite de entrada e as condições do ingresso no site oficial antes de se deslocar. Data: 07/02/2027 Horário: 14:00 (horário de Brasília; consulte a programação) Local: Museu do Amanhã, Praça Mauá, 1, Centro, Rio de Janeiro - RJ Organização: BOMA Informações e ingressos: https://bomacarnaval.ingresse.com/bomacarnaval/ Imagem: Foto de divulgação oficial do BOMA para esta data Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2027-02-07-boma-carnaval-2027-adriatique-e-ben-sterling",
+      "added": "2026-12-21",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-21"
+        }
+      ]
+    },
+    {
       "title": "Baile da Syon — Carnaval",
       "start": "2027-02-08T20:00:00-03:00",
       "time_known": false,
@@ -23151,6 +23631,92 @@
         "en": "A relaxed in-person English conversation meetup every Saturday, 10:30 AM–12:00 PM, at the 2nd-floor café of Livraria Travessa in Botafogo, Rio. Open to all levels, up to 16 people, costs R$25 (Pix or cash) or R$30 (card), paid on site.",
         "es": "Encuentro presencial y relajado para practicar inglés conversando, todos los sábados de 10:30 a 12:00, en el café de la Livraria Travessa en Botafogo, Río. Abierto a todos los niveles, hasta 16 personas, cuesta R$25 o R$30 en el lugar."
       }
+    },
+    {
+      "title": "Rodrigo Barba — Bloco do Eu Sozinho, 25 anos",
+      "start": "2027-02-13T20:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Circo Voador, Rua dos Arcos, s/n, Lapa, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 80"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/rodrigo-barba-bloco-do-eu-sozinho-25-anos",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/rodrigo-barba-apresenta-bloco-do-eu-sozinho-large-d8d9d7ef.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O baterista Rodrigo Barba encerra no Circo Voador a turnê comemorativa dos 25 anos de Bloco do Eu Sozinho, álbum dos Los Hermanos. A apresentação reúne músicos ligados à trajetória da banda e convidados como Frank…"
+      },
+      "tags": [
+        "rock",
+        "festa-popular",
+        "shows",
+        "medio"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O baterista Rodrigo Barba encerra no Circo Voador a turnê comemorativa dos 25 anos de Bloco do Eu Sozinho, álbum dos Los Hermanos. A apresentação reúne músicos ligados à trajetória da banda e convidados como Frank Jorge e BNegão. Melvin & Os Inoxidáveis fazem a abertura. O encontro propõe revisitar um disco marcante do rock brasileiro no sábado seguinte ao Carnaval. Os portões abrem às 20h. A classificação é de 18 anos, com acesso a maiores de 14 acompanhados por responsáveis, conforme a bilheteria. Data: 13/02/2027 Horário: 20:00 (horário de Brasília; consulte a programação) Local: Circo Voador, Rua dos Arcos, s/n, Lapa, Rio de Janeiro - RJ Ingressos: A partir de R$ 80 (meia) e R$ 160 (inteira), conforme lote Informações e ingressos: https://www.eventim.com.br/event/rodrigo-barba-apresenta-bloco-do-eu-sozinho-circo-voador-22073536/ Imagem: Material promocional reproduzido por Tá Sendo Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Lapa",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2027-02-13-rodrigo-barba-bloco-do-eu-sozinho-25-anos",
+      "added": "2026-12-21",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-21"
+        }
+      ],
+      "capacidade": 2500
+    },
+    {
+      "title": "BOMA Carnaval 2027 — Dawn Patrol com MAZ e Antdot",
+      "start": "2027-02-13T21:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Museu do Amanhã, Praça Mauá, 1, Centro, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/boma-carnaval-2027-dawn-patrol-com-maz-e-antdot",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/fotos-13-poster.04-7z67d6-l4f.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O BOMA Carnaval ocupa a área do Museu do Amanhã em sete datas de fevereiro. A edição de 13 de fevereiro tem Dawn Patrol com MAZ e Antdot entre as atrações anunciadas, em uma programação dedicada à música eletrônica.…"
+      },
+      "tags": [
+        "eletronica",
+        "festa-popular",
+        "festival-musica"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O BOMA Carnaval ocupa a área do Museu do Amanhã em sete datas de fevereiro. A edição de 13 de fevereiro tem Dawn Patrol com MAZ e Antdot entre as atrações anunciadas, em uma programação dedicada à música eletrônica. Com a Baía de Guanabara como cenário, o festival reúne artistas nacionais e internacionais e oferece ingressos por data. A abertura está prevista para as 21:00. O acesso é pela Praça Mauá; consulte o limite de entrada e as condições do ingresso no site oficial antes de se deslocar. Data: 13/02/2027 Horário: 21:00 (horário de Brasília; consulte a programação) Local: Museu do Amanhã, Praça Mauá, 1, Centro, Rio de Janeiro - RJ Organização: BOMA Informações e ingressos: https://bomacarnaval.ingresse.com/bomacarnaval/ Imagem: Foto de divulgação oficial do BOMA para esta data Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2027-02-13-boma-carnaval-2027-dawn-patrol-com-maz-e-antdot",
+      "added": "2026-12-21",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-21"
+        }
+      ]
     },
     {
       "title": "Conversas com a Terra",
@@ -23356,6 +23922,46 @@
       "capacidade": 10000,
       "urls": [
         "https://agendaculturalriodejaneiro.com/events/barko-after-carnival-makes-the-carnival-hangover-at-marina-da-gloria"
+      ]
+    },
+    {
+      "title": "Leandro Karnal — Jesus, O Homem que Dividiu o Tempo",
+      "start": "2027-02-21T17:00:00-03:00",
+      "end": "2027-02-21T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Vivo Rio, Avenida Infante Dom Henrique, 85, Parque do Flamengo, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 50"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/leandro-karnal-jesus-o-homem-que-dividiu-o-tempo",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/destaque-site-853x1024.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O historiador e escritor Leandro Karnal apresenta no Vivo Rio a palestra Jesus, O Homem que Dividiu o Tempo. A proposta aborda a figura de Jesus pela perspectiva da história, considerando os contextos sociais e…"
+      },
+      "tags": [
+        "palestras"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O historiador e escritor Leandro Karnal apresenta no Vivo Rio a palestra Jesus, O Homem que Dividiu o Tempo. A proposta aborda a figura de Jesus pela perspectiva da história, considerando os contextos sociais e culturais de sua época e a influência que sua trajetória exerceu sobre diferentes sociedades. A apresentação convida à reflexão sobre as relações entre fé, história e memória coletiva. A casa abre às 16h e a palestra começa às 17h. Classificação indicativa: 18 anos. Data: 21/02/2027 Horário: 17:00 (horário de Brasília; consulte a programação) Local: Vivo Rio, Avenida Infante Dom Henrique, 85, Parque do Flamengo, Rio de Janeiro - RJ Ingressos: A partir de R$ 50 (meia) e R$ 100 (inteira) Informações e ingressos: https://vivorio.com.br/eventos/leandro-karnal/ Imagem: Cartaz de divulgação do Vivo Rio Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "cultura",
+      "bairro": "Flamengo",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2027-02-21-leandro-karnal-jesus-o-homem-que-dividiu-o-tempo",
+      "added": "2026-12-21",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-21"
+        }
       ]
     },
     {

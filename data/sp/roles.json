@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "events": [
     {
       "title": "Meu Caminho: Paulo Kaetano apresenta show de música e poesia em São Paulo",
@@ -653,6 +653,38 @@
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-20",
           "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-21",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-21",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-21",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-21",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-21",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-21",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-21",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-21",
+          "aplicado": false
         }
       ]
     },
@@ -997,6 +1029,22 @@
           "depois": "2026-12-20",
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-20",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-21",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-21",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-21",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-21",
           "aplicado": false
         }
       ]
@@ -2001,6 +2049,38 @@
           "depois": "2026-12-20",
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-20",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-05",
+          "depois": "2026-12-22",
+          "fonte": "agendacultural:sp-gratuitos",
+          "data": "2026-12-21",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-05",
+          "depois": "2026-12-22",
+          "fonte": "agendacultural:sp-gratuitos",
+          "data": "2026-12-21",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-05",
+          "depois": "2026-12-22",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-21",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-05",
+          "depois": "2026-12-22",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-21",
           "aplicado": false
         }
       ]
@@ -8612,6 +8692,11 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-20"
+        },
+        {
+          "fonte": "artigo:billboard-2027-sp",
+          "via": "feed",
+          "data": "2026-12-21"
         }
       ],
       "capacidade": 45000,
@@ -8619,7 +8704,28 @@
         "pt": "Pitbull se apresenta em São Paulo em 31 de janeiro de 2027, no Nubank Parque, na turnê I'm Back, com participação anunciada do produtor e DJ Pedro Sampaio. Horários e ingressos devem ser consultados na bilheteria.",
         "en": "Pitbull performs in São Paulo on January 31, 2027, at Nubank Parque, on his I'm Back tour, with Brazilian producer and DJ Pedro Sampaio announced as a guest. Times and tickets are to be checked at the box office.",
         "es": "Pitbull actúa en São Paulo el 31 de enero de 2027, en el Nubank Parque, con su gira I'm Back y la participación anunciada del productor y DJ brasileño Pedro Sampaio. Horarios y entradas deben consultarse en taquilla."
-      }
+      },
+      "urls": [
+        "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-pitbull-sp"
+      ],
+      "historico": [
+        {
+          "campo": "start",
+          "antes": "2027-01-31",
+          "depois": "2027-01-31T20:00:00-03:00",
+          "fonte": "artigo:billboard-2027-sp",
+          "data": "2026-12-21",
+          "aplicado": false
+        },
+        {
+          "campo": "venue",
+          "antes": "Nubank Parque, Rua Palestra Itália, 200, Perdizes, São Paulo - SP, Brasil",
+          "depois": "Nubank Parque",
+          "fonte": "artigo:billboard-2027-sp",
+          "data": "2026-12-21",
+          "aplicado": false
+        }
+      ]
     },
     {
       "title": "Pitbull no Nubank Parque (part. Pedro Sampaio)",
@@ -8810,9 +8916,35 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-20"
+        },
+        {
+          "fonte": "artigo:billboard-2027-sp",
+          "via": "feed",
+          "data": "2026-12-21"
         }
       ],
-      "capacidade": 26000
+      "capacidade": 26000,
+      "urls": [
+        "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-karol-g-sp"
+      ],
+      "historico": [
+        {
+          "campo": "start",
+          "antes": "2027-02-12",
+          "depois": "2027-02-12T20:00:00-03:00",
+          "fonte": "artigo:billboard-2027-sp",
+          "data": "2026-12-21",
+          "aplicado": false
+        },
+        {
+          "campo": "venue",
+          "antes": "Mercado Livre Arena Pacaembu, São Paulo",
+          "depois": "Pacaembu",
+          "fonte": "artigo:billboard-2027-sp",
+          "data": "2026-12-21",
+          "aplicado": false
+        }
+      ]
     },
     {
       "title": "Karol G — Tropitour no Pacaembu",
@@ -9037,6 +9169,51 @@
       ]
     },
     {
+      "title": "Buffalo Tom faz show de indie rock no Cine Joia em São Paulo",
+      "start": "2027-02-27",
+      "end": "2027-02-27",
+      "time_known": false,
+      "venue": "Cine Joia, São Paulo",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/buffalo-tom-faz-show-de-indie-rock-no-cine-joia-em-sao-paulo",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/06/24477811.jpeg",
+      "organizer": "",
+      "description": {
+        "pt": "A banda norte-americana Buffalo Tom se apresenta no Cine Joia, em São Paulo, em uma noite dedicada ao indie rock e ao rock alternativo. Formado em Massachusetts, o trio é reconhecido pela sonoridade marcada por…"
+      },
+      "tags": [
+        "shows",
+        "hiphop",
+        "eletronica",
+        "rock",
+        "medio"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A banda norte-americana Buffalo Tom se apresenta no Cine Joia, em São Paulo, em uma noite dedicada ao indie rock e ao rock alternativo. Formado em Massachusetts, o trio é reconhecido pela sonoridade marcada por guitarras intensas, melodias emocionais e repertório ligado à cena alternativa dos anos 1990. O show acontece no Cine Joia, tradicional casa de espetáculos localizada na Liberdade, em São Paulo. A programação reforça a diversidade da agenda musical paulistana, com artistas nacionais e internacionais em estilos que passam por rock, pop, reggae, rap, música eletrônica e cena alternativa. 📅 Data: 27/02/2027 ⏰ Horário: 19h00 📍 Local: Cine Joia, São Paulo 💸 Ingressos: Informação disponível na bilheteria oficial Compra oficial: https://www.bandsintown.com/pt/e/1038282339-buffalo-tom-at-cine-joia?came_from=253&utm_medium=web&utm_source=venue_page&utm_campaign=event",
+      "categoria": "shows",
+      "bairro": "Liberdade",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2027-02-27-buffalo-tom-faz-show-de-indie-rock-no-cine-joia-",
+      "added": "2026-12-21",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-21"
+        }
+      ],
+      "capacidade": 1000
+    },
+    {
       "title": "Rhapsody",
       "start": "2027-02-27T20:00:00-03:00",
       "time_known": false,
@@ -9216,6 +9393,49 @@
       }
     },
     {
+      "title": "U2 anuncia quatro shows no MorumBIS em março de 2027; veja as datas em São Paulo",
+      "start": "2027-03-10",
+      "end": "2027-03-10",
+      "time_known": false,
+      "venue": "Estádio MorumBIS, Praça Roberto Gomes Pedrosa, 1, Morumbi, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/u2-anuncia-quatro-shows-no-morumbis-em-marco-de-2027-veja-as-datas-em-sao-paulo",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2022/09/AGENDA-CULTURAL-SAO-PAULO.png",
+      "organizer": "",
+      "description": {
+        "pt": "O U2 terá uma temporada de quatro apresentações no estádio MorumBIS, em São Paulo, em março de 2027. A passagem da banda irlandesa faz parte da turnê The Greatest Show On Earth World Tour, com datas distribuídas ao…"
+      },
+      "tags": [
+        "shows",
+        "rock",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O U2 terá uma temporada de quatro apresentações no estádio MorumBIS, em São Paulo, em março de 2027. A passagem da banda irlandesa faz parte da turnê The Greatest Show On Earth World Tour, com datas distribuídas ao longo de uma semana na capital paulista. Com uma carreira que atravessa várias décadas, Bono, The Edge, Adam Clayton e Larry Mullen Jr. consolidaram uma relação com os grandes palcos, combinando rock, produção visual e temas sociais em diferentes fases de sua discografia. As turnês do grupo são conhecidas por explorar as possibilidades de espetáculos de grande escala. Os concertos de São Paulo estão marcados para os dias 10, 12, 14 e 16 de março, todos no mesmo estádio. A abertura dos portões está prevista para as 16h, com apresentação às 21h. Como cada sessão tem venda independente, é importante selecionar a data pretendida e verificar a disponibilidade antes de finalizar a compra. O repertório específico não foi anunciado na ficha consultada. SERVIÇO 10, 12, 14 e 16 de março de 2027, às 21h. Abertura às 16h. Local: Estádio MorumBIS, Praça Roberto Gomes Pedrosa, 1, Morumbi, São Paulo - SP, Brasil Ingressos: Consultar bilheteria de cada data Informações: https://www.ticketmaster.com.br/event/u2 Imagem: Divulgação Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Paulista",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2027-03-10-u2-anuncia-quatro-shows-no-morumbis-em-marco-de-",
+      "added": "2026-12-21",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-21"
+        }
+      ],
+      "capacidade": 66000
+    },
+    {
       "title": "U2 — The Greatest Show On Earth (10, 12, 14 e 16/3)",
       "start": "2027-03-10T20:00:00-03:00",
       "end": "2027-03-16T23:59:00-03:00",
@@ -9342,7 +9562,7 @@
       },
       "registration": "ingresso",
       "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-babymonster-sp",
-      "image": null,
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2022/09/AGENDA-CULTURAL-SAO-PAULO.png",
       "organizer": null,
       "description": {
         "pt": "Show internacional anunciado: BABYMONSTER, Suhai Music Hall, São Paulo. Horário e preço a confirmar."
@@ -9364,13 +9584,47 @@
           "fonte": "artigo:billboard-2027-sp",
           "via": "feed",
           "data": "2026-12-07"
+        },
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-21"
         }
       ],
       "resumo": {
         "pt": "Show internacional do BABYMONSTER no Suhai Music Hall, em São Paulo. Horário e preço ainda serão confirmados.",
         "en": "International concert by BABYMONSTER at Suhai Music Hall, São Paulo. Time and ticket price are still to be confirmed.",
         "es": "Concierto internacional de BABYMONSTER en Suhai Music Hall, São Paulo. El horario y el precio aún están por confirmarse."
-      }
+      },
+      "end": "2027-03-19",
+      "descricao_completa": "A agenda de K-pop de São Paulo ganha um novo destaque com a chegada do BABYMONSTER em março de 2027. O grupo sul-coreano fará uma apresentação na Suhai Music Hall como parte da turnê mundial CHOOM, incluindo a capital paulista em sua programação internacional. Formado no universo da YG Entertainment, o grupo reúne referências de pop, hip-hop e música eletrônica, com uma proposta que valoriza tanto a interpretação vocal quanto as coreografias. A apresentação acompanha a expansão do público brasileiro interessado nas novas gerações da música sul-coreana. A venda geral está anunciada para 9 de dezembro de 2026, às 15h, pela plataforma oficial. Entre os setores divulgados está a pista, com valores de meia-entrada e inteira. O horário de início da apresentação deve ser confirmado posteriormente na bilheteria. Para evitar problemas na compra, recomenda-se consultar antecipadamente a classificação etária, os documentos exigidos para benefícios e as condições de acesso de cada setor. SERVIÇO 18 de março de 2027. Venda geral anunciada para 9 de dezembro de 2026, às 15h. Horário do show a confirmar. Local: Suhai Music Hall, Avenida das Nações Unidas, 22540, Jurubatuba, São Paulo - SP, Brasil Ingressos: Pista: R$ 260 (meia) e R$ 520 (inteira); consultar taxas e disponibilidade. Informações: https://www.ticketmaster.com.br/event/babymonster Imagem: Divulgação Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "bairro": "Paulista",
+      "historico": [
+        {
+          "campo": "start",
+          "antes": "2027-03-18T20:00:00-03:00",
+          "depois": "2027-03-18",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-21",
+          "aplicado": false
+        },
+        {
+          "campo": "venue",
+          "antes": "Suhai Music Hall",
+          "depois": "Suhai Music Hall, Avenida das Nações Unidas, 22540, Jurubatuba, São Paulo - SP, Brasil",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-21",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2027-03-19",
+          "depois": "2027-03-19T23:59:00-03:00",
+          "fonte": "artigo:billboard-2027-sp",
+          "data": "2026-12-21",
+          "aplicado": false
+        }
+      ]
     },
     {
       "title": "Lollapalooza Brasil 2027",
@@ -9428,6 +9682,137 @@
         "en": "Lollapalooza Brasil 2027, a three-day festival at Interlagos on March 19–21. The description gives no lineup, prices or target audience.",
         "es": "Festival Lollapalooza Brasil 2027, de tres días, en Interlagos, los días 19 a 21 de marzo. La descripción no indica el cartel, los precios ni el público objetivo."
       }
+    },
+    {
+      "title": "Jão leva a turnê Memórias Póstumas ao Nubank Parque em março de 2027",
+      "start": "2027-03-27",
+      "end": "2027-03-27",
+      "time_known": false,
+      "venue": "Nubank Parque, Rua Palestra Itália, 200, Perdizes, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/jao-leva-a-turne-memorias-postumas-ao-nubank-parque-em-marco-de-2027",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/capa-headliner-header.jpg.jpeg",
+      "organizer": "",
+      "description": {
+        "pt": "Jão volta ao Nubank Parque em março de 2027 com a turnê Memórias Póstumas. O show entra na programação de grandes apresentações do pop brasileiro em São Paulo e dá continuidade a um projeto que acompanha a trajetória…"
+      },
+      "tags": [
+        "shows",
+        "palestras",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Jão volta ao Nubank Parque em março de 2027 com a turnê Memórias Póstumas. O show entra na programação de grandes apresentações do pop brasileiro em São Paulo e dá continuidade a um projeto que acompanha a trajetória recente do cantor. Desde os primeiros trabalhos, Jão desenvolveu uma linguagem musical marcada por narrativas pessoais, relações afetivas e uma produção que dialoga com o pop contemporâneo. O artista também consolidou uma presença importante nos palcos brasileiros, transformando a relação com seus fãs em uma característica de seus projetos ao vivo. Memórias Póstumas é o nome da turnê anunciada para essa nova data na capital paulista. A apresentação será realizada em um sábado, às 20h, na região de Perdizes. Os interessados devem selecionar a sessão de março de 2027 na bilheteria, distinguindo-a de apresentações anteriores da mesma turnê. Os detalhes sobre setores disponíveis, classificação etária e acesso devem ser verificados na página oficial. SERVIÇO 27 de março de 2027, às 20h. Local: Nubank Parque, Rua Palestra Itália, 200, Perdizes, São Paulo - SP, Brasil Ingressos: Consultar bilheteria Informações: https://www.eventim.com.br/event/jao-turne-memorias-postumas-nubank-parque-22198087/?affiliate=PNC Imagem: Divulgação Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Paulista",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2027-03-27-jao-leva-a-turne-memorias-postumas-ao-nubank-par",
+      "added": "2026-12-21",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-21"
+        }
+      ],
+      "capacidade": 45000
+    },
+    {
+      "title": "Jungle retorna a São Paulo com show de abertura da Blue Week no Espaço Unimed",
+      "start": "2027-03-30",
+      "end": "2027-03-30",
+      "time_known": false,
+      "venue": "Espaço Unimed, Rua Tagipuru, 795, Barra Funda, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/jungle-retorna-a-sao-paulo-com-show-de-abertura-da-blue-week-no-espaco-unimed",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/jungle-artist.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O grupo britânico Jungle integra a programação de março de 2027 em São Paulo com uma apresentação no Espaço Unimed. O show foi anunciado como abertura da Blue Week e aproxima a cena musical internacional de um público…"
+      },
+      "tags": [
+        "shows",
+        "funk",
+        "eletronica",
+        "grande"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O grupo britânico Jungle integra a programação de março de 2027 em São Paulo com uma apresentação no Espaço Unimed. O show foi anunciado como abertura da Blue Week e aproxima a cena musical internacional de um público que acompanha soul, funk e música eletrônica contemporânea. Jungle construiu uma identidade reconhecível pela combinação de grooves, melodias vocais e referências à música dançante de diferentes épocas. A produção audiovisual e a dança também ocupam um lugar relevante em sua trajetória, contribuindo para a circulação do trabalho do grupo entre ouvintes de diferentes gêneros. Sunshine integra a fase mais recente do projeto anunciada para o período. A apresentação está prevista para uma terça-feira, com abertura da casa às 19h30 e show às 21h30. O Espaço Unimed fica na Barra Funda, região com acesso por transporte público. A ficha de venda consultada não disponibilizava ingressos no momento da pesquisa, de modo que os interessados devem acompanhar eventuais atualizações da bilheteria. SERVIÇO 30 de março de 2027, às 21h30. Abertura às 19h30. Local: Espaço Unimed, Rua Tagipuru, 795, Barra Funda, São Paulo - SP, Brasil Ingressos: Consultar disponibilidade; venda indisponível na consulta. Informações: https://www.eventim.com.br/artist/jungle/?affiliate=PNC Imagem: Divulgação Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Barra Funda",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2027-03-30-jungle-retorna-a-sao-paulo-com-show-de-abertura-",
+      "added": "2026-12-21",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-21"
+        }
+      ],
+      "capacidade": 8000,
+      "resumo": {
+        "pt": "O grupo britânico Jungle se apresenta no Espaço Unimed, na Barra Funda, em São Paulo, em 30 de março de 2027, às 21h30 (abertura da casa às 19h30), como abertura da Blue Week. Os ingressos não estavam disponíveis para venda na consulta.",
+        "en": "British group Jungle performs at Espaço Unimed in Barra Funda, São Paulo, on March 30, 2027, at 9:30 PM (doors at 7:30 PM), opening the Blue Week. Tickets were unavailable for sale at the time of checking.",
+        "es": "El grupo británico Jungle se presenta en el Espaço Unimed, en Barra Funda, São Paulo, el 30 de marzo de 2027, a las 21:30 (apertura a las 19:30), como función inaugural de la Blue Week. Las entradas no estaban disponibles en la consulta."
+      }
+    },
+    {
+      "title": "Chuwi",
+      "start": "2027-04-01T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Allianz Parque",
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-chuwi-sp",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Show internacional anunciado: Chuwi, Allianz Parque, São Paulo."
+      },
+      "tags": [
+        "shows",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "categoria": "shows",
+      "capacidade": 45000,
+      "source": "Billboard Brasil — shows internacionais 2027 (São Paulo)",
+      "fonte": "artigo:billboard-2027-sp",
+      "via": "feed",
+      "id": "2027-04-01-chuwi",
+      "added": "2026-12-21",
+      "vistos": [
+        {
+          "fonte": "artigo:billboard-2027-sp",
+          "via": "feed",
+          "data": "2026-12-21"
+        }
+      ]
     },
     {
       "title": "Louis Tomlinson",
@@ -9606,6 +9991,50 @@
         "pt": "Show internacional da banda Europe no Suhai Music Hall, em São Paulo. Horário e preço ainda não foram confirmados.",
         "en": "International concert by Europe at Suhai Music Hall, in São Paulo. Time and ticket price are yet to be confirmed.",
         "es": "Concierto internacional de Europe en el Suhai Music Hall, en São Paulo. El horario y el precio aún no están confirmados."
+      }
+    },
+    {
+      "title": "Wu-Tang Clan",
+      "start": "2027-04-10T20:00:00-03:00",
+      "time_known": false,
+      "venue": "Mercado Livre Arena Pacaembu",
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-wu-tang-clan-sp",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Show internacional anunciado: Wu-Tang Clan, Mercado Livre Arena Pacaembu, São Paulo. Horário e preço a confirmar."
+      },
+      "tags": [
+        "shows",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "categoria": "shows",
+      "capacidade": 26000,
+      "source": "Billboard Brasil — shows internacionais 2027 (São Paulo)",
+      "fonte": "artigo:billboard-2027-sp",
+      "via": "feed",
+      "id": "2027-04-10-wu-tang-clan",
+      "added": "2026-12-21",
+      "vistos": [
+        {
+          "fonte": "artigo:billboard-2027-sp",
+          "via": "feed",
+          "data": "2026-12-21"
+        }
+      ],
+      "resumo": {
+        "pt": "Show internacional do Wu-Tang Clan no Mercado Livre Arena Pacaembu, em São Paulo. Horário e preço ainda não foram confirmados.",
+        "en": "International concert by Wu-Tang Clan at Mercado Livre Arena Pacaembu, in São Paulo. Time and ticket price are yet to be confirmed.",
+        "es": "Concierto internacional de Wu-Tang Clan en el Mercado Livre Arena Pacaembu, en São Paulo. El horario y el precio de las entradas aún no están confirmados."
       }
     },
     {
@@ -9943,6 +10372,49 @@
       }
     },
     {
+      "title": "Tove Lo",
+      "start": "2027-05-20T20:00:00-03:00",
+      "end": "2027-05-21T23:59:00-03:00",
+      "time_known": false,
+      "venue": "Komplexo Tempo",
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-tove-lo-sp",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Show internacional anunciado: Tove Lo, Komplexo Tempo, São Paulo. Horário e preço a confirmar."
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "categoria": "shows",
+      "source": "Billboard Brasil — shows internacionais 2027 (São Paulo)",
+      "fonte": "artigo:billboard-2027-sp",
+      "via": "feed",
+      "id": "2027-05-20-tove-lo",
+      "added": "2026-12-21",
+      "vistos": [
+        {
+          "fonte": "artigo:billboard-2027-sp",
+          "via": "feed",
+          "data": "2026-12-21"
+        }
+      ],
+      "resumo": {
+        "pt": "Show internacional da cantora Tove Lo no Komplexo Tempo, em São Paulo. Horário e preço ainda a confirmar.",
+        "en": "International concert by singer Tove Lo at Komplexo Tempo, São Paulo. Time and ticket price still to be confirmed.",
+        "es": "Concierto internacional de la cantante Tove Lo en Komplexo Tempo, São Paulo. Horario y precio aún por confirmar."
+      }
+    },
+    {
       "title": "Só Track Boa",
       "start": "2027-05-28T20:00:00-03:00",
       "end": "2027-05-29T23:59:00-03:00",
@@ -10029,6 +10501,53 @@
       }
     },
     {
+      "title": "Soul Asylum",
+      "start": "2027-06-19T20:00:00-03:00",
+      "time_known": false,
+      "venue": "Cine Joia",
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://fastix.com.br/events/soul-asylum-em-sao-paulo",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Show internacional anunciado: Soul Asylum, Cine Joia, São Paulo. Horário e preço a confirmar."
+      },
+      "tags": [
+        "shows",
+        "medio"
+      ],
+      "status": "confirmado",
+      "categoria": "shows",
+      "urls": [
+        "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-soul-asylum-sp"
+      ],
+      "capacidade": 1000,
+      "source": "Billboard Brasil — shows internacionais 2027 (São Paulo)",
+      "fonte": "artigo:billboard-2027-sp",
+      "via": "feed",
+      "id": "2027-06-19-soul-asylum",
+      "added": "2026-12-21",
+      "vistos": [
+        {
+          "fonte": "artigo:billboard-2027-sp",
+          "via": "feed",
+          "data": "2026-12-21"
+        }
+      ],
+      "resumo": {
+        "pt": "Show internacional da banda Soul Asylum no Cine Joia, em São Paulo. Horário e preço ainda a confirmar.",
+        "en": "International concert by Soul Asylum at Cine Joia, in São Paulo. Time and ticket price still to be confirmed.",
+        "es": "Concierto internacional de Soul Asylum en el Cine Joia, en São Paulo. Horario y precio aún por confirmar."
+      }
+    },
+    {
       "title": "Hilary Duff",
       "start": "2027-08-13T20:00:00-03:00",
       "end": "2027-08-14T23:59:00-03:00",
@@ -10071,6 +10590,50 @@
         "pt": "Show internacional de Hilary Duff no Espaço Unimed, em São Paulo. Horário e preço ainda a confirmar.",
         "en": "International concert by Hilary Duff at Espaço Unimed, in São Paulo. Time and ticket price still to be confirmed.",
         "es": "Concierto internacional de Hilary Duff en el Espaço Unimed, en São Paulo. Horario y precio por confirmar."
+      }
+    },
+    {
+      "title": "Santana",
+      "start": "2027-08-31T20:00:00-03:00",
+      "time_known": false,
+      "venue": "Nubank Parque",
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-santana-sp",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Show internacional anunciado: Santana, Nubank Parque, São Paulo. Horário e preço a confirmar."
+      },
+      "tags": [
+        "shows",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "categoria": "shows",
+      "capacidade": 45000,
+      "source": "Billboard Brasil — shows internacionais 2027 (São Paulo)",
+      "fonte": "artigo:billboard-2027-sp",
+      "via": "feed",
+      "id": "2027-08-31-santana",
+      "added": "2026-12-21",
+      "vistos": [
+        {
+          "fonte": "artigo:billboard-2027-sp",
+          "via": "feed",
+          "data": "2026-12-21"
+        }
+      ],
+      "resumo": {
+        "pt": "Show internacional de Santana no Nubank Parque, em São Paulo. Horário e preço ainda a confirmar.",
+        "en": "International concert by Santana at Nubank Parque, São Paulo. Time and ticket price still to be confirmed.",
+        "es": "Concierto internacional de Santana en el Nubank Parque, São Paulo. Horario y precio aún por confirmar."
       }
     },
     {
@@ -10162,6 +10725,90 @@
         "pt": "Show internacional da banda Faith No More no Nubank Parque, em São Paulo. Horário e preço ainda a confirmar.",
         "en": "International concert by Faith No More at Nubank Parque, in São Paulo. Time and ticket price still to be confirmed.",
         "es": "Concierto internacional de Faith No More en el Nubank Parque, en São Paulo. Horario y precio aún por confirmar."
+      }
+    },
+    {
+      "title": "Andrea Bocelli",
+      "start": "2027-11-13T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Nubank Parque",
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-andrea-bocelli-sp",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Show internacional anunciado: Andrea Bocelli, Nubank Parque, São Paulo."
+      },
+      "tags": [
+        "shows",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "categoria": "shows",
+      "capacidade": 45000,
+      "source": "Billboard Brasil — shows internacionais 2027 (São Paulo)",
+      "fonte": "artigo:billboard-2027-sp",
+      "via": "feed",
+      "id": "2027-11-13-andrea-bocelli",
+      "added": "2026-12-21",
+      "vistos": [
+        {
+          "fonte": "artigo:billboard-2027-sp",
+          "via": "feed",
+          "data": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "title": "Alanis Morissette",
+      "start": "2027-11-18T20:00:00-03:00",
+      "end": "2027-11-19T23:59:00-03:00",
+      "time_known": false,
+      "venue": "Nubank Parque",
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "ingresso",
+      "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-alanis-morissette-sp",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Show internacional anunciado: Alanis Morissette, Nubank Parque, São Paulo. Horário e preço a confirmar."
+      },
+      "tags": [
+        "shows",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "categoria": "shows",
+      "capacidade": 45000,
+      "source": "Billboard Brasil — shows internacionais 2027 (São Paulo)",
+      "fonte": "artigo:billboard-2027-sp",
+      "via": "feed",
+      "id": "2027-11-18-alanis-morissette",
+      "added": "2026-12-21",
+      "vistos": [
+        {
+          "fonte": "artigo:billboard-2027-sp",
+          "via": "feed",
+          "data": "2026-12-21"
+        }
+      ],
+      "resumo": {
+        "pt": "Show internacional da cantora Alanis Morissette no Nubank Parque, em São Paulo. Horário e preço ainda não foram confirmados.",
+        "en": "International concert by singer Alanis Morissette at Nubank Parque, São Paulo. Time and ticket price are yet to be confirmed.",
+        "es": "Concierto internacional de la cantante Alanis Morissette en el Nubank Parque, São Paulo. El horario y el precio aún no están confirmados."
       }
     }
   ]
