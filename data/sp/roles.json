@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "events": [
     {
       "title": "Meu Caminho: Paulo Kaetano apresenta show de música e poesia em São Paulo",
@@ -685,6 +685,38 @@
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-21",
           "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-22",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-22",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-22",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-22",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-22",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-22",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-22",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-22",
+          "aplicado": false
         }
       ]
     },
@@ -1045,6 +1077,22 @@
           "depois": "2026-12-21",
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-21",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-22",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-22",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-22",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-22",
           "aplicado": false
         }
       ]
@@ -2081,6 +2129,38 @@
           "depois": "2026-12-22",
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-21",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-05",
+          "depois": "2026-12-23",
+          "fonte": "agendacultural:sp-gratuitos",
+          "data": "2026-12-22",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-05",
+          "depois": "2026-12-23",
+          "fonte": "agendacultural:sp-gratuitos",
+          "data": "2026-12-22",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-05",
+          "depois": "2026-12-23",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-22",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-05",
+          "depois": "2026-12-23",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-22",
           "aplicado": false
         }
       ]
@@ -9211,7 +9291,12 @@
           "data": "2026-12-21"
         }
       ],
-      "capacidade": 1000
+      "capacidade": 1000,
+      "resumo": {
+        "pt": "Show do trio norte-americano Buffalo Tom, de indie rock e rock alternativo, no Cine Joia, na Liberdade, em São Paulo, em 27/02/2027 às 19h. Para fãs de guitarras intensas e da cena alternativa dos anos 1990.",
+        "en": "Concert by the American trio Buffalo Tom, playing indie and alternative rock, at Cine Joia in Liberdade, São Paulo, on 27/02/2027 at 7pm. Aimed at fans of intense guitars and 1990s alternative rock.",
+        "es": "Concierto del trío estadounidense Buffalo Tom, de indie rock y rock alternativo, en el Cine Joia, en Liberdade, São Paulo, el 27/02/2027 a las 19:00. Para fans de guitarras intensas y del rock alternativo de los años 1990."
+      }
     },
     {
       "title": "Rhapsody",
@@ -9433,7 +9518,12 @@
           "data": "2026-12-21"
         }
       ],
-      "capacidade": 66000
+      "capacidade": 66000,
+      "resumo": {
+        "pt": "O U2 faz quatro shows no Estádio MorumBIS, em São Paulo, nos dias 10, 12, 14 e 16 de março de 2027, às 21h (abertura dos portões às 16h), dentro da turnê The Greatest Show On Earth World Tour. O repertório não foi anunciado.",
+        "en": "U2 plays four concerts at Estádio MorumBIS in São Paulo on March 10, 12, 14 and 16, 2027, at 9 pm (gates open at 4 pm), as part of The Greatest Show On Earth World Tour. The setlist has not been announced.",
+        "es": "U2 ofrece cuatro conciertos en el Estadio MorumBIS de São Paulo los días 10, 12, 14 y 16 de marzo de 2027, a las 21h (apertura de puertas a las 16h), dentro de la gira The Greatest Show On Earth World Tour. El repertorio no se ha anunciado."
+      }
     },
     {
       "title": "U2 — The Greatest Show On Earth (10, 12, 14 e 16/3)",
@@ -9724,7 +9814,12 @@
           "data": "2026-12-21"
         }
       ],
-      "capacidade": 45000
+      "capacidade": 45000,
+      "resumo": {
+        "pt": "Jão apresenta a turnê Memórias Póstumas no Nubank Parque, em Perdizes, São Paulo, no sábado, 27 de março de 2027, às 20h. Os ingressos são vendidos na bilheteria, com detalhes de setores e classificação etária na página oficial.",
+        "en": "Jão brings his Memórias Póstumas tour to Nubank Parque in Perdizes, São Paulo, on Saturday, March 27, 2027, at 8 PM. Tickets are sold at the box office; sector and age rating details are on the official page.",
+        "es": "Jão presenta su gira Memórias Póstumas en el Nubank Parque, en Perdizes, São Paulo, el sábado 27 de marzo de 2027, a las 20 h. Las entradas se venden en taquilla; los detalles de sectores y clasificación de edad están en la página oficial."
+      }
     },
     {
       "title": "Jungle retorna a São Paulo com show de abertura da Blue Week no Espaço Unimed",

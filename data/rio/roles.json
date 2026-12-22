@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "events": [
     {
       "title": "Entrada Oficial para o Estádio do Maracanã",
@@ -18582,6 +18582,51 @@
       ]
     },
     {
+      "title": "Conversação no Instituto Movimento em São Gonçalo",
+      "start": "2026-12-30T19:00:00-03:00",
+      "end": "2026-12-30T21:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/clubepoliglotarj/events/317908331",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Clube Poliglota Rio de Janeiro O Clube Poliglota Rio de Janeiro agora vai organizar seus encontros de conversação com lugar fixo em São Gonçalo. Venha praticar idiomas com a gente!"
+      },
+      "tags": [
+        "idiomas"
+      ],
+      "status": "confirmado",
+      "categoria": "comunidades",
+      "idioma": "multi",
+      "descricao_completa": "Clube Poliglota Rio de Janeiro\nO Clube Poliglota Rio de Janeiro agora vai organizar seus encontros de conversação com lugar fixo em São Gonçalo. Venha praticar idiomas com a gente!",
+      "source": "Meetup · Clube Poliglota RJ",
+      "fonte": "meetup:clubepoliglotarj",
+      "via": "feed",
+      "id": "2026-12-30-conversacao-no-instituto-movimento-em-sao-goncal",
+      "added": "2026-12-22",
+      "vistos": [
+        {
+          "fonte": "meetup:clubepoliglotarj",
+          "via": "feed",
+          "data": "2026-12-22"
+        }
+      ],
+      "resumo": {
+        "pt": "O Clube Poliglota Rio de Janeiro passa a realizar encontros de conversação em idiomas em um local fixo em São Gonçalo. O texto convida a praticar idiomas com o grupo, sem informar data, horário ou valor.",
+        "en": "The Clube Poliglota Rio de Janeiro will now hold language conversation meetups at a fixed location in São Gonçalo. The text invites people to practice languages with the group, without giving dates, times or prices.",
+        "es": "El Clube Poliglota Rio de Janeiro organizará encuentros de conversación en idiomas en un lugar fijo de São Gonçalo. El texto invita a practicar idiomas con el grupo, sin indicar fechas, horarios ni precios."
+      }
+    },
+    {
       "title": "Mundo Lingo Rio - Botafogo",
       "start": "2026-12-30T21:00:00-03:00",
       "end": "2026-12-31T07:00:00-03:00",
@@ -19703,7 +19748,12 @@
           "via": "feed",
           "data": "2026-12-19"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Festa de Réveillon com música eletrônica (house, electro, acid house e Miami bass) para celebrar a chegada de 2027, no Píer de Pedra Santos Dumont, Rio de Janeiro. Começa às 20h de 31 de dezembro de 2026; encerramento a confirmar.",
+        "en": "New Year's Eve party celebrating 2027 with electronic music (house, electro, acid house and Miami bass) at Píer de Pedra Santos Dumont in Rio de Janeiro. Starts at 8 PM on December 31, 2026; closing time to be confirmed.",
+        "es": "Fiesta de Nochevieja para recibir 2027 con música electrónica (house, electro, acid house y Miami bass) en el Píer de Pedra Santos Dumont, Río de Janeiro. Comienza a las 20:00 del 31 de diciembre de 2026; cierre por confirmar."
+      }
     },
     {
       "title": "Rio Réveillon 2027: 20 anos com Bom Gosto e Fica Comigo no Jockey Club",
@@ -19879,7 +19929,12 @@
           "via": "feed",
           "data": "2026-12-20"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Festa de Réveillon do Nuth Club, na Barra da Tijuca (Rio de Janeiro), com atrações, alimentação e bebidas, da noite de 31/12/2026 às 04:00 de 01/01/2027. Ingressos e informações pelo Sympla.",
+        "en": "New Year's Eve party at Nuth Club in Barra da Tijuca (Rio de Janeiro), with performances, food and drinks, from 9 PM on Dec 31, 2026 to 4 AM on Jan 1, 2027. Tickets and info on Sympla.",
+        "es": "Fiesta de Nochevieja en Nuth Club, en Barra da Tijuca (Río de Janeiro), con espectáculos, comida y bebidas, del 31/12/2026 a las 4:00 del 01/01/2027. Entradas e información en Sympla."
+      }
     },
     {
       "title": "Réveillon 2027 — Sunset Gigóia com Marvvila",
@@ -20167,7 +20222,12 @@
           "via": "feed",
           "data": "2026-12-21"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Virada de ano com banda ao vivo, DJ e ceia no Quiosque Força & Saúde, na orla de Copacabana, Rio de Janeiro. Recepção com petiscos às 21h, jantar previsto para 22h30 e mesas reservadas conforme o tamanho do grupo.",
+        "en": "New Year's Eve party with live band, DJ and dinner at Quiosque Força & Saúde on the Copacabana seafront, Rio de Janeiro. Snacks from 9 pm, dinner planned for 10:30 pm, and reserved tables sized to each group.",
+        "es": "Fiesta de fin de año con banda en vivo, DJ y cena en el Quiosco Força & Saúde, en la costa de Copacabana, Río de Janeiro. Aperitivos desde las 21h, cena prevista para las 22h30 y mesas reservadas según el tamaño del grupo."
+      }
     },
     {
       "title": "Réveillon 2027 — Portal na Lapa",
@@ -20297,6 +20357,52 @@
         "pt": "Réveillon 2027 no Boteco Boa Praça, unidade de Ipanema (Rio de Janeiro), com música ao vivo, DJ e serviço de alimentação e bebidas, de frente para o mar. A festa vai de 31/12/2026 para 01/01/2027, das 21h às 4h.",
         "en": "New Year's Eve 2027 party at Boteco Boa Praça in Ipanema, Rio de Janeiro, with live music, DJ, food and drinks, facing the sea. Runs from 9 PM on Dec 31, 2026 to 4 AM on Jan 1, 2027.",
         "es": "Fiesta de Nochevieja 2027 en el Boteco Boa Praça, sede de Ipanema (Río de Janeiro), con música en vivo, DJ, comida y bebidas, frente al mar. Va del 31/12/2026 al 01/01/2027, de 21 h a 4 h."
+      }
+    },
+    {
+      "title": "Réveillon 2027 — Prazi na Casa Aprazível",
+      "start": "2026-12-31T21:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Casa Aprazível, Rua Aprazível, 5, Santa Teresa, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-2027-prazi-na-casa-aprazivel",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/6eb079064d593a916f5d0ba226c2c3e410096df6f6f5f92a1c6af084ca7a3c33.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Prazi celebra a virada na Casa Aprazível, em Santa Teresa, com samba, DJs e jantar. A proposta anunciada reúne música brasileira e gastronomia em formato all inclusive, com realização da Viva360. A festa começa às…"
+      },
+      "tags": [
+        "samba-roda",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Prazi celebra a virada na Casa Aprazível, em Santa Teresa, com samba, DJs e jantar. A proposta anunciada reúne música brasileira e gastronomia em formato all inclusive, com realização da Viva360. A festa começa às 21h. Data: 31 de dezembro de 2026 -- virada para 2027 Horário: 21:00 (encerramento a confirmar) Local: Casa Aprazível, Rua Aprazível, 5, Santa Teresa, Rio de Janeiro - RJ Informações e ingressos: https://shotgun.live/en/events/reveillon-prazi Imagem: Material de divulgação do evento, reproduzido no iHoje Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Santa Teresa",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-2027-prazi-na-casa-aprazivel",
+      "added": "2026-12-22",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-22"
+        }
+      ],
+      "resumo": {
+        "pt": "Réveillon do Prazi na Casa Aprazível, em Santa Teresa (Rio de Janeiro), com samba, DJs e jantar em formato all inclusive, na virada de 31/12/2026 para 2027. A festa começa às 21h; o encerramento ainda não foi confirmado.",
+        "en": "New Year's Eve party by Prazi at Casa Aprazível, in Santa Teresa (Rio de Janeiro), with samba, DJs and dinner in an all-inclusive format, on the night of 31 Dec 2026 into 2027. It starts at 9 pm; the end time is yet to be confirmed.",
+        "es": "Fiesta de Nochevieja de Prazi en Casa Aprazível, en Santa Teresa (Río de Janeiro), con samba, DJs y cena en formato todo incluido, la noche del 31 de diciembre de 2026 a 2027. Comienza a las 21 h; la hora de cierre aún no está confirmada."
       }
     },
     {
@@ -22112,6 +22218,45 @@
       ]
     },
     {
+      "title": "Música no Museu: Orquestra Caipirando – Alma Carioca de Violas",
+      "start": "2027-01-19T18:00:00-03:00",
+      "end": "2027-01-19T19:30:00-03:00",
+      "time_known": true,
+      "venue": "Arte Sesc",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.sescrio.org.br/programacao/cultura/musica-no-museu-orquestra-caipirando-alma-carioca-de-violas/#show-arte-sesc-2027-01-19",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/12/Orquestra-Caipirando-–-Alma-Carioca-de-Violas-1-scaled.webp",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Show no Arte Sesc."
+      },
+      "tags": [
+        "shows"
+      ],
+      "categoria": "shows",
+      "status": "confirmado",
+      "bairro": "Flamengo",
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2027-01-19-musica-no-museu-orquestra-caipirando-alma-carioc",
+      "added": "2026-12-22",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-22"
+        }
+      ]
+    },
+    {
       "title": "Primeiro encontro de apresentação ",
       "start": "2027-01-19T19:00:00-03:00",
       "end": "2027-01-19T20:30:00-03:00",
@@ -22189,7 +22334,12 @@
           "via": "feed",
           "data": "2026-12-17"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Encontro semanal no Rio de Janeiro (Botafogo/Humaitá) para socializar e conversar em idiomas, com pessoas de várias nações e idades. Gratuito, aberto a todos, inclusive a quem fala pouco; recepção das 19h às 22h.",
+        "en": "Weekly meetup in Rio de Janeiro (Botafogo/Humaitá) for socialising and language practice with people of all ages from many countries. Free and open to everyone, including beginners; reception runs 7–10pm.",
+        "es": "Encuentro semanal en Río de Janeiro (Botafogo/Humaitá) para socializar y practicar idiomas con personas de todas las edades y de muchos países. Gratuito y abierto a todos, incluso principiantes; recepción de 19 a 22 h."
+      }
     },
     {
       "title": "Rio Speaks English",
@@ -23291,7 +23441,12 @@
           "via": "feed",
           "data": "2026-12-20"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Carna Lagoa 2027, festa de Carnaval no Clube Monte Líbano, na Lagoa (Rio de Janeiro), em 6/2/2027 a partir das 18h, com open bar. A programação inclui os blocos Chora Me Liga e Fogo e Paixão e os Acadêmicos do Salgueiro.",
+        "en": "Carna Lagoa 2027, a Carnival party at Clube Monte Líbano in Lagoa, Rio de Janeiro, on February 6, 2027, starting at 6 pm, with open bar. The lineup includes the blocos Chora Me Liga and Fogo e Paixão and Acadêmicos do Salgueiro.",
+        "es": "Carna Lagoa 2027, fiesta de Carnaval en el Clube Monte Líbano, en Lagoa (Río de Janeiro), el 6 de febrero de 2027 desde las 18 h, con barra libre. La programación incluye los blocos Chora Me Liga y Fogo e Paixão y Acadêmicos do Salgueiro."
+      }
     },
     {
       "title": "Carnarildy 2027 — Anitta, Ludmilla, João Gomes e outros",
@@ -24157,6 +24312,51 @@
         "pt": "Evento \"Vivo Social Clube\" no Arte Viva Atelier, com música, dança e poesia junto aos sabores e saberes do Arte Viva Gourmet. A descrição fala em brincar, se divertir e estimular criatividade, com conteúdos multimídia.",
         "en": "\"Vivo Social Clube\" at Arte Viva Atelier, a gathering with music, dance and poetry alongside the flavors and knowledge of Arte Viva Gourmet. The description focuses on play, fun and sparking creativity through multimedia content.",
         "es": "\"Vivo Social Clube\" en Arte Viva Atelier, un encuentro con música, danza y poesía junto a los sabores y saberes de Arte Viva Gourmet. La descripción destaca el juego, la diversión y la creatividad con contenidos multimedia."
+      }
+    },
+    {
+      "title": "Suco da Luz do Sol - Oficina Sabores&Saberes Livre",
+      "start": "2027-03-23T09:00:00-03:00",
+      "end": "2027-03-23T11:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/arte-viva-atelier/events/bmxsgqykcfbfc",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Arte Viva Atelier O Suco da Luz do Sol é o carro chefe do Arte Viva Atelier. É o Suco da Luz do Sol que possibilita um processo mais rápido de regeneração celular, desintoxicação e biogênese. Na Oficina do Suco da Luz…"
+      },
+      "tags": [
+        "arte",
+        "oficinas"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Arte Viva Atelier\nO Suco da Luz do Sol é o carro chefe do Arte Viva Atelier.\n\nÉ o Suco da Luz do Sol que possibilita um processo mais rápido de regeneração celular, desintoxicação e biogênese.\n\nNa Oficina do Suco da Luz do Sol aprendemos uma forma prática e rápida de preparar este suco que está revolucionando a alimentação mais saudável.",
+      "source": "Meetup · Arte Viva Atelier",
+      "fonte": "meetup:arte-viva-atelier",
+      "via": "feed",
+      "categoria": "cultura",
+      "id": "2027-03-23-suco-da-luz-do-sol-oficina-sabores-saberes-livre",
+      "added": "2026-12-22",
+      "vistos": [
+        {
+          "fonte": "meetup:arte-viva-atelier",
+          "via": "feed",
+          "data": "2026-12-22"
+        }
+      ],
+      "resumo": {
+        "pt": "Oficina prática do Arte Viva Atelier que ensina a preparar o Suco da Luz do Sol, descrito como uma forma rápida de fazer esse suco, usado na alimentação mais saudável. Não há data, local nem preço informados.",
+        "en": "Hands-on workshop by Arte Viva Atelier teaching a quick, practical way to prepare the Suco da Luz do Sol, a juice the text describes as part of healthier eating. No date, location or price is given.",
+        "es": "Taller práctico del Arte Viva Atelier que enseña a preparar de forma rápida el Suco da Luz do Sol, un jugo que el texto presenta como parte de una alimentación más saludable. No se indican fecha, lugar ni precio."
       }
     },
     {
