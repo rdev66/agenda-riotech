@@ -18729,7 +18729,12 @@
           "via": "feed",
           "data": "2026-12-13"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Réveillon 2027 no Marambaia Beach Club (Barra de Guaratiba, Rio de Janeiro), com DJ Gabriel e grupo Arrepia Samba, a partir das 18h de 31 de dezembro de 2026. Inclui churrasco e outras opções de alimentação; ingressos a partir de R$ 500.",
+        "en": "New Year's Eve 2027 party at Marambaia Beach Club (Barra de Guaratiba, Rio de Janeiro), with DJ Gabriel and the Arrepia Samba group, starting at 6 pm on December 31, 2026. Food includes barbecue; tickets from R$ 500.",
+        "es": "Fiesta de Nochevieja 2027 en el Marambaia Beach Club (Barra de Guaratiba, Río de Janeiro), con DJ Gabriel y el grupo Arrepia Samba, desde las 18:00 del 31 de diciembre de 2026. Incluye parrilla; entradas desde R$ 500."
+      }
     },
     {
       "title": " corrida no Maracanã ",
@@ -19132,7 +19137,12 @@
           "via": "feed",
           "data": "2026-12-13"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Festa de réveillon para celebrar a chegada de 2027 em um rooftop de Copacabana, com música, gastronomia e bar. Acontece de 31/12/2026 das 20h até 1º/01/2027 às 6h, no Alma Copacabana, com ingressos a partir de R$ 990 conforme o lote.",
+        "en": "New Year's Eve party to welcome 2027 on a Copacabana rooftop, with music, food and bar service. Runs from 31/12/2026 at 8pm to 1/1/2027 at 6am at Alma Copacabana; tickets from R$ 990, depending on the batch.",
+        "es": "Fiesta de Nochevieja para recibir 2027 en una azotea de Copacabana, con música, gastronomía y barra. Se realiza del 31/12/2026 a las 20h hasta el 1/1/2027 a las 6h en Alma Copacabana; entradas desde R$ 990, según el lote."
+      }
     },
     {
       "title": "White Rooftop 2027 — Santa Teresa Collection",
@@ -22787,7 +22797,12 @@
           "data": "2026-12-19"
         }
       ],
-      "capacidade": 2500
+      "capacidade": 2500,
+      "resumo": {
+        "pt": "Apresentação comemorativa dos 80 anos de João Bosco, compositor, cantor e violonista que transita entre samba, MPB e tradições rítmicas brasileiras, no Circo Voador (Lapa, Rio de Janeiro), em 23/01/2027, às 20h.",
+        "en": "Celebration of João Bosco's 80th birthday, with the composer, singer and guitarist known for samba, MPB and Brazilian rhythms, at Circo Voador (Lapa, Rio de Janeiro) on 23/01/2027 at 8 p.m.",
+        "es": "Concierto por los 80 años de João Bosco, compositor, cantante y guitarrista de samba, MPB y ritmos brasileños, en el Circo Voador (Lapa, Río de Janeiro), el 23/01/2027 a las 20:00."
+      }
     },
     {
       "title": "Baco Exu do Blues na Fundição Progresso",
