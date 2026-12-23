@@ -19915,7 +19915,12 @@
           "data": "2026-12-20"
         }
       ],
-      "capacidade": 10000
+      "capacidade": 10000,
+      "resumo": {
+        "pt": "Festa de Réveillon (virada 2026 para 2027) na Marina da Glória, Rio de Janeiro, a partir das 21h, com proposta all inclusive e programação dedicada às pistas. Line-up anunciado: Allison Nunes, Aron, bewav, Chris Turina, John W e Luan Poffo.",
+        "en": "New Year's Eve (2026 into 2027) party at Marina da Glória, Rio de Janeiro, starting at 9 pm, with an all-inclusive format and dance-floor programming. Announced lineup: Allison Nunes, Aron, bewav, Chris Turina, John W and Luan Poffo.",
+        "es": "Fiesta de Nochevieja (de 2026 a 2027) en Marina da Glória, Río de Janeiro, desde las 21:00, con formato todo incluido y programación para las pistas de baile. Line-up anunciado: Allison Nunes, Aron, bewav, Chris Turina, John W y Luan Poffo."
+      }
     },
     {
       "title": "Réveillon 2027 — Nuth Club na Barra",
@@ -20042,7 +20047,12 @@
           "via": "feed",
           "data": "2026-12-20"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Festa de Réveillon no Palace Hall, em Campo Grande (RJ), na noite de 31/12/2026 para 01/01/2027, das 21h às 4h, com apresentações da bateria da União da Ilha, Grupo 100% e Kenzzy, queima de fogos, alimentação, bebidas e espaço infantil.",
+        "en": "New Year's Eve party at Palace Hall in Campo Grande (RJ), from 9 pm on 31 Dec 2026 to 4 am on 1 Jan 2027, with performances by the União da Ilha drum section, Grupo 100% and Kenzzy, fireworks, food, drinks and a kids' area.",
+        "es": "Fiesta de Nochevieja en el Palace Hall, en Campo Grande (RJ), del 31/12/2026 al 01/01/2027, de 21:00 a 04:00, con actuaciones de la batería de la União da Ilha, Grupo 100% y Kenzzy, fuegos artificiales, comida, bebidas y espacio infantil."
+      }
     },
     {
       "title": "Réveillon 2027 — Celebration no Orla 21 Rooftop",
@@ -24008,7 +24018,12 @@
           "via": "feed",
           "data": "2026-12-21"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Festival BOMA Carnaval, de música eletrônica, no Museu do Amanhã (Rio de Janeiro), em 13/02/2027 a partir das 21:00, com Dawn Patrol, MAZ e Antdot entre as atrações anunciadas. Ingressos por data no site oficial.",
+        "en": "BOMA Carnaval, an electronic music festival at Museu do Amanhã in Rio de Janeiro, on 13/02/2027 from 21:00, with Dawn Patrol, MAZ and Antdot among the announced acts. Tickets are sold per date on the official site.",
+        "es": "Festival BOMA Carnaval, de música electrónica, en el Museo do Amanhã de Río de Janeiro, el 13/02/2027 desde las 21:00, con Dawn Patrol, MAZ y Antdot entre los artistas anunciados. Entradas por fecha en el sitio oficial."
+      }
     },
     {
       "title": "Conversas com a Terra",
