@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "events": [
     {
       "title": "Entrada Oficial para o Estádio do Maracanã",
@@ -1706,6 +1706,22 @@
           "depois": "2026-12-22",
           "fonte": "agendacultural:fim-de-semana",
           "data": "2026-12-21",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-23T16:00:00-03:00",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-23",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-23",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-23",
           "aplicado": false
         }
       ],
@@ -20321,7 +20337,12 @@
           "via": "feed",
           "data": "2026-12-21"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Festa de Réveillon com Watz Good, Reeis, Luiz Dias e Marlon Fraga no 10 e Meio Beach Club, no Rio de Janeiro, em 31 de dezembro de 2026, marcando a virada para 2027. A programação musical começa às 21h, com encerramento a confirmar.",
+        "en": "New Year's Eve party at 10 e Meio Beach Club in Rio de Janeiro on December 31, 2026, ringing in 2027, with Watz Good, Reeis, Luiz Dias and Marlon Fraga. Music starts at 9 pm; closing time to be confirmed.",
+        "es": "Fiesta de Nochevieja en el 10 e Meio Beach Club de Río de Janeiro, el 31 de diciembre de 2026, para recibir 2027, con Watz Good, Reeis, Luiz Dias y Marlon Fraga. La música empieza a las 21h; el cierre está por confirmar."
+      }
     },
     {
       "title": "Réveillon 2027 — da Pracinha no Boteco Boa Praça",
@@ -21611,6 +21632,51 @@
         "pt": "Encontro semanal no Rio de Janeiro (Botafogo) em que pessoas de vários países se reúnem para conversar, socializar e praticar idiomas. Aberto a todos, inclusive iniciantes, e gratuito; a recepção é das 19h às 22h.",
         "en": "Weekly meetup in Botafogo, Rio de Janeiro, where people from many countries gather to socialise, chat and practise languages. Open to everyone, including beginners, and free; reception runs 7–10pm.",
         "es": "Encuentro semanal en Botafogo, Río de Janeiro, donde personas de muchos países se reúnen para socializar, charlar y practicar idiomas. Abierto a todos, incluidos principiantes, y gratuito; la recepción es de 19:00 a 22:00."
+      }
+    },
+    {
+      "title": " corrida no Maracanã ",
+      "start": "2027-01-14T19:00:00-03:00",
+      "end": "2027-01-14T20:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/ptvbbpykccbsb",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Meetup de Corrida Rio de Janeiro pessoal correremos todas as terças e quintas as 19:30. corrida tranquila, pois a ideia eh tornar isso um hábito, que posso garantir que eh muito bom. pace entre 5:30 e 6:30, dependendo…"
+      },
+      "tags": [
+        "corrida"
+      ],
+      "status": "confirmado",
+      "categoria": "ao-ar-livre",
+      "bairro": "Maracanã",
+      "descricao_completa": "Meetup de Corrida Rio de Janeiro\npessoal correremos todas as terças e quintas as 19:30. corrida tranquila, pois a ideia eh tornar isso um hábito, que posso garantir que eh muito bom. pace entre 5:30 e 6:30, dependendo do grupo que aparecer para correr no dia, já que a ideia eh um incentivar o outro. Grande abraço.",
+      "source": "Meetup · Corrida Rio de Janeiro",
+      "fonte": "meetup:meetup-de-corrida-rio-de-janeiro",
+      "via": "feed",
+      "id": "2027-01-14-corrida-no-maracana",
+      "added": "2026-12-23",
+      "vistos": [
+        {
+          "fonte": "meetup:meetup-de-corrida-rio-de-janeiro",
+          "via": "feed",
+          "data": "2026-12-23"
+        }
+      ],
+      "resumo": {
+        "pt": "Encontro de corrida no Maracanã, no Rio de Janeiro, organizado como meetup. Acontece às terças e quintas, às 19:30, com corrida tranquila e pace entre 5:30 e 6:30, conforme o grupo presente.",
+        "en": "Running meetup at the Maracanã in Rio de Janeiro. It takes place on Tuesdays and Thursdays at 19:30, with easy-paced runs between 5:30 and 6:30 per km, depending on who shows up.",
+        "es": "Encuentro de running en el Maracanã, en Río de Janeiro. Se realiza los martes y jueves a las 19:30, con carreras tranquilas a un ritmo entre 5:30 y 6:30 por km, según el grupo que asista."
       }
     },
     {
@@ -22958,6 +23024,52 @@
       }
     },
     {
+      "title": "Mundo Lingo Botafogo/Humaitá",
+      "start": "2027-01-26T19:00:00-03:00",
+      "end": "2027-01-27T13:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://www.meetup.com/mundo-lingo-rio/events/317588680",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Mundo Lingo Rio de Janeiro 100s of people from around the 🌎 meet weekly to socialise, have a drink, and meet foreign/local people of all ages. It's chilled, fun and free. 🟢 The Flags Place flags on your chest from top…"
+      },
+      "tags": [
+        "idiomas"
+      ],
+      "status": "confirmado",
+      "categoria": "comunidades",
+      "idioma": "multi",
+      "bairro": "Botafogo",
+      "descricao_completa": "Mundo Lingo Rio de Janeiro\n100s of people from around the 🌎 meet weekly to socialise, have a drink, and meet foreign/local people of all ages. It's chilled, fun and free.\n\n🟢 The Flags\nPlace flags on your chest from top to bottom according to fluency. We offer flags from 200+ places.\n\n🟢 Stand to mingle, sit to dwindle!\n\n🗣 Talk about anything you like. You don't have to be an advanced speaker - it's open to everyone!\n\n🛎 Reception 7 - 10pm\nNot obligatory, but arrive at this time if you’re new or want those drinks specials.\n\nConnect with us 👉 mundolingo.org",
+      "source": "Meetup · Mundo Lingo Rio",
+      "fonte": "meetup:mundo-lingo-rio",
+      "via": "feed",
+      "id": "2027-01-26-mundo-lingo-botafogo-humaita",
+      "added": "2026-12-23",
+      "vistos": [
+        {
+          "fonte": "meetup:mundo-lingo-rio",
+          "via": "feed",
+          "data": "2026-12-23"
+        }
+      ],
+      "resumo": {
+        "pt": "Encontro semanal no Rio de Janeiro (Botafogo/Humaitá) em que pessoas de vários países se reúnem para conversar e socializar em inglês ou outros idiomas. Aberto a todos, inclusive iniciantes, é gratuito; a recepção é das 19h às 22h.",
+        "en": "Weekly meetup in Rio de Janeiro (Botafogo/Humaitá) where people from around the world socialise and chat in languages, open to all levels. It's free; reception runs 7–10pm, and newcomers are welcome.",
+        "es": "Encuentro semanal en Río de Janeiro (Botafogo/Humaitá) donde personas de todo el mundo se reúnen a charlar e socializar en distintos idiomas. Es gratuito, abierto a todos los niveles; la recepción es de 19 a 22 h."
+      }
+    },
+    {
       "title": "Rio Speaks English",
       "start": "2027-01-28T19:00:00-03:00",
       "end": "2027-01-28T20:30:00-03:00",
@@ -24190,6 +24302,48 @@
       }
     },
     {
+      "title": "Mônica Salmaso no Circo Voador",
+      "start": "2027-02-27T20:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Circo Voador, Rua dos Arcos, s/n, Lapa, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/monica-salmaso-no-circo-voador",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/PROFILEMONICA-Eventim_monica-profile.png",
+      "organizer": "",
+      "description": {
+        "pt": "Mônica Salmaso se apresenta no Circo Voador em fevereiro. A cantora é conhecida por sua interpretação da música brasileira, com trabalhos que aproximam repertórios de diferentes épocas, compositores e tradições. A…"
+      },
+      "tags": [
+        "shows",
+        "medio"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Mônica Salmaso se apresenta no Circo Voador em fevereiro. A cantora é conhecida por sua interpretação da música brasileira, com trabalhos que aproximam repertórios de diferentes épocas, compositores e tradições. A apresentação na Lapa oferece uma oportunidade de ouvir ao vivo uma das intérpretes de destaque da MPB contemporânea. Consulte a bilheteria oficial para os horários e ingressos disponíveis. Data: 27/02/2027 Horário: 20:00 (horário de Brasília; consulte a programação) Local: Circo Voador, Rua dos Arcos, s/n, Lapa, Rio de Janeiro - RJ Informações e ingressos: https://www.eventim.com.br/event/monica-salmaso-no-circo-voador-circo-voador-22426323/ Imagem: Material de divulgação da Eventim Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Lapa",
+      "source": "Agenda Cultural RJ — Fim de semana",
+      "fonte": "agendacultural:fim-de-semana",
+      "via": "feed",
+      "id": "2027-02-27-monica-salmaso-no-circo-voador",
+      "added": "2026-12-23",
+      "vistos": [
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-23"
+        }
+      ],
+      "capacidade": 2500
+    },
+    {
       "title": "Vivo Social Clube",
       "start": "2027-03-06T17:00:00-03:00",
       "end": "2027-03-06T21:00:00-03:00",
@@ -24651,7 +24805,10 @@
         "en": "Dynalectric Orchestra presents the Begin Transmission Tour at Vivo Rio in Rio de Janeiro on May 4, 2027, at 8:30 PM. The show blends synth-wave, post-punk and progressive rock, aiming for high-fidelity sound and live band energy.",
         "es": "Dynalectric Orchestra presenta su Begin Transmission Tour en Vivo Rio, en Río de Janeiro, el 4 de mayo de 2027 a las 20:30. El show combina synth-wave, post-punk y rock progresivo, con sonido de alta fidelidad y energía de banda en vivo."
       },
-      "capacidade": 4000
+      "capacidade": 4000,
+      "urls": [
+        "https://agendaculturalriodejaneiro.com/events/dynalectric-orchestra-presents-begin-transmission-tour-at-vivo-rio"
+      ]
     },
     {
       "title": "Next meeting May 13, 2027",
