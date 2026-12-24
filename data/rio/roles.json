@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "events": [
     {
       "title": "Entrada Oficial para o Estádio do Maracanã",
@@ -1723,6 +1723,38 @@
           "fonte": "agendacultural:fim-de-semana",
           "data": "2026-12-23",
           "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-24T16:00:00-03:00",
+          "fonte": "agendacultural:shows",
+          "data": "2026-12-24",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-24",
+          "fonte": "agendacultural:shows",
+          "data": "2026-12-24",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-24T16:00:00-03:00",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-24",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-24",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-24",
+          "aplicado": false
         }
       ],
       "resumo": {
@@ -3388,7 +3420,12 @@
           "via": "feed",
           "data": "2026-11-28"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "A Árvore de Natal da Lagoa Rodrigo de Freitas, no Rio de Janeiro, comemora 30 anos com iluminação de 28/11/2026 a 06/01/2027, com abertura na noite de 28/11. Entrada gratuita; algumas atividades exigem reserva pelo GoDream.",
+        "en": "The Lagoa Rodrigo de Freitas Christmas Tree in Rio de Janeiro celebrates its 30th year, lit from 28 Nov 2026 to 6 Jan 2027, with an opening night on 28 Nov. Free entry; some activities require booking via GoDream.",
+        "es": "El Árbol de Navidad de la Laguna Rodrigo de Freitas, en Río de Janeiro, celebra sus 30 años con iluminación del 28/11/2026 al 06/01/2027 y apertura la noche del 28/11. Entrada gratuita; algunas actividades requieren reserva por GoDream."
+      }
     },
     {
       "title": "Renato Albani apresenta novo show de comédia na Farmasi Arena, no Rio",
@@ -17458,52 +17495,6 @@
       ]
     },
     {
-      "title": "Mundo Lingo Rio - Botafogo",
-      "start": "2026-12-24T19:00:00-03:00",
-      "end": "2026-12-25T05:00:00-03:00",
-      "time_known": true,
-      "venue": null,
-      "address": null,
-      "city": "Rio de Janeiro",
-      "format": "presencial",
-      "cost": {
-        "type": "gratis",
-        "text": "Grátis"
-      },
-      "registration": "livre",
-      "url": "https://www.meetup.com/mundo-lingo-rio/events/317462032",
-      "image": null,
-      "organizer": null,
-      "description": {
-        "pt": "Mundo Lingo Rio de Janeiro 100s of people from around the 🌎 meet weekly to socialise, have a drink, and meet foreign/local people of all ages. It's chilled, fun and free. 🟢 The Flags Place flags on your chest from top…"
-      },
-      "tags": [
-        "idiomas"
-      ],
-      "status": "confirmado",
-      "categoria": "comunidades",
-      "idioma": "multi",
-      "bairro": "Botafogo",
-      "source": "Meetup · Mundo Lingo Rio",
-      "id": "2026-12-24-mundo-lingo-rio-botafogo",
-      "added": "2026-11-22",
-      "fonte": "meetup:mundo-lingo-rio",
-      "via": "feed",
-      "vistos": [
-        {
-          "fonte": "meetup:mundo-lingo-rio",
-          "via": "feed",
-          "data": "2026-11-22"
-        }
-      ],
-      "descricao_completa": "Mundo Lingo Rio de Janeiro\n100s of people from around the 🌎 meet weekly to socialise, have a drink, and meet foreign/local people of all ages. It's chilled, fun and free.\n\n🟢 The Flags\nPlace flags on your chest from top to bottom according to fluency. We offer flags from 200+ places.\n\n🟢 Stand to mingle, sit to dwindle!\n🗣 Talk about anything you like. You don't have to be an advanced speaker - it's open to everyone!\n\n🛎 Reception 7 - 10pm\nNot obligatory, but arrive at this time if you’re new or want those drinks specials.\n\nConnect with us 👉 mundolingo.org",
-      "resumo": {
-        "pt": "Encontro semanal do Mundo Lingo no Rio de Janeiro, em Botafogo, para socializar e praticar idiomas com pessoas de vários países e de todas as idades. É gratuito, aberto a todos os níveis de fluência, e a recepção acontece das 19h às 22h.",
-        "en": "Weekly Mundo Lingo meetup in Botafogo, Rio de Janeiro, where people from many countries and all ages socialise and practise languages. It is free and open to all fluency levels; reception runs 7–10pm.",
-        "es": "Encuentro semanal de Mundo Lingo en Botafogo, Río de Janeiro, para socializar y practicar idiomas con personas de muchos países y de todas las edades. Es gratuito y abierto a todos los niveles; la recepción es de 19:00 a 22:00."
-      }
-    },
-    {
       "title": " corrida no Maracanã ",
       "start": "2026-12-24T19:00:00-03:00",
       "end": "2026-12-24T20:00:00-03:00",
@@ -17549,6 +17540,70 @@
       },
       "urls": [
         "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/317706794"
+      ]
+    },
+    {
+      "title": "Mundo Lingo Rio - Botafogo",
+      "start": "2026-12-24T21:00:00-03:00",
+      "end": "2026-12-25T07:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://www.meetup.com/mundo-lingo-rio/events/317462032",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Mundo Lingo Rio de Janeiro 100s of people from around the 🌎 meet weekly to socialise, have a drink, and meet foreign/local people of all ages. It's chilled, fun and free. 🟢 The Flags Place flags on your chest from top…"
+      },
+      "tags": [
+        "idiomas"
+      ],
+      "status": "confirmado",
+      "categoria": "comunidades",
+      "idioma": "multi",
+      "bairro": "Botafogo",
+      "source": "Meetup · Mundo Lingo Rio",
+      "id": "2026-12-24-mundo-lingo-rio-botafogo",
+      "added": "2026-11-22",
+      "fonte": "meetup:mundo-lingo-rio",
+      "via": "feed",
+      "vistos": [
+        {
+          "fonte": "meetup:mundo-lingo-rio",
+          "via": "feed",
+          "data": "2026-11-22"
+        }
+      ],
+      "descricao_completa": "Mundo Lingo Rio de Janeiro\n100s of people from around the 🌎 meet weekly to socialise, have a drink, and meet foreign/local people of all ages. It's chilled, fun and free.\n\n🟢 The Flags\nPlace flags on your chest from top to bottom according to fluency. We offer flags from 200+ places.\n\n🟢 Stand to mingle, sit to dwindle!\n🗣 Talk about anything you like. You don't have to be an advanced speaker - it's open to everyone!\n\n🛎 Reception 7 - 10pm\nNot obligatory, but arrive at this time if you’re new or want those drinks specials.\n\nConnect with us 👉 mundolingo.org",
+      "resumo": {
+        "pt": "Encontro semanal do Mundo Lingo no Rio de Janeiro, em Botafogo, para socializar e praticar idiomas com pessoas de vários países e de todas as idades. É gratuito, aberto a todos os níveis de fluência, e a recepção acontece das 19h às 22h.",
+        "en": "Weekly Mundo Lingo meetup in Botafogo, Rio de Janeiro, where people from many countries and all ages socialise and practise languages. It is free and open to all fluency levels; reception runs 7–10pm.",
+        "es": "Encuentro semanal de Mundo Lingo en Botafogo, Río de Janeiro, para socializar y practicar idiomas con personas de muchos países y de todas las edades. Es gratuito y abierto a todos los niveles; la recepción es de 19:00 a 22:00."
+      },
+      "historico": [
+        {
+          "campo": "start",
+          "antes": "2026-12-24T19:00:00-03:00",
+          "depois": "2026-12-24T21:00:00-03:00",
+          "fonte": "meetup:mundo-lingo-rio",
+          "data": "2026-12-24",
+          "aplicado": true
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-25T05:00:00-03:00",
+          "depois": "2026-12-25T07:00:00-03:00",
+          "fonte": "meetup:mundo-lingo-rio",
+          "data": "2026-12-24",
+          "aplicado": true
+        }
       ]
     },
     {
@@ -20447,6 +20502,88 @@
       }
     },
     {
+      "title": "Réveillon 2027 — do Esporte na Ilha do Governador",
+      "start": "2026-12-31T21:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Esporte Clube Jardim Guanabara, Praça Jerusalém, 33, Jardim Guanabara, Ilha do Governador, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-2027-do-esporte-na-ilha-do-governador",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/66d79681a886bc0818c1f04c229e22486bf3e9ef65e07fae6112284cfd6a8d47.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Esporte Clube Jardim Guanabara prepara sua festa de Réveillon com a bateria da União da Ilha, banda e DJ. O cartaz anuncia seis horas de festa, dois ambientes, alimentação e bebidas incluídas e queima de fogos. A…"
+      },
+      "tags": [
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Esporte Clube Jardim Guanabara prepara sua festa de Réveillon com a bateria da União da Ilha, banda e DJ. O cartaz anuncia seis horas de festa, dois ambientes, alimentação e bebidas incluídas e queima de fogos. A programação acontece na Ilha do Governador. Data: 31 de dezembro de 2026 -- virada para 2027 Horário: 21:00 (encerramento a confirmar) Local: Esporte Clube Jardim Guanabara, Praça Jerusalém, 33, Jardim Guanabara, Ilha do Governador, Rio de Janeiro - RJ Informações e ingressos: https://www.bilheteriadigital.com/reveillon-do-esporte-31-de-dezembro Imagem: Material de divulgação do evento, reproduzido no iHoje Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Ilha do Governador",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-2027-do-esporte-na-ilha-do-governador",
+      "added": "2026-12-24",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "title": "Réveillon Niemeyer 2027 com Ferrugem e Monobloco no Hotel Nacional",
+      "start": "2026-12-31T22:00:00-03:00",
+      "end": "2027-01-01T05:00:00-03:00",
+      "time_known": true,
+      "venue": "Hotel Nacional, Av. Niemeyer, 769, São Conrado, Rio de Janeiro, RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-niemeyer-2027-com-ferrugem-e-monobloco-no-hotel-nacional",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/ferrugem.png",
+      "organizer": "",
+      "description": {
+        "pt": "O Hotel Nacional, em São Conrado, recebe o Réveillon Niemeyer 2027 com shows de Ferrugem e Monobloco. A festa começa às 22h de 31 de dezembro e segue até as 5h da manhã seguinte, reunindo apresentações musicais e…"
+      },
+      "tags": [
+        "shows",
+        "pagode",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Hotel Nacional, em São Conrado, recebe o Réveillon Niemeyer 2027 com shows de Ferrugem e Monobloco. A festa começa às 22h de 31 de dezembro e segue até as 5h da manhã seguinte, reunindo apresentações musicais e gastronomia em um dos edifícios emblemáticos da arquitetura moderna carioca. Ferrugem leva à programação o pagode contemporâneo, enquanto o Monobloco aproxima a noite do repertório das festas populares e do carnaval de rua. A organização também anuncia DJs nos intervalos das apresentações, com uma seleção de diferentes ritmos para acompanhar a passagem de ano. O serviço inclui buffet com estações de antepastos, ceia, lanches, pratos de inspiração italiana e sobremesas, além de bebidas. A combinação de shows e jantar integra a proposta da festa, realizada no Hotel Nacional, na Avenida Niemeyer. Os interessados devem consultar os setores, valores e condições de compra na Ingresse, bilheteria indicada pelo organizador. Informações adicionais estão disponíveis no site oficial do Réveillon Niemeyer. 📅 Data e horário: 31 de dezembro de 2026, das 22h às 5h de 1º de janeiro de 2027 📍 Local: Hotel Nacional, Av. Niemeyer, 769, São Conrado, Rio de Janeiro, RJ 💸 Ingressos: Ingressos pagos; consultar valores e setores na Ingresse 🎟️ Bilheteria: https://www.ingresse.com/reveillon-niemeyer-2027/ Organização: Agência Hawk Ltda Crédito da imagem: Réveillon Niemeyer/Divulgação Confira mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/shows-rio-de-janeiro-musica-concertos/ https://agendaculturalriodejaneiro.com/o-que-fazer-no-rio-de-janeiro-a-noite/ https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "São Conrado",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-niemeyer-2027-com-ferrugem-e-monobloco",
+      "added": "2026-12-24",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-24"
+        }
+      ]
+    },
+    {
       "title": "☮️Let's Meditate New Year Eve. Celebrate within ❤️",
       "start": "2026-12-31T22:45:00-03:00",
       "end": "2026-12-31T23:45:00-03:00",
@@ -20489,6 +20626,46 @@
         "en": "Online New Year's Eve meditation session with Sahaja Yoga, open to beginners and practitioners, with guided meditation, experience sharing, live music and social chat at the end. Held on Zoom.",
         "es": "Sesión de meditación en línea en Nochevieja con Sahaja Yoga, abierta a principiantes y practicantes, con meditación guiada, intercambio de experiencias, música en vivo y charla social al final. Se realiza por Zoom."
       }
+    },
+    {
+      "title": "Prática de conversação ",
+      "start": "2027-01-01T19:00:00-03:00",
+      "end": "2027-01-01T21:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/clubepoliglotarj/events/vxklttykccbcb",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Clube Poliglota Rio de Janeiro Prática de conversação em diferentes idiomas. Todos os idiomas são bem vindos! Venha praticar inglês, espanhol, italiano, francês... Se duas pessoas falarem, você pode praticar! Nos…"
+      },
+      "tags": [
+        "idiomas"
+      ],
+      "status": "confirmado",
+      "categoria": "comunidades",
+      "idioma": "multi",
+      "descricao_completa": "Clube Poliglota Rio de Janeiro\nPrática de conversação em diferentes idiomas. Todos os idiomas são bem vindos! Venha praticar inglês, espanhol, italiano, francês... Se duas pessoas falarem, você pode praticar!\n\nNos encontramos no segundo andar e geralmente ficamos no espaço externo, onde ficam as mesas e cadeiras.\n\nNão tem nível específico também, temos membros do inciante ao avançado!\n\nEste é um evento do Clube Poliglota Rio de Janeiro.\n\nAll languages are welcome.\n\nWe meet on the second floor and normally stay in the outdoor space, where the tables and chairs are.\n\nThere is no specific level either, we have members from beginner to advanced!\n\nThis event is organized by the Rio de Janeiro's Polyglot Club.",
+      "source": "Meetup · Clube Poliglota RJ",
+      "fonte": "meetup:clubepoliglotarj",
+      "via": "feed",
+      "id": "2027-01-01-pratica-de-conversacao",
+      "added": "2026-12-24",
+      "vistos": [
+        {
+          "fonte": "meetup:clubepoliglotarj",
+          "via": "feed",
+          "data": "2026-12-24"
+        }
+      ]
     },
     {
       "title": "D-Edge Rio apresenta Simo & Leo",
@@ -21555,7 +21732,10 @@
         "pt": "Encontro de corrida no Rio de Janeiro, no Maracanã, para corredores que querem criar o hábito. Acontece às terças e quintas, às 19:30, em ritmo tranquilo, entre 5:30 e 6:30 por km.",
         "en": "Running meetup in Rio de Janeiro, at the Maracanã, for runners who want to build a habit. It takes place on Tuesdays and Thursdays at 19:30, at an easy pace between 5:30 and 6:30 per km.",
         "es": "Encuentro de running en Río de Janeiro, en el Maracanã, para corredores que quieren crear el hábito. Se realiza los martes y jueves a las 19:30, a un ritmo tranquilo de entre 5:30 y 6:30 por km."
-      }
+      },
+      "urls": [
+        "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/317937715"
+      ]
     },
     {
       "title": "Rio Speaks English",
@@ -21946,6 +22126,47 @@
         }
       ],
       "capacidade": 70000
+    },
+    {
+      "title": "Rio Community Day",
+      "start": "2027-01-16T09:00:00-03:00",
+      "end": "2027-01-16T13:40:00-03:00",
+      "time_known": true,
+      "venue": "FIAP - Rio de Janeiro",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://luma.com/k39wtsa5",
+      "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/du/b06dc9e2-c6ff-4587-b29b-9bf8db934646.png",
+      "organizer": "KODIE Academy",
+      "description": {
+        "pt": "Quase toda história de quem conseguiu entrar na área de tecnologia tem alguém por trás: a pessoa que indicou a vaga, que revisou o currículo, que explicou o mesmo conceito pela terceira vez sem perder a paciência ou…"
+      },
+      "tags": [
+        "shows",
+        "de-graca"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Quase toda história de quem conseguiu entrar na área de tecnologia tem alguém por trás: a pessoa que indicou a vaga, que revisou o currículo, que explicou o mesmo conceito pela terceira vez sem perder a paciência ou que simplesmente disse que valia a pena continuar. Muitas vezes essa pessoa estava numa comunidade, e foi lá que o caminho começou a fazer sentido.\nO Rio Community Day nasce dessa certeza. A KODIE Academy e a Tech In Rio, com a parceria da FIAP, vão reunir as comunidades de tecnologia da cidade numa mesma manhã para que quem está dando os primeiros passos possa sentar na mesma sala de quem já vive o mercado e sair de lá com muito mais do que anotações: com contatos, referências, gente disposta a ajudar e a sensação concreta de que existe um lugar para você nesse meio.\nA gente sabe que a tecnologia ainda é um espaço desigual e que muita gente talentosa fica pelo caminho por falta de acesso, e não de capacidade. Quem organiza este encontro já esteve do lado de fora dessa porta e voltou para ajudar a abri-la, e foi com esse espírito que pensamos cada parte da programação.\n📍 Local: FIAP Botafogo, Praia de Botafogo, 300 (entrada pela Rua Marquês de Olinda, 11), Rio de Janeiro/RJ\n📅 Data: 16 de janeiro de 2027\n🕘 Horário: 9h às 13h40\n🎥 Transmissão ao vivo para quem não puder estar em Botafogo\nSe você está começando, essa é a chance de conhecer as pessoas que podem caminhar com você daqui pra frente. Se você já está no mercado ou lidera uma comunidade, venha lembrar de onde veio e estender a mão para quem está chegando. Ninguém cresce sozinho, e essa manhã é para a gente crescer junto.\nA participação é gratuita e a inscrição é feita aqui mesmo, nesta página.",
+      "categoria": "shows",
+      "bairro": "Botafogo",
+      "source": "Luma (Rio)",
+      "fonte": "luma:rio",
+      "via": "feed",
+      "id": "2027-01-16-rio-community-day",
+      "added": "2026-12-24",
+      "vistos": [
+        {
+          "fonte": "luma:rio",
+          "via": "feed",
+          "data": "2026-12-24"
+        }
+      ]
     },
     {
       "title": "Rio Speaks English",
@@ -24670,6 +24891,11 @@
           "fonte": "agendacultural:qualistage",
           "via": "feed",
           "data": "2026-12-12"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-24"
         }
       ],
       "capacidade": 8000

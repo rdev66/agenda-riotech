@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "events": [
     {
       "title": "Meu Caminho: Paulo Kaetano apresenta show de música e poesia em São Paulo",
@@ -749,6 +749,38 @@
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-23",
           "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-24",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-24",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-24",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-24",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-24",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-24",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-24",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-24",
+          "aplicado": false
         }
       ]
     },
@@ -1141,6 +1173,22 @@
           "depois": "2026-12-23",
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-23",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-24",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-24",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-24",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-24",
           "aplicado": false
         }
       ]
@@ -10300,7 +10348,7 @@
       },
       "registration": "ingresso",
       "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-till-lindemann-sp",
-      "image": null,
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2022/09/AGENDA-CULTURAL-SAO-PAULO.png",
       "organizer": null,
       "description": {
         "pt": "Show internacional anunciado: Till Lindemann, Tokio Marine Hall, São Paulo. Horário e preço a confirmar."
@@ -10322,13 +10370,38 @@
           "fonte": "artigo:billboard-2027-sp",
           "via": "feed",
           "data": "2026-12-07"
+        },
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2026-12-24"
         }
       ],
       "resumo": {
         "pt": "Show internacional de Till Lindemann no Tokio Marine Hall, em São Paulo. Horário e preço ainda a confirmar.",
         "en": "International show by Till Lindemann at Tokio Marine Hall, São Paulo. Time and ticket price to be confirmed.",
         "es": "Show internacional de Till Lindemann en el Tokio Marine Hall, São Paulo. Horario y precio por confirmar."
-      }
+      },
+      "descricao_completa": "Till Lindemann incluiu São Paulo na programação de sua turnê mundial de 2027. O músico alemão, conhecido internacionalmente como vocalista do Rammstein, fará uma apresentação solo no Tokio Marine Hall, em abril, ampliando a agenda de rock e metal internacional da capital paulista. Além do trabalho com o Rammstein, Lindemann desenvolve projetos que exploram a música industrial e outras vertentes do rock pesado. Sua carreira solo possui repertório e propostas próprias, razão pela qual a apresentação anunciada não deve ser confundida com um concerto da banda alemã. O show está marcado para uma sexta-feira, com abertura da casa às 19h e início às 21h. A programação musical completa não foi antecipada na ficha consultada. Quem pretende acompanhar a apresentação deve observar as regras de classificação etária e acesso, assim como os setores disponíveis na plataforma oficial. A passagem por São Paulo representa uma oportunidade de conhecer a vertente solo de um artista associado a uma das bandas mais conhecidas do metal industrial. SERVIÇO 16 de abril de 2027, às 21h. Abertura às 19h. Local: Tokio Marine Hall, Rua Bragança Paulista, 1281, São Paulo - SP, Brasil Ingressos: Consultar bilheteria Informações: https://www.ticketmaster.com.br/event/till-lindemann Imagem: Divulgação Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "bairro": "Paulista",
+      "historico": [
+        {
+          "campo": "start",
+          "antes": "2027-04-16T20:00:00-03:00",
+          "depois": "2027-04-16",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-24",
+          "aplicado": false
+        },
+        {
+          "campo": "venue",
+          "antes": "Tokio Marine Hall",
+          "depois": "Tokio Marine Hall, Rua Bragança Paulista, 1281, São Paulo - SP, Brasil",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-24",
+          "aplicado": false
+        }
+      ]
     },
     {
       "title": "Wildhearts",
