@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "events": [
     {
       "title": "Entrada Oficial para o Estádio do Maracanã",
@@ -1754,6 +1754,38 @@
           "depois": "2026-12-24",
           "fonte": "agendacultural:fim-de-semana",
           "data": "2026-12-24",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-25T16:00:00-03:00",
+          "fonte": "agendacultural:shows",
+          "data": "2026-12-25",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-25",
+          "fonte": "agendacultural:shows",
+          "data": "2026-12-25",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-25T16:00:00-03:00",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-25",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-25",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-25",
           "aplicado": false
         }
       ],
@@ -22128,6 +22160,46 @@
       "capacidade": 70000
     },
     {
+      "title": "Corrida na Quinta da Boa Vista",
+      "start": "2027-01-16T08:30:00-03:00",
+      "end": "2027-01-16T09:30:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/lwvbbpykccbvb",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Meetup de Corrida Rio de Janeiro vamos correr na quinta da boa vista. costumo sempre correr por lá nos fins de semanas. o local eh bem movimentado e com policiais no parque, nunca tendo visto nada anormal. o lugar eh…"
+      },
+      "tags": [
+        "corrida"
+      ],
+      "status": "confirmado",
+      "categoria": "ao-ar-livre",
+      "bairro": "Maracanã",
+      "descricao_completa": "Meetup de Corrida Rio de Janeiro\nvamos correr na quinta da boa vista. costumo sempre correr por lá nos fins de semanas. o local eh bem movimentado e com policiais no parque, nunca tendo visto nada anormal. o lugar eh super agradável para correr, bem arborizado e com variações interessantes de inclinação do terreno. Corrida de 7 km por 2 cartões postais da cidade (Quinta da Boa Vista e Maracanã)",
+      "source": "Meetup · Corrida Rio de Janeiro",
+      "fonte": "meetup:meetup-de-corrida-rio-de-janeiro",
+      "via": "feed",
+      "id": "2027-01-16-corrida-na-quinta-da-boa-vista",
+      "added": "2026-12-25",
+      "vistos": [
+        {
+          "fonte": "meetup:meetup-de-corrida-rio-de-janeiro",
+          "via": "feed",
+          "data": "2026-12-25"
+        }
+      ]
+    },
+    {
       "title": "Rio Community Day",
       "start": "2027-01-16T09:00:00-03:00",
       "end": "2027-01-16T13:40:00-03:00",
@@ -23340,6 +23412,52 @@
           "data": "2026-12-18"
         }
       ]
+    },
+    {
+      "title": "Mundo Lingo Rio - Botafogo",
+      "start": "2027-01-28T19:00:00-03:00",
+      "end": "2027-01-29T05:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://www.meetup.com/mundo-lingo-rio/events/317588681",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Mundo Lingo Rio de Janeiro 100s of people from around the 🌎 meet weekly to socialise, have a drink, and meet foreign/local people of all ages. It's chilled, fun and free. 🟢 The Flags Place flags on your chest from top…"
+      },
+      "tags": [
+        "idiomas"
+      ],
+      "status": "confirmado",
+      "categoria": "comunidades",
+      "idioma": "multi",
+      "bairro": "Botafogo",
+      "descricao_completa": "Mundo Lingo Rio de Janeiro\n100s of people from around the 🌎 meet weekly to socialise, have a drink, and meet foreign/local people of all ages. It's chilled, fun and free.\n\n🟢 The Flags\nPlace flags on your chest from top to bottom according to fluency. We offer flags from 200+ places.\n\n🟢 Stand to mingle, sit to dwindle!\n🗣 Talk about anything you like. You don't have to be an advanced speaker - it's open to everyone!\n\n🛎 Reception 7 - 10pm\nNot obligatory, but arrive at this time if you’re new or want those drinks specials.\n\nConnect with us 👉 mundolingo.org",
+      "source": "Meetup · Mundo Lingo Rio",
+      "fonte": "meetup:mundo-lingo-rio",
+      "via": "feed",
+      "id": "2027-01-28-mundo-lingo-rio-botafogo",
+      "added": "2026-12-25",
+      "vistos": [
+        {
+          "fonte": "meetup:mundo-lingo-rio",
+          "via": "feed",
+          "data": "2026-12-25"
+        }
+      ],
+      "resumo": {
+        "pt": "Encontro semanal no Rio de Janeiro (Botafogo) para socializar, tomar uma bebida e conhecer pessoas estrangeiras e locais de todas as idades. Aberto a todos, inclusive a quem fala pouco o idioma, e gratuito, segundo a descrição.",
+        "en": "Weekly meetup in Rio de Janeiro (Botafogo) to socialise, have a drink and meet foreign and local people of all ages. Open to everyone, including beginners, and free, according to the description.",
+        "es": "Encuentro semanal en Río de Janeiro (Botafogo) para socializar, tomar algo y conocer a personas extranjeras y locales de todas las edades. Abierto a todos, incluidos principiantes, y gratuito, según la descripción."
+      }
     },
     {
       "title": "Rio Speaks English",
@@ -24577,7 +24695,12 @@
           "data": "2026-12-23"
         }
       ],
-      "capacidade": 2500
+      "capacidade": 2500,
+      "resumo": {
+        "pt": "Show da cantora Mônica Salmaso, intérprete da música brasileira, no Circo Voador (Lapa, Rio de Janeiro) em 27/02/2027, às 20:00 (horário de Brasília). Os ingressos e horários são informados pela bilheteria oficial.",
+        "en": "Concert by singer Mônica Salmaso, known for her interpretations of Brazilian music, at Circo Voador (Lapa, Rio de Janeiro) on 02/27/2027 at 8:00 PM (Brasília time). Tickets and schedule are handled by the official box office.",
+        "es": "Concierto de la cantante Mônica Salmaso, intérprete de la música brasileña, en el Circo Voador (Lapa, Río de Janeiro) el 27/02/2027 a las 20:00 (hora de Brasilia). Entradas y horarios se consultan en la taquilla oficial."
+      }
     },
     {
       "title": "Vivo Social Clube",
