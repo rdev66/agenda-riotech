@@ -8020,7 +8020,12 @@
           "via": "feed",
           "data": "2026-12-13"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Festa de Réveillon no restaurante Reserva Rooftop, na Água Branca (São Paulo), em sua quarta edição. Começa às 21h de 31/12/2026 e vai até as 5h de 1º/01/2027, com ingresso que inclui alimentação e bebidas conforme as condições divulgadas.",
+        "en": "New Year's Eve party at the Reserva Rooftop restaurant in Água Branca, São Paulo, in its fourth edition. It runs from 9 pm on Dec 31, 2026 to 5 am on Jan 1, 2027; tickets include food and drinks under the published terms.",
+        "es": "Fiesta de Nochevieja en el restaurante Reserva Rooftop, en Água Branca (São Paulo), en su cuarta edición. Va de las 21h del 31/12/2026 a las 5h del 01/01/2027; la entrada incluye comida y bebidas según las condiciones publicadas."
+      }
     },
     {
       "title": "Eu Tu Eles terá Réveillon com banda e DJ perto da Avenida Paulista",
@@ -9201,7 +9206,12 @@
           "via": "feed",
           "data": "2026-12-20"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Três dias de música no Carnaval de 2027 em São Paulo, com axé, pop, funk, pagode e eletrônica, reunindo Ludmilla, Gloria Groove e Léo Santana. Shows nos dias 7, 8 e 13 de fevereiro, no Centro Esportivo Tietê; ingressos pela Ingresse.",
+        "en": "Three days of music during Carnival 2027 in São Paulo, with axé, pop, funk, pagode and electronic acts including Ludmilla, Gloria Groove and Léo Santana. Shows on February 7, 8 and 13 at Centro Esportivo Tietê; tickets via Ingresse.",
+        "es": "Tres días de música durante el Carnaval de 2027 en São Paulo, con axé, pop, funk, pagode y electrónica, con Ludmilla, Gloria Groove y Léo Santana. Shows los días 7, 8 y 13 de febrero en el Centro Esportivo Tietê; entradas por Ingresse."
+      }
     },
     {
       "title": "Carnaval na Cidade",
