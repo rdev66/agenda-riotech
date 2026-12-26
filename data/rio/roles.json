@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "events": [
     {
       "title": "Entrada Oficial para o Estádio do Maracanã",
@@ -1786,6 +1786,54 @@
           "depois": "2026-12-25",
           "fonte": "agendacultural:fim-de-semana",
           "data": "2026-12-25",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-26T16:00:00-03:00",
+          "fonte": "agendacultural:gratuitos",
+          "data": "2026-12-26",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-26",
+          "fonte": "agendacultural:gratuitos",
+          "data": "2026-12-26",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-26T16:00:00-03:00",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-26",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-26",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-26",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-26T16:00:00-03:00",
+          "fonte": "agendacultural:vivo-rio",
+          "data": "2026-12-26",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-26",
+          "fonte": "agendacultural:vivo-rio",
+          "data": "2026-12-26",
           "aplicado": false
         }
       ],
@@ -20304,7 +20352,12 @@
           "via": "feed",
           "data": "2026-12-21"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Réveillon 2027 do Cheers, na virada de 31/12/2026 para 2027, no Museu do Amanhã (Rio de Janeiro), a partir das 21h, com Pabllo Vittar e Gloria Groove e dois palcos de música pop e eletrônica. Classificação 18 anos.",
+        "en": "New Year's Eve 2027 party by Cheers, on the night of Dec 31, 2026 into 2027, at the Museu do Amanhã in Rio de Janeiro, starting at 9 pm, with Pabllo Vittar and Gloria Groove and two pop and electronic stages. Age 18+.",
+        "es": "Fiesta de Nochevieja 2027 de Cheers, la noche del 31 de diciembre de 2026 al 2027, en el Museu do Amanhã de Río de Janeiro, desde las 21:00, con Pabllo Vittar y Gloria Groove y dos escenarios de pop y electrónica. Solo +18."
+      }
     },
     {
       "title": "Réveillon 2027 — Força & Saúde em Copacabana",
@@ -20612,6 +20665,87 @@
           "fonte": "agendacultural:shows",
           "via": "feed",
           "data": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "title": "Réveillon 2027 — Blue Night a bordo",
+      "start": "2026-12-31T22:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Axia Marina da Glória, Glória, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-2027-blue-night-a-bordo",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/956610e6957e9ca7e9d3bee182bcb75d56ac02222df49f6fcb17733357f51543.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Blue Night anuncia uma festa em escuna com música eletrônica, DJ e serviço de bebidas. A proposta é acompanhar a virada no mar, com percurso sujeito às condições de navegação. O ponto de encontro está na Marina da…"
+      },
+      "tags": [
+        "eletronica",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Blue Night anuncia uma festa em escuna com música eletrônica, DJ e serviço de bebidas. A proposta é acompanhar a virada no mar, com percurso sujeito às condições de navegação. O ponto de encontro está na Marina da Glória, e os participantes devem confirmar os horários de check-in e embarque. Data: 31 de dezembro de 2026 -- virada para 2027 Horário: 22:00 (encerramento a confirmar) Local: Axia Marina da Glória, Glória, Rio de Janeiro - RJ Informações e ingressos: https://www.sympla.com.br/evento/reveillon-blue-night-2027/3620199 Imagem: Material de divulgação do evento, reproduzido no iHoje Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Glória",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-2027-blue-night-a-bordo",
+      "added": "2026-12-26",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "Réveillon 2027 — La Cueva em Copacabana",
+      "start": "2026-12-31T22:00:00-03:00",
+      "end": "2027-01-01T06:00:00-03:00",
+      "time_known": true,
+      "venue": "La Cueva, Rua Miguel Lemos, 51, Copacabana, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 100"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-2027-la-cueva-em-copacabana",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/0fd6f1353396ad58d2f36e352194d3b210b9981143f11f39892eb9a27e398951.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A La Cueva reúne bar e boate em uma única festa de Ano Novo em Copacabana. A programação começa às 22h e prevê saída à praia à meia-noite. A organização anuncia uma cortesia para compras antecipadas, conforme as…"
+      },
+      "tags": [
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A La Cueva reúne bar e boate em uma única festa de Ano Novo em Copacabana. A programação começa às 22h e prevê saída à praia à meia-noite. A organização anuncia uma cortesia para compras antecipadas, conforme as condições da bilheteria. Data: 31 de dezembro de 2026 -- virada para 2027 Horário: 22:00 a 06:00 de 01/01 Local: La Cueva, Rua Miguel Lemos, 51, Copacabana, Rio de Janeiro - RJ Ingressos: A partir de R$ 100. Informações e ingressos: https://www.sympla.com.br/evento/reveillon-2027/3663612 Imagem: Material de divulgação do evento, reproduzido no iHoje Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Copacabana",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-2027-la-cueva-em-copacabana",
+      "added": "2026-12-26",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-26"
         }
       ]
     },
@@ -21899,7 +22033,10 @@
         "pt": "Encontro de corrida no Maracanã, no Rio de Janeiro, organizado como meetup. Acontece às terças e quintas, às 19:30, com corrida tranquila e pace entre 5:30 e 6:30, conforme o grupo presente.",
         "en": "Running meetup at the Maracanã in Rio de Janeiro. It takes place on Tuesdays and Thursdays at 19:30, with easy-paced runs between 5:30 and 6:30 per km, depending on who shows up.",
         "es": "Encuentro de running en el Maracanã, en Río de Janeiro. Se realiza los martes y jueves a las 19:30, con carreras tranquilas a un ritmo entre 5:30 y 6:30 por km, según el grupo que asista."
-      }
+      },
+      "urls": [
+        "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/317959816"
+      ]
     },
     {
       "title": "Percy Jackson — O Ladrão de Raios: O Musical",
@@ -22197,7 +22334,12 @@
           "via": "feed",
           "data": "2026-12-25"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Corrida em grupo de 7 km na Quinta da Boa Vista, no Rio de Janeiro, organizada pelo Meetup de Corrida Rio de Janeiro. O percurso passa pela Quinta da Boa Vista e pelo Maracanã, com trechos arborizados e variação de inclinação.",
+        "en": "Group run of 7 km through Quinta da Boa Vista in Rio de Janeiro, organized by the Meetup de Corrida Rio de Janeiro. The route passes Quinta da Boa Vista and Maracanã, with tree-lined paths and varied terrain slopes.",
+        "es": "Carrera grupal de 7 km por la Quinta da Boa Vista, en Río de Janeiro, organizada por el Meetup de Corrida Rio de Janeiro. El recorrido pasa por la Quinta da Boa Vista y el Maracanã, con tramos arbolados y pendientes variadas."
+      }
     },
     {
       "title": "Rio Community Day",
@@ -22718,6 +22860,51 @@
         "pt": "Encontro semanal no Rio de Janeiro (Botafogo/Humaitá) para socializar e conversar em idiomas, com pessoas de várias nações e idades. Gratuito, aberto a todos, inclusive a quem fala pouco; recepção das 19h às 22h.",
         "en": "Weekly meetup in Rio de Janeiro (Botafogo/Humaitá) for socialising and language practice with people of all ages from many countries. Free and open to everyone, including beginners; reception runs 7–10pm.",
         "es": "Encuentro semanal en Río de Janeiro (Botafogo/Humaitá) para socializar y practicar idiomas con personas de todas las edades y de muchos países. Gratuito y abierto a todos, incluso principiantes; recepción de 19 a 22 h."
+      }
+    },
+    {
+      "title": " corrida no Maracanã ",
+      "start": "2027-01-19T19:00:00-03:00",
+      "end": "2027-01-19T20:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/ptvbbpykccbzb",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Meetup de Corrida Rio de Janeiro pessoal correremos todas as terças e quintas as 19:30. corrida tranquila, pois a ideia eh tornar isso um hábito, que posso garantir que eh muito bom. pace entre 5:30 e 6:30, dependendo…"
+      },
+      "tags": [
+        "corrida"
+      ],
+      "status": "confirmado",
+      "categoria": "ao-ar-livre",
+      "bairro": "Maracanã",
+      "descricao_completa": "Meetup de Corrida Rio de Janeiro\npessoal correremos todas as terças e quintas as 19:30. corrida tranquila, pois a ideia eh tornar isso um hábito, que posso garantir que eh muito bom. pace entre 5:30 e 6:30, dependendo do grupo que aparecer para correr no dia, já que a ideia eh um incentivar o outro. Grande abraço.",
+      "source": "Meetup · Corrida Rio de Janeiro",
+      "fonte": "meetup:meetup-de-corrida-rio-de-janeiro",
+      "via": "feed",
+      "id": "2027-01-19-corrida-no-maracana",
+      "added": "2026-12-26",
+      "vistos": [
+        {
+          "fonte": "meetup:meetup-de-corrida-rio-de-janeiro",
+          "via": "feed",
+          "data": "2026-12-26"
+        }
+      ],
+      "resumo": {
+        "pt": "Encontro de corrida no Rio de Janeiro, no Maracanã, às terças e quintas às 19:30, com ritmo tranquilo entre 5:30 e 6:30 por km, conforme o grupo que aparecer. A proposta é criar o hábito de correr e se incentivar mutuamente.",
+        "en": "Running meetup in Rio de Janeiro at Maracanã, every Tuesday and Thursday at 19:30, at an easy pace between 5:30 and 6:30 per km, depending on who shows up. The goal is to build a running habit and encourage each other.",
+        "es": "Encuentro de running en Río de Janeiro, en el Maracanã, los martes y jueves a las 19:30, con ritmo tranquilo entre 5:30 y 6:30 por km, según quién llegue. La idea es crear el hábito de correr y motivarse mutuamente."
       }
     },
     {
@@ -23547,7 +23734,12 @@
           "data": "2026-12-20"
         }
       ],
-      "capacidade": 45000
+      "capacidade": 45000,
+      "resumo": {
+        "pt": "Show da banda canadense Rush, turnê Fifty Something, no Estádio Nilton Santos (Engenhão), Rio de Janeiro, em 30/01/2027. Os portões abrem às 16h; o horário do show ainda será anunciado.",
+        "en": "Canadian band Rush performs on the Fifty Something Tour at Estádio Nilton Santos (Engenhão) in Rio de Janeiro on 30 January 2027. Gates open at 4 pm; the show time has yet to be announced.",
+        "es": "La banda canadiense Rush se presenta con su gira Fifty Something en el Estadio Nilton Santos (Engenhão) de Río de Janeiro el 30 de enero de 2027. Las puertas abren a las 16 h; el horario del show aún no se ha anunciado."
+      }
     },
     {
       "title": "Rush no Estádio Nilton Santos (Engenhão)",
@@ -25305,6 +25497,11 @@
           "fonte": "agendacultural:vivo-rio",
           "via": "feed",
           "data": "2026-12-12"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-26"
         }
       ],
       "capacidade": 4000,
