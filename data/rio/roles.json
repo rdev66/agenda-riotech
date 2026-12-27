@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "events": [
     {
       "title": "Entrada Oficial para o Estádio do Maracanã",
@@ -1834,6 +1834,22 @@
           "depois": "2026-12-26",
           "fonte": "agendacultural:vivo-rio",
           "data": "2026-12-26",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-27T16:00:00-03:00",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-27",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-27",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-27",
           "aplicado": false
         }
       ],
@@ -16212,6 +16228,45 @@
           "fonte": "agendacultural:vivo-rio",
           "via": "feed",
           "data": "2026-12-19"
+        },
+        {
+          "fonte": "agendacultural:fim-de-semana",
+          "via": "feed",
+          "data": "2026-12-27"
+        }
+      ],
+      "historico": [
+        {
+          "campo": "start",
+          "antes": "2026-12-19T11:00:00-03:00",
+          "depois": "2026-12-27T11:00:00-03:00",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-27",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2027-01-10",
+          "depois": "2027-01-18",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-27",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-19T11:00:00-03:00",
+          "depois": "2026-12-27T11:00:00-03:00",
+          "fonte": "agendacultural:vivo-rio",
+          "data": "2026-12-27",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2027-01-10",
+          "depois": "2027-01-18",
+          "fonte": "agendacultural:vivo-rio",
+          "data": "2026-12-27",
+          "aplicado": false
         }
       ]
     },
@@ -20755,6 +20810,93 @@
       }
     },
     {
+      "title": "Réveillon 2027 — Vista Mar no Carioclássico Beach",
+      "start": "2026-12-31T22:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Carioclássico Beach, Ilha 19, Praia da Reserva, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-2027-vista-mar-no-carioclassico-beach",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/3fc2057aef2286754bd7680a143b8219c38b875cc28aaa2f5f69d32b575311e6.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A Praia da Reserva recebe a festa Vista Mar, no Carioclássico Beach. O cartaz anuncia dois shows e um DJ, além de serviço all inclusive. A proposta reúne entretenimento e gastronomia à beira-mar, na região da Barra da…"
+      },
+      "tags": [
+        "shows",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Praia da Reserva recebe a festa Vista Mar, no Carioclássico Beach. O cartaz anuncia dois shows e um DJ, além de serviço all inclusive. A proposta reúne entretenimento e gastronomia à beira-mar, na região da Barra da Tijuca, com abertura às 22h. Data: 31 de dezembro de 2026 -- virada para 2027 Horário: 22:00 (encerramento a confirmar) Local: Carioclássico Beach, Ilha 19, Praia da Reserva, Rio de Janeiro - RJ Informações e ingressos: https://www.meubilhete.com.br/reveillon-vista-mar-carioclassico-beach Imagem: Material de divulgação do evento, reproduzido no iHoje Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Barra da Tijuca",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-2027-vista-mar-no-carioclassico-beach",
+      "added": "2026-12-27",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "title": "Réveillon 2027 — Ursada na Mansão L&D",
+      "start": "2026-12-31T22:00:00-03:00",
+      "end": "2027-01-01T06:00:00-03:00",
+      "time_known": true,
+      "venue": "Mansão L&D, Rua André Cavalcanti, 38, Centro, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-2027-ursada-na-mansao-ld",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/2c0519fcc57613e9426928f79101c75e8de0a3f56b1a7f3d7fd915becdfc4680.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A Ursada prepara oito horas de festa para celebrar a chegada de 2027 na Mansão L&D. O material de divulgação anuncia duas pistas e serviço de bebidas durante a noite. A programação integra as opções de vida noturna…"
+      },
+      "tags": [
+        "lgbtqia",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Ursada prepara oito horas de festa para celebrar a chegada de 2027 na Mansão L&D. O material de divulgação anuncia duas pistas e serviço de bebidas durante a noite. A programação integra as opções de vida noturna LGBTQIA+ no Centro do Rio, com encerramento previsto para as 6h. Data: 31 de dezembro de 2026 -- virada para 2027 Horário: 22:00 a 06:00 de 01/01 Local: Mansão L&D, Rua André Cavalcanti, 38, Centro, Rio de Janeiro - RJ Informações e ingressos: https://www.sympla.com.br/evento/ursada-reveillon-espumante-liberado-31-12-8-horas-de-open-bar/3603474 Imagem: Material de divulgação do evento, reproduzido no iHoje Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-2027-ursada-na-mansao-l-d",
+      "added": "2026-12-27",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-27"
+        }
+      ],
+      "resumo": {
+        "pt": "Festa de Réveillon 2027 da Ursada na Mansão L&D, no Centro do Rio, com duas pistas e serviço de bebidas, das 22h de 31/12/2026 às 6h de 01/01/2027. Integra a vida noturna LGBTQIA+ do Centro.",
+        "en": "New Year's Eve 2027 party by Ursada at Mansão L&D in downtown Rio de Janeiro, with two dance floors and drinks service, from 10 pm on Dec 31, 2026 to 6 am on Jan 1, 2027. Part of the LGBTQIA+ nightlife scene.",
+        "es": "Fiesta de Nochevieja 2027 de Ursada en la Mansión L&D, en el Centro de Río de Janeiro, con dos pistas y servicio de bebidas, de 22:00 del 31/12/2026 a 06:00 del 01/01/2027. Forma parte de la vida nocturna LGBTQIA+."
+      }
+    },
+    {
       "title": "☮️Let's Meditate New Year Eve. Celebrate within ❤️",
       "start": "2026-12-31T22:45:00-03:00",
       "end": "2026-12-31T23:45:00-03:00",
@@ -22344,7 +22486,10 @@
         "pt": "Corrida em grupo de 7 km na Quinta da Boa Vista, no Rio de Janeiro, organizada pelo Meetup de Corrida Rio de Janeiro. O percurso passa pela Quinta da Boa Vista e pelo Maracanã, com trechos arborizados e variação de inclinação.",
         "en": "Group run of 7 km through Quinta da Boa Vista in Rio de Janeiro, organized by the Meetup de Corrida Rio de Janeiro. The route passes Quinta da Boa Vista and Maracanã, with tree-lined paths and varied terrain slopes.",
         "es": "Carrera grupal de 7 km por la Quinta da Boa Vista, en Río de Janeiro, organizada por el Meetup de Corrida Rio de Janeiro. El recorrido pasa por la Quinta da Boa Vista y el Maracanã, con tramos arbolados y pendientes variadas."
-      }
+      },
+      "urls": [
+        "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/317975242"
+      ]
     },
     {
       "title": "Rio Community Day",
@@ -25087,6 +25232,51 @@
         "pt": "Oficina prática do Arte Viva Atelier que ensina a preparar o Suco da Luz do Sol, descrito como uma forma rápida de fazer esse suco, usado na alimentação mais saudável. Não há data, local nem preço informados.",
         "en": "Hands-on workshop by Arte Viva Atelier teaching a quick, practical way to prepare the Suco da Luz do Sol, a juice the text describes as part of healthier eating. No date, location or price is given.",
         "es": "Taller práctico del Arte Viva Atelier que enseña a preparar de forma rápida el Suco da Luz do Sol, un jugo que el texto presenta como parte de una alimentación más saludable. No se indican fecha, lugar ni precio."
+      }
+    },
+    {
+      "title": "Vivo Social Clube",
+      "start": "2027-04-03T17:00:00-03:00",
+      "end": "2027-04-03T21:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/arte-viva-atelier/events/trtshmykcgbfb",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Arte Viva Atelier Este é um Evento para um momento de Música, Dança e Poesia aos Sabores&Saberes do Arte Viva Gourmet. ​ Brincar, conhecer e se reconhecer é o nosso desejo aqui. Vivo e Alcalino é estar se divertindo. ​…"
+      },
+      "tags": [
+        "arte",
+        "oficinas"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Arte Viva Atelier\nEste é um Evento para um momento de Música, Dança e Poesia aos Sabores&Saberes do Arte Viva Gourmet.\n\n​ Brincar, conhecer e se reconhecer é o nosso desejo aqui.\n\nVivo e Alcalino é estar se divertindo.\n\n​ Com uma Multimídia de conteúdos atrativos que promovam e estimulem a nossa inocência e criatividade.",
+      "source": "Meetup · Arte Viva Atelier",
+      "fonte": "meetup:arte-viva-atelier",
+      "via": "feed",
+      "categoria": "cultura",
+      "id": "2027-04-03-vivo-social-clube",
+      "added": "2026-12-27",
+      "vistos": [
+        {
+          "fonte": "meetup:arte-viva-atelier",
+          "via": "feed",
+          "data": "2026-12-27"
+        }
+      ],
+      "resumo": {
+        "pt": "Evento \"Vivo Social Clube\" do Arte Viva Atelier, com música, dança e poesia, junto a sabores e saberes do Arte Viva Gourmet. Propõe brincar, se divertir e estimular a criatividade com conteúdos multimídia.",
+        "en": "\"Vivo Social Clube\" by Arte Viva Atelier, a gathering with music, dance and poetry alongside flavors and knowledge from Arte Viva Gourmet. It aims to encourage play, fun and creativity through multimedia content.",
+        "es": "\"Vivo Social Clube\" de Arte Viva Atelier, un encuentro con música, danza y poesía junto a sabores y saberes de Arte Viva Gourmet. Busca fomentar el juego, la diversión y la creatividad con contenidos multimedia."
       }
     },
     {
