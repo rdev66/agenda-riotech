@@ -4491,7 +4491,12 @@
           "data": "2026-12-03"
         }
       ],
-      "capacidade": 1200
+      "capacidade": 1200,
+      "resumo": {
+        "pt": "Ocupação na MMM Galeria (Leblon, Rio) com obras de Cabelo selecionadas por Luiz Zerbini, em cartaz até 5 de fevereiro, com entrada franca. Abertura em 3 de dezembro, às 18h; reúne desenhos, monotipias, xilogravuras e esculturas.",
+        "en": "Occupation at MMM Galeria (Leblon, Rio) with works by Cabelo selected by Luiz Zerbini, on view until February 5 with free admission. Opening on December 3 at 6 pm; includes drawings, monotypes, woodcuts and sculptures.",
+        "es": "Ocupación en MMM Galeria (Leblon, Río) con obras de Cabelo seleccionadas por Luiz Zerbini, abierta hasta el 5 de febrero con entrada gratuita. Inauguración el 3 de diciembre a las 18 h; incluye dibujos, monotipias, xilografías y esculturas."
+      }
     },
     {
       "title": "Fale INGLÊS e PORTUGUÊS.  NOVO DIA e HORA. MESMO BAR na PRAIA do LEME",
