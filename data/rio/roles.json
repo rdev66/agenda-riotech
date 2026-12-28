@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "events": [
     {
       "title": "Entrada Oficial para o Estádio do Maracanã",
@@ -1850,6 +1850,70 @@
           "depois": "2026-12-27",
           "fonte": "agendacultural:fim-de-semana",
           "data": "2026-12-27",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-29T16:00:00-03:00",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-28",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-29",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-28",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-28T16:00:00-03:00",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-28",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-28",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-28",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-28T16:00:00-03:00",
+          "fonte": "agendacultural:marina-da-gloria",
+          "data": "2026-12-28",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-28",
+          "fonte": "agendacultural:marina-da-gloria",
+          "data": "2026-12-28",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-28T16:00:00-03:00",
+          "fonte": "agendacultural:vivo-rio",
+          "data": "2026-12-28",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-28",
+          "fonte": "agendacultural:vivo-rio",
+          "data": "2026-12-28",
           "aplicado": false
         }
       ],
@@ -20900,6 +20964,93 @@
         "en": "New Year's Eve 2027 party by Ursada at Mansão L&D in downtown Rio de Janeiro, with two dance floors and drinks service, from 10 pm on Dec 31, 2026 to 6 am on Jan 1, 2027. Part of the LGBTQIA+ nightlife scene.",
         "es": "Fiesta de Nochevieja 2027 de Ursada en la Mansión L&D, en el Centro de Río de Janeiro, con dos pistas y servicio de bebidas, de 22:00 del 31/12/2026 a 06:00 del 01/01/2027. Forma parte de la vida nocturna LGBTQIA+."
       }
+    },
+    {
+      "title": "Réveillon 2027 — Alto Barra Beach Lounge",
+      "start": "2026-12-31T22:00:00-03:00",
+      "end": "2027-01-01T06:00:00-03:00",
+      "time_known": true,
+      "venue": "Alto Barra Beach Lounge, Barra da Tijuca, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-2027-alto-barra-beach-lounge",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/2199f58c0c68b0c89c6fdf56830bfaeea03b6e25b4a9865b9d670cbcc2775329.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Alto Barra realiza sua quinta edição de Réveillon com oito horas de festa. A programação reúne música ao vivo, DJs, gastronomia e acesso à praia, além de anunciar queima de fogos. A celebração começa às 22h e termina…"
+      },
+      "tags": [
+        "shows",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Alto Barra realiza sua quinta edição de Réveillon com oito horas de festa. A programação reúne música ao vivo, DJs, gastronomia e acesso à praia, além de anunciar queima de fogos. A celebração começa às 22h e termina às 6h de 1º de janeiro. Data: 31 de dezembro de 2026 -- virada para 2027 Horário: 22:00 a 06:00 de 01/01 Local: Alto Barra Beach Lounge, Barra da Tijuca, Rio de Janeiro - RJ Informações e ingressos: https://www.sympla.com.br/evento/reveillon-alto-barra-2027/3637403 Imagem: Material de divulgação do evento, reproduzido no iHoje Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Barra da Tijuca",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-2027-alto-barra-beach-lounge",
+      "added": "2026-12-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-28"
+        }
+      ],
+      "resumo": {
+        "pt": "Réveillon 2027 no Alto Barra Beach Lounge, na Barra da Tijuca (Rio de Janeiro), com oito horas de festa das 22h de 31/12/2026 às 6h de 01/01/2027. Há música ao vivo, DJs, gastronomia, acesso à praia e queima de fogos.",
+        "en": "New Year's Eve 2027 party at Alto Barra Beach Lounge in Barra da Tijuca, Rio de Janeiro, running 10 pm on Dec 31, 2026 to 6 am on Jan 1, 2027. Features live music, DJs, food, beach access and fireworks.",
+        "es": "Fiesta de Nochevieja 2027 en Alto Barra Beach Lounge, en Barra da Tijuca (Río de Janeiro), de 22:00 del 31/12/2026 a 06:00 del 01/01/2027. Incluye música en vivo, DJs, gastronomía, acceso a la playa y fuegos artificiales."
+      }
+    },
+    {
+      "title": "Réveillon 2027 — Tô no Vidigal — 10 anos",
+      "start": "2026-12-31T22:00:00-03:00",
+      "end": "2027-01-01T06:00:00-03:00",
+      "time_known": true,
+      "venue": "Espaço Jean Pierre, acima do Hostel Vidigal Sol, Vidigal, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-2027-to-no-vidigal-10-anos",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/d986e898c3f2b203cbeb8aa6d8bcc89548c5584cb276d6f4b5e279ebbd3c4c6f.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Tô no Vidigal comemora dez anos com uma edição de Ano Novo. Roda de samba, três DJs e brindes comemorativos estão entre as atrações anunciadas. A festa acontece no Espaço Jean Pierre, com vista sobre a paisagem…"
+      },
+      "tags": [
+        "samba-roda",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Tô no Vidigal comemora dez anos com uma edição de Ano Novo. Roda de samba, três DJs e brindes comemorativos estão entre as atrações anunciadas. A festa acontece no Espaço Jean Pierre, com vista sobre a paisagem carioca, e segue até as 6h. Data: 31 de dezembro de 2026 -- virada para 2027 Horário: 22:00 a 06:00 de 01/01 Local: Espaço Jean Pierre, acima do Hostel Vidigal Sol, Vidigal, Rio de Janeiro - RJ Informações e ingressos: https://www.sympla.com.br/evento/tonovidigal-2027/3603689 Imagem: Material de divulgação do evento, reproduzido no iHoje Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Vidigal",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-2027-to-no-vidigal-10-anos",
+      "added": "2026-12-28",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-28"
+        }
+      ]
     },
     {
       "title": "☮️Let's Meditate New Year Eve. Celebrate within ❤️",
