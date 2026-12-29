@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-29",
   "events": [
     {
       "title": "Cloud Sessions #4 - Gestão de Nuvem e IA [Exclusivo para CTOs]",
@@ -758,6 +758,48 @@
           "fonte": "luma:sp",
           "via": "feed",
           "data": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "title": "Encontro de IA empresarial em janeiro",
+      "start": "2027-01-14T18:30:00-03:00",
+      "end": "2027-01-14T20:30:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/aidev-saopaulo/events/318005172",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "São Paulo AI Developer Group Bem-vindo ao encontro de IA em São Paulo. Junte-se a nós para palestras técnicas fundamentais e aprofundadas sobre IA, IA generativa, LLMs e machine learning, além de comida, bebida e…"
+      },
+      "tags": [
+        "ia",
+        "dados",
+        "cloud",
+        "networking",
+        "palestra"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "São Paulo AI Developer Group\nBem-vindo ao encontro de IA em São Paulo. Junte-se a nós para palestras técnicas fundamentais e aprofundadas sobre IA, IA generativa, LLMs e machine learning, além de comida, bebida e oportunidades de networking com palestrantes, gestores e outros desenvolvedores.\n\nSe você tem interesse em palestrar para a nossa comunidade, convidamos você a enviar sugestões de tópicos para análise: [heitor@massimus.com](mailto:heitor@massimus.com)\n\n**Agenda:**\n​**18:30 Abertura AICamp**\n​**18:35 Oracle Innovators Club - 10 min**\n​**18:45 Tech talk #1 - 45 min**\n​**19:30 Tech talk #2 - 45 min**\n​**20:45 Q&A - 10 min**\n​**20:55 Encerramento**\n​\n**Tech Talk 1 —** Support AI no Mercado Livre: Arquitetura de Agentes, MCP e RAG Escalando o Suporte Técnico\n\nCase em produção em Invoice & Taxes Management: 420 milhões de documentos emitidos, mais de 15 canais de help monitorados, mais de 10 mil threads armazenadas e redução de 60% da interação humana, com agentes, MCP, RAG vetorial, subagents e Code Context de mais de 400 repos.\n**Rogério Birne, Líder Técnico, Mercado Livre**\n[https://www.linkedin.com/in/rogerio-birne](https://www.linkedin.com/in/rogerio-birne)\n\n**Tech talk 2 —** Do Dado Bruto à Inteligência Artificial: Arquitetura de Dados e IA na OCI na Prática\n\nNesta sessão, vamos explorar como construir uma arquitetura moderna de dados e IA na Oracle Cloud Infrastructure (OCI), passando por todo o ciclo de vida do dado — da ingestão e tratamento até o consumo por modelos de inteligência artificial. Também vamos entender como a Oracle AI Data Platform (AIDP) unifica esse fluxo para acelerar soluções de IA com governança e escalabilidade.\n**Mia Urbano, Oracle AI Engineer**\n[https://www.linkedin.com/in/miaurbanno/](https://www.linkedin.com/in/miaurbanno/)\n\n**Patrocinadores**\nEstamos buscando ativamente patrocinadores para apoiar a comunidade de desenvolvedores de IA. Seja oferecendo espaços para eventos, fornecendo alimentos ou por meio de patrocínio financeiro. Os patrocinadores não apenas terão a oportunidade de palestrar nos encontros e receberão reconhecimento de destaque, mas também terão visibilidade para nossa ampla base de membros, composta por mais de 7.000 desenvolvedores e emtusiastas de IA em São Paulo e mais de 500.000 em todo o mundo. Interessados enviar email para [heitor@massimus.com](mailto:heitor@massimus.com)",
+      "source": "São Paulo AI Developer Group (Meetup)",
+      "fonte": "meetup:aidev-saopaulo",
+      "via": "feed",
+      "id": "2027-01-14-encontro-de-ia-empresarial-em-janeiro",
+      "added": "2026-12-29",
+      "vistos": [
+        {
+          "fonte": "meetup:aidev-saopaulo",
+          "via": "feed",
+          "data": "2026-12-29"
         }
       ]
     },
