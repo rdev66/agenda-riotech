@@ -21103,7 +21103,12 @@
           "via": "feed",
           "data": "2026-12-28"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Festa de Réveillon do Tô no Vidigal, que comemora 10 anos, com roda de samba, três DJs e brindes comemorativos. Acontece na virada de 31/12/2026 para 2027, das 22h às 6h, no Espaço Jean Pierre, no Vidigal, Rio de Janeiro.",
+        "en": "New Year's Eve party for the 10th anniversary of Tô no Vidigal, with a samba circle, three DJs and commemorative gifts. It runs from 10 pm on Dec 31, 2026 to 6 am on Jan 1, 2027, at Espaço Jean Pierre in Vidigal, Rio de Janeiro.",
+        "es": "Fiesta de Nochevieja por el décimo aniversario de Tô no Vidigal, con rueda de samba, tres DJs y obsequios conmemorativos. Se realiza del 31/12/2026 de 22:00 al 1/1/2027 a las 6:00, en el Espaço Jean Pierre, en Vidigal, Río de Janeiro."
+      }
     },
     {
       "title": "Réveillon 2027 — Copacabana Beach no New Club",
