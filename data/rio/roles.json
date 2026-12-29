@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "events": [
     {
       "title": "Entrada Oficial para o Estádio do Maracanã",
@@ -1914,6 +1914,54 @@
           "depois": "2026-12-28",
           "fonte": "agendacultural:vivo-rio",
           "data": "2026-12-28",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-29T16:00:00-03:00",
+          "fonte": "agendacultural:marina-da-gloria",
+          "data": "2026-12-29",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-29",
+          "fonte": "agendacultural:marina-da-gloria",
+          "data": "2026-12-29",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-29T16:00:00-03:00",
+          "fonte": "agendacultural:circo-voador",
+          "data": "2026-12-29",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-29",
+          "fonte": "agendacultural:circo-voador",
+          "data": "2026-12-29",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-29T16:00:00-03:00",
+          "fonte": "agendacultural:vivo-rio",
+          "data": "2026-12-29",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-29",
+          "fonte": "agendacultural:vivo-rio",
+          "data": "2026-12-29",
           "aplicado": false
         }
       ],
@@ -20395,7 +20443,12 @@
           "via": "feed",
           "data": "2026-12-21"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Réveillon 2027 no Baru Rio, Recreio dos Bandeirantes (RJ), com shows de Luidd, DJ Bacalhau, The Pups e Deeaz e serviço de alimentação das 22h às 4h, com cardápio do chef Rodrigo Lima. Abertura indicada às 21h, em 31/12/2026.",
+        "en": "New Year's Eve 2027 party at Baru Rio, Recreio dos Bandeirantes (RJ), with performances by Luidd, DJ Bacalhau, The Pups and Deeaz, and food service from 10pm to 4am by chef Rodrigo Lima. Opening indicated at 9pm on Dec 31, 2026.",
+        "es": "Fiesta de Nochevieja 2027 en Baru Rio, Recreo dos Bandeirantes (RJ), con Luidd, DJ Bacalhau, The Pups y Deeaz, y servicio de comida de 22h a 4h con menú del chef Rodrigo Lima. Apertura indicada a las 21h del 31/12/2026."
+      }
     },
     {
       "title": "Réveillon 2027 — Pestana Rio Atlântica",
@@ -21053,6 +21106,51 @@
       ]
     },
     {
+      "title": "Réveillon 2027 — Copacabana Beach no New Club",
+      "start": "2026-12-31T22:30:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "New Club Rio, Avenida Nossa Senhora de Copacabana, 435, Copacabana, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-2027-copacabana-beach-no-new-club",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/02a683f8e334b6f75643d700060bcc6a51ea5e7eedcd988537304c032bb652d6.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O New Club Copacabana apresenta uma festa all inclusive de Ano Novo a cerca de 300 metros da praia, conforme o cartaz. A abertura está anunciada para 22h30 e a proposta reúne a vida noturna do bairro com a programação…"
+      },
+      "tags": [
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O New Club Copacabana apresenta uma festa all inclusive de Ano Novo a cerca de 300 metros da praia, conforme o cartaz. A abertura está anunciada para 22h30 e a proposta reúne a vida noturna do bairro com a programação da virada. Data: 31 de dezembro de 2026 -- virada para 2027 Horário: 22:30 (encerramento a confirmar) Local: New Club Rio, Avenida Nossa Senhora de Copacabana, 435, Copacabana, Rio de Janeiro - RJ Informações e ingressos: https://www.sympla.com.br/evento/reveillon-copacabana-beach-2027-full-open-bar-e-open-food-newclubrio/3572457 Imagem: Material de divulgação do evento, reproduzido no iHoje Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Copacabana",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-2027-copacabana-beach-no-new-club",
+      "added": "2026-12-29",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-29"
+        }
+      ],
+      "resumo": {
+        "pt": "Festa de Réveillon all inclusive no New Club Copacabana, no Rio de Janeiro, na noite de 31/12/2026 para 2027, com abertura às 22h30 e encerramento a confirmar. O evento fica a cerca de 300 metros da praia, segundo o cartaz.",
+        "en": "New Year's Eve all-inclusive party at New Club Copacabana in Rio de Janeiro, on the night of 12/31/2026 into 2027, opening at 10:30 PM with closing time to be confirmed. The venue is about 300 meters from the beach, according to the poster.",
+        "es": "Fiesta de Nochevieja all inclusive en New Club Copacabana, en Río de Janeiro, la noche del 31/12/2026 a 2027, con apertura a las 22:30 y cierre por confirmar. El local está a unos 300 metros de la playa, según el cartel."
+      }
+    },
+    {
       "title": "☮️Let's Meditate New Year Eve. Celebrate within ❤️",
       "start": "2026-12-31T22:45:00-03:00",
       "end": "2026-12-31T23:45:00-03:00",
@@ -21507,6 +21605,51 @@
       "urls": [
         "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/317853145"
       ]
+    },
+    {
+      "title": "Conversação no Instituto Movimento em São Gonçalo",
+      "start": "2027-01-06T19:00:00-03:00",
+      "end": "2027-01-06T21:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/clubepoliglotarj/events/hdptxtykccbjb",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Clube Poliglota Rio de Janeiro O Clube Poliglota Rio de Janeiro agora vai organizar seus encontros de conversação com lugar fixo em São Gonçalo. Venha praticar idiomas com a gente!"
+      },
+      "tags": [
+        "idiomas"
+      ],
+      "status": "confirmado",
+      "categoria": "comunidades",
+      "idioma": "multi",
+      "descricao_completa": "Clube Poliglota Rio de Janeiro\nO Clube Poliglota Rio de Janeiro agora vai organizar seus encontros de conversação com lugar fixo em São Gonçalo. Venha praticar idiomas com a gente!",
+      "source": "Meetup · Clube Poliglota RJ",
+      "fonte": "meetup:clubepoliglotarj",
+      "via": "feed",
+      "id": "2027-01-06-conversacao-no-instituto-movimento-em-sao-goncal",
+      "added": "2026-12-29",
+      "vistos": [
+        {
+          "fonte": "meetup:clubepoliglotarj",
+          "via": "feed",
+          "data": "2026-12-29"
+        }
+      ],
+      "resumo": {
+        "pt": "O Clube Poliglota Rio de Janeiro passa a realizar encontros de conversação em idiomas, com local fixo em São Gonçalo. O texto convida a praticar idiomas com o grupo, sem informar data, horário ou público específico.",
+        "en": "The Clube Poliglota Rio de Janeiro will now hold language conversation meetups at a fixed location in São Gonçalo. The text invites people to practice languages with the group; no date, time or specific audience is given.",
+        "es": "El Clube Poliglota Rio de Janeiro organizará encuentros de conversación en idiomas en un lugar fijo de São Gonçalo. El texto invita a practicar idiomas con el grupo; no indica fecha, horario ni público específico."
+      }
     },
     {
       "title": "Rio Speaks English",
