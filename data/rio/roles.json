@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "events": [
     {
       "title": "Entrada Oficial para o Estádio do Maracanã",
@@ -1962,6 +1962,22 @@
           "depois": "2026-12-29",
           "fonte": "agendacultural:vivo-rio",
           "data": "2026-12-29",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-30T16:00:00-03:00",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-30",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-30",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-30",
           "aplicado": false
         }
       ],
@@ -19014,6 +19030,45 @@
       ]
     },
     {
+      "title": "Exposição “Picasso, a Construção de um Gênio”",
+      "start": "2026-12-31T10:00:00-03:00",
+      "end": "2026-12-31T17:00:00-03:00",
+      "time_known": true,
+      "venue": "Centro de Ciências e Culturas Sesc RJ",
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://www.sescrio.org.br/programacao/cultura/exposicao-picasso-a-construcao-de-um-genio/#show-centro-de-ciencias-e-culturas-sesc-rj-2026-12-31",
+      "image": "https://www.sescrio.org.br/wp-content/uploads/2026/11/picasso_banner_5120x1536-scaled.jpeg",
+      "organizer": "Sesc RJ",
+      "description": {
+        "pt": "Exposição no Centro de Ciências e Culturas Sesc RJ."
+      },
+      "tags": [
+        "exposicoes"
+      ],
+      "categoria": "cultura",
+      "status": "confirmado",
+      "bairro": "Centro",
+      "source": "Sesc RJ (município do Rio)",
+      "fonte": "sesc:rio",
+      "via": "feed",
+      "id": "2026-12-31-exposicao-picasso-a-construcao-de-um-genio",
+      "added": "2026-12-30",
+      "vistos": [
+        {
+          "fonte": "sesc:rio",
+          "via": "feed",
+          "data": "2026-12-30"
+        }
+      ]
+    },
+    {
       "title": "Réveillon 2027 — Marambaia Beach Club",
       "start": "2026-12-31T18:00:00-03:00",
       "end": "2026-12-31T20:00:00-03:00",
@@ -21200,6 +21255,46 @@
       }
     },
     {
+      "title": "Réveillon 2027 — Hakuna em Santa Teresa",
+      "start": "2026-12-31T23:00:00-03:00",
+      "end": "2027-01-01T06:00:00-03:00",
+      "time_known": true,
+      "venue": "Casa Praia Insanta, Rua Almirante Alexandrino, 1581, Santa Teresa, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/reveillon-2027-hakuna-em-santa-teresa",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/10a58b94767a4311edfb5e1fa6b014094354f409192dc8dd79b6986353679d30.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Hakuna propõe uma celebração de Ano Novo inspirada na ancestralidade afro-diaspórica. Música, gastronomia e elementos simbólicos compõem a experiência na Casa Praia Insanta, em Santa Teresa. O evento tem realização…"
+      },
+      "tags": [
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Hakuna propõe uma celebração de Ano Novo inspirada na ancestralidade afro-diaspórica. Música, gastronomia e elementos simbólicos compõem a experiência na Casa Praia Insanta, em Santa Teresa. O evento tem realização de TerraSabi e Afrikaliente, com buffet e serviço de bebidas anunciados para a noite. Data: 31 de dezembro de 2026 -- virada para 2027 Horário: 23:00 a 06:00 de 01/01 Local: Casa Praia Insanta, Rua Almirante Alexandrino, 1581, Santa Teresa, Rio de Janeiro - RJ Informações e ingressos: https://www.sympla.com.br/evento/hakuna-reveillon/3533939 Imagem: Material de divulgação do evento, reproduzido no iHoje Confira mais eventos na Agenda Cultural do Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Santa Teresa",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2026-12-31-reveillon-2027-hakuna-em-santa-teresa",
+      "added": "2026-12-30",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-30"
+        }
+      ]
+    },
+    {
       "title": "Prática de conversação ",
       "start": "2027-01-01T19:00:00-03:00",
       "end": "2027-01-01T21:00:00-03:00",
@@ -21416,6 +21511,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-12-12"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-30"
         }
       ],
       "capacidade": 400,
@@ -23449,6 +23549,51 @@
       }
     },
     {
+      "title": " corrida no Maracanã ",
+      "start": "2027-01-21T19:00:00-03:00",
+      "end": "2027-01-21T20:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/ptvbbpykccbcc",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Meetup de Corrida Rio de Janeiro pessoal correremos todas as terças e quintas as 19:30. corrida tranquila, pois a ideia eh tornar isso um hábito, que posso garantir que eh muito bom. pace entre 5:30 e 6:30, dependendo…"
+      },
+      "tags": [
+        "corrida"
+      ],
+      "status": "confirmado",
+      "categoria": "ao-ar-livre",
+      "bairro": "Maracanã",
+      "descricao_completa": "Meetup de Corrida Rio de Janeiro\npessoal correremos todas as terças e quintas as 19:30. corrida tranquila, pois a ideia eh tornar isso um hábito, que posso garantir que eh muito bom. pace entre 5:30 e 6:30, dependendo do grupo que aparecer para correr no dia, já que a ideia eh um incentivar o outro. Grande abraço.",
+      "source": "Meetup · Corrida Rio de Janeiro",
+      "fonte": "meetup:meetup-de-corrida-rio-de-janeiro",
+      "via": "feed",
+      "id": "2027-01-21-corrida-no-maracana",
+      "added": "2026-12-30",
+      "vistos": [
+        {
+          "fonte": "meetup:meetup-de-corrida-rio-de-janeiro",
+          "via": "feed",
+          "data": "2026-12-30"
+        }
+      ],
+      "resumo": {
+        "pt": "Encontro de corrida no Rio de Janeiro, no Maracanã, às terças e quintas às 19:30. A proposta é uma corrida tranquila, com pace entre 5:30 e 6:30 min/km, para criar o hábito de correr em grupo.",
+        "en": "Running meetup in Rio de Janeiro, at the Maracanã, on Tuesdays and Thursdays at 19:30. It is a relaxed group run at a pace of about 5:30 to 6:30 min/km, meant to build a regular running habit.",
+        "es": "Encuentro de running en Río de Janeiro, en el Maracanã, los martes y jueves a las 19:30. Es una carrera tranquila en grupo, con ritmo de 5:30 a 6:30 min/km, pensada para crear el hábito de correr."
+      }
+    },
+    {
       "title": "Irma - World Tour 2027",
       "start": "2027-01-21T20:00:00-03:00",
       "end": "2027-01-21T22:00:00-03:00",
@@ -24350,6 +24495,52 @@
       }
     },
     {
+      "title": "Mundo Lingo Botafogo/Humaitá",
+      "start": "2027-02-02T19:00:00-03:00",
+      "end": "2027-02-03T13:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://www.meetup.com/mundo-lingo-rio/events/317588682",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Mundo Lingo Rio de Janeiro 100s of people from around the 🌎 meet weekly to socialise, have a drink, and meet foreign/local people of all ages. It's chilled, fun and free. 🟢 The Flags Place flags on your chest from top…"
+      },
+      "tags": [
+        "idiomas"
+      ],
+      "status": "confirmado",
+      "categoria": "comunidades",
+      "idioma": "multi",
+      "bairro": "Botafogo",
+      "descricao_completa": "Mundo Lingo Rio de Janeiro\n100s of people from around the 🌎 meet weekly to socialise, have a drink, and meet foreign/local people of all ages. It's chilled, fun and free.\n\n🟢 The Flags\nPlace flags on your chest from top to bottom according to fluency. We offer flags from 200+ places.\n\n🟢 Stand to mingle, sit to dwindle!\n\n🗣 Talk about anything you like. You don't have to be an advanced speaker - it's open to everyone!\n\n🛎 Reception 7 - 10pm\nNot obligatory, but arrive at this time if you’re new or want those drinks specials.\n\nConnect with us 👉 mundolingo.org",
+      "source": "Meetup · Mundo Lingo Rio",
+      "fonte": "meetup:mundo-lingo-rio",
+      "via": "feed",
+      "id": "2027-02-02-mundo-lingo-botafogo-humaita",
+      "added": "2026-12-30",
+      "vistos": [
+        {
+          "fonte": "meetup:mundo-lingo-rio",
+          "via": "feed",
+          "data": "2026-12-30"
+        }
+      ],
+      "resumo": {
+        "pt": "Encontro semanal no Rio de Janeiro (Botafogo/Humaitá) para socializar, tomar uma bebida e conhecer pessoas estrangeiras e locais de todas as idades. É aberto a todos, inclusive a quem fala pouco o idioma, e é gratuito, segundo a descrição.",
+        "en": "Weekly meetup in Rio de Janeiro (Botafogo/Humaitá) where people from around the world socialise over a drink and meet foreign and local people of all ages. Open to all levels and described as free; reception runs 7–10pm.",
+        "es": "Encuentro semanal en Río de Janeiro (Botafogo/Humaitá) para socializar, tomar algo y conocer personas extranjeras y locales de todas las edades. Abierto a todos los niveles y, según la descripción, gratuito; la recepción es de 19 a 22 h."
+      }
+    },
+    {
       "title": "Rio Speaks English",
       "start": "2027-02-04T19:00:00-03:00",
       "end": "2027-02-04T20:30:00-03:00",
@@ -24740,7 +24931,12 @@
           "via": "feed",
           "data": "2026-12-21"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Esbórnia realiza sua festa de Carnaval no Rio, em 6 de fevereiro de 2027, das 22h às 8h do dia seguinte, na Barra da Tijuca, com música eclética (funk, rap e eletrônica) e open bar. Acesso só para maiores de 18 anos; ingressos na Sympla.",
+        "en": "Esbórnia holds its Carnival party in Rio on February 6, 2027, from 10 pm to 8 am the next day, in Barra da Tijuca, with eclectic music (funk, rap and electronic) and an open bar. 18+ only; tickets on Sympla.",
+        "es": "Esbórnia celebra su fiesta de Carnaval en Río el 6 de febrero de 2027, de 22 h a 8 h del día siguiente, en Barra da Tijuca, con música ecléctica (funk, rap y electrónica) y barra libre. Solo mayores de 18; entradas en Sympla."
+      }
     },
     {
       "title": "Templo Carnaval — Armin van Buuren e Cat Dealers",
