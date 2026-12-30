@@ -25913,7 +25913,12 @@
           "data": "2026-12-24"
         }
       ],
-      "capacidade": 8000
+      "capacidade": 8000,
+      "resumo": {
+        "pt": "Os Paralamas do Sucesso estreiam nova turnê no Qualistage, na Barra da Tijuca (Rio de Janeiro), em 17 de abril de 2027, às 21h30, com abertura às 19h30. O show tem cenografia e iluminação renovadas e classificação indicativa de 18 anos.",
+        "en": "Os Paralamas do Sucesso premiere their new tour at Qualistage in Barra da Tijuca, Rio de Janeiro, on April 17, 2027, at 9:30 PM, with doors at 7:30 PM. The show has new staging and lighting; age rating 18+.",
+        "es": "Los Paralamas do Sucesso estrenan su nueva gira en el Qualistage, en Barra da Tijuca (Río de Janeiro), el 17 de abril de 2027 a las 21:30, con apertura de puertas a las 19:30. Escenografía e iluminación renovadas; clasificación de 18 años."
+      }
     },
     {
       "title": "God Save the Queen homenageia Freddie Mercury e Queen no Vivo Rio",
