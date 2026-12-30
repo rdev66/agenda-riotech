@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "events": [
     {
       "title": "Cloud Sessions #4 - Gestão de Nuvem e IA [Exclusivo para CTOs]",
@@ -848,6 +848,44 @@
         "en": "PHPSP Pub is an in-person meetup on the second Thursday of each month for PHP fans and the community. It runs networking from 7pm to 8pm, announcements and the Sharkbowl dynamic from 8pm to 10pm, then informal chat.",
         "es": "PHPSP Pub es un encuentro presencial el segundo jueves de cada mes para interesados en PHP y la comunidad. Incluye networking de 19 h a 20 h, anuncios y la dinámica Sharkbowl de 20 h a 22 h, y charla informal después."
       }
+    },
+    {
+      "title": "Café em Código + DevCelio - Hackathon Roblox",
+      "start": "2027-01-29T09:00:00-03:00",
+      "end": "2027-01-29T18:00:00-03:00",
+      "time_known": true,
+      "venue": "Anhembi Morumbi - Unidade Av Paulista",
+      "address": "Anhembi Morumbi - Unidade Av Paulista",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "inscricao",
+      "url": "https://luma.com/98wtr0a7",
+      "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/es/2356b82f-c60e-4e69-9eac-c6d17f2c776a.jpg",
+      "organizer": "Café em Código",
+      "description": {
+        "pt": "🎮 Café em Código + DevCelio apresentam: Hackathon Roblox — Crie seu primeiro jogo com IA em um dia! Nunca programou? Nunca abriu o Roblox Studio? Perfeito! Esse evento é para você. Vamos passar um dia inteiro…"
+      },
+      "tags": [
+        "hackathon"
+      ],
+      "status": "confirmado",
+      "source": "Luma São Paulo (Luma)",
+      "fonte": "luma:sp",
+      "via": "feed",
+      "descricao_completa": "🎮 Café em Código + DevCelio apresentam:\nHackathon Roblox — Crie seu primeiro jogo com IA em um dia!\nNunca programou? Nunca abriu o Roblox Studio? Perfeito! Esse evento é para você.\nVamos passar um dia inteiro aprendendo, criando e desenvolvendo jogos com inteligência artificial.\nE aqui a IA não é cola: seu uso é permitido e incentivado!\nComo será o nosso dia?\nManhã: boas-vindas e treinamento básico.\nMeio do dia: desenvolvimento dos jogos com apoio de mentores.\nFim da tarde: apresentação e avaliação dos projetos.\nO que está incluso?\nTreinamento para quem está começando do zero.\nMentoria durante o desenvolvimento.\nCoffee break.\nAvaliação dos projetos.\nUm jogo para incluir no seu portfólio.\nQuem pode participar?\nQualquer pessoa interessada em IA, games, programação ou tecnologia. Não precisa saber programar!\n📅 Data: 29/01/2027 — sexta-feira ⏰ Horário: 09h às 18h 📍 Local: Universidade Anhembi Morumbi — Campus Paulista 📌 Endereço: Avenida Paulista, 2000 — Bela Vista, São Paulo/SP.\nNÃO ESQUEÇA O NOTEBOOK É OBRIGATÓRIO\nBora transformar sua criatividade em um jogo?\nParticipe também da comunidade Café em Código!\nhttps://chat.whatsapp.com/FL4DmkIqtMwGpRrUHK09JO\nTecnologia não tem gênero. Tem talentos!\nEvento independente, sem afiliação, patrocínio ou endosso da Roblox Corporation.",
+      "id": "2027-01-29-cafe-em-codigo-devcelio-hackathon-roblox",
+      "added": "2026-12-30",
+      "vistos": [
+        {
+          "fonte": "luma:sp",
+          "via": "feed",
+          "data": "2026-12-30"
+        }
+      ]
     },
     {
       "title": "[Reserve a Agenda] AWS UG SP [Presencial] LinuxFest Install 2027",
