@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "events": [
     {
       "title": "Meu Caminho: Paulo Kaetano apresenta show de música e poesia em São Paulo",
@@ -973,6 +973,38 @@
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-30",
           "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-31",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-31",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-31",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2026-12-31",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-31",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-31",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-31",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-31",
+          "aplicado": false
         }
       ]
     },
@@ -1477,6 +1509,22 @@
           "depois": "2026-12-30",
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-30",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2026-12-31",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-31",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2026-12-31",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-31",
           "aplicado": false
         }
       ]
@@ -2769,6 +2817,38 @@
           "depois": "2026-12-31",
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-30",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-05",
+          "depois": "2027-01-01",
+          "fonte": "agendacultural:sp-gratuitos",
+          "data": "2026-12-31",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-05",
+          "depois": "2027-01-01",
+          "fonte": "agendacultural:sp-gratuitos",
+          "data": "2026-12-31",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-05",
+          "depois": "2027-01-01",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-31",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-05",
+          "depois": "2027-01-01",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2026-12-31",
           "aplicado": false
         }
       ]
@@ -8757,7 +8837,12 @@
           "via": "feed",
           "data": "2026-12-18"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Espetáculo com orquestra sinfônica e banda de rock tocando músicas do Queen, com arranjos do Maestro Rodrigo Müller. Acontece em 14 de janeiro de 2027, às 20h, no Teatro Bradesco, em São Paulo, e dura 1h20.",
+        "en": "Concert where a symphony orchestra and a rock band perform Queen songs, with original arrangements by Maestro Rodrigo Müller. Takes place January 14, 2027, at 8 pm, at Teatro Bradesco in São Paulo, and lasts 1h20.",
+        "es": "Espectáculo en el que una orquesta sinfónica y una banda de rock interpretan canciones de Queen, con arreglos de el Maestro Rodrigo Müller. Será el 14 de enero de 2027, a las 20h, en el Teatro Bradesco de São Paulo, y dura 1h20."
+      }
     },
     {
       "title": "Lauryn Hill e Wyclef Jean celebram 30 anos dos Fugees em São Paulo com Criolo e convidados",

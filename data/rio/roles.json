@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "events": [
     {
       "title": "Entrada Oficial para o Estádio do Maracanã",
@@ -1978,6 +1978,38 @@
           "depois": "2026-12-30",
           "fonte": "agendacultural:fim-de-semana",
           "data": "2026-12-30",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-31T16:00:00-03:00",
+          "fonte": "agendacultural:gratuitos",
+          "data": "2026-12-31",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-31",
+          "fonte": "agendacultural:gratuitos",
+          "data": "2026-12-31",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2026-12-31T16:00:00-03:00",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-31",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2026-12-31",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2026-12-31",
           "aplicado": false
         }
       ],
@@ -21574,6 +21606,87 @@
       }
     },
     {
+      "title": "Templo Wellness Day reúne atividades físicas e música no Itanhangá",
+      "start": "2027-01-03T12:00:00-03:00",
+      "end": "2027-01-04T00:00:00-03:00",
+      "time_known": true,
+      "venue": "Templo, Estrada das Furnas, Itanhangá, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/templo-wellness-day-reune-atividades-fisicas-e-musica-no-itanhanga",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/templo_0301_shotgun_gqwrz4.png",
+      "organizer": "",
+      "description": {
+        "pt": "O Templo anuncia uma programação de verão que reúne atividades físicas e convivência ao ar livre no Itanhangá. O Wellness Day Forest Club tem edições anunciadas para 3 e 10 de janeiro de 2027, com início ao meio-dia.…"
+      },
+      "tags": [
+        "corrida",
+        "trilha"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Templo anuncia uma programação de verão que reúne atividades físicas e convivência ao ar livre no Itanhangá. O Wellness Day Forest Club tem edições anunciadas para 3 e 10 de janeiro de 2027, com início ao meio-dia. Entre as atividades divulgadas estão práticas de yoga, treinamento, corrida, sauna, recuperação e uma proposta de trilha guiada à Pedra Bonita. A programação também inclui música, estabelecendo uma combinação entre atividades corporais e lazer em um mesmo encontro. Os participantes devem consultar as orientações específicas de cada atividade e verificar quais estão incluídas no ingresso escolhido. As duas datas correspondem a sessões independentes. Quem pretende participar das atividades ao ar livre deve confirmar horários, condições meteorológicas, pontos de encontro e eventuais requisitos de inscrição diretamente com a organização. Serviço Datas: 3 e 10 de janeiro de 2027. Horário anunciado: 12h até a meia-noite. Consulte a programação de cada data. Local: Templo, Estrada das Furnas, Itanhangá, Rio de Janeiro - RJ Imagem: divulgação oficial. Informações e ingressos: https://shotgun.live/pt-br/events/templo-wellness-florest-club",
+      "categoria": "ao-ar-livre",
+      "bairro": "Itanhangá",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2027-01-03-templo-wellness-day-reune-atividades-fisicas-e-m",
+      "added": "2026-12-31",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "title": "TMX Sessions abre 2027 com música eletrônica e vista para a Baía de Guanabara",
+      "start": "2027-01-03T15:00:00-03:00",
+      "end": "2027-01-03T22:00:00-03:00",
+      "time_known": true,
+      "venue": "Xian Rooftop, Av. Almirante Sílvio de Noronha, 365, Centro, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/tmx-sessions-abre-2027-com-musica-eletronica-e-vista-para-a-baia-de-guanabara",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/WhatsApp_Image_2026-10-06_at_20.26.17_swzefq.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O primeiro domingo de 2027 terá uma edição da TMX Sessions no Xian Rooftop, no Centro do Rio. Marcado para 3 de janeiro, o encontro celebra o aniversário de Tommax e reúne quatro artistas em uma programação de música…"
+      },
+      "tags": [
+        "eletronica"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O primeiro domingo de 2027 terá uma edição da TMX Sessions no Xian Rooftop, no Centro do Rio. Marcado para 3 de janeiro, o encontro celebra o aniversário de Tommax e reúne quatro artistas em uma programação de música eletrônica que atravessa a tarde e chega à noite. Tommax divide a programação com Amalia Balbontin, Francisco Forbes e Pedro Coutinho. A presença de Forbes, de Portugal, acrescenta uma conexão internacional ao evento, cuja proposta musical se aproxima do universo da house music. A localização, junto à Baía de Guanabara, coloca a paisagem carioca no centro da experiência. A organização oferece modalidades distintas de acesso, incluindo pista e backstage. Algumas opções têm condições de entrada por horário. O acesso ao rooftop é pelo Bossa Nova Mall. A programação é destinada ao público adulto. SERVIÇO Data e horário: 03/01/2027, 15h00 até 03/01/2027, 22h00 Local: Xian Rooftop, Av. Almirante Sílvio de Noronha, 365, Centro, Rio de Janeiro - RJ Classificação: 18 anos. Consulte as condições de acesso do ingresso escolhido. Ingressos: consulte os valores e a disponibilidade na bilheteria. Bilheteria oficial: https://shotgun.live/pt-br/events/tmx-sessions-xian-rooftop-tommax-b-day-3-jan",
+      "categoria": "festas",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2027-01-03-tmx-sessions-abre-2027-com-musica-eletronica-e-v",
+      "added": "2026-12-31",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2026-12-31"
+        }
+      ]
+    },
+    {
       "title": "Primeiro encontro de apresentação ",
       "start": "2027-01-05T19:00:00-03:00",
       "end": "2027-01-05T20:30:00-03:00",
@@ -21935,6 +22048,46 @@
         "en": "Free show, with registration, by Velha Guarda Musical da Mangueira celebrating 70 years, at Circo Crescer e Viver in Rio de Janeiro, on 08/01/2027 at 7pm. The program highlights samba memory and passing knowledge across generations.",
         "es": "Show gratuito, con inscripción, de la Velha Guarda Musical da Mangueira por sus 70 años, en el Circo Crescer e Viver de Río de Janeiro, el 08/01/2027 a las 19h. Destaca la memoria del samba y la transmisión de saberes entre generaciones."
       }
+    },
+    {
+      "title": "Prática de conversação ",
+      "start": "2027-01-08T19:00:00-03:00",
+      "end": "2027-01-08T21:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/clubepoliglotarj/events/317991307",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Clube Poliglota Rio de Janeiro Prática de conversação em diferentes idiomas. Todos os idiomas são bem vindos! Venha praticar inglês, espanhol, italiano, francês... Se duas pessoas falarem, você pode praticar! Nos…"
+      },
+      "tags": [
+        "idiomas"
+      ],
+      "status": "confirmado",
+      "categoria": "comunidades",
+      "idioma": "multi",
+      "descricao_completa": "Clube Poliglota Rio de Janeiro\nPrática de conversação em diferentes idiomas. Todos os idiomas são bem vindos! Venha praticar inglês, espanhol, italiano, francês... Se duas pessoas falarem, você pode praticar!\n\nNos encontramos no segundo andar e geralmente ficamos no espaço externo, onde ficam as mesas e cadeiras.\n\nNão tem nível específico também, temos membros do inciante ao avançado!\n\nEste é um evento do Clube Poliglota Rio de Janeiro.\n\nAll languages are welcome.\n\nWe meet on the second floor and normally stay in the outdoor space, where the tables and chairs are.\n\nThere is no specific level either, we have members from beginner to advanced!\n\nThis event is organized by the Rio de Janeiro's Polyglot Club.",
+      "source": "Meetup · Clube Poliglota RJ",
+      "fonte": "meetup:clubepoliglotarj",
+      "via": "feed",
+      "id": "2027-01-08-pratica-de-conversacao",
+      "added": "2026-12-31",
+      "vistos": [
+        {
+          "fonte": "meetup:clubepoliglotarj",
+          "via": "feed",
+          "data": "2026-12-31"
+        }
+      ]
     },
     {
       "title": "Corrida na Quinta da Boa Vista",
@@ -23459,7 +23612,10 @@
         "pt": "Encontro de corrida no Rio de Janeiro, no Maracanã, às terças e quintas às 19:30, com ritmo tranquilo entre 5:30 e 6:30 por km, conforme o grupo que aparecer. A proposta é criar o hábito de correr e se incentivar mutuamente.",
         "en": "Running meetup in Rio de Janeiro at Maracanã, every Tuesday and Thursday at 19:30, at an easy pace between 5:30 and 6:30 per km, depending on who shows up. The goal is to build a running habit and encourage each other.",
         "es": "Encuentro de running en Río de Janeiro, en el Maracanã, los martes y jueves a las 19:30, con ritmo tranquilo entre 5:30 y 6:30 por km, según quién llegue. La idea es crear el hábito de correr y motivarse mutuamente."
-      }
+      },
+      "urls": [
+        "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/318022912"
+      ]
     },
     {
       "title": "Rio Speaks English",
@@ -24578,6 +24734,47 @@
           "fonte": "meetup:rio-de-janeiro-esl-friends-meetup-group",
           "via": "feed",
           "data": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "title": "Mundo Lingo Rio - Botafogo",
+      "start": "2027-02-04T19:00:00-03:00",
+      "end": "2027-02-05T05:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "gratis",
+        "text": "Grátis"
+      },
+      "registration": "livre",
+      "url": "https://www.meetup.com/mundo-lingo-rio/events/kszdcvykcdbgb",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Mundo Lingo Rio de Janeiro 100s of people from around the 🌎 meet weekly to socialise, have a drink, and meet foreign/local people of all ages. It's chilled, fun and free. 🟢 The Flags Place flags on your chest from top…"
+      },
+      "tags": [
+        "idiomas"
+      ],
+      "status": "confirmado",
+      "categoria": "comunidades",
+      "idioma": "multi",
+      "bairro": "Botafogo",
+      "descricao_completa": "Mundo Lingo Rio de Janeiro\n100s of people from around the 🌎 meet weekly to socialise, have a drink, and meet foreign/local people of all ages. It's chilled, fun and free.\n\n🟢 The Flags\nPlace flags on your chest from top to bottom according to fluency. We offer flags from 200+ places.\n\n🟢 Stand to mingle, sit to dwindle!\n🗣 Talk about anything you like. You don't have to be an advanced speaker - it's open to everyone!\n\n🛎 Reception 7 - 10pm\nNot obligatory, but arrive at this time if you’re new or want those drinks specials.\n\nConnect with us 👉 mundolingo.org",
+      "source": "Meetup · Mundo Lingo Rio",
+      "fonte": "meetup:mundo-lingo-rio",
+      "via": "feed",
+      "id": "2027-02-04-mundo-lingo-rio-botafogo",
+      "added": "2026-12-31",
+      "vistos": [
+        {
+          "fonte": "meetup:mundo-lingo-rio",
+          "via": "feed",
+          "data": "2026-12-31"
         }
       ]
     },
