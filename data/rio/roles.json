@@ -20971,7 +20971,12 @@
           "via": "feed",
           "data": "2026-12-26"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Festa de Réveillon a bordo de uma escuna, com música eletrônica, DJ e serviço de bebidas, para acompanhar a virada de 31/12/2026 para 2027. Saída às 22:00 na Marina da Glória, Rio de Janeiro; o percurso depende das condições de navegação.",
+        "en": "New Year's Eve party aboard a schooner with electronic music, a DJ and drink service, to celebrate the 2027 countdown at sea. Starts 22:00 at Marina da Glória, Rio de Janeiro; the route depends on sailing conditions.",
+        "es": "Fiesta de Nochevieja a bordo de una goleta, con música electrónica, DJ y servicio de bebidas, para recibir 2027 en el mar. Comienza a las 22:00 en la Marina da Glória, Río de Janeiro; el recorrido depende de las condiciones de navegación."
+      }
     },
     {
       "title": "Réveillon 2027 — La Cueva em Copacabana",
