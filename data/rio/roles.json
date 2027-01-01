@@ -21681,7 +21681,12 @@
           "via": "feed",
           "data": "2026-12-31"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Evento de verão no Templo, no Itanhangá (RJ), com atividades físicas como yoga, treino, corrida, sauna, recuperação e trilha guiada à Pedra Bonita, além de música. Edições em 3 e 10 de janeiro de 2027, das 12h à meia-noite.",
+        "en": "Summer event at Templo in Itanhangá (RJ) with yoga, training, running, sauna, recovery, a guided hike to Pedra Bonita and music. Sessions on January 3 and 10, 2027, noon to midnight.",
+        "es": "Evento de verano en el Templo, en Itanhangá (RJ), con yoga, entrenamiento, carrera, sauna, recuperación, una ruta guiada a Pedra Bonita y música. Sesiones el 3 y el 10 de enero de 2027, de 12h a medianoche."
+      }
     },
     {
       "title": "TMX Sessions abre 2027 com música eletrônica e vista para a Baía de Guanabara",
@@ -23508,7 +23513,12 @@
           "data": "2027-01-01"
         }
       ],
-      "capacidade": 2500
+      "capacidade": 2500,
+      "resumo": {
+        "pt": "Show do cantor e compositor Chico Chico no Circo Voador, na Lapa, Rio de Janeiro, em 15/01/2027, às 20:00 (horário de Brasília). Mistura canção brasileira com referências de rock, integrando a programação de verão do espaço.",
+        "en": "Chico Chico performs at Circo Voador in Lapa, Rio de Janeiro, on 01/15/2027 at 8:00 PM (Brasília time). The singer-songwriter blends Brazilian song with rock references, as part of the venue's summer programming.",
+        "es": "Concierto de Chico Chico en el Circo Voador, en Lapa, Río de Janeiro, el 15/01/2027 a las 20:00 (hora de Brasilia). El cantautor combina la canción brasileña con referencias del rock, dentro de la programación de verano del espacio."
+      }
     },
     {
       "title": "Ensaios técnicos da Série Ouro — Carnaval 2027",
@@ -24171,7 +24181,12 @@
           "via": "feed",
           "data": "2027-01-01"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "No dia 17 de janeiro de 2027, a partir das 18h, o coletivo Digitaldubs recebe o produtor Mad Professor no Rio de Janeiro para uma noite de dub. O local ainda não foi divulgado; consulte a bilheteria oficial para ingressos.",
+        "en": "On January 17, 2027, from 6 pm, the collective Digitaldubs hosts producer Mad Professor for a dub night in Rio de Janeiro. The venue has not been announced yet; check the official ticket page for tickets.",
+        "es": "El 17 de enero de 2027, desde las 18 h, el colectivo Digitaldubs recibe al productor Mad Professor en Río de Janeiro para una noche de dub. El lugar aún no se ha anunciado; consulte la boletería oficial para las entradas."
+      }
     },
     {
       "title": "Música no Museu: Orquestra Caipirando – Alma Carioca de Violas",
@@ -24784,7 +24799,12 @@
           "data": "2027-01-01"
         }
       ],
-      "capacidade": 5000
+      "capacidade": 5000,
+      "resumo": {
+        "pt": "Edição Summer Reggae na Fundição Progresso (Lapa, Rio de Janeiro), com The Wailers e Pato Banton, de 22 a 23/01/2027, com abertura prevista para as 21h. A passagem dos Wailers integra a Exodus 2027 World Tour.",
+        "en": "Summer Reggae edition at Fundição Progresso (Lapa, Rio de Janeiro) featuring The Wailers and Pato Banton, 22–23 Jan 2027, opening planned for 9 pm. The Wailers' stop is part of the Exodus 2027 World Tour.",
+        "es": "Edición Summer Reggae en Fundición Progresso (Lapa, Río de Janeiro) con The Wailers y Pato Banton, del 22 al 23/01/2027, con apertura prevista para las 21 h. La parada de The Wailers forma parte de la Exodus 2027 World Tour."
+      }
     },
     {
       "title": "Corrida na Quinta da Boa Vista",
@@ -25994,7 +26014,12 @@
           "via": "feed",
           "data": "2026-12-31"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "Encontro semanal do Mundo Lingo no Rio de Janeiro (Botafogo), para socializar e conversar com pessoas locais e estrangeiras de todas as idades. É aberto a todos, inclusive iniciantes, e gratuito; a recepção é das 19h às 22h.",
+        "en": "Weekly Mundo Lingo meetup in Rio de Janeiro (Botafogo) where locals and foreigners of all ages socialise and chat in various languages. Open to all levels and free; reception runs 7–10pm.",
+        "es": "Encuentro semanal de Mundo Lingo en Río de Janeiro (Botafogo) para socializar y conversar con locales y extranjeros de todas las edades. Abierto a todos los niveles y gratuito; la recepción es de 19 a 22 h."
+      }
     },
     {
       "title": "Carnaval 2027 — Desfiles das escolas de samba da Série Ouro",
