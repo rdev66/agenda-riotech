@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "events": [
     {
       "title": "Entrada Oficial para o Estádio do Maracanã",
@@ -2010,6 +2010,38 @@
           "depois": "2026-12-31",
           "fonte": "agendacultural:fim-de-semana",
           "data": "2026-12-31",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2027-01-01T16:00:00-03:00",
+          "fonte": "agendacultural:shows",
+          "data": "2027-01-01",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2027-01-01",
+          "fonte": "agendacultural:shows",
+          "data": "2027-01-01",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2027-01-01T16:00:00-03:00",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2027-01-01",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2027-01-01",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2027-01-01",
           "aplicado": false
         }
       ],
@@ -21692,6 +21724,52 @@
       ]
     },
     {
+      "title": "Fiesta Latina Baila Baila leva reggaeton e ritmos latinos a Copacabana",
+      "start": "2027-01-03T23:00:00-03:00",
+      "end": "2027-01-04T05:00:00-03:00",
+      "time_known": true,
+      "venue": "Substation, Rua Siqueira Campos, 143, loja 22A, Copacabana, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/fiesta-latina-baila-baila-leva-reggaeton-e-ritmos-latinos-a-copacabana",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/1000627620_sp4gye.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Copacabana recebe uma edição da Fiesta Latina Baila Baila na noite de 3 de janeiro de 2027. A festa acontece no Substation e tem uma programação musical dedicada aos ritmos dançantes da América Latina, com início às…"
+      },
+      "tags": [
+        "funk",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Copacabana recebe uma edição da Fiesta Latina Baila Baila na noite de 3 de janeiro de 2027. A festa acontece no Substation e tem uma programação musical dedicada aos ritmos dançantes da América Latina, com início às 23h e encerramento na manhã seguinte. O repertório anunciado reúne reggaeton, dembow, salsa, bachata, cumbia e funk, aproximando estilos que circulam entre o Caribe, a América Latina e as pistas brasileiras. A proposta é voltada ao público que procura uma experiência noturna centrada na dança, com referências musicais de diferentes países. O endereço fica na Rua Siqueira Campos, em Copacabana. A festa é destinada a maiores de 18 anos e possui ingresso próprio. A disponibilidade, as modalidades de acesso e possíveis alterações na programação devem ser consultadas diretamente na página oficial da edição. Serviço Data: 3 a 4 de janeiro de 2027. Horário: 23h às 5h. Classificação: 18 anos. Local: Substation, Rua Siqueira Campos, 143, loja 22A, Copacabana, Rio de Janeiro - RJ Imagem: divulgação oficial. Informações e ingressos: https://shotgun.live/pt-br/events/fiesta-latina-baila-baila-baile-de-reggaeton-03-enero",
+      "categoria": "festas",
+      "bairro": "Copacabana",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2027-01-03-fiesta-latina-baila-baila-leva-reggaeton-e-ritmo",
+      "added": "2027-01-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
+        }
+      ],
+      "resumo": {
+        "pt": "Festa com reggaeton, dembow, salsa, bachata, cumbia e funk no Substation, em Copacabana (Rio de Janeiro), das 23h de 3 de janeiro de 2027 às 5h da manhã seguinte. Voltada a maiores de 18 anos que querem dançar, com ingresso próprio.",
+        "en": "Latin dance party with reggaeton, dembow, salsa, bachata, cumbia and funk at Substation in Copacabana, Rio de Janeiro, from 11 pm on January 3, 2027 to 5 am. Aimed at 18+ dancers; separate ticket required.",
+        "es": "Fiesta de baile latino con reguetón, dembow, salsa, bachata, cumbia y funk en Substation, en Copacabana (Río de Janeiro), desde las 23h del 3 de enero de 2027 hasta las 5h. Para mayores de 18 años; requiere entrada propia."
+      }
+    },
+    {
       "title": "Primeiro encontro de apresentação ",
       "start": "2027-01-05T19:00:00-03:00",
       "end": "2027-01-05T20:30:00-03:00",
@@ -22046,6 +22124,11 @@
           "fonte": "agendacultural:gratuitos",
           "via": "feed",
           "data": "2026-11-29"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
         }
       ],
       "resumo": {
@@ -22091,6 +22174,141 @@
           "fonte": "meetup:clubepoliglotarj",
           "via": "feed",
           "data": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "title": "Inimigos do Rei — Vem Kafka Comigo!",
+      "start": "2027-01-08T20:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Teatro Brigitte Blair, Rua Miguel Lemos, 51, Copacabana, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 160"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/inimigos-do-rei-vem-kafka-comigo",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2021/11/gabriel-rissi-JoJuM-n20zo-unsplash-e1636655168259.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O grupo Inimigos do Rei se apresenta no Teatro Brigitte Blair no dia 8 de janeiro, às 20h. O espetáculo Vem Kafka Comigo! revisita a trajetória da banda brasileira conhecida pela combinação de humor e pop rock, que…"
+      },
+      "tags": [
+        "shows",
+        "rock"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O grupo Inimigos do Rei se apresenta no Teatro Brigitte Blair no dia 8 de janeiro, às 20h. O espetáculo Vem Kafka Comigo! revisita a trajetória da banda brasileira conhecida pela combinação de humor e pop rock, que conquistou público no final da década de 1980. A apresentação em Copacabana oferece uma opção de música ao vivo para as férias de verão. Consulte a bilheteria para informações sobre valores, disponibilidade e condições de acesso. Data: 08/01/2027 Horário: 20:00 (horário de Brasília; consulte a programação) Local: Teatro Brigitte Blair, Rua Miguel Lemos, 51, Copacabana, Rio de Janeiro - RJ Informações e ingressos: https://bileto.sympla.com.br/event/128467 Imagem: Cartaz da Bileto, acessado via Agenda Rio Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Copacabana",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2027-01-08-inimigos-do-rei-vem-kafka-comigo",
+      "added": "2027-01-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
+        }
+      ],
+      "historico": [
+        {
+          "campo": "venue",
+          "antes": "Teatro Brigitte Blair, Rua Miguel Lemos, 51, Copacabana, Rio de Janeiro - RJ",
+          "depois": "Teatro Brigitte Blair, Rua Miguel Lemos, 51 H, Copacabana, Rio de Janeiro - RJ",
+          "fonte": "agendacultural:shows",
+          "data": "2027-01-01",
+          "aplicado": false
+        }
+      ]
+    },
+    {
+      "title": "Bailão da Mart’nália no Circo Voador",
+      "start": "2027-01-08T20:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Circo Voador, Rua dos Arcos, s/n, Lapa, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/bailao-da-martnalia-no-circo-voador",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/martnalia_circovoador_eventim_profilev2.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Mart'nália estreia seu Bailão no Circo Voador, em uma proposta que coloca o samba e a música dançante no centro da apresentação. A cantora carioca desenvolveu uma trajetória ligada à tradição do samba e à diversidade…"
+      },
+      "tags": [
+        "shows",
+        "samba-roda",
+        "medio"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Mart'nália estreia seu Bailão no Circo Voador, em uma proposta que coloca o samba e a música dançante no centro da apresentação. A cantora carioca desenvolveu uma trajetória ligada à tradição do samba e à diversidade da música popular brasileira. A noite na Lapa abre espaço para uma celebração coletiva no início do ano. Consulte os detalhes do evento e os horários na Eventim. Data: 08/01/2027 Horário: 20:00 (horário de Brasília; consulte a programação) Local: Circo Voador, Rua dos Arcos, s/n, Lapa, Rio de Janeiro - RJ Informações e ingressos: https://www.eventim.com.br/event/bailao-da-martnalia-no-circo-voador-circo-voador-22352951/ Imagem: Material de divulgação da Eventim Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2027-01-08-bailao-da-martnalia-no-circo-voador",
+      "added": "2027-01-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
+        }
+      ],
+      "capacidade": 2500
+    },
+    {
+      "title": "Festa na Lapa celebra seis anos de Drivers License, de Olivia Rodrigo",
+      "start": "2027-01-08T23:00:00-03:00",
+      "end": "2027-01-09T05:00:00-03:00",
+      "time_known": true,
+      "venue": "Experience Music, Rua Riachuelo, 20, Lapa, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/festa-na-lapa-celebra-seis-anos-de-drivers-license-de-olivia-rodrigo",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/181377_pgv1tr.png",
+      "organizer": "",
+      "description": {
+        "pt": "A trajetória de Olivia Rodrigo inspira uma noite temática no Experience Music, na Lapa, em 8 de janeiro de 2027. A OR Party comemora os seis anos de Drivers License, música que marcou o início da carreira solo da…"
+      },
+      "tags": [
+        "shows",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A trajetória de Olivia Rodrigo inspira uma noite temática no Experience Music, na Lapa, em 8 de janeiro de 2027. A OR Party comemora os seis anos de Drivers License, música que marcou o início da carreira solo da cantora e se tornou um dos fenômenos do pop daquela década. O encontro foi pensado para fãs que desejam cantar juntos e revisitar diferentes fases da discografia da artista. A programação anunciada inclui karaokê, DJs ÁRIES e Jvictor e uma seleção dedicada também a Sabrina Carpenter. O formato permite aproximar admiradores das duas cantoras em uma mesma pista. A festa é uma homenagem musical, não um show de Olivia Rodrigo ou Sabrina Carpenter. Não há participação presencial das artistas anunciada. O evento começa na sexta-feira à noite e termina na madrugada de sábado. SERVIÇO Data e horário: 08/01/2027, 23h00 até 09/01/2027, 05h00 Local: Experience Music, Rua Riachuelo, 20, Lapa, Rio de Janeiro - RJ Classificação: 18 anos. Ingressos: consulte os valores e a disponibilidade na bilheteria. Bilheteria oficial: https://shotgun.live/pt-br/events/or-party-drivers-license",
+      "categoria": "shows",
+      "bairro": "Lapa",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2027-01-08-festa-na-lapa-celebra-seis-anos-de-drivers-licen",
+      "added": "2027-01-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
         }
       ]
     },
@@ -22225,6 +22443,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-12-12"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
         }
       ],
       "resumo": {
@@ -22232,6 +22455,47 @@
         "en": "Electronic music event at Templo, in Itanhangá (Rio de Janeiro), featuring Bob Moses, Fahlberg and Carol Fávero. The programme runs from afternoon into the early hours, 9–10 January 2027, starting at 13:00 and ending at 01:00.",
         "es": "Evento de música electrónica en Templo, en Itanhangá (Río de Janeiro), con Bob Moses, Fahlberg y Carol Fávero. La programación va de la tarde a la madrugada, del 9 al 10 de enero de 2027, desde las 13:00 hasta la 1:00."
       }
+    },
+    {
+      "title": "Cocada Boat volta à Marina da Glória com festa de música eletrônica a bordo",
+      "start": "2027-01-09T13:00:00-03:00",
+      "end": "2027-01-09T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Axia Marina da Glória, Av. Infante Dom Henrique, s/n, Glória, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/cocada-boat-volta-a-marina-da-gloria-com-festa-de-musica-eletronica-a-bordo",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/09JAN_hgzitj.png",
+      "organizer": "",
+      "description": {
+        "pt": "A segunda edição da temporada de verão 2026/2027 da Cocada Boat está marcada para 9 de janeiro. A proposta da Cocada Music leva a música eletrônica para uma embarcação com saída da Marina da Glória, reunindo o público…"
+      },
+      "tags": [
+        "eletronica",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A segunda edição da temporada de verão 2026/2027 da Cocada Boat está marcada para 9 de janeiro. A proposta da Cocada Music leva a música eletrônica para uma embarcação com saída da Marina da Glória, reunindo o público durante a tarde e o início da noite. House e disco são referências musicais da festa, que combina a experiência de uma pista com o cenário da orla carioca. O formato a bordo diferencia o evento de uma balada convencional e exige atenção especial aos procedimentos de embarque. A programação completa de DJs deve ser consultada nas atualizações da produtora. Como a capacidade da embarcação é limitada, os ingressos são disponibilizados antecipadamente. A organização informa uma janela de realização entre 13h e 20h. Antes de sair de casa, é importante verificar o ponto de encontro, a antecedência solicitada e as condições de acesso descritas na bilheteria. SERVIÇO Data e horário: 09/01/2027, 13h00 até 09/01/2027, 20h00 Local: Axia Marina da Glória, Av. Infante Dom Henrique, s/n, Glória, Rio de Janeiro - RJ Organização: Cocada Music. Ingressos: consulte os valores e a disponibilidade na bilheteria. Bilheteria oficial: https://shotgun.live/pt-br/events/cocada-boat-09-01-2027",
+      "categoria": "festas",
+      "bairro": "Glória",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2027-01-09-cocada-boat-volta-a-marina-da-gloria-com-festa-d",
+      "added": "2027-01-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
+        }
+      ]
     },
     {
       "title": "Vivo Social Clube",
@@ -22320,6 +22584,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-12-12"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
         }
       ],
       "capacidade": 400,
@@ -22367,6 +22636,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-12-12"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
         }
       ],
       "capacidade": 2500
@@ -22410,6 +22684,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-12-12"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
         }
       ],
       "capacidade": 5000,
@@ -22418,6 +22697,48 @@
         "en": "Bloco do Silva show at Fundição Progresso in Rio de Janeiro, a pre-Carnival night revisiting 1990s Brazilian music (axé and MPB). Doors at 9 pm, show scheduled for 11 pm, age rating 18+.",
         "es": "Show de Bloco do Silva en Fundição Progresso, en Río de Janeiro, una noche de pre-Carnaval que revisita la música brasileña de los años 1990 (axé y MPB). Apertura a las 21 h, show previsto a las 23 h, clasificación 18 años."
       }
+    },
+    {
+      "title": "Baile da Hotta reúne funk e afrobeats no Vidigal em janeiro",
+      "start": "2027-01-09T22:00:00-03:00",
+      "end": "2027-01-10T05:00:00-03:00",
+      "time_known": true,
+      "venue": "Visão Vidigal, Rua Major Toja Martinez Filho, 126, Vidigal, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/baile-da-hotta-reune-funk-e-afrobeats-no-vidigal-em-janeiro",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/IMG_0127_rydhrr-scaled.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Vidigal recebe em 9 de janeiro uma edição do Baile da Hotta, com programação voltada à música de pista e ao encontro entre o funk e os afrobeats. A festa acontece no Visão Vidigal, na Zona Sul do Rio, e segue até a…"
+      },
+      "tags": [
+        "shows",
+        "funk",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Vidigal recebe em 9 de janeiro uma edição do Baile da Hotta, com programação voltada à música de pista e ao encontro entre o funk e os afrobeats. A festa acontece no Visão Vidigal, na Zona Sul do Rio, e segue até a madrugada do domingo. A seleção anunciada reúne Afrolai, CrazyJeff, Larinax e Goldie, além de uma participação surpresa indicada na divulgação. O diálogo entre ritmos brasileiros e africanos é um dos elementos que orientam a proposta da noite. Em vez de um concerto convencional, o encontro se organiza em torno dos DJs e da dança. A festa integra a programação de verão da cidade e oferece uma alternativa para quem procura conhecer diferentes vertentes da vida noturna carioca. Os interessados devem acompanhar as atualizações da organização para saber os detalhes de entrada e a ordem das apresentações. SERVIÇO Data e horário: 09/01/2027, 22h00 até 10/01/2027, 05h00 Local: Visão Vidigal, Rua Major Toja Martinez Filho, 126, Vidigal, Rio de Janeiro - RJ Ingressos: consulte os valores e a disponibilidade na bilheteria. Bilheteria oficial: https://shotgun.live/pt-br/events/baile-da-hotta",
+      "categoria": "shows",
+      "bairro": "Vidigal",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2027-01-09-baile-da-hotta-reune-funk-e-afrobeats-no-vidigal",
+      "added": "2027-01-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
+        }
+      ]
     },
     {
       "title": "Barko - Primeiro Mergulho abre 2027 com house na Marina da Glória",
@@ -22515,8 +22836,105 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-12-12"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
+        }
+      ],
+      "resumo": {
+        "pt": "Festival Baile das Antigas, em 10/01/2027 às 15h, na Arena Bangu (estacionamento do Bangu Shopping, Rio de Janeiro), reúne DJs e MCs de bailes funk cariocas, como Pipo's e Super Cash Box, com gastronomia e passinho. Ingressos pela Sympla.",
+        "en": "Festival Baile das Antigas takes place on 10/01/2027 at 3 pm at Arena Bangu (Bangu Shopping parking lot, Rio de Janeiro), celebrating Rio's funk dance parties with DJ and MC performances, food and passinho dance. Tickets via Sympla.",
+        "es": "El Festival Baile das Antigas se realiza el 10/01/2027 a las 15 h en Arena Bangu (estacionamiento del Bangu Shopping, Río de Janeiro), con presentaciones de DJs y MCs de bailes funk cariocas, gastronomía y passinho. Entradas por Sympla."
+      }
+    },
+    {
+      "title": "Casa Monstro anuncia nova data com cinco bandas de música pesada no Rio",
+      "start": "2027-01-10T18:00:00-03:00",
+      "end": "2027-01-11T00:00:00-03:00",
+      "time_known": true,
+      "venue": "Garage Grindhouse, Rua Ceará, 154, Praça da Bandeira, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "R$ 15 antecipado e R$ 25 na portaria, conforme cartaz atualizado. Ingressos: consulte os valores e a disponibilidade na"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/casa-monstro-anuncia-nova-data-com-cinco-bandas-de-musica-pesada-no-rio",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/FLYER_NOVA_DATA_ryavsk.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O circuito independente de música pesada do Rio de Janeiro ganha uma programação especial no dia 10 de janeiro, quando o coletivo Gatos Não Sonham realiza a Casa Monstro no Garage Grindhouse, na Praça da Bandeira. A…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O circuito independente de música pesada do Rio de Janeiro ganha uma programação especial no dia 10 de janeiro, quando o coletivo Gatos Não Sonham realiza a Casa Monstro no Garage Grindhouse, na Praça da Bandeira. A nova data consta no cartaz atualizado do evento. Spell Garden, The Death of a Hero, BlackOut HC, Goatlord e Flesh to the Worms compõem o encontro. A reunião de cinco bandas oferece ao público a possibilidade de conhecer diferentes vertentes do som pesado em uma única noite, em um espaço associado à cena alternativa da cidade. A abertura da casa está prevista para as 18h. O cartaz anuncia ingressos antecipados por R$ 15 e entrada na portaria por R$ 25, sujeita à disponibilidade. Como a apresentação foi remarcada, quem adquiriu ingressos anteriormente deve consultar as orientações do organizador. SERVIÇO Data e horário: 10/01/2027, 18h00 até 11/01/2027, 00h00 Local: Garage Grindhouse, Rua Ceará, 154, Praça da Bandeira, Rio de Janeiro - RJ Ingressos: R$ 15 antecipado e R$ 25 na portaria, conforme cartaz atualizado. Ingressos: consulte os valores e a disponibilidade na bilheteria. Bilheteria oficial: https://shotgun.live/pt-br/events/casa-monstro",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "categoria": "shows",
+      "id": "2027-01-10-casa-monstro-anuncia-nova-data-com-cinco-bandas-",
+      "added": "2027-01-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
         }
       ]
+    },
+    {
+      "title": "Cordão do Boitatá prepara Carnaval 2027 com três ensaios no Circo Voador",
+      "start": "2027-01-11T19:00:00-03:00",
+      "end": "2027-01-11T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Circo Voador, Rua dos Arcos, s/n, Lapa, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/cordao-do-boitata-prepara-carnaval-2027-com-tres-ensaios-no-circo-voador",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/ensaiosprecarnavalesco_circovoador_eventim_profile.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Cordão do Boitatá volta ao Circo Voador em janeiro para três encontros de preparação para o Carnaval de 2027. As sessões acontecem nos dias 11, 18 e 25, sempre às 19h, e aproximam o público do trabalho musical…"
+      },
+      "tags": [
+        "shows",
+        "festa-popular",
+        "medio"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Cordão do Boitatá volta ao Circo Voador em janeiro para três encontros de preparação para o Carnaval de 2027. As sessões acontecem nos dias 11, 18 e 25, sempre às 19h, e aproximam o público do trabalho musical desenvolvido antes da folia nas ruas do Rio. Os ensaios pré-carnavalescos são parte importante da vida cultural carioca. Eles permitem que músicos e foliões compartilhem o repertório e a construção coletiva da festa antes dos desfiles. No caso do Boitatá, o encontro remete à tradição dos blocos de rua que valorizam a música brasileira e a ocupação cultural dos espaços públicos. A programação na Lapa oferece três oportunidades de acompanhar o grupo ao longo do mês. Cada data corresponde a uma sessão independente, com ingressos sujeitos à disponibilidade da bilheteria. Não há programação diária entre as apresentações. Serviço Datas: 11, 18 e 25 de janeiro de 2027. Horário: 19h em cada sessão. Local: Circo Voador, Rua dos Arcos, s/n, Lapa, Rio de Janeiro - RJ Imagem: divulgação oficial. Informações e ingressos: https://www.eventim.com.br/artist/circo-voador/ensaios-pre-carnavalescos-do-cordao-do-boitata-4303533/",
+      "categoria": "shows",
+      "bairro": "Lapa",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2027-01-11-cordao-do-boitata-prepara-carnaval-2027-com-tres",
+      "added": "2027-01-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
+        }
+      ],
+      "capacidade": 2500,
+      "resumo": {
+        "pt": "O Cordão do Boitatá faz três ensaios pré-carnavalescos no Circo Voador, na Lapa, Rio de Janeiro, nos dias 11, 18 e 25 de janeiro de 2027, às 19h. Cada sessão é independente e os ingressos dependem da disponibilidade da bilheteria.",
+        "en": "Cordão do Boitatá holds three pre-Carnival rehearsals at Circo Voador in Lapa, Rio de Janeiro, on January 11, 18 and 25, 2027, at 7pm. Each session is independent, and tickets depend on box office availability.",
+        "es": "Cordão do Boitatá realiza tres ensayos preCarnaval en el Circo Voador, en Lapa, Río de Janeiro, los días 11, 18 y 25 de enero de 2027, a las 19h. Cada sesión es independiente y las entradas dependen de la disponibilidad de taquilla."
+      }
     },
     {
       "title": "Mundo Lingo Botafogo/Humaitá",
@@ -22611,6 +23029,49 @@
       "urls": [
         "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/317937715"
       ]
+    },
+    {
+      "title": "CasaBloco — Samba Pra Ti",
+      "start": "2027-01-14T16:00:00-03:00",
+      "end": "2027-01-15T01:00:00-03:00",
+      "time_known": true,
+      "venue": "Jockey Club Brasileiro, Praça Santos Dumont, 31, Gávea, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/casabloco-samba-pra-ti",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/CasaBloco___Shotgun_-_SAMBA_PRA_TI_cdth8k.png",
+      "organizer": "",
+      "description": {
+        "pt": "A programação do CasaBloco no Jockey Club Brasileiro começa com Samba Pra Ti. A edição reúne Diogo Nogueira, Moacyr Luz e Samba do Trabalhador, Cacique de Ramos, DJ JP e Cris Panttoja. O encontro destaca a diversidade…"
+      },
+      "tags": [
+        "samba-roda",
+        "festa-popular",
+        "grande"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A programação do CasaBloco no Jockey Club Brasileiro começa com Samba Pra Ti. A edição reúne Diogo Nogueira, Moacyr Luz e Samba do Trabalhador, Cacique de Ramos, DJ JP e Cris Panttoja. O encontro destaca a diversidade do samba carioca e suas relações com a cultura de Carnaval. A programação anunciada vai das 16h à 1h do dia seguinte. Consulte a bilheteria oficial para os setores e os horários das atrações. Data: 14/01/2027 a 15/01/2027 Horário: 16:00 (horário de Brasília; consulte a programação) Local: Jockey Club Brasileiro, Praça Santos Dumont, 31, Gávea, Rio de Janeiro - RJ Informações e ingressos: https://shotgun.live/pt-br/festivals/casa-bloco-samba-pra-ti Imagem: Cartaz oficial publicado na Shotgun Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Gávea",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2027-01-14-casabloco-samba-pra-ti",
+      "added": "2027-01-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
+        }
+      ],
+      "capacidade": 7000
     },
     {
       "title": "Rio Speaks English",
@@ -22864,6 +23325,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-12-13"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
         }
       ],
       "capacidade": 7000
@@ -22907,6 +23373,49 @@
           "data": "2026-12-13"
         }
       ]
+    },
+    {
+      "title": "System of a Down e Faith No More — One Night Only",
+      "start": "2027-01-15T16:00:00-03:00",
+      "end": "2027-01-15T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Estádio Maracanã, Avenida Presidente Castelo Branco, Portão 3, Maracanã, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "A partir de R$ 272,50"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/system-of-a-down-e-faith-no-more-one-night-only",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/SOAD_PacoteEventim_536x678.png",
+      "organizer": "",
+      "description": {
+        "pt": "System of a Down e Faith No More dividem a programação de uma apresentação especial no Maracanã em janeiro. Produzido pela 30e e apresentado pelo Itaú Live, One Night Only reúne duas referências internacionais do rock…"
+      },
+      "tags": [
+        "shows",
+        "rock",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "System of a Down e Faith No More dividem a programação de uma apresentação especial no Maracanã em janeiro. Produzido pela 30e e apresentado pelo Itaú Live, One Night Only reúne duas referências internacionais do rock alternativo e da música pesada. A produção anunciou a data como a única apresentação conjunta na América do Sul. Para o Faith No More, o encontro representa o retorno aos palcos após um longo intervalo. A abertura dos portões está prevista para as 16h; os horários dos shows ainda serão divulgados. Consulte a disponibilidade por setor e as condições de acesso antes de comprar. Data: 15/01/2027 Horário: 16:00 (horário de Brasília; consulte a programação) Local: Estádio Maracanã, Avenida Presidente Castelo Branco, Portão 3, Maracanã, Rio de Janeiro - RJ Ingressos: A partir de R$ 272,50 (meia) e R$ 545 (inteira), conforme disponibilidade Organização: 30e Informações e ingressos: https://www.eventim.com.br/event/system-of-a-down-e-faith-no-more-estadio-maracana-22023211/ Imagem: Cartaz oficial publicado pela Eventim Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Maracanã",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2027-01-15-system-of-a-down-e-faith-no-more-one-night-only",
+      "added": "2027-01-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
+        }
+      ],
+      "capacidade": 78000
     },
     {
       "title": "System of a Down + Faith No More no Maracanã",
@@ -22959,6 +23468,49 @@
       }
     },
     {
+      "title": "Chico Chico no Circo Voador",
+      "start": "2027-01-15T20:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Circo Voador, Rua dos Arcos, s/n, Lapa, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/chico-chico-no-circo-voador-2",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/chicochico_circovoador_eventim_profile.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Chico Chico se apresenta no Circo Voador em janeiro. Cantor e compositor, o artista transita entre a canção brasileira e referências do rock, com uma produção autoral que vem ocupando diferentes palcos do país. O show…"
+      },
+      "tags": [
+        "shows",
+        "rock",
+        "medio"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Chico Chico se apresenta no Circo Voador em janeiro. Cantor e compositor, o artista transita entre a canção brasileira e referências do rock, com uma produção autoral que vem ocupando diferentes palcos do país. O show na Lapa integra a programação de verão do espaço. A bilheteria oficial disponibiliza os ingressos e as informações atualizadas de acesso e horários. Data: 15/01/2027 Horário: 20:00 (horário de Brasília; consulte a programação) Local: Circo Voador, Rua dos Arcos, s/n, Lapa, Rio de Janeiro - RJ Informações e ingressos: https://www.eventim.com.br/event/chico-chico-no-circo-voador-circo-voador-22028388/ Imagem: Material de divulgação da Eventim Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Lapa",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2027-01-15-chico-chico-no-circo-voador",
+      "added": "2027-01-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
+        }
+      ],
+      "capacidade": 2500
+    },
+    {
       "title": "Ensaios técnicos da Série Ouro — Carnaval 2027",
       "start": "2027-01-15T21:00:00-03:00",
       "end": "2027-01-17T23:59:00-03:00",
@@ -23001,9 +23553,55 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-12-13"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
         }
       ],
       "capacidade": 70000
+    },
+    {
+      "title": "Fãs de Taylor Swift celebram cinco anos da TS Party BR com noite dedicada à Eras Tour",
+      "start": "2027-01-15T23:00:00-03:00",
+      "end": "2027-01-16T05:00:00-03:00",
+      "time_known": true,
+      "venue": "Mansão L&D, Rua André Cavalcanti, 58, Centro, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/fas-de-taylor-swift-celebram-cinco-anos-da-ts-party-br-com-noite-dedicada-a-eras-tour",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/BANNER_1_capinh.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A Mansão L&D, no Centro do Rio de Janeiro, recebe em 15 de janeiro uma festa dedicada ao universo musical de Taylor Swift. A edição comemora cinco anos da TS Party BR e tem como referência a Eras Tour, turnê que reuniu…"
+      },
+      "tags": [
+        "shows",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Mansão L&D, no Centro do Rio de Janeiro, recebe em 15 de janeiro uma festa dedicada ao universo musical de Taylor Swift. A edição comemora cinco anos da TS Party BR e tem como referência a Eras Tour, turnê que reuniu diferentes momentos da discografia da cantora em um mesmo espetáculo. A proposta é reproduzir na pista a experiência de acompanhar as canções da turnê, com DJs utilizando gravações ao vivo e uma seleção que percorre o repertório apresentado nos concertos. A noite se dirige especialmente aos fãs que desejam compartilhar a memória dos shows e cantar as músicas em grupo. Trata-se de uma festa temática organizada para a comunidade de admiradores, e não de uma apresentação da própria Taylor Swift. O evento está previsto para começar às 23h e seguir até as 5h de sábado. SERVIÇO Data e horário: 15/01/2027, 23h00 até 16/01/2027, 05h00 Local: Mansão L&D, Rua André Cavalcanti, 58, Centro, Rio de Janeiro - RJ Ingressos: consulte os valores e a disponibilidade na bilheteria. Bilheteria oficial: https://shotgun.live/pt-br/events/rj-taylor-s-version-the-eras-tour-niver-ts-party-br",
+      "categoria": "shows",
+      "bairro": "Centro",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2027-01-15-fas-de-taylor-swift-celebram-cinco-anos-da-ts-pa",
+      "added": "2027-01-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
+        }
+      ]
     },
     {
       "title": "Corrida na Quinta da Boa Vista",
@@ -23144,6 +23742,51 @@
       ]
     },
     {
+      "title": "“me Live e Joyce Muniz integram programação eletrônica do Templo em janeiro",
+      "start": "2027-01-16T13:00:00-03:00",
+      "end": "2027-01-17T01:00:00-03:00",
+      "time_known": true,
+      "venue": "Templo, Estrada das Furnas, Itanhangá, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/me-live-e-joyce-muniz-integram-programacao-eletronica-do-templo-em-janeiro",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/templo_1601_shotgun_2_bnh4ob.png",
+      "organizer": "",
+      "description": {
+        "pt": "O Templo recebe \"me Live e Joyce Muniz em 16 de janeiro de 2027, em uma edição dedicada à música eletrônica no Itanhangá. A programação começa no início da tarde e segue até a madrugada, em um formato que reúne…"
+      },
+      "tags": [
+        "eletronica"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Templo recebe \"me Live e Joyce Muniz em 16 de janeiro de 2027, em uma edição dedicada à música eletrônica no Itanhangá. A programação começa no início da tarde e segue até a madrugada, em um formato que reúne apresentações ao longo de várias horas. O projeto \"me é associado ao circuito internacional de música eletrônica e às sonoridades que cruzam house e techno. A presença de uma apresentação no formato live diferencia a proposta de uma noite composta exclusivamente por sets de DJs. Joyce Muniz também está anunciada no cartaz oficial, acrescentando outra perspectiva à programação. O encontro integra o calendário de verão do Templo, com horários que permitem acompanhar a transição da tarde para a noite. A bilheteria disponibiliza as condições de acesso e as modalidades de ingresso. O público deve consultar as atualizações sobre a ordem e os horários das atrações. Serviço Data: 16 a 17 de janeiro de 2027. Horário: 13h à 1h do dia seguinte. Local: Templo, Estrada das Furnas, Itanhangá, Rio de Janeiro - RJ Imagem: divulgação oficial. Informações e ingressos: https://shotgun.live/pt-br/events/templo-ame-live",
+      "categoria": "festas",
+      "bairro": "Itanhangá",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2027-01-16-me-live-e-joyce-muniz-integram-programacao-eletr",
+      "added": "2027-01-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
+        }
+      ],
+      "resumo": {
+        "pt": "Evento de música eletrônica no Templo, no Itanhangá (Rio de Janeiro), com apresentação ao vivo de \"me Live e Joyce Muniz. A programação vai das 13h à 1h, nos dias 16 e 17 de janeiro de 2027.",
+        "en": "Electronic music event at Templo, in Itanhangá (Rio de Janeiro), featuring a live performance by \"me Live and Joyce Muniz. The programme runs from 1pm to 1am, on 16 and 17 January 2027.",
+        "es": "Evento de música electrónica en Templo, en Itanhangá (Río de Janeiro), con una actuación en vivo de \"me Live y Joyce Muniz. La programación va de 13h a 1h, los días 16 y 17 de enero de 2027."
+      }
+    },
+    {
       "title": "CasaBloco — Noite dos Tambores",
       "start": "2027-01-16T15:00:00-03:00",
       "end": "2027-01-16T20:00:00-03:00",
@@ -23181,6 +23824,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-12-13"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
         }
       ],
       "capacidade": 7000
@@ -23223,6 +23871,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-12-13"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
         }
       ],
       "capacidade": 78000,
@@ -23278,6 +23931,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-12-13"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
         }
       ],
       "id": "2027-01-16-sorriso-eu-gosto-no-pagode-rj",
@@ -23303,6 +23961,22 @@
           "depois": "Riocentro, Avenida Salvador Allende, 6555, Barra da Tijuca, Rio de Janeiro - RJ",
           "fonte": "agendacultural:fim-de-semana",
           "data": "2026-12-13",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2027-01-16T20:00:00-03:00",
+          "depois": "2027-01-16T15:00:00-03:00",
+          "fonte": "agendacultural:shows",
+          "data": "2027-01-01",
+          "aplicado": false
+        },
+        {
+          "campo": "venue",
+          "antes": "Riocentro",
+          "depois": "Riocentro, Avenida Salvador Allende, 6555, Barra da Tijuca, Rio de Janeiro - RJ",
+          "fonte": "agendacultural:shows",
+          "data": "2027-01-01",
           "aplicado": false
         }
       ]
@@ -23346,6 +24020,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-12-13"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
         }
       ],
       "capacidade": 4000,
@@ -23394,6 +24073,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-12-13"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
         }
       ],
       "capacidade": 5000,
@@ -23448,6 +24132,45 @@
       ],
       "urls": [
         "https://agendaculturalriodejaneiro.com/events/woof-week-rio-2027-transforms-the-city-into-an-international-lgbt-destination"
+      ]
+    },
+    {
+      "title": "Mad Professor se reúne com Digitaldubs para noite de dub no Rio de Janeiro",
+      "start": "2027-01-17T18:00:00-03:00",
+      "end": "2027-01-17T23:59:00-03:00",
+      "time_known": true,
+      "venue": "Rio de Janeiro - RJ (local a divulgar)",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/mad-professor-se-reune-com-digitaldubs-para-noite-de-dub-no-rio-de-janeiro",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/MADDD2027-1_banner_2_g0i8kv.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Rio de Janeiro recebe em 17 de janeiro um encontro entre o coletivo Digitaldubs e Mad Professor, referência internacional na produção de dub. O evento aproxima o trabalho desenvolvido pela cena brasileira de sound…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Rio de Janeiro recebe em 17 de janeiro um encontro entre o coletivo Digitaldubs e Mad Professor, referência internacional na produção de dub. O evento aproxima o trabalho desenvolvido pela cena brasileira de sound systems da tradição de experimentação sonora que marca a carreira do produtor. O dub surgiu a partir de experiências de estúdio com gravações jamaicanas, explorando baixos, ecos, reverberações e a reconstrução de faixas. Mad Professor é um dos nomes associados à expansão dessa linguagem para além do reggae, enquanto o Digitaldubs atua na difusão da cultura dos sistemas de som no Brasil. A programação está anunciada para o período entre 18h e o fim da noite. O endereço definitivo não foi divulgado na página de venda. Os interessados devem acompanhar o comunicado da produção antes de se deslocar para a apresentação. SERVIÇO Data e horário: 17/01/2027, 18h00 até 17/01/2027, 23h59 Local: Rio de Janeiro - RJ (local a divulgar) Ingressos: consulte os valores e a disponibilidade na bilheteria. Bilheteria oficial: https://shotgun.live/pt-br/events/digitaldubs-madprofessor",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "categoria": "shows",
+      "id": "2027-01-17-mad-professor-se-reune-com-digitaldubs-para-noit",
+      "added": "2027-01-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
+        }
       ]
     },
     {
@@ -23620,6 +24343,179 @@
       },
       "urls": [
         "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/318022912"
+      ]
+    },
+    {
+      "title": "Juliana Linhares grava registro audiovisual de Até Cansar o Cansaço no Circo Voador",
+      "start": "2027-01-19T20:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Circo Voador, Rua dos Arcos, s/n, Lapa, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "Primeiro lote anunciado: R$ 50 (meia) e R$ 100 (inteira), sujeito à disponibilidade. Imagem: divulgação oficial. Informações e ingressos:"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/juliana-linhares-grava-registro-audiovisual-de-ate-cansar-o-cansaco-no-circo-voador",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/julianalinhares_circovoador_eventim_profile.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Juliana Linhares escolheu o Circo Voador para a gravação audiovisual do projeto Até Cansar o Cansaço, em 19 de janeiro de 2027. A cantora potiguar leva à Lapa um repertório que amplia sua pesquisa sobre a música…"
+      },
+      "tags": [
+        "shows",
+        "medio"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Juliana Linhares escolheu o Circo Voador para a gravação audiovisual do projeto Até Cansar o Cansaço, em 19 de janeiro de 2027. A cantora potiguar leva à Lapa um repertório que amplia sua pesquisa sobre a música brasileira e seus vínculos com diferentes tradições de língua portuguesa. O álbum que dá nome ao espetáculo recebeu indicação ao Grammy Latino e representa uma etapa da carreira solo da artista. A gravação ao vivo transforma a apresentação em um registro de seu trabalho de palco, com a participação do público em uma noite concebida para documentar o projeto. A programação anuncia convidados especiais, cujos nomes devem ser acompanhados nos canais oficiais, e discotecagem de Marcello Callado. A apresentação permite conhecer o repertório recente de Juliana e sua abordagem interpretativa, que articula referências regionais e experiências contemporâneas da canção popular. Serviço Data: 19 de janeiro de 2027. Abertura: 20h. Classificação: 18 anos; maiores de 14 acompanhados conforme regras oficiais. Local: Circo Voador, Rua dos Arcos, s/n, Lapa, Rio de Janeiro - RJ Ingressos: Primeiro lote anunciado: R$ 50 (meia) e R$ 100 (inteira), sujeito à disponibilidade. Imagem: divulgação oficial. Informações e ingressos: https://www.eventim.com.br/event/juliana-linhares-no-circo-voador-circo-voador-22198232/",
+      "categoria": "shows",
+      "bairro": "Lapa",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2027-01-19-juliana-linhares-grava-registro-audiovisual-de-a",
+      "added": "2027-01-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
+        }
+      ],
+      "capacidade": 2500
+    },
+    {
+      "title": "Suel — De Volta para 2002 na Arena Bangu",
+      "start": "2027-01-20T17:00:00-03:00",
+      "end": "2027-01-20T23:59:00-03:00",
+      "time_known": true,
+      "venue": "Arena Bangu, estacionamento do Bangu Shopping, Rua Fonseca, 240, Bangu, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "pago",
+        "text": "Primeiro lote de pista: R$ 30 (meia ou solidária) e R$ 60 (inteira) Organização: Beto Ventura Produções Artísticas Informações e ingressos:"
+      },
+      "registration": "ingresso",
+      "url": "https://agendaculturalriodejaneiro.com/events/suel-de-volta-para-2002-na-arena-bangu",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2021/11/gabriel-rissi-JoJuM-n20zo-unsplash-e1636655168259.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O feriado de São Sebastião terá uma programação especial de pagode na Arena Bangu. Suel apresenta o projeto De Volta para 2002, dedicado à memória musical do início dos anos 2000, com DJs completando a festa. A…"
+      },
+      "tags": [
+        "pagode",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O feriado de São Sebastião terá uma programação especial de pagode na Arena Bangu. Suel apresenta o projeto De Volta para 2002, dedicado à memória musical do início dos anos 2000, com DJs completando a festa. A abertura dos portões está marcada para as 17h. O evento oferece setores de pista, pista VIP, mesas e camarotes, além de uma modalidade de ingresso solidário mediante doação de um quilo de alimento não perecível. Os preços variam conforme o setor e o lote. Data: 20/01/2027 Horário: 17:00 (horário de Brasília; consulte a programação) Local: Arena Bangu, estacionamento do Bangu Shopping, Rua Fonseca, 240, Bangu, Rio de Janeiro - RJ Ingressos: Primeiro lote de pista: R$ 30 (meia ou solidária) e R$ 60 (inteira) Organização: Beto Ventura Produções Artísticas Informações e ingressos: https://www.sympla.com.br/evento/suel-de-volta-para-2002-20jan-qua-feriado-arena-bangu-bangu-shopping/3657258 Imagem: Cartaz da Sympla, acessado via Agenda Rio Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "festas",
+      "bairro": "Bangu",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2027-01-20-suel-de-volta-para-2002-na-arena-bangu",
+      "added": "2027-01-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "title": "Leandro Sapucahy revisita clássicos do samba no feriado de São Sebastião",
+      "start": "2027-01-20T19:30:00-03:00",
+      "end": "2027-01-20T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Teatro Rival Petrobras",
+      "address": "Rua Álvaro Alvim ,33 - Subsolo, Rio de Janeiro - Rio de Janeiro",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/leandro-sapucahy-revisita-classicos-do-samba-no-feriado-de-sao-sebastiao",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/pos-1-20-27-Leandro-Sapucahy-ROUANET-IG-576x720.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "Leandro Sapucahy ocupa o Teatro Rival Petrobras no dia de São Sebastião com Um Samba que Nem Antigamente. A apresentação reúne músicas dos três volumes do projeto, cujo terceiro trabalho foi lançado em novembro de…"
+      },
+      "tags": [
+        "shows",
+        "samba-roda",
+        "festival-musica",
+        "intimo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Leandro Sapucahy ocupa o Teatro Rival Petrobras no dia de São Sebastião com Um Samba que Nem Antigamente. A apresentação reúne músicas dos três volumes do projeto, cujo terceiro trabalho foi lançado em novembro de 2026. A seleção anunciada passa por Disritmia, Coisa de Pele e Espelho, entre outras composições que integram a memória afetiva do samba brasileiro. O show faz parte da programação do Festival Diversidade. SERVIÇO Data: 20/01/2027 Horário: 19h30 (horário de Brasília) Local: Teatro Rival Petrobras Endereço: Rua Álvaro Alvim, 33, subsolo, Cinelândia, Centro, Rio de Janeiro - RJ Classificação indicativa: 18 anos. Informações e ingressos: https://bileto.sympla.com.br/event/131327 Imagem: Divulgação oficial / Teatro Rival Petrobras",
+      "categoria": "shows",
+      "bairro": "Cinelândia",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2027-01-20-leandro-sapucahy-revisita-classicos-do-samba-no-",
+      "added": "2027-01-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
+        }
+      ],
+      "capacidade": 400,
+      "resumo": {
+        "pt": "Show de Leandro Sapucahy com releitura de clássicos do samba, \"Um Samba que Nem Antigamente\", no Teatro Rival Petrobras, no Rio de Janeiro, em 20/01/2027, às 19h30. Faz parte do Festival Diversidade; classificação indicativa de 18 anos.",
+        "en": "Leandro Sapucahy performs \"Um Samba que Nem Antigamente\" at Teatro Rival Petrobras in Rio de Janeiro on January 20, 2027, at 7:30 PM, revisiting classic samba songs. Part of the Festival Diversidade; rated 18+.",
+        "es": "Leandro Sapucahy presenta \"Um Samba que Nem Antigamente\" en el Teatro Rival Petrobras de Río de Janeiro el 20 de enero de 2027, a las 19:30, con clásicos del samba. Parte del Festival Diversidade; clasificación de 18 años."
+      }
+    },
+    {
+      "title": "Iron Maiden Symphonic — The Beast Experience",
+      "start": "2027-01-20T20:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Teatro Multiplan, Avenida das Américas, 3900, piso SS1, Barra da Tijuca, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/iron-maiden-symphonic-the-beast-experience",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2021/11/gabriel-rissi-JoJuM-n20zo-unsplash-e1636655168259.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Teatro Multiplan recebe The Beast Experience, tributo sinfônico ao Iron Maiden. A proposta aproxima a sonoridade do heavy metal de arranjos de caráter orquestral, revisitando a obra da banda britânica em uma…"
+      },
+      "tags": [
+        "shows",
+        "rock"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Teatro Multiplan recebe The Beast Experience, tributo sinfônico ao Iron Maiden. A proposta aproxima a sonoridade do heavy metal de arranjos de caráter orquestral, revisitando a obra da banda britânica em uma apresentação de homenagem. O espetáculo está anunciado para as 20h no feriado de 20 de janeiro. Não se trata de um show da formação original do Iron Maiden. Os ingressos são comercializados pela Bileto/Sympla. Data: 20/01/2027 Horário: 20:00 (horário de Brasília; consulte a programação) Local: Teatro Multiplan, Avenida das Américas, 3900, piso SS1, Barra da Tijuca, Rio de Janeiro - RJ Informações e ingressos: https://bileto.sympla.com.br/event/128287 Imagem: Cartaz da Bileto, acessado via Agenda Rio Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Barra da Tijuca",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2027-01-20-iron-maiden-symphonic-the-beast-experience",
+      "added": "2027-01-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
+        }
       ]
     },
     {
@@ -23807,6 +24703,135 @@
       "capacidade": 2500
     },
     {
+      "title": "Simone no Circo Voador — janeiro de 2027",
+      "start": "2027-01-22T20:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Circo Voador, Rua dos Arcos, s/n, Lapa, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/simone-no-circo-voador-janeiro-de-2027",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/SIMONENOCIRCOVOADOR-CIRCOVOADOR-EVENTIM-PROFILE.png",
+      "organizer": "",
+      "description": {
+        "pt": "Simone volta ao Circo Voador em janeiro de 2027. A intérprete ocupa um lugar de destaque na música popular brasileira, com uma carreira marcada pela interpretação de compositores de diferentes gerações. O encontro na…"
+      },
+      "tags": [
+        "shows",
+        "medio"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Simone volta ao Circo Voador em janeiro de 2027. A intérprete ocupa um lugar de destaque na música popular brasileira, com uma carreira marcada pela interpretação de compositores de diferentes gerações. O encontro na Lapa integra a programação de verão da casa e oferece uma nova oportunidade de acompanhar a cantora ao vivo. O horário informado é o da bilheteria; consulte detalhes da apresentação e disponibilidade de ingressos. Data: 22/01/2027 Horário: 20:00 (horário de Brasília; consulte a programação) Local: Circo Voador, Rua dos Arcos, s/n, Lapa, Rio de Janeiro - RJ Informações e ingressos: https://www.eventim.com.br/event/simone-no-circo-voador-circo-voador-22136001/ Imagem: Material de divulgação da Eventim Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Lapa",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2027-01-22-simone-no-circo-voador-janeiro-de-2027",
+      "added": "2027-01-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
+        }
+      ],
+      "capacidade": 2500
+    },
+    {
+      "title": "The Wailers e Pato Banton — Summer Reggae",
+      "start": "2027-01-22T21:00:00-03:00",
+      "end": "2027-01-23T02:00:00-03:00",
+      "time_known": true,
+      "venue": "Fundição Progresso, Rua dos Arcos, 24, Lapa, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/the-wailers-e-pato-banton-summer-reggae",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/WhatsApp_Image_2026-11-12_at_09.36.45_bh0z2u.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A Fundição Progresso recebe The Wailers e Pato Banton em uma edição de Summer Reggae. A passagem dos Wailers integra a Exodus 2027 World Tour, associada ao legado de uma das obras mais conhecidas da história do reggae.…"
+      },
+      "tags": [
+        "shows",
+        "grande"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A Fundição Progresso recebe The Wailers e Pato Banton em uma edição de Summer Reggae. A passagem dos Wailers integra a Exodus 2027 World Tour, associada ao legado de uma das obras mais conhecidas da história do reggae. Pato Banton completa a programação internacional na Lapa. A abertura está prevista para as 21h e o encerramento para as 2h do dia seguinte. Data: 22/01/2027 a 23/01/2027 Horário: 21:00 (horário de Brasília; consulte a programação) Local: Fundição Progresso, Rua dos Arcos, 24, Lapa, Rio de Janeiro - RJ Informações e ingressos: https://shotgun.live/pt-br/events/thewailers-na-fundicao Imagem: Cartaz oficial publicado na Shotgun Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "bairro": "Lapa",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "categoria": "shows",
+      "id": "2027-01-22-the-wailers-e-pato-banton-summer-reggae",
+      "added": "2027-01-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
+        }
+      ],
+      "capacidade": 5000
+    },
+    {
+      "title": "Corrida na Quinta da Boa Vista",
+      "start": "2027-01-23T08:30:00-03:00",
+      "end": "2027-01-23T09:30:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/lwvbbpykccbfc",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Meetup de Corrida Rio de Janeiro vamos correr na quinta da boa vista. costumo sempre correr por lá nos fins de semanas. o local eh bem movimentado e com policiais no parque, nunca tendo visto nada anormal. o lugar eh…"
+      },
+      "tags": [
+        "corrida"
+      ],
+      "status": "confirmado",
+      "categoria": "ao-ar-livre",
+      "bairro": "Maracanã",
+      "descricao_completa": "Meetup de Corrida Rio de Janeiro\nvamos correr na quinta da boa vista. costumo sempre correr por lá nos fins de semanas. o local eh bem movimentado e com policiais no parque, nunca tendo visto nada anormal. o lugar eh super agradável para correr, bem arborizado e com variações interessantes de inclinação do terreno. Corrida de 7 km por 2 cartões postais da cidade (Quinta da Boa Vista e Maracanã)",
+      "source": "Meetup · Corrida Rio de Janeiro",
+      "fonte": "meetup:meetup-de-corrida-rio-de-janeiro",
+      "via": "feed",
+      "id": "2027-01-23-corrida-na-quinta-da-boa-vista",
+      "added": "2027-01-01",
+      "vistos": [
+        {
+          "fonte": "meetup:meetup-de-corrida-rio-de-janeiro",
+          "via": "feed",
+          "data": "2027-01-01"
+        }
+      ],
+      "resumo": {
+        "pt": "Corrida de 7 km na Quinta da Boa Vista, no Rio de Janeiro, organizada pelo Meetup de Corrida Rio de Janeiro. O percurso é arborizado, tem variações de inclinação e passa também pelo Maracanã.",
+        "en": "A 7 km run in Quinta da Boa Vista, Rio de Janeiro, organized by the Meetup de Corrida Rio de Janeiro. The route is tree-lined, has varied slopes and also passes by the Maracanã.",
+        "es": "Carrera de 7 km en la Quinta da Boa Vista, Río de Janeiro, organizada por el Meetup de Corrida Rio de Janeiro. El recorrido tiene mucha arboleda, pendientes variadas y pasa también por el Maracanã."
+      }
+    },
+    {
       "title": "Rio Speaks English",
       "start": "2027-01-23T10:30:00-03:00",
       "end": "2027-01-23T12:00:00-03:00",
@@ -23892,6 +24917,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-12-13"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
         }
       ]
     },
@@ -23984,6 +25014,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-12-13"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
         }
       ],
       "capacidade": 70000
@@ -24068,6 +25103,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-12-13"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
         }
       ],
       "capacidade": 1500
@@ -24111,6 +25151,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-12-19"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
         }
       ],
       "capacidade": 2500,
@@ -24159,6 +25204,11 @@
           "fonte": "agendacultural:fim-de-semana",
           "via": "feed",
           "data": "2026-12-19"
+        },
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
         }
       ],
       "capacidade": 5000,
@@ -24227,6 +25277,87 @@
         "es": "Covinh4, rapero y trapero de Santarém (PA), se presenta en vivo en el Circo Voador, en Lapa, Río de Janeiro, el sábado 23 de enero de 2027, a las 21:30. Para fans del rap y trap brasileño; entradas en el enlace del evento."
       },
       "capacidade": 2500
+    },
+    {
+      "title": "T0K4 abre a temporada de pré-Carnaval com festa de techno e funk no Rio",
+      "start": "2027-01-23T22:00:00-03:00",
+      "end": "2027-01-24T08:00:00-03:00",
+      "time_known": true,
+      "venue": "Rio de Janeiro - RJ (local a divulgar)",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/t0k4-abre-a-temporada-de-pre-carnaval-com-festa-de-techno-e-funk-no-rio",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/IMG_6462_zfzk3s.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "A T0K4 promove em 23 de janeiro a edição Abre-Alas, encontro de música eletrônica que antecede o Carnaval carioca. A programação começa à noite e se estende pela manhã do domingo, com uma proposta que aproxima techno e…"
+      },
+      "tags": [
+        "funk",
+        "eletronica",
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A T0K4 promove em 23 de janeiro a edição Abre-Alas, encontro de música eletrônica que antecede o Carnaval carioca. A programação começa à noite e se estende pela manhã do domingo, com uma proposta que aproxima techno e baile funk. KBRAL e DEIZETIGRONAOFC aparecem entre as atrações anunciadas. A presença de diferentes linguagens de pista integra uma programação voltada à dança, com referências tanto da música eletrônica quanto da produção musical urbana brasileira. A festa faz parte das alternativas de pré-Carnaval para quem procura programações além dos desfiles tradicionais. A bilheteria indica que o endereço definitivo será comunicado pela organização. O público deve verificar as instruções de acesso e a divulgação do local antes da data marcada. SERVIÇO Data e horário: 23/01/2027, 22h00 até 24/01/2027, 08h00 Local: Rio de Janeiro - RJ (local a divulgar) Ingressos: consulte os valores e a disponibilidade na bilheteria. Bilheteria oficial: https://shotgun.live/pt-pt/events/t-0-k-4-abre-alas",
+      "categoria": "festas",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2027-01-23-t0k4-abre-a-temporada-de-pre-carnaval-com-festa-",
+      "added": "2027-01-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "title": "Carnahole inicia os ensaios de Carnaval com festa temática na região portuária",
+      "start": "2027-01-23T23:00:00-03:00",
+      "end": "2027-01-24T07:00:00-03:00",
+      "time_known": true,
+      "venue": "Up Turn, Rua Sacadura Cabral, 147, Saúde, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/carnahole-inicia-os-ensaios-de-carnaval-com-festa-tematica-na-regiao-portuaria",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/12/ENSAIOS-PROV-2_rqwkk7.png",
+      "organizer": "",
+      "description": {
+        "pt": "A região portuária do Rio entra no clima de Carnaval em 23 de janeiro com os ensaios da Carnahole. O evento acontece no Up Turn, na Saúde, e propõe uma madrugada de música de pista, performances e celebração da cultura…"
+      },
+      "tags": [
+        "festa-popular"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "A região portuária do Rio entra no clima de Carnaval em 23 de janeiro com os ensaios da Carnahole. O evento acontece no Up Turn, na Saúde, e propõe uma madrugada de música de pista, performances e celebração da cultura pop. A edição inclui uma homenagem musical a Anitta, integrada à programação dos DJs. Não foi anunciada a participação presencial da cantora. A organização sugere o uso da cor laranja como referência visual, sem estabelecer uma fantasia obrigatória para o público. Um dos aspectos destacados pela produção é a política de não realizar filmagens durante a festa. A orientação busca preservar a experiência e a privacidade de quem frequenta a pista. O encontro começa às 23h de sábado e está previsto para terminar às 7h de domingo. SERVIÇO Data e horário: 23/01/2027, 23h00 até 24/01/2027, 07h00 Local: Up Turn, Rua Sacadura Cabral, 147, Saúde, Rio de Janeiro - RJ A produção informa uma política de não filmagem. Ingressos: consulte os valores e a disponibilidade na bilheteria. Bilheteria oficial: https://shotgun.live/pt-pt/events/carnahole-ensaios-rj",
+      "categoria": "festas",
+      "bairro": "Saúde",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2027-01-23-carnahole-inicia-os-ensaios-de-carnaval-com-fest",
+      "added": "2027-01-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
+        }
+      ]
     },
     {
       "title": "Suco da Luz do Sol - Oficina Sabores&Saberes Livre",
@@ -24318,6 +25449,88 @@
         "en": "Weekly meetup in Rio de Janeiro (Botafogo/Humaitá) where people from around the world socialise and chat in languages, open to all levels. It's free; reception runs 7–10pm, and newcomers are welcome.",
         "es": "Encuentro semanal en Río de Janeiro (Botafogo/Humaitá) donde personas de todo el mundo se reúnen a charlar e socializar en distintos idiomas. Es gratuito, abierto a todos los niveles; la recepción es de 19 a 22 h."
       }
+    },
+    {
+      "title": "Bluchanga — Tributo a João Donato",
+      "start": "2027-01-26T19:30:00-03:00",
+      "end": "2027-01-26T20:00:00-03:00",
+      "time_known": true,
+      "venue": "Teatro Rival Petrobras, Rua Álvaro Alvim, 33, subsolo, Cinelândia, Centro, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/bluchanga-tributo-a-joao-donato",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2026/11/1-26-27-Tributo-a-Joao-Donato-feed-720x720.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Teatro Rival Petrobras recebe uma homenagem a João Donato com músicos que participaram da gravação de Bluchanga, álbum lançado em 2014. Robertinho Silva, Luiz Alves, Sidinho Moreira, Ricardo Pontes, José Arimatéa,…"
+      },
+      "tags": [
+        "shows",
+        "intimo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Teatro Rival Petrobras recebe uma homenagem a João Donato com músicos que participaram da gravação de Bluchanga, álbum lançado em 2014. Robertinho Silva, Luiz Alves, Sidinho Moreira, Ricardo Pontes, José Arimatéa, Léo Amuedo e Vanessa Rodrigues se reúnem para interpretar o repertório do disco e outras composições do pianista. O encontro revisita a relação entre jazz, música brasileira e os caminhos rítmicos explorados por Donato ao longo de sua carreira. A bilheteria do espetáculo está disponível na programação oficial do teatro. Data: 26/01/2027 Horário: 19:30 (horário de Brasília; consulte a programação) Local: Teatro Rival Petrobras, Rua Álvaro Alvim, 33, subsolo, Cinelândia, Centro, Rio de Janeiro - RJ Informações e ingressos: https://teatrorivalpetrobras.com.br/ Imagem: Cartaz oficial do Teatro Rival Petrobras Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "categoria": "shows",
+      "bairro": "Cinelândia",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "id": "2027-01-26-bluchanga-tributo-a-joao-donato",
+      "added": "2027-01-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
+        }
+      ],
+      "capacidade": 400
+    },
+    {
+      "title": "Tom Jobim — Uma biografia orquestrada",
+      "start": "2027-01-26T20:00:00-03:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Teatro Vanucci, Shopping da Gávea, Rua Marquês de São Vicente, 52, 3º andar, Rio de Janeiro - RJ",
+      "address": "",
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalriodejaneiro.com/events/tom-jobim-uma-biografia-orquestrada",
+      "image": "https://agendaculturalriodejaneiro.com/wp-content/uploads/2021/11/gabriel-rissi-JoJuM-n20zo-unsplash-e1636655168259.jpg",
+      "organizer": "",
+      "description": {
+        "pt": "O Quartetinho apresenta Uma biografia orquestrada, espetáculo dedicado à obra de Tom Jobim, no Teatro Vanucci. A produção anunciada reúne o grupo e um quarteto de cordas, colocando a trajetória do compositor em diálogo…"
+      },
+      "tags": [
+        "shows"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Quartetinho apresenta Uma biografia orquestrada, espetáculo dedicado à obra de Tom Jobim, no Teatro Vanucci. A produção anunciada reúne o grupo e um quarteto de cordas, colocando a trajetória do compositor em diálogo com arranjos instrumentais. A homenagem acontece na Gávea, em janeiro, e oferece uma oportunidade de revisitar o universo da bossa nova e da música brasileira. Data: 26/01/2027 Horário: 20:00 (horário de Brasília; consulte a programação) Local: Teatro Vanucci, Shopping da Gávea, Rua Marquês de São Vicente, 52, 3º andar, Rio de Janeiro - RJ Informações e ingressos: https://bileto.sympla.com.br/event/130501 Imagem: Cartaz da Bileto, acessado via Agenda Rio Mais eventos no Rio de Janeiro: https://agendaculturalriodejaneiro.com/",
+      "bairro": "Gávea",
+      "source": "Agenda Cultural RJ — Shows",
+      "fonte": "agendacultural:shows",
+      "via": "feed",
+      "categoria": "shows",
+      "id": "2027-01-26-tom-jobim-uma-biografia-orquestrada",
+      "added": "2027-01-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:shows",
+          "via": "feed",
+          "data": "2027-01-01"
+        }
+      ]
     },
     {
       "title": "Rio Speaks English",

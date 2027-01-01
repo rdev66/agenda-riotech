@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "events": [
     {
       "title": "Meu Caminho: Paulo Kaetano apresenta show de música e poesia em São Paulo",
@@ -1005,6 +1005,38 @@
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-31",
           "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2027-01-01",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2027-01-01",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2027-01-01",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2027-01-01",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2027-01-01",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2027-01-01",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2027-01-01",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2027-01-01",
+          "aplicado": false
         }
       ]
     },
@@ -1525,6 +1557,22 @@
           "depois": "2026-12-31",
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-31",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-30",
+          "depois": "2027-01-01",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2027-01-01",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-30",
+          "depois": "2027-01-01",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2027-01-01",
           "aplicado": false
         }
       ]
@@ -2849,6 +2897,38 @@
           "depois": "2027-01-01",
           "fonte": "agendacultural:sp-fim-de-semana",
           "data": "2026-12-31",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-05",
+          "depois": "2027-01-02",
+          "fonte": "agendacultural:sp-gratuitos",
+          "data": "2027-01-01",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-05",
+          "depois": "2027-01-02",
+          "fonte": "agendacultural:sp-gratuitos",
+          "data": "2027-01-01",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-12-05",
+          "depois": "2027-01-02",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2027-01-01",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-12-05",
+          "depois": "2027-01-02",
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "data": "2027-01-01",
           "aplicado": false
         }
       ]
@@ -9039,6 +9119,11 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-19"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2027-01-01"
         }
       ],
       "capacidade": 30000
@@ -9080,6 +9165,11 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-19"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2027-01-01"
         }
       ],
       "resumo": {
@@ -9373,6 +9463,11 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-19"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2027-01-01"
         }
       ],
       "capacidade": 45000,
@@ -9420,6 +9515,11 @@
           "fonte": "agendacultural:sp-shows",
           "via": "feed",
           "data": "2026-12-19"
+        },
+        {
+          "fonte": "agendacultural:sp-fim-de-semana",
+          "via": "feed",
+          "data": "2027-01-01"
         }
       ],
       "capacidade": 4500,
@@ -11183,6 +11283,49 @@
       }
     },
     {
+      "title": "Zé Neto & Cristiano celebram 15 anos de carreira com show no Nubank Parque",
+      "start": "2027-04-24",
+      "end": "2027-04-25",
+      "time_known": false,
+      "venue": "Nubank Parque, Rua Palestra Itália, 200, Perdizes, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/ze-neto-cristiano-celebram-15-anos-de-carreira-com-show-no-nubank-parque",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2022/09/AGENDA-CULTURAL-SAO-PAULO.png",
+      "organizer": "",
+      "description": {
+        "pt": "Zé Neto & Cristiano marcaram encontro com o público de São Paulo em abril de 2027 para celebrar 15 anos de trajetória. A apresentação no Nubank Parque integra a agenda de grandes eventos sertanejos da capital e coloca…"
+      },
+      "tags": [
+        "shows",
+        "palestras",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Zé Neto & Cristiano marcaram encontro com o público de São Paulo em abril de 2027 para celebrar 15 anos de trajetória. A apresentação no Nubank Parque integra a agenda de grandes eventos sertanejos da capital e coloca em destaque uma dupla que conquistou projeção nacional na música brasileira contemporânea. Com origem no interior paulista, os cantores consolidaram sua carreira em um período de intensa transformação do sertanejo, quando plataformas digitais e registros ao vivo passaram a desempenhar papel importante na circulação de novas músicas. A relação com o público e os temas ligados à vida afetiva estão entre as características que ajudaram a definir sua identidade artística. O show comemorativo acontece em um sábado, na zona oeste da cidade. O aniversário de carreira é a referência central da apresentação anunciada, mas a lista de músicas e eventuais convidados ainda deve ser consultada nos canais oficiais. Os interessados podem acompanhar as informações de venda e horários na página da promotora. SERVIÇO 24 de abril de 2027. Consultar horário oficial. Local: Nubank Parque, Rua Palestra Itália, 200, Perdizes, São Paulo - SP, Brasil Ingressos: Consultar bilheteria Informações: https://www.livenation.com.br/z%C3%A9-neto-e-cristiano-tickets-adp1686968 Imagem: Divulgação Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Paulista",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2027-04-24-ze-neto-cristiano-celebram-15-anos-de-carreira-c",
+      "added": "2027-01-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2027-01-01"
+        }
+      ],
+      "capacidade": 45000
+    },
+    {
       "title": "The Wanted 2.0",
       "start": "2027-04-30T20:00:00-03:00",
       "time_known": false,
@@ -11218,6 +11361,55 @@
           "data": "2026-12-07"
         }
       ]
+    },
+    {
+      "title": "Criolo celebra os 15 anos de Nó na Orelha com apresentação em São Paulo",
+      "start": "2027-05-08",
+      "end": "2027-05-08",
+      "time_known": false,
+      "venue": "Suhai Music Hall, Avenida das Nações Unidas, 22540, Jurubatuba, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/criolo-celebra-os-15-anos-de-no-na-orelha-com-apresentacao-em-sao-paulo",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2022/09/AGENDA-CULTURAL-SAO-PAULO.png",
+      "organizer": "",
+      "description": {
+        "pt": "Um dos discos que marcaram a música brasileira na década de 2010 estará no centro de uma apresentação de Criolo em São Paulo. O artista celebra os 15 anos de Nó na Orelha na Suhai Music Hall, em maio de 2027,…"
+      },
+      "tags": [
+        "shows",
+        "samba-roda",
+        "hiphop",
+        "medio"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Um dos discos que marcaram a música brasileira na década de 2010 estará no centro de uma apresentação de Criolo em São Paulo. O artista celebra os 15 anos de Nó na Orelha na Suhai Music Hall, em maio de 2027, revisitando uma fase decisiva de sua trajetória. Lançado em 2011, o álbum aproximou o rap de referências do samba, do soul e de outras tradições musicais, expandindo o alcance do trabalho do cantor. As composições também estabeleceram um diálogo intenso com a experiência urbana de São Paulo, abordando relações sociais e sentimentos de pertencimento à cidade. A celebração oferece uma oportunidade de reconhecer a influência do disco em uma geração de artistas e ouvintes. O show está previsto para as 21h30 de sábado, com abertura duas horas antes. A apresentação acontece na zona sul paulistana, e os detalhes sobre setores, preços e condições de entrada devem ser acompanhados na página oficial da promotora. SERVIÇO 8 de maio de 2027, às 21h30. Abertura às 19h30. Local: Suhai Music Hall, Avenida das Nações Unidas, 22540, Jurubatuba, São Paulo - SP, Brasil Ingressos: Consultar bilheteria Informações: https://www.livenation.com.br/criolo-tickets-adp572836 Imagem: Divulgação Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "bairro": "Centro",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2027-05-08-criolo-celebra-os-15-anos-de-no-na-orelha-com-ap",
+      "added": "2027-01-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2027-01-01"
+        }
+      ],
+      "capacidade": 4500,
+      "resumo": {
+        "pt": "Criolo apresenta show comemorando os 15 anos do álbum Nó na Orelha (lançado em 2011) no Suhai Music Hall, em São Paulo, em 8 de maio de 2027, às 21h30, com abertura às 19h30. Ingressos e setores devem ser consultados na bilheteria.",
+        "en": "Criolo performs a show celebrating the 15th anniversary of the album Nó na Orelha (released in 2011) at Suhai Music Hall in São Paulo on May 8, 2027, at 9:30 PM, with opening at 7:30 PM. Tickets are available at the box office.",
+        "es": "Criolo ofrece un show por los 15 años del álbum Nó na Orelha (lanzado en 2011) en el Suhai Music Hall de São Paulo, el 8 de mayo de 2027, a las 21:30, con apertura a las 19:30. Las entradas se consultan en taquilla."
+      }
     },
     {
       "title": "Centimillimental",
@@ -11270,7 +11462,7 @@
       },
       "registration": "ingresso",
       "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-simple-plan-sp",
-      "image": null,
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2026/12/simple-plan-222x222.jpg",
       "organizer": null,
       "description": {
         "pt": "Show internacional anunciado: Simple Plan, Nubank Parque, São Paulo. Horário e preço a confirmar."
@@ -11292,13 +11484,38 @@
           "fonte": "artigo:billboard-2027-sp",
           "via": "feed",
           "data": "2026-12-07"
+        },
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2027-01-01"
         }
       ],
       "resumo": {
         "pt": "Show internacional da banda Simple Plan no Nubank Parque, em São Paulo. Horário e preço ainda a confirmar.",
         "en": "International concert by Simple Plan at Nubank Parque, in São Paulo. Time and ticket price still to be confirmed.",
         "es": "Concierto internacional de Simple Plan en el Nubank Parque, en São Paulo. Horario y precio aún por confirmar."
-      }
+      },
+      "end": "2027-05-17",
+      "descricao_completa": "São Paulo terá um encontro de diferentes gerações do pop punk e do rock alternativo em maio de 2027. A programação anunciada para o Nubank Parque reúne Simple Plan, All Time Low, Set It Off, Fresno, Di Ferrero e Supercombo em um mesmo dia de apresentações. A presença do Simple Plan remete ao período de expansão internacional do pop punk nos anos 2000, enquanto All Time Low e Set It Off representam outros momentos de renovação dessa cena. A participação de nomes brasileiros amplia o alcance da programação e permite observar como essas referências foram incorporadas à música produzida no país. O evento está marcado para um domingo, com abertura dos portões ao meio-dia. A distribuição dos horários de palco ainda deve ser confirmada. A venda oferece setores com preços distintos, incluindo cadeiras superiores. Por reunir diversas atrações, a programação é uma opção para quem pretende dedicar parte do dia à música ao vivo. SERVIÇO 16 de maio de 2027. Abertura ao meio-dia; horários de palco a confirmar. Local: Nubank Parque, Rua Palestra Itália, 200, Perdizes, São Paulo - SP, Brasil Ingressos: A partir de R$ 107,50 (meia) e R$ 215 (inteira), conforme setor e disponibilidade. Informações: https://www.eventim.com.br/Simple-Plan-2027 Imagem: Divulgação Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "historico": [
+        {
+          "campo": "start",
+          "antes": "2027-05-16T20:00:00-03:00",
+          "depois": "2027-05-16",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2027-01-01",
+          "aplicado": false
+        },
+        {
+          "campo": "venue",
+          "antes": "Nubank Parque",
+          "depois": "Nubank Parque, Rua Palestra Itália, 200, Perdizes, São Paulo - SP, Brasil",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2027-01-01",
+          "aplicado": false
+        }
+      ]
     },
     {
       "title": "Tove Lo",
@@ -11430,6 +11647,49 @@
       }
     },
     {
+      "title": "Capital Inicial comemora 45 anos com grande show no Nubank Parque em junho",
+      "start": "2027-06-05",
+      "end": "2027-06-05",
+      "time_known": false,
+      "venue": "Nubank Parque, Rua Palestra Itália, 200, Perdizes, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/capital-inicial-comemora-45-anos-com-grande-show-no-nubank-parque-em-junho",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2022/09/AGENDA-CULTURAL-SAO-PAULO.png",
+      "organizer": "",
+      "description": {
+        "pt": "O Capital Inicial levará a celebração de seus 45 anos de trajetória ao Nubank Parque, em São Paulo, no dia 5 de junho de 2027. A apresentação comemorativa reúne o público em torno da história de uma das bandas que…"
+      },
+      "tags": [
+        "shows",
+        "rock",
+        "palestras",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "O Capital Inicial levará a celebração de seus 45 anos de trajetória ao Nubank Parque, em São Paulo, no dia 5 de junho de 2027. A apresentação comemorativa reúne o público em torno da história de uma das bandas que ajudaram a definir o rock brasileiro a partir dos anos 1980. Com raízes na cena musical de Brasília, o grupo atravessou diferentes fases da indústria fonográfica e renovou sua relação com os fãs ao longo das décadas. A combinação de guitarras, letras ligadas à experiência urbana e a presença de Dinho Ouro Preto nos palcos tornou-se uma marca de sua trajetória. A data anunciada será uma oportunidade de celebrar a permanência do rock nacional na programação de grandes arenas. O show está previsto para as 21h, com abertura às 17h. O repertório completo não foi divulgado na ficha consultada, e informações sobre setores e ingressos devem ser conferidas na página oficial da promotora. SERVIÇO 5 de junho de 2027, às 21h. Abertura às 17h. Local: Nubank Parque, Rua Palestra Itália, 200, Perdizes, São Paulo - SP, Brasil Ingressos: Consultar bilheteria Informações: https://www.livenation.com.br/capital-inicial-tickets-adp1712111 Imagem: Divulgação Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2027-06-05-capital-inicial-comemora-45-anos-com-grande-show",
+      "added": "2027-01-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2027-01-01"
+        }
+      ],
+      "capacidade": 45000
+    },
+    {
       "title": "Soul Asylum",
       "start": "2027-06-19T20:00:00-03:00",
       "time_known": false,
@@ -11477,6 +11737,48 @@
       }
     },
     {
+      "title": "Sandy & Junior anunciam seis shows em São Paulo com o projeto Nada É Por Acaso",
+      "start": "2027-07-01",
+      "end": "2027-07-02",
+      "time_known": false,
+      "venue": "Nubank Parque, Rua Palestra Itália, 200, Perdizes, São Paulo - SP, Brasil",
+      "address": "",
+      "city": "São Paulo",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://agendaculturalsaopaulo.com/eventos/sandy-junior-anunciam-seis-shows-em-sao-paulo-com-o-projeto-nada-e-por-acaso",
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2022/09/AGENDA-CULTURAL-SAO-PAULO.png",
+      "organizer": "",
+      "description": {
+        "pt": "Sandy & Junior terão uma série de seis apresentações no Nubank Parque em julho de 2027. O projeto Nada É Por Acaso reúne novamente os irmãos nos palcos em São Paulo e se destaca entre os anúncios de música brasileira…"
+      },
+      "tags": [
+        "shows",
+        "palestras",
+        "massivo"
+      ],
+      "status": "confirmado",
+      "descricao_completa": "Sandy & Junior terão uma série de seis apresentações no Nubank Parque em julho de 2027. O projeto Nada É Por Acaso reúne novamente os irmãos nos palcos em São Paulo e se destaca entre os anúncios de música brasileira para o próximo ano. A dupla marcou a formação musical de gerações de brasileiros, passando de uma trajetória iniciada na infância para projetos de pop de grande alcance nacional. O reencontro em formato de temporada permite que o público acompanhe uma nova etapa dessa história. A direção musical anunciada reúne Lucas Lima e Junior. As apresentações estão previstas para os dias 1, 3, 9, 11, 23 e 25 de julho, todas no mesmo local. A venda geral foi anunciada para 3 de dezembro de 2026. Cada sessão tem sua própria disponibilidade, e os fãs devem selecionar a data pretendida antes de adquirir ingressos. Informações sobre horários, preços, setores e regras de acesso devem ser verificadas na página oficial. SERVIÇO 1, 3, 9, 11, 23 e 25 de julho de 2027. Venda geral anunciada para 3 de dezembro de 2026. Horários a consultar. Local: Nubank Parque, Rua Palestra Itália, 200, Perdizes, São Paulo - SP, Brasil Ingressos: Consultar bilheteria de cada data Informações: https://www.ticketmaster.com.br/event/sandy-e-junior Imagem: Divulgação Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "categoria": "shows",
+      "source": "Agenda Cultural SP — Shows",
+      "fonte": "agendacultural:sp-shows",
+      "via": "feed",
+      "id": "2027-07-01-sandy-junior-anunciam-seis-shows-em-sao-paulo-co",
+      "added": "2027-01-01",
+      "vistos": [
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2027-01-01"
+        }
+      ],
+      "capacidade": 45000
+    },
+    {
       "title": "Hilary Duff",
       "start": "2027-08-13T20:00:00-03:00",
       "end": "2027-08-14T23:59:00-03:00",
@@ -11491,7 +11793,7 @@
       },
       "registration": "ingresso",
       "url": "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/#show-hilary-duff-sp",
-      "image": null,
+      "image": "https://agendaculturalsaopaulo.com/wp-content/uploads/2022/09/AGENDA-CULTURAL-SAO-PAULO.png",
       "organizer": null,
       "description": {
         "pt": "Show internacional anunciado: Hilary Duff, Espaço Unimed, São Paulo. Horário e preço a confirmar."
@@ -11513,13 +11815,46 @@
           "fonte": "artigo:billboard-2027-sp",
           "via": "feed",
           "data": "2026-12-07"
+        },
+        {
+          "fonte": "agendacultural:sp-shows",
+          "via": "feed",
+          "data": "2027-01-01"
         }
       ],
       "resumo": {
         "pt": "Show internacional de Hilary Duff no Espaço Unimed, em São Paulo. Horário e preço ainda a confirmar.",
         "en": "International concert by Hilary Duff at Espaço Unimed, in São Paulo. Time and ticket price still to be confirmed.",
         "es": "Concierto internacional de Hilary Duff en el Espaço Unimed, en São Paulo. Horario y precio por confirmar."
-      }
+      },
+      "descricao_completa": "Hilary Duff incluiu São Paulo na programação da turnê The Lucky Me, com duas apresentações previstas para agosto de 2027 no Espaço Unimed. A passagem da cantora e atriz norte-americana é um dos anúncios voltados ao público que cresceu acompanhando o pop e as produções televisivas dos anos 2000. A artista ganhou projeção internacional com a série Lizzie McGuire e construiu paralelamente uma carreira musical, tornando-se uma referência daquele período da cultura pop. Seus trabalhos fonográficos e a presença em diferentes projetos audiovisuais contribuíram para manter uma base de fãs ao longo dos anos. As duas apresentações na Barra Funda estão marcadas para 13 e 14 de agosto. A existência de duas datas amplia as possibilidades de escolha para quem pretende acompanhar a turnê em São Paulo. Os horários e as condições de venda devem ser conferidos na página oficial da promotora, que reúne os anúncios de apresentações. O repertório específico dos shows não foi confirmado na informação consultada. SERVIÇO 13 e 14 de agosto de 2027. Horários a consultar. Local: Espaço Unimed, Rua Tagipuru, 795, Barra Funda, São Paulo - SP, Brasil Ingressos: Consultar bilheteria de cada data Informações: https://www.livenation.com.br/hilary-duff-tickets-adp1632382 Imagem: Divulgação Descubra mais eventos e o que fazer em São Paulo: https://agendaculturalsaopaulo.com/",
+      "bairro": "Barra Funda",
+      "historico": [
+        {
+          "campo": "start",
+          "antes": "2027-08-13T20:00:00-03:00",
+          "depois": "2027-08-13",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2027-01-01",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2027-08-14T23:59:00-03:00",
+          "depois": "2027-08-14",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2027-01-01",
+          "aplicado": false
+        },
+        {
+          "campo": "venue",
+          "antes": "Espaço Unimed",
+          "depois": "Espaço Unimed, Rua Tagipuru, 795, Barra Funda, São Paulo - SP, Brasil",
+          "fonte": "agendacultural:sp-shows",
+          "data": "2027-01-01",
+          "aplicado": false
+        }
+      ]
     },
     {
       "title": "Santana",
