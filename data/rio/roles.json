@@ -24579,7 +24579,12 @@
           "via": "feed",
           "data": "2027-01-01"
         }
-      ]
+      ],
+      "resumo": {
+        "pt": "The Beast Experience é um tributo sinfônico ao Iron Maiden, com arranjos orquestrais de heavy metal, no Teatro Multiplan, Barra da Tijuca, Rio de Janeiro, em 20/01/2027 às 20h. Não é show da formação original da banda.",
+        "en": "The Beast Experience is a symphonic tribute to Iron Maiden, with orchestral arrangements of heavy metal, at Teatro Multiplan in Barra da Tijuca, Rio de Janeiro, on 20/01/2027 at 8 pm. It is not a show by Iron Maiden's original lineup.",
+        "es": "The Beast Experience es un tributo sinfónico a Iron Maiden, con arreglos orquestales de heavy metal, en el Teatro Multiplan de Barra da Tijuca, Río de Janeiro, el 20/01/2027 a las 20 h. No es un show de la formación original de Iron Maiden."
+      }
     },
     {
       "title": "Rio Speaks English",
@@ -24808,7 +24813,12 @@
           "data": "2027-01-01"
         }
       ],
-      "capacidade": 2500
+      "capacidade": 2500,
+      "resumo": {
+        "pt": "Show de Simone no Circo Voador, na Lapa (Rio de Janeiro), em 22/01/2027, às 20:00, integrando a programação de verão da casa. Para quem gosta de música popular brasileira; a cantora volta ao local para apresentação ao vivo.",
+        "en": "Simone performs live at Circo Voador, in Lapa (Rio de Janeiro), on 01/22/2027 at 8:00 PM, as part of the venue's summer programming. For fans of Brazilian popular music; the singer returns to the venue for a live show.",
+        "es": "Concierto de Simone en el Circo Voador, en Lapa (Río de Janeiro), el 22/01/2027 a las 20:00, dentro de la programación de verano del local. Para fans de la música popular brasileña; la cantante vuelve al lugar para una actuación en vivo."
+      }
     },
     {
       "title": "The Wailers e Pato Banton — Summer Reggae",

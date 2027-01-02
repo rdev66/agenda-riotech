@@ -11376,7 +11376,12 @@
           "data": "2027-01-01"
         }
       ],
-      "capacidade": 45000
+      "capacidade": 45000,
+      "resumo": {
+        "pt": "Show comemorativo dos 15 anos de carreira da dupla Zé Neto & Cristiano, no Nubank Parque, em São Paulo, no sábado, 24 de abril de 2027. Para fãs de sertanejo; horário, lista de músicas e convidados devem ser confirmados nos canais oficiais.",
+        "en": "Show celebrating 15 years of career by the duo Zé Neto & Cristiano at Nubank Parque in São Paulo, on Saturday, April 24, 2027. For sertanejo fans; times, setlist and guests should be checked on official channels.",
+        "es": "Show por los 15 años de carrera del dúo Zé Neto & Cristiano en el Nubank Parque de São Paulo, el sábado 24 de abril de 2027. Para fans del sertanejo; horarios, repertorio e invitados deben confirmarse en los canales oficiales."
+      }
     },
     {
       "title": "The Wanted 2.0",
