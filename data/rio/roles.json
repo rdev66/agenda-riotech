@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "events": [
     {
       "title": "Entrada Oficial para o Estádio do Maracanã",
@@ -2042,6 +2042,54 @@
           "depois": "2027-01-01",
           "fonte": "agendacultural:fim-de-semana",
           "data": "2027-01-01",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2027-01-02T16:00:00-03:00",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2027-01-02",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2027-01-02",
+          "fonte": "agendacultural:fim-de-semana",
+          "data": "2027-01-02",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2027-01-02T16:00:00-03:00",
+          "fonte": "agendacultural:marina-da-gloria",
+          "data": "2027-01-02",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2027-01-02",
+          "fonte": "agendacultural:marina-da-gloria",
+          "data": "2027-01-02",
+          "aplicado": false
+        },
+        {
+          "campo": "start",
+          "antes": "2026-11-25T16:00:00-03:00",
+          "depois": "2027-01-02T16:00:00-03:00",
+          "fonte": "agendacultural:vivo-rio",
+          "data": "2027-01-02",
+          "aplicado": false
+        },
+        {
+          "campo": "end",
+          "antes": "2026-11-25",
+          "depois": "2027-01-02",
+          "fonte": "agendacultural:vivo-rio",
+          "data": "2027-01-02",
           "aplicado": false
         }
       ],
@@ -24663,7 +24711,10 @@
         "pt": "Encontro de corrida no Rio de Janeiro, no Maracanã, às terças e quintas às 19:30. A proposta é uma corrida tranquila, com pace entre 5:30 e 6:30 min/km, para criar o hábito de correr em grupo.",
         "en": "Running meetup in Rio de Janeiro, at the Maracanã, on Tuesdays and Thursdays at 19:30. It is a relaxed group run at a pace of about 5:30 to 6:30 min/km, meant to build a regular running habit.",
         "es": "Encuentro de running en Río de Janeiro, en el Maracanã, los martes y jueves a las 19:30. Es una carrera tranquila en grupo, con ritmo de 5:30 a 6:30 min/km, pensada para crear el hábito de correr."
-      }
+      },
+      "urls": [
+        "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/318048389"
+      ]
     },
     {
       "title": "Irma - World Tour 2027",
@@ -25468,6 +25519,51 @@
         "pt": "Encontro semanal no Rio de Janeiro (Botafogo/Humaitá) em que pessoas de vários países se reúnem para conversar e socializar em inglês ou outros idiomas. Aberto a todos, inclusive iniciantes, é gratuito; a recepção é das 19h às 22h.",
         "en": "Weekly meetup in Rio de Janeiro (Botafogo/Humaitá) where people from around the world socialise and chat in languages, open to all levels. It's free; reception runs 7–10pm, and newcomers are welcome.",
         "es": "Encuentro semanal en Río de Janeiro (Botafogo/Humaitá) donde personas de todo el mundo se reúnen a charlar e socializar en distintos idiomas. Es gratuito, abierto a todos los niveles; la recepción es de 19 a 22 h."
+      }
+    },
+    {
+      "title": " corrida no Maracanã ",
+      "start": "2027-01-26T19:00:00-03:00",
+      "end": "2027-01-26T20:00:00-03:00",
+      "time_known": true,
+      "venue": null,
+      "address": null,
+      "city": "Rio de Janeiro",
+      "format": "presencial",
+      "cost": {
+        "type": "desconhecido",
+        "text": null
+      },
+      "registration": "inscricao",
+      "url": "https://www.meetup.com/meetup-de-corrida-rio-de-janeiro/events/ptvbbpykccbjc",
+      "image": null,
+      "organizer": null,
+      "description": {
+        "pt": "Meetup de Corrida Rio de Janeiro pessoal correremos todas as terças e quintas as 19:30. corrida tranquila, pois a ideia eh tornar isso um hábito, que posso garantir que eh muito bom. pace entre 5:30 e 6:30, dependendo…"
+      },
+      "tags": [
+        "corrida"
+      ],
+      "status": "confirmado",
+      "categoria": "ao-ar-livre",
+      "bairro": "Maracanã",
+      "descricao_completa": "Meetup de Corrida Rio de Janeiro\npessoal correremos todas as terças e quintas as 19:30. corrida tranquila, pois a ideia eh tornar isso um hábito, que posso garantir que eh muito bom. pace entre 5:30 e 6:30, dependendo do grupo que aparecer para correr no dia, já que a ideia eh um incentivar o outro. Grande abraço.",
+      "source": "Meetup · Corrida Rio de Janeiro",
+      "fonte": "meetup:meetup-de-corrida-rio-de-janeiro",
+      "via": "feed",
+      "id": "2027-01-26-corrida-no-maracana",
+      "added": "2027-01-02",
+      "vistos": [
+        {
+          "fonte": "meetup:meetup-de-corrida-rio-de-janeiro",
+          "via": "feed",
+          "data": "2027-01-02"
+        }
+      ],
+      "resumo": {
+        "pt": "Encontro de corrida no Rio de Janeiro, no Maracanã, toda terça e quinta às 19:30. Corrida tranquila, com pace entre 5:30 e 6:30 min/km, para criar o hábito e incentivar uns aos outros.",
+        "en": "Running meetup in Rio de Janeiro, at Maracanã, every Tuesday and Thursday at 7:30 PM. A relaxed run at a 5:30 to 6:30 min/km pace, aimed at building a habit and encouraging each other.",
+        "es": "Encuentro de running en Río de Janeiro, en el Maracanã, todos los martes y jueves a las 19:30. Carrera tranquila, con ritmo de 5:30 a 6:30 min/km, para crear el hábito y animarse entre todos."
       }
     },
     {
